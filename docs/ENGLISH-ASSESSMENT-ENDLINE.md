@@ -1,0 +1,318 @@
+# The English Check — ENDLINE
+
+**Sit this in the final week of the course.** The baseline paper is the same tasks in the same order
+with different content — see `ENGLISH-ASSESSMENT-BASELINE.md`.
+
+_Answers and mark schemes are at the end and print separately. They never go in a learner's paper._
+
+Learner name ______________________  Block ________  Date ________
+
+> **Say this before you start, in the language you share:** "This is not an exam. Nobody passes and
+> nobody fails. It shows me what you have learned. Some parts will be too hard — leave those and go on.
+> You can stop whenever you like."
+
+**Everything is on the page. Nothing is read out.** Give out the papers, say the sentence above,
+and let learners work. **Most learners will not finish every part, and that is expected.**
+
+---
+
+# PART 1 — READING
+
+_About 25 minutes._
+
+## 1.1 — Circle the same letter _(6 marks)_
+
+Look at the letter in the box. Circle the same letter in the line.
+
+[big]
+| m | o · m · t · a |
+|---|---|
+| o | c · n · o · s |
+| u | u · l · a · t |
+| c | t · s · c · n |
+| l | a · l · o · m |
+| s | n · u · s · c |
+
+## 1.2 — Circle the same word _(4 marks)_
+
+Look at the word in the box. Circle the same word in the line.
+
+[big]
+| cat | tac · cta · cat |
+|---|---|
+| cot | cot · toc · cto |
+| nut | tun · nun · nut |
+| from | form · from · four |
+
+## 1.3 — Circle the word that does not belong _(4 marks)_
+
+1. rice · fish · bread · school
+2. one · two · book · three
+3. morning · evening · night · water
+4. mother · brother · market · sister
+
+## 1.4 — Signs _(3 marks)_
+
+Read the five meanings. Then write the letter of the right meaning beside each sign. You will not
+use two of them.
+
+> A. Clean your hands here.
+>
+> B. Stand in a line.
+>
+> C. Do not come in today.
+>
+> D. You can buy food here.
+>
+> E. Go quickly.
+
+[answers]
+| Sign | Write the letter |
+|---|---|
+| CLOSED TODAY | |
+| WASH YOUR HANDS | |
+| QUEUE HERE | |
+
+## 1.5 — Choose the word _(4 marks)_
+
+Write one word from the box in each gap. There are three words you will not use.
+
+> **help · cook · study · walk · buy · listen · wait**
+
+1. In the afternoon I ____________ my mother at home.
+2. I ____________ to the market with my sister.
+3. In the evening I ____________ my English book.
+4. We ____________ rice on the fire.
+
+## 1.6 — About Karim _(2 marks)_
+
+> My name is Karim. I am nineteen years old. I live in Camp 4 with my father and my sister. I go to
+> the learning centre in the morning. I like football and English.
+
+1. How old is Karim? ____________
+2. Who does Karim live with? ____________________________
+
+## 1.7 — A message _(3 marks)_
+
+> Hello Karim. I am going to the health post at 10 o'clock tomorrow. Can you come with me? My
+> brother is busy. Please answer me. — Ayub
+
+1. Who wrote this message? ____________
+2. What time is Ayub going? ____________
+3. Who is busy? ____________
+
+## 1.8 — A notice _(4 marks)_
+
+> **LEARNING CENTRE — NOTICE**
+>
+> The centre is open from Sunday to Thursday. Classes begin at 8 o'clock in the morning and end at
+> 11 o'clock. The centre is closed on Friday. Maths class is on Sunday and Tuesday. If you are ill,
+> please send a message to your teacher. When the wind is strong, classes may finish early. Please
+> do not wait inside.
+
+1. What time do classes begin? ____________
+2. Which day is the centre closed? ____________
+
+3. Maths class is on:
+ A) Sunday and Tuesday  B) every day  C) Friday  D) Thursday
+
+4. When the wind is strong, classes may:
+ A) begin late  B) finish early  C) move to Friday  D) stop
+
+## 1.9 — A timetable _(3 marks)_
+
+| | 9 – 10 | 10 – 11 | 11 – 12 |
+|---|---|---|---|
+| **Sunday** | Maths | English | Life Skills |
+| **Monday** | English | Drawing | Maths |
+| **Tuesday** | Life Skills | Maths | English |
+| **Wednesday** | English | Maths | Life Skills |
+| **Thursday** | Maths | English | Life Skills |
+
+1. How many days is there an English class? ____________
+2. What is the class on Monday at 11 – 12? ____________
+3. You want English **and** Drawing on the same day. Which day? ____________
+
+## 1.10 — Ayub's card _(3 marks)_
+
+_This part is harder. If it is too hard, leave it and go on to Part 2._
+
+> Ayub Hossain is twenty-two and lives in Camp 9. Three years ago he learned to repair mobile
+> phones from an older neighbour. He was good at it, but he had one set of tools, and three other
+> young men in his block had learned the same skill and needed the same tools.
+>
+> At first they argued about whose turn it was. Then Ayub suggested something simple. They wrote the
+> days of the week on a card and hung it outside his shelter. Each person took two days.
+>
+> The arguing stopped. Because the four of them were no longer working against each other, they
+> passed customers to whoever was free, and all four are now busier than before.
+>
+> Ayub says the card is not really about tools. It is about four people deciding they were not
+> competing.
+
+1. What is the text mainly about?
+ A) how to repair mobile phones
+ B) how a simple arrangement stopped four people competing
+ C) why tools are expensive
+ D) why Camp 9 has many phone repairers
+
+2. Why did the four men argue at first? ________________________________________
+
+3. Find one word in the text that means "trying to beat each other". __________
+
+---
+
+# PART 2 — WRITING
+
+_About 22 minutes._
+
+## 2.1 — Write your name _(2 marks)_
+
+Write your name here.
+
+[lines:1]
+
+## 2.2 — Finish the sentence about yourself _(3 marks)_
+
+Copy the words **I am** and then write one true thing about yourself.
+
+> I am Nur.
+>
+> I like rice.
+
+[lines:2]
+
+## 2.3 — Fill in the form _(4 marks)_
+
+[form]
+| | |
+|---|---|
+| Name | |
+| Age | |
+| Female / Male | |
+| Block | |
+| Learning centre | |
+| Languages you speak | |
+| A phone number we can use | |
+| Today's date | |
+
+## 2.4 — Five sentences about you _(3 marks)_
+
+Like this:
+
+> I am Karim. I am 19. I like football. I live in Camp 4. I go to the learning centre.
+
+Write five true sentences about yourself. You choose what to write.
+
+[lines:5]
+
+## 2.5 — A note to your teacher _(4 marks)_
+
+Your friend was not at class today. Write a note to your friend. Write about 40 words.
+
+Say three things: **what you did in class · what the homework is · when you will see them.**
+
+[lines:6]
+
+## 2.6 — A letter _(4 marks)_
+
+_This part is harder. If it is too hard, leave it._
+
+Write a letter to a friend about a time you helped someone, or a time someone helped you.
+
+Say three things: **what happened · what you did · how you felt afterwards.**
+
+Write about 80 words.
+
+[lines:8]
+
+---
+
+---
+---
+
+# MARKING PACK — ENDLINE
+
+**Print separately. Never give this to learners.**
+
+## Part 1 — Reading _( /36 )_
+
+| Task | Answers | Marks |
+|---|---|---|
+| **1.1** | m · o · u · c · l · s | /6 |
+| **1.2** | cat · cot · nut · from | /4 |
+| **1.3** | 1. school · 2. book · 3. water · 4. market | /4 |
+| **1.4** | 1. **C** · 2. **A** · 3. **B** | /3 |
+| **1.5** | 1. help · 2. walk · 3. study · 4. cook | /4 |
+| **1.6** | 1. nineteen / 19 · 2. his father and his sister | /2 |
+| **1.7** | 1. Ayub · 2. 10 o'clock · 3. his brother | /3 |
+| **1.8** | 1. 8 o'clock · 2. Friday · 3. **A** · 4. **B** | /4 |
+| **1.9** | 1. five / every day · 2. Maths · 3. Monday | /3 |
+| **1.10** | 1. **B** · 2. only one set of tools and four people needed them · 3. competing | /3 |
+
+**READING TOTAL ___ / 36** → 0–12 **Pre-A1** · 13–21 **A1** · 22–30 **A2** · 31–36 **B1**
+
+## Part 2 — Writing _( /20 )_
+
+**Tick what is there. Do not judge quality — count.**
+
+**One mark per tick. Twenty ticks in all.**
+
+**2.1 Write your name /2** ☐ attempted ☐ recognisable as their name
+
+**2.2 Finish the sentence /3** ☐ wrote "I am" ☐ added at least one word of their own ☐ readable by
+someone who does not know the learner
+_What they choose to write about themselves is never wrong._
+
+**2.3 The form /4** ☐ six or more boxes attempted ☐ all eight attempted ☐ every answer in the right
+box ☐ a stranger could use this form
+
+**2.4 Five sentences /3** ☐ five attempted ☐ each has a verb ☐ all five understandable without help
+
+**2.5 The note /4** ☐ all three things said ☐ thirty words or more ☐ opens or closes like a note
+☐ readable without reading twice
+
+**2.6 The letter /4** ☐ all three things said ☐ sixty words or more ☐ uses "and", "but" or "because"
+☐ readable throughout
+
+**WRITING TOTAL ___ / 20** → 0–4 **Pre-A1** · 5–9 **A1** · 10–15 **A2** · 16–20 **B1**
+
+## Part 3 — Speaking _( /16 )_
+
+### The script
+
+_Optional. Six minutes, one learner at a time, in a quiet corner. Same-gender pairing where it
+matters._
+
+| | What you say | Time |
+|---|---|---|
+| **Warm-up** _(not scored)_ | "Hello. My name is ___. What is your name?" | 30s |
+| **1. About you** | "How old are you?" · "How long have you been here?" · "Who do you live with?" | 90s |
+| **2. This place** | "Tell me about this place. What can you see here?" | 90s |
+| **3. Questions** | "What do you do in the evening?" · "What food do you like?" · "Tell me about your friend." | 90s |
+| **4. Tell me more** _(only if 3 was easy)_ | "Tell me about something you would like to learn." Then once: "Why?" | 60s |
+| **5. Close** _(not scored)_ | "Thank you. You spoke English with me today." | 15s |
+
+> **Two rules for the facilitator — do not read these out.**
+>
+> Never ask a learner where they are from. It can touch displacement, loss and separation, and
+> nothing in this check needs it.
+>
+> A learner may pass on any question. A pass is not a zero — move on warmly and score what you did
+> hear.
+
+| | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| **Intelligibility** | nothing audible | own name and single words | short sentences understood with effort | understood without strain | understood easily throughout |
+| **Range** | — | single words | taught frames | frames plus own sentences | connects sentences freely |
+| **Interaction** | — | responds to their name only | answers one or two simple questions | answers most; asks for repetition | sustains an exchange |
+| **Tell me more** | — | — | one sentence | two or three linked sentences | a short connected account with a reason |
+
+**SPEAKING TOTAL ___ / 16** → 0–3 **Pre-A1** · 4–8 **A1** · 9–13 **A2** · 14–16 **B1**
+
+Confidence note _(not scored)_: ________________________________________________
+
+## Shared tasks
+
+**2.1 · 2.2 · 2.3** are identical in the baseline paper. Each is a skill, not a fact, so sitting it
+twice cannot manufacture a gain.
