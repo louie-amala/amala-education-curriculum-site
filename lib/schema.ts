@@ -168,6 +168,23 @@ export const DownloadSchema = z.object({
   note: z.string().nullable().optional(),
 });
 
+// A short printable form (moderation records): text = lines to write on, level = circle a level,
+// choice = tick one of `options`.
+export const ModerationFormSchema = z.object({
+  intro: z.string(),
+  fields: z
+    .array(
+      z.object({
+        label: z.string(),
+        prompt: z.string().nullable().optional(),
+        kind: z.enum(["text", "level", "choice"]).default("text"),
+        lines: z.number().int().optional(),
+        options: z.array(z.string()).default([]),
+      }),
+    )
+    .default([]),
+});
+
 // ---- Programme ----
 export const ProgrammeSchema = z.object({
   id: z.string(),
@@ -455,13 +472,27 @@ export const ProgrammeSchema = z.object({
         .object({
           intro: z.string(),
           steps: z.array(z.string()).default([]),
-          agenda: z
-            .array(z.object({ step: z.string(), time: z.string().nullable().optional(), detail: z.string() }))
+          // Ways to run the follow-up session, each with its own running order.
+          options: z
+            .array(
+              z.object({
+                title: z.string(),
+                time: z.string().nullable().optional(),
+                bestWhen: z.string().nullable().optional(),
+                agenda: z
+                  .array(z.object({ step: z.string(), time: z.string().nullable().optional(), detail: z.string() }))
+                  .default([]),
+              }),
+            )
             .default([]),
           tip: z.string().nullable().optional(),
+          // The light records sent back to Amala afterwards: meeting notes, and a reflection on impact.
+          notes: ModerationFormSchema.nullable().optional(),
+          reflection: ModerationFormSchema.nullable().optional(),
         })
         .nullable()
         .optional(),
+      followUpFile: DownloadSchema.nullable().optional(),
       // The protocol for the session in which Amala moderates the facilitators of moderation (Cox's
       // Bazar: the master educators), with the record Amala writes afterwards.
       amalaProtocol: z

@@ -81,6 +81,12 @@ downloads:
       and bring them to a session with Amala. The five steps of each period, choosing what to
       moderate, running a moderation discussion, filling in the template box by box with a worked
       example, and preparing for the session with Amala. Editable.
+  - label: Follow-up session protocol - sharing the learning
+    file: /downloads/lb-coxs-bazar-follow-up-protocol.docx
+    format: Word
+    note: >-
+      For master educators: how to help educators learn from moderation in a short follow-up session,
+      with the meeting notes and the short reflection to send to Amala. Editable.
   - label: Moderation protocol - the session with Amala
     file: /downloads/lb-coxs-bazar-moderation-protocol.docx
     format: Word
@@ -872,9 +878,8 @@ moderation:
       who: Master educators, with every educator
       detail: >-
         Soon after the Amala session, and before the rest of the learners are assessed, hold a short
-        follow-up session with the educators at each centre, in person. Share what came out of the
-        discussions and the Amala session, and practise it together. See "Making the most of the
-        session with Amala".
+        follow-up session with the educators at each centre, in person - one insight, or reading the
+        notes together - and send Amala brief notes of it. See the follow-up session protocol.
     - title: Every learner assessed
       who: Every educator
       detail: >-
@@ -1038,6 +1043,12 @@ moderation:
     - name: Session summary
       who: Amala, one per moderation session
       what: The cases discussed and how each was read, the patterns across all the templates, the agreed readings of the level descriptions, and the actions - who, what, by when. Sent to the master educators after the session.
+    - name: Follow-up session notes
+      who: The master educator, one per centre
+      what: How the follow-up session ran, the insight discussed, and what educators said they will do differently. Sent to Amala within two days.
+    - name: Master educator's reflection
+      who: The master educator, once per assessment period
+      what: A few honest lines on what difference the follow-up session made to how educators assess. Sent to Amala once the rest of the learners have been assessed.
   # The moderation template - one per moderation discussion. Rendered as its own download and at the
   # back of the Moderation Guide. `kind`: text (lines to write on), level (circle a level), choice
   # (circle one of `options`).
@@ -1272,6 +1283,7 @@ moderation:
       - Within two working days, send the session summary to every master educator and the coordinator.
       - Master educators hold a follow-up session with the educators at each centre before the rest of the learners are assessed, and make sure changed records are updated. The summary should give them what they need for it - the agreed messages in plain sentences.
       - Give a short written comment on every template not discussed in the session.
+      - Read the follow-up session notes and the master educators' reflections as they come in, and reply briefly. They are the best evidence of whether moderation is changing how educators assess.
       - Keep the templates and summaries for the period. Look at them again at the summative period, to see whether the readings held and whether any pattern has become real.
       - Pass anything about the programme - for example a competency learners have little chance to show before Week 6 - to whoever owns the curriculum.
     summary:
@@ -1312,46 +1324,136 @@ moderation:
     note: >-
       For the Amala Education Programmes team and the master educators: how the moderation session runs - before,
       during and after - with the question bank and the session summary record. Editable.
-  # Making the most of the Amala session: how master educators carry what was learned back to
-  # every educator (step 4 of the cycle).
+  # Making the most of the Amala session: the follow-up session protocol - how master educators help
+  # every educator learn from moderation (step 4 of the cycle), and the two light records Amala gets
+  # back: meeting notes and a short reflection. Rendered into the Moderation Guide and as its own
+  # download (lb-coxs-bazar-follow-up-protocol.docx).
   sharing:
     intro: >-
-      The session with Amala is only worth the time if what is learned reaches every educator before
-      the rest of the learners are assessed. That is the master educator's job, and it works best as a
-      short follow-up session at each centre, in person, soon after the Amala session.
+      The moderation discussions and the session with Amala are only worth the time if what is learned
+      reaches every educator before the rest of the learners are assessed. That is the master
+      educator's job, and it is done in a short follow-up session at each centre, in person, soon after
+      the session with Amala. Keep it simple. One insight that every educator understands and uses is
+      worth more than a long list nobody remembers.
     steps:
-      - Straight after the Amala session, write down the two or three messages you will take back, in sentences you can say to educators. The session summary will help, but do not wait for it if it is late.
+      - Straight after the session with Amala, decide what you will take back. Write it as one sentence you could say to an educator. The session summary will help, but do not wait for it if it is late.
       - Talk first, one-to-one, to any educator whose case the session read differently. They should hear it from you before the group does, and decide whether to revise the level on their record.
-      - Then hold the follow-up session with all the educators at the centre - within a few days, and before they assess the rest of their learners.
-      - Afterwards, check the changes have happened - records revised where an educator decided to, and the messages used in the assessments that follow.
+      - Hold the follow-up session with the educators at each centre - within a few days, and before they assess the rest of their learners. Choose one of the two ways of running it, below.
+      - Within two days, send Amala brief notes of the session. When the rest of the learners have been assessed, send a short reflection on what difference it made.
       - Keep your notes. At the summative period, look back at what came up at the formative period, and choose cases that show whether it has changed.
-    agenda:
-      - step: What came out of the session
-        time: 10 min
-        detail: >-
-          The two or three messages, said plainly - for example a level description people were
-          reading differently, or a kind of evidence being missed. Show the words in the level
-          description on the Competency Assessment Record.
-      - step: One case, walked through
-        time: 15 min
-        detail: >-
-          Take one case from the moderation discussions - with the educator's agreement, and ideally
-          presented by them - and talk through what the session made of it. Keep it about the case,
-          not the person.
-      - step: Practise together
-        time: 15 min
-        detail: >-
-          Each educator brings one learner they are about to assess. In pairs, one describes the
-          evidence and the other asks the questions from the moderation discussion: which words does it
-          match, what in the next level has not been seen, was it seen or reported?
-      - step: What changes
-        time: 5 min
-        detail: >-
-          Each educator says one thing they will do differently in the assessments still to come.
+    # Two ways to run the follow-up session. Either is fine; the first suits most centres most of the time.
+    options:
+      - title: One insight
+        time: about 30 minutes
+        bestWhen: >-
+          Most of the time - when one thing came out of moderation that would make every educator's
+          levels truer if they all did it. For example, "effort is not reflection", or "say whether the
+          evidence was seen or reported".
+        agenda:
+          - step: The insight
+            time: 5 min
+            detail: >-
+              Say it in one sentence. Then show where it lives: the words in the level description on
+              the Competency Assessment Record that it is about.
+          - step: See it in a case
+            time: 10 min
+            detail: >-
+              One case from the moderation discussions where it showed up - with the educator's
+              agreement, and ideally told by them. Keep it about the case, not the person.
+          - step: Use it
+            time: 10 min
+            detail: >-
+              Each educator takes a learner they are about to assess. In pairs, one describes the
+              evidence and the other checks it against the insight.
+          - step: Commit
+            time: 5 min
+            detail: >-
+              Each educator says one thing they will do differently in the assessments still to come.
+              Write them down - they go in your notes.
+      - title: Read the notes
+        time: about 45 minutes
+        bestWhen: >-
+          When moderation turned up several things and you want educators to find them for themselves -
+          or when they are confident and would value seeing the whole picture.
+        agenda:
+          - step: Set it up
+            time: 5 min
+            detail: >-
+              Hand out copies of the moderation templates from the centre and the summary from the session
+              with Amala. Say what they are for: learning from the cases, not judging the people in them.
+          - step: Read
+            time: 15 min
+            detail: >-
+              Educators read quietly, or in pairs. Each marks one thing that surprised them and one
+              question.
+          - step: Talk
+            time: 15 min
+            detail: >-
+              Go round: what stood out? Draw out what comes up more than once, and agree the one or two
+              things most worth taking forward.
+          - step: Commit
+            time: 10 min
+            detail: >-
+              Each educator says one thing they will do differently in the assessments still to come.
+              Write them down - they go in your notes.
     tip: >-
-      If you cannot get everyone together, do it in smaller groups or one-to-one - but do not skip the
-      practice. Hearing the messages changes little; using them on a real learner changes how people
-      assess.
+      If you cannot get everyone together, do it in smaller groups or one-to-one - but always end on
+      each educator saying what they will do differently. Hearing an insight changes little; using it on
+      a real learner changes how people assess.
+    # The two light records the master educator sends Amala after the follow-up session.
+    notes:
+      intro: >-
+        Brief notes of the follow-up session - a few lines is enough. One per centre. Send them to Amala
+        (a photo of handwritten notes is fine) within two days of the session.
+      fields:
+        - label: Learning centre, date, and who came
+          kind: text
+          lines: 2
+        - label: How you ran it
+          kind: choice
+          options: [One insight, Read the notes, Something else]
+        - label: The insight, or what was discussed
+          kind: text
+          lines: 3
+        - label: What educators said they will do differently
+          kind: text
+          lines: 4
+        - label: Questions or concerns educators raised
+          kind: text
+          lines: 2
+    reflection:
+      intro: >-
+        A short reflection from you, sent to Amala once the rest of the learners have been assessed, so
+        you can see whether the session made a difference. A few honest lines for each question is
+        plenty - honest is more useful than positive.
+      fields:
+        - label: How did the session go?
+          prompt: What worked, and what did not?
+          kind: text
+          lines: 3
+        - label: What did educators take from it?
+          prompt: What makes you think so - what they said, or what you have seen since?
+          kind: text
+          lines: 3
+        - label: Has it changed how they assess?
+          prompt: Look at a few of the records educators completed after the session - the "Why this level?" boxes especially. What do you notice?
+          kind: text
+          lines: 3
+        - label: What would you do differently next time?
+          kind: text
+          lines: 2
+        - label: What would help?
+          prompt: Support from Amala or NRC, or anything about the materials.
+          kind: text
+          lines: 2
+  followUpFile:
+    label: Follow-up session protocol - sharing the learning
+    file: /downloads/lb-coxs-bazar-follow-up-protocol.docx
+    format: Word
+    note: >-
+      For master educators: how to help educators learn from moderation in a short follow-up session
+      at each centre - one insight, or reading the notes together - with the meeting notes and the
+      short reflection to send to Amala. Editable.
   trap: >-
     The discussion turns into the master educator telling the educator the right level. It feels
     efficient and respectful of rank, and it teaches nobody anything: the next assessments will be no

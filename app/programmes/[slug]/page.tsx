@@ -569,9 +569,9 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                 {prog.moderation.contextNote}
               </p>
             )}
-            {[prog.moderation.guide, prog.moderation.templateFile, prog.moderation.protocolFile].some(Boolean) && (
+            {[prog.moderation.guide, prog.moderation.templateFile, prog.moderation.followUpFile, prog.moderation.protocolFile].some(Boolean) && (
               <ul className="mt-5 grid max-w-3xl gap-2.5">
-                {[prog.moderation.guide, prog.moderation.templateFile, prog.moderation.protocolFile]
+                {[prog.moderation.guide, prog.moderation.templateFile, prog.moderation.followUpFile, prog.moderation.protocolFile]
                   .filter((d): d is NonNullable<typeof d> => Boolean(d))
                   .map((d) => (
                     <li key={d.file}>

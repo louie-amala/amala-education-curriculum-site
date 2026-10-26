@@ -6,6 +6,9 @@
      lb-coxs-bazar-moderation-template.docx (Cox's Bazar - the template a discussion is captured on)
      lb-coxs-bazar-moderation-protocol.docx (Cox's Bazar - the session between Amala and the master
                                             educators, with the session summary record)
+     lb-coxs-bazar-follow-up-protocol.docx  (Cox's Bazar - the follow-up session in which master educators
+                                            help educators learn from moderation, with the notes and
+                                            reflection sent to Amala)
 
    RENDERED  - everything about how moderation runs: roles, sessions, the case, the running order,
                the facilitator's rules, the outcomes, the recheck, the facilitator's own case and how
@@ -40,7 +43,7 @@ const readProgramme = (slug) => yaml.parse(fs.readFileSync(path.join(CS, 'progra
 
 const EDITIONS = [
   { slug: 'learning-bridge', file: 'lb-moderation-guide.docx', name: 'Learning Bridge+', assessor: 'educator' },
-  { slug: 'learning-bridge-coxs-bazar', file: 'lb-coxs-bazar-moderation-guide.docx', name: "Learning Bridge+ (Cox's Bazar)", assessor: 'educator', template: 'lb-coxs-bazar-moderation-template.docx', protocol: 'lb-coxs-bazar-moderation-protocol.docx' },
+  { slug: 'learning-bridge-coxs-bazar', file: 'lb-coxs-bazar-moderation-guide.docx', name: "Learning Bridge+ (Cox's Bazar)", assessor: 'educator', template: 'lb-coxs-bazar-moderation-template.docx', protocol: 'lb-coxs-bazar-moderation-protocol.docx', followUp: 'lb-coxs-bazar-follow-up-protocol.docx' },
 ];
 
 const LEVELS = 'No level awarded  ·  Theorist  ·  Practitioner  ·  Reflective Practitioner';
@@ -182,6 +185,53 @@ function protocolDoc(e, prog, m) {
   return makeDoc(c, { footerText: `Moderation protocol  ·  ${e.name}` });
 }
 
+
+// The follow-up session: how master educators help educators learn from moderation. Rendered in the
+// Moderation Guide and, with the two forms, as its own download.
+function sharingChildren(sh, { forms = true } = {}) {
+  const c = [];
+  c.push(P(sh.intro, { size: 23, color: NAVY }));
+  sh.steps.forEach((t) => c.push(bullet(t)));
+  if (sh.options.length) {
+    c.push(H2('Two ways to run the follow-up session'));
+    c.push(P('Choose one. The first suits most centres most of the time.', { size: 21, color: GREY }));
+    sh.options.forEach((o, i) => {
+      c.push(new Paragraph({ spacing: { before: 240, after: 60 }, keepNext: true, children: [
+        new TextRun({ text: `${String.fromCharCode(65 + i)}.  ${o.title}`, bold: true, size: 26, color: PLUM }),
+        ...(o.time ? [new TextRun({ text: `   ${o.time}`, size: 20, color: GREY })] : []),
+      ] }));
+      if (o.bestWhen) c.push(P(`Best when: ${o.bestWhen}`, { size: 21, italics: true, color: GREY }));
+      c.push(refTable(['Step', 'Time', 'What happens'], o.agenda.map((r) => [r.step, r.time || '', r.detail]), [2100, 1200, 7500]));
+    });
+  }
+  if (sh.tip) c.push(callout('If you cannot get everyone together', [sh.tip], OLIVE));
+  const recs = [sh.notes && 'brief notes of the session, within two days', sh.reflection && 'a short reflection once the rest of the learners have been assessed'].filter(Boolean);
+  if (recs.length) {
+    c.push(H2('What to send Amala'));
+    c.push(P(`Two light records: ${recs.join(', and ')}. ${forms ? 'Both follow, ready to print - or write them in an email.' : 'Both forms are in the follow-up session protocol.'}`, { size: 22 }));
+  }
+  if (forms) {
+    [['Follow-up session notes', sh.notes], ['Master educator\u2019s reflection', sh.reflection]].forEach(([title, f]) => {
+      if (!f) return;
+      c.push(pageBreak());
+      c.push(H1(title));
+      c.push(P(f.intro, { size: 20, color: GREY }));
+      c.push(...fieldsChildren(f.fields));
+    });
+  }
+  return c;
+}
+
+function followUpDoc(e, prog, m) {
+  const c = [];
+  c.push(image(LOGO, 110, 57, { align: AlignmentType.LEFT, after: 200 }));
+  c.push(P('FOLLOW-UP SESSION PROTOCOL  ·  SHARING THE LEARNING', { size: 20, bold: true, color: OLIVE, after: 40 }));
+  c.push(P(e.name, { size: 40, bold: true, color: NAVY, after: 200 }));
+  c.push(...sharingChildren(m.sharing));
+  c.push(P(`Part of the ${e.name} pack. Editable.${prog.access === 'partner' ? ' Not for redistribution outside the programme.' : ''}`, { size: 18, color: GREY, before: 240 }));
+  return makeDoc(c, { footerText: `Follow-up session protocol  ·  ${e.name}` });
+}
+
 // The Cox's Bazar layout: the steps of an assessment period, then the discussion, the Amala session,
 // sharing the learning, and the template.
 function cycleGuide(e, prog, m) {
@@ -266,16 +316,8 @@ function cycleGuide(e, prog, m) {
   }
 
   if (m.sharing) {
-    const sh = m.sharing;
     c.push(sec('Making the most of the session with Amala'));
-    c.push(P(sh.intro, { size: 23, color: NAVY }));
-    sh.steps.forEach((t) => c.push(bullet(t)));
-    if (sh.agenda.length) {
-      const total = sh.agenda.reduce((a, r) => a + (parseInt(r.time, 10) || 0), 0);
-      c.push(H2(`A follow-up session with educators - about ${total} minutes`));
-      c.push(refTable(['Step', 'Time', 'What happens'], sh.agenda.map((r) => [r.step, r.time || '', r.detail]), [2300, 1200, 7300]));
-    }
-    if (sh.tip) c.push(callout('If you cannot get everyone together', [sh.tip], OLIVE));
+    c.push(...sharingChildren(m.sharing, { forms: false }));
   } else {
     const share = m.cycle.find((st) => /share/i.test(st.title));
     if (share) {
@@ -399,6 +441,11 @@ async function main() {
       const tb = await Packer.toBuffer(makeDoc(templateChildren(m, e), { footerText: `Moderation template  ·  ${e.name}` }));
       fs.writeFileSync(path.join(OUT, e.template), tb);
       console.log('wrote', e.template, (tb.length / 1024).toFixed(1) + ' KB');
+    }
+    if (e.followUp && m.sharing) {
+      const fb = await Packer.toBuffer(followUpDoc(e, readProgramme(e.slug), m));
+      fs.writeFileSync(path.join(OUT, e.followUp), fb);
+      console.log('wrote', e.followUp, (fb.length / 1024).toFixed(1) + ' KB');
     }
     if (e.protocol && m.amalaProtocol) {
       const pb = await Packer.toBuffer(protocolDoc(e, readProgramme(e.slug), m));

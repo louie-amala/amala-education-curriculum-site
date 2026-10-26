@@ -160,6 +160,7 @@ export const PROTECTED_DOWNLOADS: readonly string[] = [
   "/downloads/lb-coxs-bazar-coordinator-guide.docx",
   "/downloads/lb-coxs-bazar-educator-guide-assessment-amendment.docx",
   "/downloads/lb-coxs-bazar-educator-guide.docx",
+  "/downloads/lb-coxs-bazar-follow-up-protocol.docx",
   "/downloads/lb-coxs-bazar-mentor-record.docx",
   "/downloads/lb-coxs-bazar-mentoring-guide.docx",
   "/downloads/lb-coxs-bazar-moderation-guide.docx",
