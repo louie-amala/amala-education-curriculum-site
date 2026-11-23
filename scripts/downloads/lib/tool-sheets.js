@@ -1,7 +1,7 @@
 /* Shared builders for standalone bank-tool worksheets and templates (MATERIALS_STANDARD §10, §11.1):
    a guided worksheet that embeds the template, plus the blank template on its own.
-   Used by generate-stakeholder-map.js and generate-tool-templates.js. Iceberg predates this and keeps
-   its own helpers. */
+   Used by generate-stakeholder-map.js and generate-tool-templates.js. Iceberg (generate-iceberg.js) now
+   renders through lib/docx-style.js instead, with Take 1 and Take 2 as side-by-side columns. */
 const fs = require('fs');
 const path = require('path');
 const {

@@ -8,30 +8,18 @@
    Override output dir:  OUT_DIR=/tmp/pack node scripts/downloads/generate-pn-worksheets.js */
 const fs = require('fs');
 const path = require('path');
+const { Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType } = require('docx');
+// House style (lib/docx-style.js): A4, mono-safe, no italics, write boxes with feint guide lines.
 const {
-  Document, Packer, Paragraph, TextRun, AlignmentType,
-  Table, TableRow, TableCell, WidthType, BorderStyle, PageBreak, HeadingLevel,
-} = require('docx');
-// The A4 text column and the width scaler, shared so the page width is defined in one place.
-const { scaleW } = require('./lib/docx-style');
+  NAVY, GREY, scaleW, P, H1, H2, bullet, pageBreak, stem, linedArea, writeBox, writeGrid, gap, makeDoc,
+} = require('./lib/docx-style');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const OUT = process.env.OUT_DIR ? path.resolve(process.env.OUT_DIR) : path.join(ROOT, 'public', 'downloads');
+const FOOTER = 'Powerful Narratives  ·  Amala';
 
-// ---- palette + text helpers (house style, matching generate-iceberg.js) ----
-const NAVY = '1F3A5F', PLUM = '7A3B69', GREY = '5A6473', OLIVE = '6E7A2E', LINE = 'B9B3A6', TEAL = '2E6E6A';
-const P = (text, opts = {}) => new Paragraph({ children: [new TextRun({ text, size: opts.size || 22, bold: opts.bold, italics: opts.italics, color: opts.color })], spacing: { after: opts.after == null ? 120 : opts.after, before: opts.before || 0 }, alignment: opts.align });
-const H1 = (t) => new Paragraph({ heading: HeadingLevel.HEADING_1, spacing: { before: 240, after: 100 }, children: [new TextRun({ text: t, bold: true, size: 30, color: NAVY })] });
-const H2 = (t) => new Paragraph({ heading: HeadingLevel.HEADING_2, spacing: { before: 200, after: 80 }, children: [new TextRun({ text: t, bold: true, size: 26, color: PLUM })] });
-const bullet = (text) => new Paragraph({ children: [new TextRun({ text, size: 22 })], bullet: { level: 0 }, spacing: { after: 60 } });
-const pageBreak = () => new Paragraph({ children: [new PageBreak()] });
-const LETTER = { size: { width: 12240, height: 15840 } };
-const writeLines = (n) => Array.from({ length: n }, () => new Paragraph({ spacing: { after: 60 }, border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: LINE } }, children: [new TextRun({ text: ' ', size: 24 })] }));
-
-// A prompt followed by a few ruled lines to write on.
-function field(prompt, lines) {
-  return [P(prompt, { bold: true, color: NAVY, before: 160, after: 40 }), ...writeLines(lines)];
-}
+// A prompt over a write box with feint lines (house writeBox).
+const field = (prompt, lines) => writeBox(prompt, lines);
 
 // ---------- Peer review sheet ----------
 const REVIEW_ROWS = [
@@ -39,33 +27,23 @@ const REVIEW_ROWS = [
   ['The most powerful element (and why)', 'The element that could be strongest with more work'],
   ['Is it well suited to its intended audience? How do you know?', 'One thing that felt under-developed or over-developed'],
 ];
-function reviewGrid() {
-  const cell = (children) => new TableCell({ width: { size: 5100, type: WidthType.DXA }, margins: { top: 100, bottom: 220, left: 120, right: 120 }, children });
-  const rows = [];
-  for (const [a, b] of REVIEW_ROWS) {
-    rows.push(new TableRow({ children: [
-      cell([new Paragraph({ children: [new TextRun({ text: a, bold: true, size: 20, color: PLUM })] })]),
-      cell([new Paragraph({ children: [new TextRun({ text: b, bold: true, size: 20, color: PLUM })] })]),
-    ] }));
-  }
-  return new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, columnWidths: scaleW([5100, 5100]), rows });
-}
+// Each pair of questions sits over three feint lines per side - the old grid gave each a label and no room.
+const reviewGrid = () => writeGrid([1, 1], REVIEW_ROWS.map((pair) => ({ prompts: pair, lines: 3 })));
 function peerReviewDoc() {
-  const oneSheet = () => [
-    H2('Peer review: a story or presentation'),
-    P('Reviewer:', { bold: true, after: 40 }), ...writeLines(1),
-    P('Storyteller / work reviewed:', { bold: true, before: 120, after: 40 }), ...writeLines(1),
-    P('Give feedback that is useful and kind. Be specific: point to what actually worked, and what would make the story stronger.', { color: GREY, before: 120, after: 140 }),
+  const oneSheet = (br) => [
+    H2('Peer review: a story or presentation', br),
+    stem('Reviewer:'),
+    stem('Storyteller / work reviewed:'),
+    P('Give feedback that is useful and kind. Be specific: point to what actually worked, and what would make the story stronger.', { color: GREY, after: 140 }),
     reviewGrid(),
-    ...field('My recommendations: two or three things I would try next', 3),
+    ...field('My recommendations: two or three things I would try next', 4),
   ];
-  return new Document({ sections: [{ properties: { page: LETTER }, children: [
+  return makeDoc([
     H1('Story peer review sheet'),
-    P('Use this to give a fellow storyteller feedback on a story or presentation. Two copies are included, one per person you review.', { color: GREY, after: 160 }),
-    ...oneSheet(),
-    pageBreak(),
-    ...oneSheet(),
-  ] }] });
+    P('Use this to give a fellow storyteller feedback on a story or presentation. Two copies are included, one per person you review.', { color: GREY, after: 120 }),
+    ...oneSheet(false),
+    ...oneSheet(true),
+  ], { footerText: FOOTER });
 }
 
 // ---------- Provocation response ----------
@@ -77,14 +55,10 @@ const FRAMEWORK = [
   ['Interpreting', 'Explain its significance. What does it mean? Why is it important? What lessons does it hold?'],
   ['Critiquing', 'What is your view on the value of its ideas? Where is it strong, where limited? How might it have argued more convincingly?'],
 ];
-function frameworkTable() {
-  const cell = (children, w, fill) => new TableCell({ width: { size: w, type: WidthType.DXA }, shading: fill ? { type: 'clear', color: 'auto', fill } : undefined, margins: { top: 80, bottom: 160, left: 120, right: 120 }, children });
-  const rows = FRAMEWORK.map(([k, v]) => new TableRow({ children: [
-    cell([new Paragraph({ children: [new TextRun({ text: k, bold: true, size: 22, color: NAVY })] })], 2200, 'F1EEF3'),
-    cell([new Paragraph({ children: [new TextRun({ text: v, size: 20, color: GREY })] }), ...writeLines(2)], 8600),
-  ] }));
-  return new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, columnWidths: scaleW([2200, 8600]), rows });
-}
+// Each heading is a labelled write box: the question as a prompt, then feint lines. Split in two so a
+// heading never lands at the foot of a page without its lines: the source (purpose, process, content)
+// on page 1, the learner's response to it (report, interpret, critique) on page 2.
+const frameworkTable = (from, to, lines) => writeGrid([1], FRAMEWORK.slice(from, to).map(([label, text]) => ({ prompts: [{ label, text }], lines })));
 const RUBRIC = [
   ['Description', 'Describes the provocation, outlines its main ideas, and says who produced it.'],
   ['Analysis', 'Explains the significance of who produced it and of its ideas; outlines strengths and limitations.'],
@@ -103,27 +77,28 @@ function rubricTable() {
   return new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, columnWidths: scaleW([2600, 8200]), rows: [header, ...rows] });
 }
 function provocationDoc() {
-  return new Document({ sections: [{ properties: { page: LETTER }, children: [
+  return makeDoc([
     H1('Provocation response'),
     P('A provocation is a resource, an image, article, film, or object, chosen to make you think and to spark investigation. This sheet helps you record and analyse the thinking a provocation provokes, so you can look back on it and plan what to do next.', { color: GREY, after: 160 }),
 
     H2('The provocation'),
-    ...field('What is the provocation you are responding to?', 2),
+    ...field('What is the provocation you are responding to?', 3),
 
     H2('Analyse it'),
     P('Make notes under each heading. They are here to guide you, not to limit you.', { color: GREY, after: 100 }),
-    frameworkTable(),
+    frameworkTable(0, 3, 3),
+    H2('Your response', true),
+    frameworkTable(3, 6, 5),
 
-    pageBreak(),
-    H2('Reflection'),
-    ...field('To what extent did producing this response help you learn from the provocation?', 2),
-    ...field('How might you use this approach with future provocations?', 2),
+    H2('Reflection', true),
+    ...field('To what extent did producing this response help you learn from the provocation?', 4),
+    ...field('How might you use this approach with future provocations?', 4),
 
     H2('Formative rubric'),
     P('Use this to make your response stronger before you submit. It is for your development; it does not decide your grade.', { color: GREY, after: 100 }),
     rubricTable(),
-    P('Your facilitator will add the specific success indicators from the Amala Competency Framework that this task is being used to evidence.', { italics: true, color: GREY, before: 160, after: 60 }),
-  ] }] });
+    P('Your facilitator will add the specific success indicators from the Amala Competency Framework that this task is being used to evidence.', { color: GREY, before: 160, after: 60 }),
+  ], { footerText: FOOTER });
 }
 
 async function write(name, doc) {

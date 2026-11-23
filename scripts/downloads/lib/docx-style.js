@@ -291,6 +291,44 @@ const box = (h, labelText) => {
 };
 
 
+// A WRITE GRID: write boxes in columns. Each group is a row of prompt cells over n feint writing lines
+// per column, with a firm rule between groups - the columned sibling of writeBox(), for worksheets
+// whose answers sit side by side (strength / development, personal / community / global, liked /
+// found harder). A prompt is a string, or { label, text } for a bold label over a short question.
+// Lines are real rows, not a tall empty cell, so every column carries the same feint baseline.
+const FEINT_RULE = { style: BorderStyle.SINGLE, size: 1, color: 'E2DED3' };
+const BOX_RULE = { style: BorderStyle.SINGLE, size: 6, color: LINE };
+const writeGrid = (widths, groups, opts = {}) => {
+  const W = scaleW(widths);
+  const empty = [new Paragraph({ text: '', spacing: { after: 0 } })];
+  const c = (w, kids, borders, fill) => new TableCell({
+    width: { size: w, type: WidthType.DXA }, margins: { top: 60, bottom: 40, left: 130, right: 130 },
+    borders, shading: fill ? { type: 'clear', color: 'auto', fill } : undefined,
+    children: kids && kids.length ? kids : empty,
+  });
+  const line = (text, size, bold, color, after = 30) => new Paragraph({ children: [new TextRun({ text: plain(text), size, bold, color })], spacing: { after, line: 250 } });
+  const promptKids = (p) => {
+    if (!p) return [];
+    if (typeof p === 'string') return [line(p, 19, true, PLUM, 0)];
+    return [...(p.label ? [line(p.label, 20, true, NAVY)] : []), ...(p.text ? [line(p.text, 18, false, GREY, 0)] : [])];
+  };
+  const rows = [];
+  if (opts.header) rows.push(new TableRow({ tableHeader: true, cantSplit: true, children: opts.header.map((h, i) => c(W[i], [
+    line(h.title || h, 20, true, NAVY, h.sub ? 20 : 0), ...(h.sub ? [line(h.sub, 16, false, GREY, 0)] : []),
+  ], { bottom: BOX_RULE }, 'F4F1EA')) }));
+  for (const g of groups) {
+    if (g.prompts) rows.push(new TableRow({ cantSplit: true, children: g.prompts.map((p, i) => c(W[i], promptKids(p), { top: BOX_RULE, bottom: FEINT_RULE })) }));
+    for (let k = 0; k < g.lines; k++) rows.push(new TableRow({ height: { value: 460, rule: 'atLeast' }, children: W.map((w) => c(w, null, {
+      top: k === 0 && !g.prompts ? BOX_RULE : FEINT_RULE, bottom: k === g.lines - 1 ? BOX_RULE : FEINT_RULE,
+    })) }));
+  }
+  return new Table({
+    width: { size: 100, type: WidthType.PERCENTAGE }, columnWidths: W,
+    borders: { top: BOX_RULE, bottom: BOX_RULE, left: BOX_RULE, right: BOX_RULE, insideHorizontal: FEINT_RULE, insideVertical: BOX_RULE },
+    rows,
+  });
+};
+
 // A sort-mat: labelled columns (shaded header), each a tall cell to fill.
 const zones = (labels, h = 2600) => {
   const w = Math.floor(COL / labels.length);
@@ -555,7 +593,7 @@ module.exports = {
   NO_BORDERS, HAIRLINE, accentLeft, setHeadingShift,
   toParas, P, runs, body, bullet, numbered, label, H1, H2, H3, mini, hr, pageBreak,
   eyebrow, eyebrowChip, partHead, title, bold,
-  scribe, example, noteBox, visualTable, stem, ruled, linedArea, writeBox, choices, check, slot,
+  scribe, example, noteBox, visualTable, stem, ruled, linedArea, writeBox, writeGrid, choices, check, slot,
   zones, tallyMat, grid, notesPage, NOTES_LINES, gap,
   writeLine, box, gridBoxes, refTable, twoCol, callout, mdTable, mdBlocks, NUMBERING, makeDoc,
   AlignmentType, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle,

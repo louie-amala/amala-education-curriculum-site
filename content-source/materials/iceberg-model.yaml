@@ -40,7 +40,7 @@ learnerContent: |
 
   Fill in each level for the problem you are exploring. Do not worry if the lower levels are hard at first, that is normal. Write down the questions each level raises.
 
-  Later, after you have done your research, come back to the same iceberg and add what you have learned in a different colour. Then reflect: what is the most important thing you now understand about what lies beneath the surface, and how might it shape the kind of solution you build?
+  Later, after you have done your research, come back to the same iceberg and add what you have learned alongside your first take (the worksheet gives Take 2 its own column; on paper, use a different colour). Then reflect: what is the most important thing you now understand about what lies beneath the surface, and how might it shape the kind of solution you build?
 agencyContribution:
   indicators: [contribution-to-community]
   how: >-
@@ -58,7 +58,7 @@ principleAlignment:
   - principle: feedback-and-data
     how: >-
       The tool is used twice, once from existing knowledge and again after primary and secondary
-      research, with the second pass added in a different colour. The gap between the two versions
+      research, with the second pass added beside the first. The gap between the two versions
       is a visible record of what the evidence actually changed.
 competencyCodes: [FPS3, APS3, ATS1]
 competencyDevelopment:
@@ -83,14 +83,15 @@ downloads:
     format: Word
     role: worksheet
     note: >-
-      Walks the four levels with their guiding prompts and space to write, sets out the two passes
-      (Take 1 now, Take 2 after research), and ends with the blank template. Print one each, or show it
-      and have learners work in notebooks.
+      Three A4 pages. How to use it with a worked example on a different problem; the iceberg as one
+      grid with Take 1 (now) and Take 2 (after research) side by side and a waterline under Events; then
+      the research questions Take 1 raises and the reflections after each take, including which level was
+      hardest. Print one per learner, black and white is fine.
   - label: Iceberg template (blank)
     file: /downloads/iceberg-model-template.docx
     format: Word
     role: template
-    note: The four levels with no prompts - the clean sheet, for a learner who has done it once and is applying it to a new problem.
+    note: The same two-take grid with no prompts, on one A4 page - the clean sheet, for a learner who has done it once and is applying it to a new problem.
 objectiveIds: [social-entrepreneurship--o1]
 relatedSlugs: [systems-thinking-iceberg-model, problem-tree, stakeholder-community-mapping, leverage-points]
 sourceRefs: ["iceberg-graphics-questions.pdf", "planner-new.txt"]

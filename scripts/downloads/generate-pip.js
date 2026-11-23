@@ -12,28 +12,21 @@
    Override output dir:  OUT_DIR=/tmp/pack node scripts/downloads/generate-pip.js */
 const fs = require('fs');
 const path = require('path');
+const { Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType } = require('docx');
+// House style (lib/docx-style.js): A4, mono-safe, no italics, write boxes with feint guide lines.
 const {
-  Document, Packer, Paragraph, TextRun, AlignmentType,
-  Table, TableRow, TableCell, WidthType, BorderStyle, PageBreak, HeadingLevel,
-} = require('docx');
-// The A4 text column and the width scaler, shared so the page width is defined in one place.
-const { scaleW } = require('./lib/docx-style');
+  NAVY, PLUM, GREY, OLIVE, scaleW, P, H1, H2, bullet, pageBreak, stem, linedArea, writeBox, writeGrid, gap, makeDoc,
+} = require('./lib/docx-style');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const OUT = process.env.OUT_DIR ? path.resolve(process.env.OUT_DIR) : path.join(ROOT, 'public', 'downloads');
-
-// ---- palette + text helpers (house style, matching generate-iceberg.js) ----
-const NAVY = '1F3A5F', PLUM = '7A3B69', GREY = '5A6473', OLIVE = '6E7A2E', LINE = 'B9B3A6', TEAL = '2E6E6A';
-const P = (text, opts = {}) => new Paragraph({ children: [new TextRun({ text, size: opts.size || 22, bold: opts.bold, italics: opts.italics, color: opts.color })], spacing: { after: opts.after == null ? 120 : opts.after, before: opts.before || 0 }, alignment: opts.align });
-const H1 = (t) => new Paragraph({ heading: HeadingLevel.HEADING_1, spacing: { before: 240, after: 100 }, children: [new TextRun({ text: t, bold: true, size: 30, color: NAVY })] });
-const H2 = (t) => new Paragraph({ heading: HeadingLevel.HEADING_2, spacing: { before: 200, after: 80 }, children: [new TextRun({ text: t, bold: true, size: 26, color: PLUM })] });
-const bullet = (text) => new Paragraph({ children: [new TextRun({ text, size: 22 })], bullet: { level: 0 }, spacing: { after: 60 } });
-const pageBreak = () => new Paragraph({ children: [new PageBreak()] });
-const LETTER = { size: { width: 12240, height: 15840 } };
-const writeLines = (n) => Array.from({ length: n }, () => new Paragraph({ spacing: { after: 60 }, border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: LINE } }, children: [new TextRun({ text: ' ', size: 24 })] }));
+const TEAL = '2E6E6A';
 const cell = (children, w, opts = {}) => new TableCell({ width: { size: w, type: WidthType.DXA }, margins: { top: 80, bottom: 80, left: 120, right: 120 }, shading: opts.fill ? { type: 'clear', color: 'auto', fill: opts.fill } : undefined, children });
-const headCell = (text, w) => cell([new Paragraph({ children: [new TextRun({ text, bold: true, size: 22, color: 'FFFFFF' })] })], w, { fill: NAVY });
-const doc = (children) => new Document({ sections: [{ properties: { page: LETTER }, children }] });
+// Header cells: a light tint with navy text, not a solid navy block (toner, and greyscale contrast).
+const headCell = (text, w) => cell([new Paragraph({ children: [new TextRun({ text, bold: true, size: 20, color: NAVY })] })], w, { fill: 'F4F1EA' });
+const doc = (children) => makeDoc(children, { footerText: 'Personal Interest Project  ·  Amala' });
+// A box with feint lines inside, for open answers (house linedArea), followed by a little air.
+const writeLines = (n) => [linedArea(n), gap(60)];
 
 async function write(name, d) {
   fs.mkdirSync(OUT, { recursive: true });
@@ -63,26 +56,15 @@ const KSAV_ROWS = {
   ],
 };
 
-function ksavColWidth() { return scaleW([3200, 3200, 3200]); }
-function ksavHeaderRow() {
-  return new TableRow({ tableHeader: true, children: KSAV_COLS.map((c, i) => cell([
-    new Paragraph({ children: [new TextRun({ text: c.name, bold: true, size: 22, color: 'FFFFFF' })] }),
-    new Paragraph({ children: [new TextRun({ text: c.gloss, italics: true, size: 17, color: 'FFFFFF' })] }),
-  ], ksavColWidth()[i], { fill: NAVY })) });
-}
-function ksavBodyRow(label, guided) {
-  const labelPara = new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: label, bold: true, size: 21, color: PLUM })] });
-  const rows = [];
-  // A label row spanning the intent, then a content row per column.
-  return new TableRow({ height: { value: guided ? 1700 : 1300, rule: 'atLeast' }, children: KSAV_COLS.map((c, i) => {
-    const kids = [new Paragraph({ children: [new TextRun({ text: label, bold: true, size: 18, color: PLUM })] })];
-    if (guided) kids.push(new Paragraph({ spacing: { before: 40 }, children: [new TextRun({ text: KSAV_ROWS[label][i], size: 18, color: GREY })] }));
-    return cell(kids, ksavColWidth()[i]);
-  }) });
-}
+// Strength and development as two write-box groups across the three KSAV columns.
 function ksavTable(guided) {
-  return new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, columnWidths: ksavColWidth(),
-    rows: [ksavHeaderRow(), ksavBodyRow('Strength', guided), ksavBodyRow('Development', guided)] });
+  const group = (label) => ({
+    prompts: KSAV_COLS.map((c, i) => (guided ? { label, text: KSAV_ROWS[label][i] } : { label })),
+    lines: guided ? 4 : 5,
+  });
+  return writeGrid([1, 1, 1], [group('Strength'), group('Development')], {
+    header: KSAV_COLS.map((c) => ({ title: c.name, sub: c.gloss })),
+  });
 }
 function ksavWorksheet() {
   return doc([
@@ -90,12 +72,14 @@ function ksavWorksheet() {
     P('Before you choose a project, look honestly at what you already bring and where you want to grow. Fill in the table for yourself. You can use as much or as little of it as you like.', { color: GREY, after: 160 }),
     H2('Your reflection'),
     ksavTable(true),
+    P('An example (made up, not a real learner)', { bold: true, color: OLIVE, before: 200, after: 40 }),
+    P('Skills strength: "I can fix phones. I could teach younger people to repair their own, so families save money."', { size: 20, color: GREY, after: 40 }),
+    P('Skills development: "I want to explain things more clearly to a group. I could practise by showing two friends one repair."', { size: 20, color: GREY, after: 80 }),
     P('Conclusion', { bold: true, color: TEAL, before: 220, after: 40 }),
     P('Looking at your strengths and the ways you want to grow, what ideas for a personal interest project are starting to emerge? Write down one or two to carry forward.', { size: 21, color: GREY, after: 80 }),
-    ...writeLines(4),
-    pageBreak(),
-    H2('Blank template'),
-    P('The same three columns with no questions, for when you want a clean sheet.', { italics: true, color: GREY, after: 120 }),
+    ...writeLines(3),
+    H2('Blank template', true),
+    P('The same three columns with no questions, for when you want a clean sheet.', { color: GREY, after: 120 }),
     ksavTable(false),
   ]);
 }
@@ -117,15 +101,11 @@ const CB_COLS = [
   { name: 'Community challenge', prompt: 'Challenges faced by a community you belong to. Community is broad: your camp or village, a religious group, a sports team, women in your community, anyone who shares a situation with you.' },
   { name: 'Global challenge', prompt: 'Challenges that, if left unaddressed, would cause problems for the world. For example: climate change, inequality, the loss of nature.' },
 ];
+// One tall write box per column; the prompts sit at the top when guided.
 function cbTable(guided) {
-  const widths = scaleW([3200, 3200, 3200]);
-  const header = new TableRow({ tableHeader: true, children: CB_COLS.map((c, i) => headCell(c.name, widths[i])) });
-  const promptRow = guided ? new TableRow({ children: CB_COLS.map((c, i) => cell([new Paragraph({ children: [new TextRun({ text: c.prompt, size: 17, color: GREY })] })], widths[i])) }) : null;
-  const writeRow = new TableRow({ height: { value: 4200, rule: 'atLeast' }, children: CB_COLS.map((c, i) => cell([new Paragraph({ children: [new TextRun({ text: '', size: 22 })] })], widths[i])) });
-  const rows = [header];
-  if (promptRow) rows.push(promptRow);
-  rows.push(writeRow);
-  return new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, columnWidths: widths, rows });
+  return writeGrid([1, 1, 1], [{ prompts: guided ? CB_COLS.map((c) => ({ text: c.prompt })) : null, lines: guided ? 11 : 13 }], {
+    header: CB_COLS.map((c) => ({ title: c.name })),
+  });
 }
 function cbWorksheet() {
   return doc([
@@ -135,9 +115,8 @@ function cbWorksheet() {
     P('Conclusion', { bold: true, color: TEAL, before: 220, after: 40 }),
     P('Out of all the challenges you have identified, which interest you the most? Which feel like ones you could make a realistic impact on in the time you have, not too small, but not too big? Write down one or two to carry forward.', { size: 21, color: GREY, after: 80 }),
     ...writeLines(4),
-    pageBreak(),
-    H2('Blank template'),
-    P('The same three columns with no prompts, for a clean sheet.', { italics: true, color: GREY, after: 120 }),
+    H2('Blank template', true),
+    P('The same three columns with no prompts, for a clean sheet.', { color: GREY, after: 120 }),
     cbTable(false),
   ]);
 }
@@ -162,20 +141,40 @@ const PLAN_FIELDS = [
   { name: 'Intended outcome', prompt: 'Briefly describe what you hope to achieve by the end of the project.' },
   { name: 'Next steps', prompt: 'Briefly describe how you will get started.' },
 ];
+// The worked example, kept identical to the learnerContent of pip-planning-template.yaml.
+const PLAN_EXAMPLE = [
+  ['People involved', 'One learner, working alone.'],
+  ['Area of focus', 'Many families near me have broken phones and cannot afford to get them repaired, so they lose contact with relatives and miss messages about services.'],
+  ['Personal interest', "I have fixed my own phone and my cousins' phones. I enjoy it, and I would like to find out if repair could become work for me."],
+  ['Current understanding', 'I can replace a screen and a charging port. I do not know where to get cheap parts, or how to teach someone else.'],
+  ['Intended outcome', 'Run three short repair sessions where at least ten people learn to do one simple repair themselves, and keep a record of what was fixed.'],
+  ['Next steps', 'Ask two phone shops where they buy parts; write down the five most common faults people bring me; ask my mentor where I could hold the first session.'],
+];
 function planField(f, guided, lines) {
+  // Names are a short factual answer: one ruled line (house stem), not a box.
+  if (f.name === 'People involved') return [stem(guided ? `${f.name}  (${f.prompt.replace(/\.$/, '').toLowerCase()})` : f.name)];
   return [
-    new Paragraph({ spacing: { before: 160, after: 40 }, children: [new TextRun({ text: f.name, bold: true, size: 24, color: NAVY })] }),
-    ...(guided ? [P(f.prompt, { size: 20, color: GREY, after: 60 })] : []),
-    ...writeLines(lines),
+    // Name and prompt on one line, so six fields and their boxes fit one A4 page.
+    new Paragraph({ keepNext: true, spacing: { before: 160, after: 60 }, children: [
+      new TextRun({ text: f.name, bold: true, size: 24, color: NAVY }),
+      ...(guided ? [new TextRun({ text: '   ' + f.prompt, size: 19, color: GREY })] : []),
+    ] }),
+    linedArea(lines),
   ];
 }
 function planWorksheet() {
   const kids = [
     H1('PIP plan'),
     P('Planning gets your ideas out of your head and onto paper, where you can improve them and come back to them. Most plans change as you go, so update yours as the project develops.', { color: GREY, after: 120 }),
-    P('Working as a team? A joint plan is fine (up to four people). You can produce a joint artefact and presentation as long as each person’s contribution is clear, but your reflection is always your own.', { italics: true, color: OLIVE, after: 140 }),
+    P('Working as a team? A joint plan is fine (up to four people). You can produce a joint artefact and presentation as long as each person’s contribution is clear, but your reflection is always your own.', { color: OLIVE, after: 140 }),
   ];
   for (const f of PLAN_FIELDS) kids.push(...planField(f, true, f.name === 'People involved' ? 2 : 3));
+  kids.push(pageBreak(), H2('An example plan'));
+  kids.push(P('Made up, not a real learner. Notice that each field is two or three sentences, and the intended outcome is something one person could reach in a few months.', { color: GREY, after: 120 }));
+  for (const [name, text] of PLAN_EXAMPLE) {
+    kids.push(new Paragraph({ spacing: { before: 120, after: 30 }, children: [new TextRun({ text: name, bold: true, size: 22, color: NAVY })] }));
+    kids.push(P(text, { size: 21, after: 60 }));
+  }
   kids.push(P('Submit your plan for feedback, then give yourself time to respond to it. Revising your plan is a good sign, not a bad one.', { bold: true, color: TEAL, before: 200, after: 60 }));
   return doc(kids);
 }
@@ -238,9 +237,9 @@ function rubricDoc() {
   return doc([
     H1('PIP presentation assessment rubric'),
     P('Make a copy for each student. The PIP is not graded: use this to give developmental feedback and to notice which competencies the presentation may evidence, not to pass or fail.', { color: GREY, after: 100 }),
-    P('For each criterion, comment on: in what ways did the student meet the passing criteria? In what ways did they exceed them? In what ways could they improve the presentation, and the project itself? Which competency success indicators might they have evidenced?', { italics: true, color: GREY, after: 140 }),
+    P('For each criterion, comment on: in what ways did the student meet the passing criteria? In what ways did they exceed them? In what ways could they improve the presentation, and the project itself? Which competency success indicators might they have evidenced?', { color: GREY, after: 140 }),
     new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, columnWidths: widths, rows }),
-    P('Note: these criteria lean towards investigative PIPs. For a personal or creative project, read them generously. Focus and methodology still apply; knowledge and critical thinking may show up as reflection on practice and honest self-evaluation rather than source evaluation.', { size: 19, italics: true, color: OLIVE, before: 200 }),
+    P('Note: these criteria lean towards investigative PIPs. For a personal or creative project, read them generously. Focus and methodology still apply; knowledge and critical thinking may show up as reflection on practice and honest self-evaluation rather than source evaluation.', { size: 19, color: OLIVE, before: 200 }),
   ]);
 }
 
