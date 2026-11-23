@@ -112,6 +112,14 @@ competencyDevelopment:
 - code: FUS2
   how: >-
     Meeting a partner and asking about them develops attention to and interest in other people.
+downloads:
+  - label: "Unit 1 card pack (print and cut)"
+    file: /downloads/efi-unit1-my-voice-card-pack.docx
+    format: Word
+    note: >-
+      Page 9: the model dialogue card and the three situation cards (a new classroom, meeting a
+      neighbour, a welcome event). The pack is one file for all of Unit 1; print only the pages you
+      need.
 objectiveIds: [efi-my-voice--o2]
 relatedSlugs: [efi-mv-introduce-yourself, efi-mv-fluency-introductions, efi-mv-class-survey, efi-mv-listening-hello-and-names]
 sourceRefs: ["Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1 speaking outcomes; CLT (real-life communication)"]

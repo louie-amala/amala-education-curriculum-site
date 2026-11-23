@@ -145,7 +145,20 @@ slips), escalation case studies (5 slips + storyboard), transforming inner confl
 - Barnga, Ore Wars, Pasta Wars, Little Golano, Flashpoint Syria, Identity Wheels, Choose Your
   Engineer: `linked-not-reproduced`, so facilitators get the materials from the source.
 
-**Still to do:** the English for Impact card packs (one per unit).
+**English for Impact done (2026-11-23), `generate-efi-cards.js`:** one Unit 1 (My Voice) card pack,
+linked from the ten materials that use cards, each with a note naming its pages. Units 2-5 are course
+shells with no materials yet; add a pack per unit as each one is written.
+
+## Open decisions (as of 2026-11-23)
+
+1. **General Agency in Learning (8 activities):** wait for the generalised unit and its workbook, or
+   build standalone sheets now.
+2. **Paper Factory simulation:** ask whoever built Amala's version whether the role briefs can be
+   published; then add them to `generate-pb-cards.js`.
+3. **Social Entrepreneurship workbook:** the ten unit-planned SE activities need `worksheet` resources
+   and an SE student workbook. This is with the Changemaker SE unit work.
+4. **Validator rule:** warn when a `tools-approaches` material has no `downloads` and gives no
+   `downloadsNotNeeded` reason, so the gap cannot reopen silently.
 
 - `pb-planet-of-aliens-role-cards`, `se-charity-business-or-social-enterprise-cards`, and the role or
   fact cards inside `pb-tower-of-arzenia`, `pb-jah-and-kay` and `pb-battle-for-orange`. Check that

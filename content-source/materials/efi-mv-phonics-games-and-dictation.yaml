@@ -105,6 +105,13 @@ competencyDevelopment:
   how: >-
     Automatic decoding, sound discrimination, and spelling underpin the reading, writing, and clear
     speech through which learners communicate.
+downloads:
+  - label: "Unit 1 card pack (print and cut)"
+    file: /downloads/efi-unit1-my-voice-card-pack.docx
+    format: Word
+    note: >-
+      Pages 2, 3 and 10: sound cards, letter tiles, and the sound bingo grids with the twelve Unit 1
+      words. The pack is one file for all of Unit 1; print only the pages you need.
 objectiveIds: [efi-my-voice--o1]
 relatedSlugs: [efi-mv-alphabet-and-first-sounds, efi-mv-plosive-sounds, efi-phonics-table-student, efi-mv-vocabulary-recycling-games]
 sourceRefs: ["Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1 phonics/writing focus; ELL practice (spaced review, dictation)"]
