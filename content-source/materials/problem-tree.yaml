@@ -63,6 +63,23 @@ competencyDevelopment:
       which is reading relationships rather than listing them. The closing judgement, on which one
       or two roots would do most to shrink the whole problem, is where a learner demonstrates they
       can read the structure they have drawn.
+downloads:
+  - label: Problem tree worksheet (guided)
+    file: /downloads/problem-tree-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: how to grow the tree (trunk first, then "why?" down and "so what?" up) with a
+      small example, a landscape tree page with two layers of branches and two of roots, and the
+      check-and-choose questions ending on which roots would most shrink the problem. Print one
+      per learner or group; the tree page works at A3.
+  - label: Problem tree template (blank)
+    file: /downloads/problem-tree-template.docx
+    format: Word
+    role: template
+    note: >-
+      The tree page alone - trunk, two layers of effects, two layers of causes - for a learner
+      who has done it once.
 objectiveIds: [social-entrepreneurship--o1, research-project--o1, peacebuilding--o1]
 relatedSlugs: [iceberg-model, systems-thinking-iceberg-model, stakeholder-community-mapping]
 sourceRefs: ["planner-new.txt"]

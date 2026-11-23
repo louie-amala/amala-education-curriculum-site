@@ -155,6 +155,22 @@ competencyDevelopment:
     how: >-
       Every line requires the learner to state both parties' needs, including those of parties they
       may hold responsible for the harm.
+downloads:
+  - label: Conflict systems map worksheet (guided)
+    file: /downloads/conflict-systems-mapping-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Four pages: the complex-system warm-up, a worked line (wife and son) showing how much to
+      write, a list of every party, the open landscape map page with its key, a table to record
+      the connections if lines get crowded, the reading questions, and the take-it-home
+      interview with its three open questions.
+  - label: Conflict systems map template (blank)
+    file: /downloads/conflict-systems-mapping-template.docx
+    format: Word
+    role: template
+    note: >-
+      The open map page and a connections record table - for mapping a new case.
 objectiveIds: [peacebuilding--o1, peacebuilding--o2]
 relatedSlugs: [needs-fears-mapping, problem-tree, systems-thinking-iceberg-model, pb-consolidating-analysis-tools]
 rights:
