@@ -197,6 +197,22 @@ competencyDevelopment:
     how: >-
       The frame includes an honest account of why adults occupy the positions they do, including the
       constraints they are under, rather than treating the arrangement as simple bad faith.
+downloads:
+  - label: "Objects, recipients, resources handout"
+    file: /downloads/ypar-how-adults-see-young-people-handout.docx
+    format: Word
+    role: explainer
+    note: >-
+      The three positions and the test question on one landscape page, written for this bank (the
+      original YELL handout is not reproduced).
+  - label: "Three ways adults see young people worksheet (guided)"
+    file: /downloads/ypar-how-adults-see-young-people-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      One page: apply the test to places learners spend time and then to this programme, name which
+      decisions are theirs, and pick one to ask to move. Have your own honest answer about this
+      programme ready.
 objectiveIds: [making-societal-change--o1]
 relatedSlugs:
   - ypar-ladder-of-participation

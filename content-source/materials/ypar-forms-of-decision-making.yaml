@@ -223,6 +223,22 @@ competencyDevelopment:
     how: >-
       Recognising that the right process depends on the decision, rather than looking for the single
       best method, is adaptable thinking applied to something learners usually treat as fixed.
+downloads:
+  - label: "Four ways a group can decide handout"
+    file: /downloads/ypar-forms-of-decision-making-handout.docx
+    format: Word
+    role: explainer
+    note: >-
+      The four forms with what each is good for and what it costs, and the three questions for
+      choosing, on one landscape page. Authored from this material, as its rights note asks; the YELL
+      handout is not reproduced.
+  - label: "Four ways a group can decide worksheet (guided)"
+    file: /downloads/ypar-forms-of-decision-making-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      One page: name the form behind decisions learners have been part of, then choose a form for one
+      real decision the group faces, starting with whether it is the group's to make.
 objectiveIds: [peacebuilding--o3]
 relatedSlugs:
   - ypar-agreeing-how-we-decide

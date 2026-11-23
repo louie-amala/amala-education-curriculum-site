@@ -16,7 +16,7 @@ by hand. Lines that only ask for blank paper, playing cards or sticky notes are 
 
 | | Count |
 |---|---|
-| Tools with downloads | **19 of 32** (iceberg, stakeholder mapping, and all 17 tools in A) |
+| Tools with downloads | **25 of 32** (iceberg, stakeholder mapping, and every tool in A and B) |
 | Tools that need a fill-in template | **17** |
 | Tools that need a printable handout or reference card | **5** |
 | Tools that need nothing (games, energisers, facilitation frames) | 8 |
@@ -52,6 +52,8 @@ These are structures that learners fill in: a diagram, a grid, a canvas or a for
 | `pip-mentor-check-ins` | Check-in record covering goal, reality, options and next step, for each of the three check-ins |
 
 ### B. Need a printable handout or reference card
+
+**Done (2026-11-23), `generate-tool-handouts.js`:** all six, each as a handout (role `explainer`) plus a worksheet for applying it. The Glasl card uses stage names only and points to the Swisspeace source; the YPAR sheets are written from the materials, not the YELL or SOUL handouts.
 
 | Tool | What the file needs to be |
 |---|---|
