@@ -172,6 +172,22 @@ competencyDevelopment:
     how: >-
       Identifying which competing needs produced the disagreement is causal analysis at a scale a
       learner can verify against their own memory.
+downloads:
+  - label: "My conflict card (front and back)"
+    file: /downloads/pb-defining-conflict-conflict-card.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Two landscape pages to print back to back: the disagreement in the centre with the parties, both
+      sides' needs, feelings and goals, and how they differ around it; on the back, how I feel at the
+      start and at the end, and the definition-building questions.
+  - label: "A worked conflict card"
+    file: /downloads/pb-defining-conflict-worked-card.docx
+    format: Word
+    role: example
+    note: >-
+      The curfew disagreement filled in, to model the level of detail - especially the other party's
+      needs, not what they said.
 objectiveIds: [peacebuilding--o1]
 relatedSlugs: [pb-peace-spiral, pb-apple-arguments, pb-battle-for-orange, needs-fears-mapping]
 rights:

@@ -162,6 +162,14 @@ competencyDevelopment:
     how: >-
       The storyboard and its positive-outcome rewrite are idea generation constrained by a model,
       which is more demanding than open brainstorming.
+downloads:
+  - label: "Five case slips and storyboard"
+    file: /downloads/pb-escalation-case-studies-case-slips.docx
+    format: Word
+    note: >-
+      The five conflicts as cut-out slips with their stage question, a page of the three questions to
+      ask of every case, and a nine-box landscape storyboard for writing a conflict that descends from
+      stage 1 to stage 9.
 objectiveIds: [peacebuilding--o1, peacebuilding--o3]
 relatedSlugs: [glasls-conflict-escalation, pb-categorising-violence, pb-defining-conflict, pb-battle-for-orange]
 rights:

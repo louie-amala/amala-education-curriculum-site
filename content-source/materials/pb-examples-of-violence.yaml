@@ -113,6 +113,13 @@ competencyDevelopment:
     how: >-
       Noticing what a short account leaves out, and what you would need to know before acting, is
       evaluating a source rather than consuming it.
+downloads:
+  - label: "Case slips (print and cut)"
+    file: /downloads/pb-examples-of-violence-case-slips.docx
+    format: Word
+    note: >-
+      The nine cases as cut-out slips, two to a row, with a cover page carrying the localisation
+      warning and what to look for in each case. Choose which cases fit your group before you print.
 objectiveIds: [peacebuilding--o1]
 relatedSlugs: [pb-categorising-violence, needs-fears-mapping, conflict-systems-mapping, problem-tree]
 rights:

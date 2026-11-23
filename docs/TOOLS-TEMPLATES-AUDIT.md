@@ -133,6 +133,20 @@ and the IDEO sheet is optional).
 
 ### Card sets and handouts that exist as text in a resource, but not as print-and-cut files
 
+**Peacebuilding done (2026-11-23), `generate-pb-cards.js`:** Planet of Aliens (story, role and
+second-run cards), Apple Arguments (15 positions + facilitator pairings), Examples of Violence (9 case
+slips), escalation case studies (5 slips + storyboard), transforming inner conflicts (17 shuffled slips
++ private plan), Defining Conflict (card, blank and worked). The card text is read from the YAML.
+
+**Peacebuilding left out on rights grounds, needing a person's decision:**
+- `pb-paper-factory-simulation`: its rights note says to ask whoever built Amala's version before the
+  role briefs are published anywhere. Ask them, then the briefs can be added to `generate-pb-cards.js`.
+- `pb-jah-and-kay`, `pb-tower-of-arzenia`: their notes forbid publishing the briefs and cards.
+- Barnga, Ore Wars, Pasta Wars, Little Golano, Flashpoint Syria, Identity Wheels, Choose Your
+  Engineer: `linked-not-reproduced`, so facilitators get the materials from the source.
+
+**Still to do:** the English for Impact card packs (one per unit).
+
 - `pb-planet-of-aliens-role-cards`, `se-charity-business-or-social-enterprise-cards`, and the role or
   fact cards inside `pb-tower-of-arzenia`, `pb-jah-and-kay` and `pb-battle-for-orange`. Check that
   each one's `rights` allows a printable copy before making one.
