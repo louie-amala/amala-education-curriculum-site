@@ -87,6 +87,22 @@ competencyDevelopment:
       Naming the benefit and who receives it, and naming who must be involved for it to work, makes
       learners state whose interests the enterprise serves. How they answer a peer who asks who
       carries the cost, or who is left out, is the evidence of the principles guiding their choices.
+downloads:
+  - label: Business model canvas worksheet (guided)
+    file: /downloads/business-model-canvas-concept-note-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Four pages: where each box's content already lives in earlier work, a landscape canvas
+      (problem fit, value proposition, stakeholders and partners, ethics, costs, income,
+      unknowns) with a sentence starter in every box, the seven concept-note headings with space
+      to write, and the peer feedback questions.
+  - label: Business model canvas template (blank)
+    file: /downloads/business-model-canvas-concept-note-template.docx
+    format: Word
+    role: template
+    note: >-
+      The canvas page and the concept-note headings, with no guidance.
 objectiveIds: [social-entrepreneurship--o2]
 relatedSlugs: [social-enterprise-triple-bottom-line, pitch-deck-elevator-pitch, leverage-points]
 sourceRefs: ["planner-new.txt", "social-entrepreneurship.yaml"]

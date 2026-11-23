@@ -143,6 +143,21 @@ competencyDevelopment:
   how: >-
     Narrowing many ideas down to a deliberate, workable few is part of ideating sustainable solutions;
     the shortlist the group takes forward shows the move from generating ideas to choosing among them.
+downloads:
+  - label: Effort / impact matrix worksheet (guided)
+    file: /downloads/effort-impact-matrix-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: agree what effort and impact mean for this group, a table to place each idea
+      with a reason, the landscape 2x2 grid with the four quadrants named, and the decide-and-
+      choose questions. Put each idea on its own sticky note so it can move on the grid.
+  - label: Effort / impact matrix template (blank)
+    file: /downloads/effort-impact-matrix-template.docx
+    format: Word
+    role: template
+    note: >-
+      The 2x2 grid alone, with the axes-agreement line at the top. Print at A3 for a group.
 objectiveIds:
 - social-entrepreneurship--o2
 relatedSlugs:

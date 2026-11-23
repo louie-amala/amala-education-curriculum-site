@@ -151,6 +151,22 @@ competencyDevelopment:
     how: >-
       The question of which needs can be met without harming another party is a direct check for
       unintended consequences before anything is designed.
+downloads:
+  - label: Needs-fears map worksheet (guided)
+    file: /downloads/needs-fears-mapping-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: the definitions of need and fear, Part 1 on the learner's own needs and
+      fears, the reading questions, and a landscape map page - party, directly or indirectly
+      involved, needs, fears, and the evidence for each - with boxes for common needs, common
+      fears and what could reduce them.
+  - label: Needs-fears map template (blank)
+    file: /downloads/needs-fears-mapping-template.docx
+    format: Word
+    role: template
+    note: >-
+      The landscape map page alone, with the shared-ground boxes.
 objectiveIds: [peacebuilding--o1, peacebuilding--o2]
 relatedSlugs: [conflict-systems-mapping, problem-tree, pb-examples-of-violence, glasls-conflict-escalation, pb-consolidating-analysis-tools]
 links:
