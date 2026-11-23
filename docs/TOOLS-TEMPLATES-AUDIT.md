@@ -16,7 +16,7 @@ by hand. Lines that only ask for blank paper, playing cards or sticky notes are 
 
 | | Count |
 |---|---|
-| Tools with downloads | **9 of 32** (iceberg, stakeholder mapping, and the 7 diagram and canvas tools in A) |
+| Tools with downloads | **19 of 32** (iceberg, stakeholder mapping, and all 17 tools in A) |
 | Tools that need a fill-in template | **17** |
 | Tools that need a printable handout or reference card | **5** |
 | Tools that need nothing (games, energisers, facilitation frames) | 8 |
@@ -27,7 +27,7 @@ by hand. Lines that only ask for blank paper, playing cards or sticky notes are 
 
 ### A. Need a fill-in template (worksheet + blank template)
 
-**Done (2026-11-23), `generate-tool-templates.js`:** problem tree, conflict systems map, needs-fears, effort/impact matrix, business model canvas, Social Lean Canvas, customers and beneficiaries. The other ten rows are still to do.
+**Done (2026-11-23), `generate-tool-templates.js`:** problem tree, conflict systems map, needs-fears, effort/impact matrix, business model canvas, Social Lean Canvas, customers and beneficiaries. **Done (2026-11-23), `generate-tool-forms.js`:** the other ten rows (costing, ethics and risk, profile, interviews, impact, ethical check, Self-Us-Now, manifesto, pitch, PIP check-ins). Section A is complete.
 
 These are structures that learners fill in: a diagram, a grid, a canvas or a form.
 
