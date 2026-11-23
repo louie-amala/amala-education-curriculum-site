@@ -79,6 +79,28 @@ already exist. Neither does. This is the planned Pathway Opportunities board
 
 ## Activities
 
+### Status (2026-11-23)
+
+**Done, `generate-activity-sheets.js`:** `developing-set-and-pursue-goals` (growth path),
+`exploring-your-objectives`, `rp-planning-your-research`, `rp-writing-a-research-report`,
+`pb-battle-for-orange` (role briefs + debrief sheet), `pb-characteristics-of-a-nation`.
+
+**Belongs to the Changemaker SE unit, not here:** all ten Social Entrepreneurship / Design Challenge
+activities in the list below sit in `units/changemaker-social-entrepreneurship.yaml`. Under §10 their
+sheets are `worksheet` resources compiled into one SE student workbook, which belongs with the unit
+work (in progress in another session on 2026-11-23, not yet committed).
+
+**Waiting on a decision:** the eight general `ail-*` activities. The plan is to generalise the Cox's
+Bazar unit (with its workbook); building per-activity sheets first would duplicate that.
+
+**Not to be built:**
+- `pb-jah-and-kay`, `pb-tower-of-arzenia`: their rights notes forbid publishing the role briefs and cards.
+- `pathways-applying-practice-run`: needs a real, local application form, which can't be supplied.
+
+**Already covered by a linked resource:** `dc-creating-personas` and `dc-defining-the-problem` (both
+`-input` resources carry the template); `dc-what-is-impact` (the definition and example are supplied,
+and the IDEO sheet is optional).
+
 ### Artefact named, nothing supplies it
 
 - **Social Entrepreneurship / Design Challenge:**

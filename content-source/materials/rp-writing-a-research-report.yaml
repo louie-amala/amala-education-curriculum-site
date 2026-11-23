@@ -135,6 +135,21 @@ competencyDevelopment:
     Communicating actionable insights is the closing move of investigating a real-world issue; writing
     up findings so they are clear, evidence-based and honest about limits is how a learner demonstrates
     that their inquiry produced insight others can trust and act on.
+downloads:
+  - label: "Research report worksheet (guided)"
+    file: /downloads/rp-writing-a-research-report-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      The report frame - question, what I did, what I found (each finding beside its evidence),
+      insights including what the evidence does not show - with a prompt under each heading, then a
+      read-as-a-stranger page for the partner check. Show Part 3 of the worked example first.
+  - label: "Research report template (blank)"
+    file: /downloads/rp-writing-a-research-report-template.docx
+    format: Word
+    role: template
+    note: >-
+      The same four headings with no prompts.
 objectiveIds:
 - "research-project--o4"
 relatedSlugs:

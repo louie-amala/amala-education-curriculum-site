@@ -163,6 +163,21 @@ competencyDevelopment:
     how: >-
       The closing task asks for a solution that meets both parties' needs, which is idea generation
       under a genuine constraint.
+downloads:
+  - label: "Role briefs (print and cut)"
+    file: /downloads/pb-battle-for-orange-role-briefs.docx
+    format: Word
+    note: >-
+      One page of three cut-out briefs - Group A (needs the peel), Group B (needs the juice) and Group
+      C (observers) - in Amala's own wording. Give them out separately, out of each other's hearing.
+  - label: "Observer and debrief sheet"
+    file: /downloads/pb-battle-for-orange-debrief-sheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Two pages: the observers' facts-not-opinions record, a table for each group's needs and how they
+      competed, the win-win / win-lose / lose-lose choice, and the closing questions on constructive
+      and destructive approaches.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
 relatedSlugs: [pb-apple-arguments, pb-the-mm-game, pb-defining-conflict, cf-debrief-a-simulation]
 rights:
