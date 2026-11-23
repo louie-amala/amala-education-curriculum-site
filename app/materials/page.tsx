@@ -21,6 +21,7 @@ export default function MaterialsIndex() {
       type: m.type,
       toolsFacet: m.toolsFacet,
       facilitationContext: m.facilitationContext,
+      primaryContext: m.primaryContext ?? null,
       duration: m.duration,
       grouping: m.grouping,
       minutes: maxMinutes(m.duration),
@@ -53,7 +54,7 @@ export default function MaterialsIndex() {
       <h1 className="font-heading text-3xl font-bold text-navy">Materials</h1>
       <p className="mt-2 max-w-2xl text-ink-soft">
         Activities, tools, concepts, case studies and resources for your sessions. Search for a
-        topic or a method, or filter by how long you have, the setting and the course.
+        topic or a method, or filter by how long you have, who it is designed for and the course.
       </p>
 
       {items.length === 0 ? (

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { FacilitationContext, MaterialType } from "@/lib/schema";
 import { CONTEXT_LABEL, typeMeta } from "@/lib/ui";
-import { facetLabel, shortDuration, shortGrouping } from "@/lib/material-meta";
+import { alsoFor, designedFor, facetLabel, shortDuration, shortGrouping } from "@/lib/material-meta";
 
 export interface MaterialCardData {
   slug: string;
@@ -10,6 +10,7 @@ export interface MaterialCardData {
   type: MaterialType;
   toolsFacet?: string;
   facilitationContext: FacilitationContext[];
+  primaryContext?: FacilitationContext | null;
   // Free-text running detail. The card shows a short label lifted from each (lib/material-meta.ts)
   // so a teacher can judge fit before opening the page; nothing shows when the text doesn't parse.
   duration?: string | null;
@@ -40,6 +41,8 @@ export function MaterialCard({ material }: { material: MaterialCardData }) {
   const facet = facetLabel(material.toolsFacet);
   const time = shortDuration(material.duration);
   const grouping = shortGrouping(material.grouping);
+  const main = designedFor(material);
+  const also = alsoFor(material);
   return (
     <Link
       href={`/materials/${material.slug}`}
@@ -71,9 +74,15 @@ export function MaterialCard({ material }: { material: MaterialCardData }) {
         </ul>
       )}
 
-      {material.facilitationContext.length > 0 && (
+      {(main || also.length > 0) && (
         <p className="mt-auto pt-3 text-xs text-ink-soft">
-          {material.facilitationContext.map((c) => CONTEXT_LABEL[c] ?? c).join(" · ")}
+          {main && <span className="font-semibold text-dark-navy">{CONTEXT_LABEL[main] ?? main}</span>}
+          {also.length > 0 && (
+            <span>
+              {main ? " · also " : "Works for "}
+              {also.map((c) => (CONTEXT_LABEL[c] ?? c).toLowerCase()).join(", ")}
+            </span>
+          )}
         </p>
       )}
     </Link>

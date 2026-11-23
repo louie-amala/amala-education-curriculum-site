@@ -57,3 +57,18 @@ const FACET_LABEL: Record<string, string> = {
 export function facetLabel(facet?: string | null): string | null {
   return facet ? (FACET_LABEL[facet] ?? facet) : null;
 }
+
+/**
+ * The mode a material is designed around: its `primaryContext`, or its only mode when it lists just
+ * one. Null when it lists several and names none as primary (we don't guess between them).
+ */
+export function designedFor(m: { primaryContext?: string | null; facilitationContext: string[] }): string | null {
+  if (m.primaryContext) return m.primaryContext;
+  return m.facilitationContext.length === 1 ? m.facilitationContext[0] : null;
+}
+
+/** The other modes it can be adapted to, in a stable order. */
+export function alsoFor(m: { primaryContext?: string | null; facilitationContext: string[] }): string[] {
+  const main = designedFor(m);
+  return ["group", "one-to-one-mentoring", "independent"].filter((c) => c !== main && m.facilitationContext.includes(c));
+}

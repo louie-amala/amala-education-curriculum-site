@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { MaterialCard, type MaterialCardData } from "@/components/MaterialCard";
-import { TIME_BUCKETS } from "@/lib/material-meta";
+import { TIME_BUCKETS, designedFor } from "@/lib/material-meta";
 import type { FacilitationContext, MaterialType } from "@/lib/schema";
 
 export interface BrowserItem extends MaterialCardData {
@@ -20,10 +20,13 @@ const TYPES: { value: MaterialType; label: string }[] = [
   { value: "educator-move", label: "Educator moves" },
 ];
 
+// "Designed for" filters on the mode a material is built around, not every mode it can be adapted
+// to: almost everything CAN be adapted to be learner-led, but only a handful are designed
+// for it, and a filter that returned both would mislead.
 const CONTEXTS: { value: FacilitationContext; label: string }[] = [
-  { value: "group", label: "Group" },
-  { value: "one-to-one-mentoring", label: "Mentoring" },
-  { value: "independent", label: "Independent" },
+  { value: "group", label: "Educator-led" },
+  { value: "one-to-one-mentoring", label: "One-to-one mentoring" },
+  { value: "independent", label: "Learner-led" },
 ];
 
 const PAGE = 30;
@@ -80,7 +83,7 @@ export function MaterialsBrowser({
     return items.filter((m) => {
       if (f.type !== "all" && m.type !== f.type) return false;
       if (bucket && (m.minutes === null || !bucket.test(m.minutes))) return false;
-      if (f.context !== "all" && !m.facilitationContext.includes(f.context as FacilitationContext)) return false;
+      if (f.context !== "all" && designedFor(m) !== f.context) return false;
       if (f.course !== "all" && !m.courseIds.includes(f.course)) return false;
       if (tokens.length > 0 && !tokens.every((t) => m.searchText.includes(t))) return false;
       return true;
@@ -110,7 +113,15 @@ export function MaterialsBrowser({
             onChange={(v) => update("time", v)}
             options={[{ value: "all", label: "Any length" }, ...TIME_BUCKETS.map((b) => ({ value: b.value, label: b.label }))]}
           />
-          <Filter label="Setting" value={f.context} onChange={(v) => update("context", v)} options={[{ value: "all", label: "Any setting" }, ...CONTEXTS]} />
+          <Filter
+            label="Designed for"
+            value={f.context}
+            onChange={(v) => update("context", v)}
+            options={[
+              { value: "all", label: "Any" },
+              ...CONTEXTS.map((c) => ({ ...c, label: `${c.label} (${items.filter((m) => designedFor(m) === c.value).length})` })),
+            ]}
+          />
           <Filter
             label="Course"
             value={f.course}

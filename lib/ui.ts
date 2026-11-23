@@ -267,10 +267,22 @@ export const EDUCATOR_MODULE_CATEGORY: Record<
   },
 };
 
+// Who is leading the learning: an educator running a session, a mentor one-to-one, or the learners
+// themselves (following the material's instructions without an educator present, alone or
+// together). This is the material's MODE; how learners are arranged (individual, pairs, groups) is
+// the separate `grouping` field. The stored value stays "independent", but the label avoids that
+// word, which the house rules use for out-of-session TIME.
 export const CONTEXT_LABEL: Record<string, string> = {
-  group: "Group",
+  group: "Educator-led",
   "one-to-one-mentoring": "One-to-one mentoring",
-  independent: "Independent",
+  independent: "Learner-led",
+};
+
+// One line on what each mode means, shown where the mode is named on a material page.
+export const CONTEXT_HINT: Record<string, string> = {
+  group: "An educator runs it with a group in a session.",
+  "one-to-one-mentoring": "A mentor works through it with one learner.",
+  independent: "Learners follow the instructions without an educator present, alone or together.",
 };
 
 // Downloadable-artefact roles (Build Spec - worksheet/template distinction). The label is the group

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { fileSize } from "@/lib/file-size";
+import { alsoFor, designedFor } from "@/lib/material-meta";
 import { PrintButton } from "@/components/PrintButton";
 import { notFound } from "next/navigation";
 import { ActivityVisuals } from "@/components/ActivityVisual";
@@ -17,7 +18,7 @@ import {
   getObjectiveById,
   getPrinciple,
   materials, getUnitForMaterial } from "@/lib/content";
-import { CONTEXT_LABEL, downloadRoleMeta, tagMeta, typeMeta, rightsMeta} from "@/lib/ui";
+import { CONTEXT_HINT, CONTEXT_LABEL, downloadRoleMeta, tagMeta, typeMeta, rightsMeta} from "@/lib/ui";
 
 export function generateStaticParams() {
   return materials.map((m) => ({ slug: m.slug }));
@@ -93,10 +94,28 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
               <dd className="text-dark-navy">{m.grouping}</dd>
             </>
           )}
-          {m.facilitationContext.length > 0 && (
+          {designedFor(m) && (
             <>
-              <dt className="text-xs font-semibold uppercase tracking-wide text-ink-soft sm:pt-0.5">Works for</dt>
-              <dd className="text-dark-navy">{m.facilitationContext.map((c) => CONTEXT_LABEL[c] ?? c).join(" · ")}</dd>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-ink-soft sm:pt-0.5">Designed for</dt>
+              <dd className="text-dark-navy">
+                <span className="font-semibold">{CONTEXT_LABEL[designedFor(m)!] ?? designedFor(m)}</span>
+                {CONTEXT_HINT[designedFor(m)!] && <span className="text-ink-soft">: {CONTEXT_HINT[designedFor(m)!].replace(/^./, (c) => c.toLowerCase())}</span>}
+              </dd>
+            </>
+          )}
+          {alsoFor(m).length > 0 && (
+            <>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-ink-soft sm:pt-0.5">
+                {designedFor(m) ? "Can be adapted for" : "Works for"}
+              </dt>
+              <dd className="text-dark-navy">
+                {alsoFor(m).map((c) => CONTEXT_LABEL[c] ?? c).join(" · ")}
+                {m.deliveryAdaptations.length > 0 && (
+                  <a href="#adapting" className="ml-2 text-sm font-semibold text-navy hover:underline" data-print-hide>
+                    How
+                  </a>
+                )}
+              </dd>
             </>
           )}
         </dl>
@@ -321,7 +340,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
 
       {/* Running this in different settings - the delivery-mode axis */}
       {m.deliveryAdaptations.length > 0 && (
-        <section className="mt-8">
+        <section id="adapting" className="mt-8 scroll-mt-6">
           <h2 className="font-heading text-xl font-semibold text-dark-navy">
             Running this in different settings
           </h2>
@@ -340,6 +359,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                       </span>
                     )}
                   </p>
+                  {CONTEXT_HINT[d.context] && <p className="mt-0.5 text-xs text-ink-soft">{CONTEXT_HINT[d.context]}</p>}
                   <p className="mt-1 text-sm text-dark-navy/80">{d.how}</p>
                 </li>
               );
