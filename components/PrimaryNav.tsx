@@ -9,13 +9,16 @@ interface NavLink {
   href: string;
   label: string;
   desc?: string;
+  /** Highlight only on this exact path, for a section's overview page that sits above its children. */
+  exact?: boolean;
 }
 
 type NavItem = NavLink | { label: string; children: NavLink[] };
 
-// Four top-level items rather than nine peers: what Amala offers (Programmes), how the curriculum
-// is built (Curriculum), what you need to teach it (Teaching), and the Opportunities board. The
-// one-line descriptions give each link enough scent for a first-time partner to choose.
+// Four top-level items rather than nine peers: what Amala offers (Programmes), everything the
+// curriculum is made of and taught with (Curriculum), the people who deliver it (Educators), and the
+// Opportunities board. The one-line descriptions give each link enough scent for a first-time
+// partner to choose.
 export const NAV: NavItem[] = [
   { href: "/programmes", label: "Programmes" },
   {
@@ -23,23 +26,27 @@ export const NAV: NavItem[] = [
     children: [
       { href: "/courses", label: "Courses", desc: "Every course, its objectives and the competencies it builds" },
       { href: "/modules", label: "Modules", desc: "Materials grouped by the skill or competency they develop" },
+      { href: "/materials", label: "Materials", desc: "Activities, tools, case studies and resources to run in a session" },
       { href: "/competencies", label: "Competencies", desc: "47 competencies in seven areas, and where each is evidenced" },
       { href: "/foundations", label: "Foundations", desc: "Agency for positive change and the nine design principles" },
+      { href: "/glossary", label: "Glossary", desc: "Plain definitions of the terms the curriculum uses" },
     ],
   },
   {
-    label: "Teaching",
+    label: "Educators",
     children: [
-      { href: "/materials", label: "Materials", desc: "Activities, tools, case studies and resources to run in a session" },
-      { href: "/educators", label: "Educators", desc: "Mentoring, facilitation, assessment and educator training" },
-      { href: "/glossary", label: "Glossary", desc: "Plain definitions of the terms the curriculum uses" },
+      { href: "/educators", label: "Overview", desc: "The three roles an Amala educator plays, and how they're trained", exact: true },
+      { href: "/educators/mentoring", label: "Mentoring", desc: "Moves for walking alongside individual learners" },
+      { href: "/educators/course-facilitation", label: "Course facilitation", desc: "Moves for designing and running sessions well" },
+      { href: "/educators/assessment", label: "Assessment", desc: "Moves for judging competencies fairly, with evidence" },
+      { href: "/educators/training", label: "Training modules", desc: "The modules a trainer runs to qualify educators" },
     ],
   },
   { href: "/opportunities", label: "Opportunities" },
 ];
 
-function isCurrent(pathname: string, href: string) {
-  return pathname === href || pathname.startsWith(`${href}/`);
+function isCurrent(pathname: string, href: string, exact = false) {
+  return pathname === href || (!exact && pathname.startsWith(`${href}/`));
 }
 
 function itemIsCurrent(pathname: string, item: NavItem) {
@@ -88,7 +95,7 @@ export function PrimaryNav() {
         <div ref={desktopRef} className="hidden items-center gap-6 lg:flex">
           <nav aria-label="Primary">
             <ul className="flex items-center gap-1 text-sm font-medium text-dark-navy">
-              {NAV.map((item) => {
+              {NAV.map((item, i) => {
                 const current = itemIsCurrent(pathname, item);
                 const base = `rounded-md px-3 py-2 hover:bg-paper hover:text-navy ${current ? "text-navy underline decoration-2 underline-offset-8" : ""}`;
                 if (!("children" in item)) {
@@ -119,7 +126,7 @@ export function PrimaryNav() {
                     {open && (
                       <div
                         id={panelId}
-                        className="absolute left-0 top-full z-30 mt-2 w-80 rounded-xl border border-cool-grey/25 bg-white p-2 shadow-lg"
+                        className={`absolute ${i >= NAV.length / 2 ? "right-0" : "left-0"} top-full z-30 mt-2 w-80 rounded-xl border border-cool-grey/25 bg-white p-2 shadow-lg`}
                       >
                         <ul>
                           {item.children.map((c) => (
@@ -127,8 +134,8 @@ export function PrimaryNav() {
                               <Link
                                 href={c.href}
                                 onClick={close}
-                                aria-current={isCurrent(pathname, c.href) ? "page" : undefined}
-                                className={`block rounded-lg px-3 py-2.5 hover:bg-paper ${isCurrent(pathname, c.href) ? "bg-navy/5" : ""}`}
+                                aria-current={isCurrent(pathname, c.href, c.exact) ? "page" : undefined}
+                                className={`block rounded-lg px-3 py-2.5 hover:bg-paper ${isCurrent(pathname, c.href, c.exact) ? "bg-navy/5" : ""}`}
                               >
                                 <span className="block font-heading font-semibold text-dark-navy">{c.label}</span>
                                 {c.desc && <span className="mt-0.5 block text-xs font-normal text-ink-soft">{c.desc}</span>}
@@ -177,7 +184,7 @@ export function PrimaryNav() {
                   )}
                   <ul className="mt-1 grid gap-1 sm:grid-cols-2">
                     {links.map((l) => {
-                      const current = isCurrent(pathname, l.href);
+                      const current = isCurrent(pathname, l.href, "exact" in l ? l.exact : false);
                       return (
                         <li key={l.href}>
                           <Link
