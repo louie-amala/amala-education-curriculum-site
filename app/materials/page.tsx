@@ -26,14 +26,14 @@ export default function MaterialsIndex() {
   return (
     <main className="mx-auto max-w-5xl px-6 py-12">
       <h1 className="font-heading text-3xl font-bold text-navy">Materials</h1>
-      <p className="mt-2 max-w-2xl text-cool-grey">
+      <p className="mt-2 max-w-2xl text-ink-soft">
         Activities, tools and approaches, concepts, case studies, and resources. Each carries the
         pedagogical spine: the agency it builds, the principles it foregrounds, and the competencies
         it may evidence. Filter to find what fits your session.
       </p>
 
       {items.length === 0 ? (
-        <p className="mt-8 rounded-lg bg-cool-grey/5 p-4 text-cool-grey">
+        <p className="mt-8 rounded-lg bg-cool-grey/5 p-4 text-ink-soft">
           No materials authored yet.
         </p>
       ) : (

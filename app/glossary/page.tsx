@@ -17,13 +17,13 @@ export default function GlossaryIndex() {
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
       <h1 className="font-heading text-3xl font-bold text-navy">Glossary</h1>
-      <p className="mt-2 max-w-2xl text-cool-grey">
+      <p className="mt-2 max-w-2xl text-ink-soft">
         Shared definitions used across the curriculum. Each term is defined once here; wherever it
         appears in the site, the definition is the same.
       </p>
 
       {glossaryTerms.length === 0 ? (
-        <p className="mt-8 rounded-lg bg-cool-grey/5 p-4 text-cool-grey">No terms yet.</p>
+        <p className="mt-8 rounded-lg bg-cool-grey/5 p-4 text-ink-soft">No terms yet.</p>
       ) : (
         <div className="mt-10 space-y-10">
           {categories.map((cat) => (

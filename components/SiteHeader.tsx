@@ -1,41 +1,16 @@
 import Link from "next/link";
-import { HeaderSearch } from "@/components/HeaderSearch";
-
-const NAV = [
-  { href: "/programmes", label: "Programmes" },
-  { href: "/courses", label: "Courses" },
-  { href: "/modules", label: "Modules" },
-  { href: "/materials", label: "Materials" },
-  { href: "/opportunities", label: "Opportunities" },
-  { href: "/educators", label: "Educators" },
-  { href: "/competencies", label: "Competencies" },
-  { href: "/foundations", label: "Foundations" },
-  { href: "/glossary", label: "Glossary" },
-];
+import { PrimaryNav } from "@/components/PrimaryNav";
 
 export function SiteHeader() {
   return (
     <header className="border-b border-cool-grey/20 bg-white">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-4">
+      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-6 py-3 lg:py-4">
         <Link href="/" className="flex shrink-0 items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brand/amala-logo.png" alt="Amala - Education for change" width={82} height={42} className="h-10 w-auto" />
-          <span className="font-heading text-lg font-semibold text-cool-grey">Curriculum</span>
+          <span className="font-heading text-lg font-semibold text-ink-soft">Curriculum</span>
         </Link>
-        <div className="flex basis-full flex-wrap items-center justify-end gap-x-4 gap-y-2 sm:gap-x-6 lg:basis-auto">
-          <nav aria-label="Primary">
-            <ul className="flex flex-wrap gap-4 text-sm font-medium text-dark-navy sm:gap-6">
-              {NAV.map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href} className="hover:text-navy hover:underline">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <HeaderSearch />
-        </div>
+        <PrimaryNav />
       </div>
     </header>
   );
@@ -55,9 +30,9 @@ export function SiteFooter() {
         <div className="flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brand/amala-logo.png" alt="Amala - Education for change" width={70} height={36} className="h-9 w-auto" />
-          <p className="text-sm text-cool-grey">A design tool with the curriculum built in.</p>
+          <p className="text-sm text-ink-soft">A design tool with the curriculum built in.</p>
         </div>
-        <p className="text-xs text-cool-grey sm:text-right">
+        <p className="text-xs text-ink-soft sm:text-right">
           © Amala Education. Curriculum and materials licensed under{" "}
           <a
             href={CC_LICENCE.url}

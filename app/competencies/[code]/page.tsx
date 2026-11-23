@@ -39,7 +39,7 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
-      <nav className="text-sm text-cool-grey">
+      <nav className="text-sm text-ink-soft">
         <Link href="/competencies" className="hover:text-navy hover:underline">
           Competencies
         </Link>
@@ -47,7 +47,7 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
       </nav>
 
       <div className="mt-3 flex flex-wrap items-center gap-3">
-        <span className="font-mono text-sm font-semibold text-cool-grey">{comp.code}</span>
+        <span className="font-mono text-sm font-semibold text-ink-soft">{comp.code}</span>
         <span className={`rounded px-2 py-0.5 text-xs font-medium ${creditBadge(comp.creditLevel)}`}>
           {comp.creditLevel}
         </span>
@@ -62,7 +62,7 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
       {/* Proficiency scale, read through this competency's goal */}
       <section className="mt-10">
         <h2 className="font-heading text-xl font-semibold text-dark-navy">Proficiency scale</h2>
-        <p className="mt-1 text-sm text-cool-grey">
+        <p className="mt-1 text-sm text-ink-soft">
           One shared, cumulative rubric read against the goal above. Progression:{" "}
           {proficiencyScale.progressionAxes}.
         </p>
@@ -76,7 +76,7 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
             >
               <div className="flex items-center justify-between">
                 <span className="font-heading font-semibold text-dark-navy">{lvl.title}</span>
-                <span className="text-xs text-cool-grey">
+                <span className="text-xs text-ink-soft">
                   GPA {lvl.gpa}
                   {lvl.creditAwarded ? " · credit" : ""}
                 </span>
@@ -93,7 +93,7 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
           Where learners develop and demonstrate this
         </h2>
         {evidence.length === 0 ? (
-          <p className="mt-2 text-cool-grey">
+          <p className="mt-2 text-ink-soft">
             No course objective currently offers an opportunity to develop this competency.
           </p>
         ) : (
@@ -116,7 +116,7 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
                   <p className="mt-1 text-sm text-dark-navy/70">{e.condition}</p>
                   <Link
                     href={`/courses/${e.courseSlug}`}
-                    className="mt-1 inline-block text-xs font-medium uppercase tracking-wide text-cool-grey hover:text-navy hover:underline"
+                    className="mt-1 inline-block text-xs font-medium uppercase tracking-wide text-ink-soft hover:text-navy hover:underline"
                   >
                     {e.courseTitle}
                   </Link>
@@ -148,7 +148,7 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
                   <span className={`rounded px-2 py-0.5 text-xs font-medium ${s.bg} ${s.text}`}>
                     Competency module
                   </span>
-                  <span className="text-xs text-cool-grey">{skills.length} skills</span>
+                  <span className="text-xs text-ink-soft">{skills.length} skills</span>
                 </div>
                 <h3 className="mt-2 font-heading text-lg font-semibold text-dark-navy">
                   <Link href={`/modules/${mod.slug}`} className="hover:text-navy hover:underline">
@@ -168,7 +168,7 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
                         <span className="flex-1 text-sm font-medium text-dark-navy group-hover:underline">
                           {sk.title}
                         </span>
-                        <span className="shrink-0 text-xs tabular-nums text-cool-grey">
+                        <span className="shrink-0 text-xs tabular-nums text-ink-soft">
                           {getModuleMaterials(sk).length}
                         </span>
                       </Link>

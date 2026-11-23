@@ -23,13 +23,13 @@ export default async function UnlockPage({
       </h1>
 
       {unconfigured ? (
-        <p className="mt-3 text-cool-grey">
+        <p className="mt-3 text-ink-soft">
           The Learning Bridge+ (Cox&apos;s Bazar) materials are restricted, and the site has not
           been given the password to check against. Nobody can open them until it is configured.
         </p>
       ) : (
         <>
-          <p className="mt-3 text-cool-grey">
+          <p className="mt-3 text-ink-soft">
             The Learning Bridge+ (Cox&apos;s Bazar) programme, its units, and its materials are
             shared with NRC and Amala colleagues rather than published. Enter the password to
             continue.
@@ -62,7 +62,7 @@ export default async function UnlockPage({
             </button>
           </form>
 
-          <p className="mt-8 text-sm text-cool-grey">
+          <p className="mt-8 text-sm text-ink-soft">
             Unlocking lasts 30 days on this browser. The rest of the curriculum site stays open -
             only this programme is protected.
           </p>

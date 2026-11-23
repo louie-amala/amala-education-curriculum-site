@@ -24,7 +24,7 @@ export default function ModulesIndex() {
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
       <h1 className="font-heading text-3xl font-bold text-navy">Modules</h1>
-      <p className="mt-2 max-w-2xl text-cool-grey">
+      <p className="mt-2 max-w-2xl text-ink-soft">
         A finer grain than a course. A <strong>competency module</strong> develops one framework
         competency; it is made of <strong>skill modules</strong>, each pulling together the materials
         that build one specific skill. Modules regroup the material library around a competency, so
@@ -32,7 +32,7 @@ export default function ModulesIndex() {
       </p>
 
       {modules.length === 0 ? (
-        <p className="mt-10 text-cool-grey">No modules yet.</p>
+        <p className="mt-10 text-ink-soft">No modules yet.</p>
       ) : (
         <div className="mt-10 space-y-8">
           {competencyModules.map((mod) => {
@@ -51,12 +51,12 @@ export default function ModulesIndex() {
                   {comp && (
                     <Link
                       href={`/competencies/${comp.code.toLowerCase()}`}
-                      className="font-mono text-xs font-semibold text-cool-grey hover:text-navy hover:underline"
+                      className="font-mono text-xs font-semibold text-ink-soft hover:text-navy hover:underline"
                     >
                       {comp.code}
                     </Link>
                   )}
-                  <span className="text-xs text-cool-grey">
+                  <span className="text-xs text-ink-soft">
                     · {skills.length} skills · {moduleMaterialCount(mod.slug)} materials
                   </span>
                 </div>
@@ -65,7 +65,7 @@ export default function ModulesIndex() {
                     {mod.title}
                   </Link>
                 </h2>
-                <p className="mt-2 text-cool-grey">{mod.summary}</p>
+                <p className="mt-2 text-ink-soft">{mod.summary}</p>
 
                 <ol className="mt-5 space-y-2">
                   {skills.map((sk, i) => (
@@ -82,12 +82,12 @@ export default function ModulesIndex() {
                             {sk.title}
                           </span>
                           {sk.skill && (
-                            <span className="mt-0.5 block text-sm text-cool-grey">
+                            <span className="mt-0.5 block text-sm text-ink-soft">
                               {sk.skill.label}
                             </span>
                           )}
                         </span>
-                        <span className="shrink-0 text-xs tabular-nums text-cool-grey">
+                        <span className="shrink-0 text-xs tabular-nums text-ink-soft">
                           {getModuleMaterials(sk).length} materials
                         </span>
                       </Link>

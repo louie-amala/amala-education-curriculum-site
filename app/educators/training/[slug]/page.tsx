@@ -96,7 +96,7 @@ export default async function EducatorModulePage({
         {m.resources.length > 0 && (
           <section className="rounded-xl border border-olive/30 bg-olive/[0.06] p-6">
             <h2 className="font-heading text-2xl font-semibold text-dark-navy">Resources to download</h2>
-            <p className="mt-1 text-sm text-cool-grey">
+            <p className="mt-1 text-sm text-ink-soft">
               Everything you need to prepare, deliver, and sign off this module.
             </p>
             <div className="mt-5 space-y-6">
@@ -105,8 +105,8 @@ export default async function EducatorModulePage({
                 if (items.length === 0) return null;
                 return (
                   <div key={g.key}>
-                    <h3 className={`${eyebrow} text-cool-grey`}>{g.label}</h3>
-                    <p className="mt-0.5 text-xs text-cool-grey">{g.blurb}</p>
+                    <h3 className={`${eyebrow} text-ink-soft`}>{g.label}</h3>
+                    <p className="mt-0.5 text-xs text-ink-soft">{g.blurb}</p>
                     <ul className="mt-2 space-y-3">
                       {items.map((r) => (
                         <li key={r.file}>
@@ -115,12 +115,12 @@ export default async function EducatorModulePage({
                             download
                             className="inline-flex items-baseline gap-2 font-medium text-navy hover:underline"
                           >
-                            <span className="rounded bg-olive px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">
+                            <span className="rounded bg-navy px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">
                               {r.format ?? "File"}
                             </span>
                             {r.label}
                           </a>
-                          {r.note && <p className="mt-0.5 text-sm text-cool-grey">{r.note}</p>}
+                          {r.note && <p className="mt-0.5 text-sm text-ink-soft">{r.note}</p>}
                         </li>
                       ))}
                     </ul>
@@ -174,7 +174,7 @@ export default async function EducatorModulePage({
                     </span>
                     <div>
                       <p className="font-medium text-dark-navy">{s.title}</p>
-                      {s.detail && <p className="text-sm text-cool-grey">{s.detail}</p>}
+                      {s.detail && <p className="text-sm text-ink-soft">{s.detail}</p>}
                     </div>
                   </li>
                 ))}
@@ -211,19 +211,19 @@ export default async function EducatorModulePage({
                         </span>
                       )}
                     </div>
-                    {session.focus && <p className="mt-1 text-sm text-cool-grey">{session.focus}</p>}
+                    {session.focus && <p className="mt-1 text-sm text-ink-soft">{session.focus}</p>}
                     {session.blocks.length > 0 && (
                       <ul className="mt-4 divide-y divide-cool-grey/15">
                         {session.blocks.map((b, i) => (
                           <li key={i} className="flex gap-4 py-3">
                             {b.time && (
-                              <span className="w-24 shrink-0 font-mono text-xs text-cool-grey">
+                              <span className="w-24 shrink-0 font-mono text-xs text-ink-soft">
                                 {b.time}
                               </span>
                             )}
                             <div>
                               <p className="font-medium text-dark-navy">{b.title}</p>
-                              {b.detail && <p className="text-sm text-cool-grey">{b.detail}</p>}
+                              {b.detail && <p className="text-sm text-ink-soft">{b.detail}</p>}
                             </div>
                           </li>
                         ))}
@@ -267,7 +267,7 @@ export default async function EducatorModulePage({
                   {m.signOff.criteria.map((c) => (
                     <div key={c.title} className="rounded-lg border border-plum/15 bg-white p-4">
                       <p className="font-semibold text-dark-navy">{c.title}</p>
-                      <p className="mt-1 text-sm text-cool-grey">{c.met}</p>
+                      <p className="mt-1 text-sm text-ink-soft">{c.met}</p>
                     </div>
                   ))}
                 </div>
@@ -291,8 +291,8 @@ function IndependentWorkBlock({ iw }: { iw: EducatorModule["independentWork"][nu
         <p className="font-heading text-sm font-semibold uppercase tracking-wide text-terracotta">
           {iw.label}
         </p>
-        {iw.hours && <span className="text-xs text-cool-grey">{iw.hours}</span>}
-        {iw.when && <span className="text-xs text-cool-grey">· {iw.when}</span>}
+        {iw.hours && <span className="text-xs text-ink-soft">{iw.hours}</span>}
+        {iw.when && <span className="text-xs text-ink-soft">· {iw.when}</span>}
       </div>
       {iw.tasks.length > 0 && (
         <ul className="mt-2 space-y-2">
@@ -300,9 +300,9 @@ function IndependentWorkBlock({ iw }: { iw: EducatorModule["independentWork"][nu
             <li key={i}>
               <p className="text-sm font-medium text-dark-navy">
                 {t.title}
-                {t.hours && <span className="ml-2 font-normal text-cool-grey">{t.hours}</span>}
+                {t.hours && <span className="ml-2 font-normal text-ink-soft">{t.hours}</span>}
               </p>
-              {t.detail && <p className="text-sm text-cool-grey">{t.detail}</p>}
+              {t.detail && <p className="text-sm text-ink-soft">{t.detail}</p>}
             </li>
           ))}
         </ul>

@@ -16,18 +16,21 @@ const config: Config = {
         plum: "#893B67",
         "cool-grey": "#97999B",
         terracotta: "#BD472A",
-        // Warm neutrals — a chosen, slightly warm paper/ink rather than stark white / cold grey.
-        paper: "#F7F5F0",
+        // Warm neutrals: a chosen, slightly warm paper/ink rather than stark white / cold grey.
+        // paper matches the tinted panels on amalaeducation.org so the two sites read as one family.
+        // ink-soft is the secondary-text colour (5.99:1 on white); cool grey is 2.86:1 and is kept
+        // for rules, borders and backgrounds, as the brand guidelines assign it.
+        paper: "#F6F6F3",
         "paper-card": "#FFFFFF",
         ink: "#20293B",
         "ink-soft": "#5A6473",
         line: "#E7E3DA",
       },
       fontFamily: {
-        // Self-hosted Roboto (headings) / Lato (body) to be wired in a later step;
-        // fallback stacks per spec §9.2 for now.
-        heading: ["Roboto", "Arial", "sans-serif"],
-        body: ["Lato", "Helvetica Neue", "Arial", "sans-serif"],
+        // Roboto (headings) / Lato (body), self-hosted via next/font in app/layout.tsx;
+        // fallback stacks per spec §9.2.
+        heading: ["var(--font-roboto)", "Roboto", "Arial", "sans-serif"],
+        body: ["var(--font-lato)", "Lato", "Helvetica Neue", "Arial", "sans-serif"],
       },
     },
   },

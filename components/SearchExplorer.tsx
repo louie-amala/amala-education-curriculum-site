@@ -36,7 +36,7 @@ const BADGE_CLASS: Record<SearchKind, string> = {
   Objective: "bg-dark-navy/10 text-dark-navy",
   Glossary: "bg-orange/10 text-orange",
   Programme: "bg-terracotta/10 text-terracotta",
-  Foundation: "bg-cool-grey/15 text-cool-grey",
+  Foundation: "bg-cool-grey/15 text-ink-soft",
 };
 
 interface Scored {
@@ -131,23 +131,23 @@ export function SearchExplorer({ index }: { index: SearchRecord[] }) {
       </div>
 
       {trimmed === "" ? (
-        <p className="mt-6 text-cool-grey">
+        <p className="mt-6 text-ink-soft">
           Start typing to search across everything: activities and resources, courses, competencies,
           learning objectives, glossary terms, programmes, and the foundations.
         </p>
       ) : results.length === 0 ? (
-        <p className="mt-6 rounded-lg bg-cool-grey/5 p-4 text-cool-grey">
+        <p className="mt-6 rounded-lg bg-cool-grey/5 p-4 text-ink-soft">
           Nothing matches “{trimmed}”. Try fewer or different words.
         </p>
       ) : (
         <>
-          <p className="mt-4 text-sm text-cool-grey">
+          <p className="mt-4 text-sm text-ink-soft">
             {results.length} {results.length === 1 ? "result" : "results"} for “{trimmed}”
           </p>
           <div className="mt-4 space-y-8">
             {grouped.map((group) => (
               <section key={group.kind}>
-                <h2 className="text-xs font-semibold uppercase tracking-wide text-cool-grey">
+                <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-soft">
                   {group.label} ({group.records.length})
                 </h2>
                 <ul className="mt-3 space-y-2">
@@ -166,7 +166,7 @@ export function SearchExplorer({ index }: { index: SearchRecord[] }) {
                           </span>
                         </div>
                         {r.subtitle && (
-                          <p className="mt-1 text-sm text-cool-grey">{r.subtitle}</p>
+                          <p className="mt-1 text-sm text-ink-soft">{r.subtitle}</p>
                         )}
                       </Link>
                     </li>

@@ -49,7 +49,7 @@ export function EducatorMovesExplorer({
     <div>
       {purposeOptions.length > 0 && (
         <div className="mt-8 rounded-lg border border-cool-grey/20 bg-white p-4">
-          <p className="text-xs font-semibold uppercase tracking-wide text-cool-grey">
+          <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">
             Filter by purpose
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
@@ -75,7 +75,7 @@ export function EducatorMovesExplorer({
               <button
                 type="button"
                 onClick={() => setSelected(new Set())}
-                className="rounded-full px-3 py-1 text-sm text-cool-grey underline hover:text-navy"
+                className="rounded-full px-3 py-1 text-sm text-ink-soft underline hover:text-navy"
               >
                 Clear
               </button>
@@ -85,7 +85,7 @@ export function EducatorMovesExplorer({
       )}
 
       {shown.length === 0 ? (
-        <p className="mt-8 rounded-lg bg-cool-grey/5 p-4 text-cool-grey">
+        <p className="mt-8 rounded-lg bg-cool-grey/5 p-4 text-ink-soft">
           No moves match that filter.
         </p>
       ) : (
@@ -93,7 +93,7 @@ export function EducatorMovesExplorer({
           {shown.map((bucket) => (
             <section key={bucket.id} id={bucket.id} className="scroll-mt-24">
               <h2 className="font-heading text-2xl font-semibold text-navy">{bucket.label}</h2>
-              <p className="mt-2 max-w-3xl text-cool-grey">{bucket.blurb}</p>
+              <p className="mt-2 max-w-3xl text-ink-soft">{bucket.blurb}</p>
               <ul className="mt-5 grid gap-3 sm:grid-cols-2">
                 {bucket.moves.map((m) => (
                   <li key={m.slug}>
@@ -105,7 +105,7 @@ export function EducatorMovesExplorer({
                         Educator move
                       </span>
                       <h3 className="mt-2 font-heading font-semibold text-dark-navy">{m.title}</h3>
-                      <p className="mt-1 text-sm text-cool-grey">{m.how ?? m.summary}</p>
+                      <p className="mt-1 text-sm text-ink-soft">{m.how ?? m.summary}</p>
                       {m.purposes.length > 0 && (
                         <div className="mt-3 flex flex-wrap gap-1.5">
                           {m.purposes.map((p) => (

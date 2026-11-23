@@ -25,9 +25,9 @@ export function MaterialCard({ material }: { material: MaterialCardData }) {
         </span>
       </div>
       <h3 className="mt-2 font-heading font-semibold text-dark-navy">{material.title}</h3>
-      {material.summary && <p className="mt-1 text-sm text-cool-grey">{material.summary}</p>}
+      {material.summary && <p className="mt-1 text-sm text-ink-soft">{material.summary}</p>}
       {material.facilitationContext.length > 0 && (
-        <p className="mt-2 text-xs text-cool-grey">
+        <p className="mt-2 text-xs text-ink-soft">
           {material.facilitationContext.map((c) => CONTEXT_LABEL[c] ?? c).join(" · ")}
         </p>
       )}
