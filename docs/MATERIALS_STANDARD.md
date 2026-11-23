@@ -82,7 +82,8 @@ Rules:
 1. **Facilitated time is a numeric range in minutes**, held as structured data, not prose. A range,
    never a single number, because a single number is always wrong somewhere.
 2. **Independent or out-of-session time is recorded separately** from facilitated time. Never add
-   them together; they are different asks on a partner's timetable.
+   them together; they are different asks on a partner's timetable. "Independent" means this, and
+   only this: time outside the session. It is not a delivery mode (see §6, Learner-led).
 3. **A prose `timingNote`** carries anything irregular (recurring upkeep, spread across weeks, an
    event with preparation before and follow-up after).
 4. **Every step carries its own range** in minutes. [audit: already 47/47, keep it]
@@ -116,9 +117,21 @@ Write timings as digits ("3 to 4 hours", "15-20 min"), never words. [audit: curr
 
 ## 6. Adaptation has two axes, and they must not blur
 
-- **Mode axis** (`deliveryAdaptations`): group, one-to-one mentoring, independent. One note per mode
-  the material claims in `facilitationContext`. Mark the mode it is designed around with
-  `primaryContext`; the others read as adaptations.
+- **Mode axis** (`deliveryAdaptations`): who is leading the learning. One note per mode the material
+  claims in `facilitationContext`. Mark the mode it is designed around with `primaryContext`; the
+  others read as adaptations. The three modes, with the stored value and the word to use in prose:
+
+  | Stored value | Say | Means |
+  | --- | --- | --- |
+  | `group` | Educator-led | An educator runs it with a group in a session. |
+  | `one-to-one-mentoring` | One-to-one mentoring | A mentor works through it with one learner. |
+  | `independent` | Learner-led | Learners follow the material's instructions without an educator present, alone or together. |
+
+  Learner-led is not "unguided": the material still supplies the instructions and every input
+  (§5). Nor is it "individual": learners can work learner-led in pairs or a team. How learners are
+  arranged is `grouping`, a separate field. The stored value `independent` is kept for
+  compatibility, but in prose and labels write "learner-led", because "independent" means
+  out-of-session time (§4). Plain English such as "a learner working independently" is still fine.
 - **Constraint axis** (step `adaptation`): connectivity, devices, time, attendance.
 
 **Be honest when a mode is a weak fit.** Name what is lost and how to compensate, or say plainly that
@@ -222,7 +235,7 @@ renders blank in LibreOffice until someone refreshes it. Guides keep their conte
 
 **A learner page describes value, it does not schedule the session.** The learner book said "You
 will hear one or two strengths from people in your group" - which scripts the facilitator, and is
-simply untrue for the same material delivered one-to-one or independently, both of which it supports.
+simply untrue for the same material delivered one-to-one or learner-led, both of which it supports.
 Write what the learner gains and make it conditional ("if you get the chance to hear what your group -
 or your mentor - sees in you"), so the page is true in every delivery context and leaves the running
 of it to the facilitator.
