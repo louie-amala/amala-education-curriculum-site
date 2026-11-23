@@ -35,7 +35,32 @@ agencyContribution:
   how: >-
     Keeping a clear record of the patterns in the evidence is how a researcher holds on to their thinking
     between steps - a habit that serves any future investigation.
-objectiveIds: [research-project--o3]
+principlesForegrounded:
+- "collaboration"
+- "authentic-challenges"
+principleAlignment:
+- principle: "collaboration"
+  how: >-
+    The page records the clusters the group made together when sorting everyone's evidence, so each learner keeps the shared analysis.
+- principle: "authentic-challenges"
+  how: >-
+    The themes come from evidence about the learners' own hills, gathered from their community and the source pack.
+competencyCodes:
+- "APS3"
+- "ATS1"
+competencyDevelopment:
+- code: "APS3"
+  how: >-
+    Naming each theme and the patterns inside it is learners identifying relationships in the data they collected.
+- code: "ATS1"
+  how: >-
+    Recording the themes keeps the organised data ready for the next step, where learners interpret what the patterns mean.
+objectiveIds:
+- "research-project--o3"
+objectiveRoles:
+  - objectiveId: research-project--o3
+    how: >-
+      Keeps the result of Sort and theme, the organising step of evaluating evidence and developing actionable insights. Each theme's name and patterns are recorded so the analysis survives to the session where learners turn themes into insights.
 relatedSlugs: [cb-rp-sort-and-theme, cb-rp-findings-to-insights]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

@@ -121,12 +121,29 @@ agencyContribution:
 principlesForegrounded:
 - builds-on-identities
 - recognise-communicate-growth
+principleAlignment:
+- principle: builds-on-identities
+  how: >-
+    The mentor asks the learner to describe yesterday from waking up and slows down on what they did,
+    such as taking a sister to the health post or settling an argument at the water point, so the
+    learner's life outside the room becomes the material of the conversation.
+- principle: recognise-communicate-growth
+  how: >-
+    The mentor names back what the learner did in plain words, then names it as the competency, and
+    writes it in the record in the learner's words, which is often what lets them answer the "something
+    I made better for someone else" line on their growth self-check.
 competencyCodes: [FSL2, FUS1]
 competencyDevelopment:
+- code: FSL2
+  how: >-
+    The method connects a problem the learner sorted out at home, including how they changed course when
+    the first try failed, to the goal cycle they are practising in the programme, and records it as
+    evidence for the FSL2 judgement. Learners often set more ambitious goals afterwards.
 - code: FUS1
   how: >-
-    Recognising your own strengths, from evidence of what you actually did, is the core of developing
-    self-awareness.
+    Being asked "how did you do that?" about something they describe as nothing, and hearing it named as
+    capability, helps a learner recognise strengths they did not count, from evidence of what they
+    actually did rather than from praise.
 objectiveIds: []
 relatedSlugs: [cb-mn-the-conversation, cb-mn-mentor-record, cb-mn-significant-adult-meeting, cb-my-growth-across-the-programme, cb-ail-strengths-and-areas-to-grow, mentor-surface-skills-from-life, mentor-reflection-into-evidence]
 provenanceNote: >-

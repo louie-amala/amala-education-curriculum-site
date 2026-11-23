@@ -29,22 +29,34 @@ agencyContribution:
   how: >-
     A learner who habitually captures what they do owns a record they can use to claim competencies
     and open pathways, rather than losing the evidence of their own growth.
+principlesForegrounded:
+  - recognise-communicate-growth
+  - feedback-and-data
 principleAlignment:
   - principle: recognise-communicate-growth
     how: >-
-      A running evidence habit is how a learner comes to recognise, hold and communicate their own
-      growth over time.
+      Mentees collect a draft, a photo, a voice note or a two-line reflection as they go,
+      somewhere they control, so by the end of term they hold a record of how far they have
+      come instead of trying to remember it.
   - principle: feedback-and-data
     how: >-
-      Captured work and feedback become the data both mentor and learner reason from when judging
-      progress.
+      The pieces of feedback mentees capture alongside their work give mentor and mentee
+      something real to look at together when judging progress, and the mentor's own light
+      record of each mentee models the habit.
+competencyCodes:
+  - FSL1
+  - FSL3
 competencyDevelopment:
   - code: FSL1
     how: >-
-      Regularly capturing and reflecting on their work develops a learner's habit of self-reflection.
+      Each short reflection a mentee adds to their collection asks them to look back at what
+      they did and what it showed, and the growing collection is something they can reflect on
+      as a whole.
   - code: FSL3
     how: >-
-      Keeping an ongoing record of learning supports the disposition of continuous learning.
+      Capturing learning as it happens, rather than in an end-of-year scramble, gives mentees
+      a routine of noticing what they are learning and coming back to it, which they can keep
+      up beyond the programme.
 relatedSlugs:
   - mentor-surface-skills-from-life
   - mentor-reflection-into-evidence

@@ -30,11 +30,15 @@ agencyContribution:
   how: >-
     A mentee is only safe to be open when the adult they are opening up to knows exactly what to do
     with what they hear. Safeguarding competence is the ground everything else stands on.
+principlesForegrounded:
+  - safe-spaces
 principleAlignment:
   - principle: safe-spaces
     how: >-
-      A genuinely safe space is one held by an adult who knows the policy and acts on it - not one
-      that merely feels informal and friendly.
+      Before the first one-to-one meeting the mentor learns their setting's definition of a
+      concern, the designated lead, the reporting steps, the records to keep and the referral
+      pathways that actually exist locally, so they can act correctly on anything a mentee
+      raises.
 relatedSlugs:
   - mentor-notice-and-respond
   - mentor-respond-to-disclosure

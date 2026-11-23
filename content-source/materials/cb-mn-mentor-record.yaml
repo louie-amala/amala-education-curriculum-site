@@ -99,7 +99,24 @@ agencyContribution:
 principlesForegrounded:
 - feedback-and-data
 - safe-spaces
+principleAlignment:
+- principle: feedback-and-data
+  how: >-
+    One row per conversation, read as a whole page every few weeks, lets a mentor see a pattern no single
+    conversation shows, such as a goal that has quietly shrunk or three weeks with nothing agreed, and
+    act on it early or raise it with the coordinator.
+- principle: safe-spaces
+  how: >-
+    Nothing disclosed goes on the page, nothing about another learner, and nothing the mentor would not
+    read aloud to the learner. The learner is told what is written and may ask to see it at any time,
+    so the record never works behind their back.
 competencyCodes: [FSL2]
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    The record is where a learner's spoken evidence of setting and pursuing goals survives to Week 12:
+    the step agreed each week, whether it happened, and how they adapted. Brought to the Week-6
+    checkpoint, it stops learners who cannot yet write being under-judged on the workbook alone.
 objectiveIds: []
 relatedSlugs: [cb-mn-running-mentoring-here, cb-mn-the-conversation, cb-mn-safeguarding-and-referral, cb-my-mentoring-conversations, cb-ail-assessing-the-goal-work, mentor-anecdote-log, mentor-build-evidence-habit]
 provenanceNote: >-

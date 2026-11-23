@@ -51,15 +51,32 @@ agencyContribution:
     The group sees its own pattern of participation and adjusts it without being instructed to, which
     is the group taking responsibility for who gets heard. That is a small rehearsal of the thing a
     peacebuilder does at larger scales.
+principlesForegrounded:
+- "collaboration"
+- "safe-spaces"
+- "feedback-and-data"
 principleAlignment:
-  - principle: collaboration
-    how: >-
-      The web makes visible that a fuller understanding was built from many contributions, and shows
-      exactly whose were missing.
-  - principle: safe-spaces
-    how: >-
-      The correction is addressed to the pattern rather than to any individual, so a quiet learner is
-      invited in without being singled out.
+- principle: "collaboration"
+  how: >-
+    The string web or board map shows the whole group which voices built the discussion and whose
+    were missing, and the closing round has each learner name someone whose contribution helped
+    their learning.
+- principle: "safe-spaces"
+  how: >-
+    The correction is addressed to the pattern, step up or step back, rather than to any individual,
+    so a quiet learner is invited in without being singled out.
+- principle: "feedback-and-data"
+  how: >-
+    The mapped discussion is data both for the group, on who is being heard, and for the
+    facilitator, on how much of the talk was routed through them.
+competencyCodes:
+- "ALC2"
+competencyDevelopment:
+- code: "ALC2"
+  how: >-
+    Learners see their own pattern of participation and adjust it themselves, stepping back so
+    others can contribute, which is practice in keeping a group discussion inclusive without a
+    facilitator directing it.
 links:
   - label: "Web of Connectedness (University of Michigan)"
     url: https://sites.lsa.umich.edu/inclusive-teaching/2017/08/16/web-of-connectedness/

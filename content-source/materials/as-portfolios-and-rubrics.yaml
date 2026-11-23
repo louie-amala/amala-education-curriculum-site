@@ -1,3 +1,4 @@
+
 id: as-portfolios-and-rubrics
 slug: as-portfolios-and-rubrics
 access: public
@@ -28,15 +29,28 @@ agencyContribution:
   how: >-
     A portfolio the learner owns and a rubric they can self-assess against put the tools of judging and
     improving their own work in the learner's own hands.
+principlesForegrounded:
+- "recognise-communicate-growth"
+- "feedback-and-data"
 principleAlignment:
-  - principle: recognise-communicate-growth
-    how: >-
-      A portfolio is a learner's accumulating, communicable record of growth, and a rubric names the
-      growth to aim for.
-  - principle: feedback-and-data
-    how: >-
-      Rubrics turn criteria into shared data learners can self-assess against and act on, not just a
-      score handed down at the end.
+- principle: "recognise-communicate-growth"
+  how: >-
+    In a learner-led portfolio review the learner walks the assessor through their own collected
+    work and reflections and explains the links to each competency, so the portfolio becomes their
+    account of how they have grown.
+- principle: "feedback-and-data"
+  how: >-
+    A rubric shared from the start, especially a single-point one with space either side of the
+    standard, gives learners criteria to self-assess against and opens a conversation about quality
+    instead of only delivering a score.
+competencyCodes:
+- "FSL1"
+competencyDevelopment:
+- code: "FSL1"
+  how: >-
+    Learners self-assess their work against the rubric and choose what goes in their portfolio and
+    why, which is practice in identifying what they can already do and what still falls short of the
+    standard.
 relatedSlugs:
   - cf-communicate-quality
   - as-see-the-work-they-produce

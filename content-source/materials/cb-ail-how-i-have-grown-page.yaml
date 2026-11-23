@@ -26,9 +26,37 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    Saying in their own words what they reached, what helped and what they would change lets a
+    learner carry what worked into their next goal without being told.
+principlesForegrounded:
+- recognise-communicate-growth
+- connect-to-futures
+principleAlignment:
+- principle: recognise-communicate-growth
+  how: >-
+    Learners record what they set out to do, how far they got, what helped and one way they have
+    grown: an account of their growth they can say aloud to a mentor or at the showcase.
+- principle: connect-to-futures
+  how: >-
+    Naming what they would do differently next time turns the look back forward, towards the
+    next goal the learner will set for themselves.
+competencyCodes:
+- FSL1
+- FSL2
+competencyDevelopment:
+- code: FSL1
+  how: >-
+    Looking back at what they set out to do, how far they got and what helped is reflection on
+    their own growth, written or drawn so it can shape the next plan.
+- code: FSL2
+  how: >-
+    The page closes the goal cycle by setting what was reached against the goal that was set,
+    the account-for-it-afterwards part of setting and pursuing goals.
 objectiveIds: [agency-in-learning--o4]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o4
+    how: >-
+      The workbook page for the look back: what the learner reached, what helped, one way they have grown and what they would do differently. It records the reflection in Looking at how far I have come.
 relatedSlugs: [cb-ail-reflecting-on-your-growth]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

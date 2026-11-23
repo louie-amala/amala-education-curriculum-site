@@ -60,11 +60,19 @@ agencyContribution:
   how: >-
     Well-aimed questions, and being asked to justify their thinking, push learners to reason for
     themselves rather than guess at what the educator wants.
+principlesForegrounded:
+- "feedback-and-data"
+- "safe-spaces"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Planned, well-aimed questions generate better information about what learners understand, and
-      treat wrong answers as data rather than failure.
+- principle: "feedback-and-data"
+  how: >-
+    Key questions are written in advance and aimed at the learning intention, so the answers tell
+    the educator something useful; in the room, wrong answers are interpreted as information and
+    learners are asked to justify what they say.
+- principle: "safe-spaces"
+  how: >-
+    Planning designs out questions that feel threatening or pitch too hard too early, and plans how
+    to bring in more than the confident few, so more learners can answer without exposure.
 relatedSlugs:
   - cf-make-thinking-visible
   - cf-no-hands-up

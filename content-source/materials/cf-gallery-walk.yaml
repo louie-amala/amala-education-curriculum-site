@@ -52,15 +52,24 @@ agencyContribution:
     Every learner's work is read by everybody rather than heard by a distracted room, so contributing
     something worth reading becomes the way to be present in the group. That is available to learners
     whose spoken confidence is not yet there.
+principlesForegrounded:
+- "collaboration"
+- "safe-spaces"
+- "feedback-and-data"
 principleAlignment:
-  - principle: collaboration
-    how: >-
-      The comparison across all groups' work happens in every learner's head at once, rather than
-      being summarised by whoever presented last.
-  - principle: safe-spaces
-    how: >-
-      Nobody has to speak to the whole room, which makes participation available to learners who are
-      working in an additional language or would not volunteer.
+- principle: "collaboration"
+  how: >-
+    Every learner reads every group's work with a reading task, such as finding two things missing
+    from their own, and the whole group then shares what it found, so the comparison across all the
+    work is built together.
+- principle: "safe-spaces"
+  how: >-
+    Nobody has to present to the whole room, which makes participation available to learners working
+    in an additional language or who would not volunteer to speak.
+- principle: "feedback-and-data"
+  how: >-
+    Learners compare their own work with every other group's, and the facilitator sees all the work
+    at once, so both can spot gaps and differences before the group comes back together.
 relatedSlugs:
   - cf-make-thinking-visible
   - cf-think-pair-share

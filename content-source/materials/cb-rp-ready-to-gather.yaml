@@ -38,7 +38,36 @@ agencyContribution:
   how: >-
     Planning the encounter themselves - including what they will do when it does not go to plan - is
     what lets a pair go out and act without a facilitator beside them.
-objectiveIds: [research-project--o2]
+principlesForegrounded:
+- "responsible-action"
+- "safe-spaces"
+- "collaboration"
+principleAlignment:
+- principle: "responsible-action"
+  how: >-
+    The pair writes down the things they will never do before they go out, so the limits on their research are agreed in advance, not worked out on a doorstep.
+- principle: "safe-spaces"
+  how: >-
+    Planning who they will ask, where and when, who to ask instead, and ticking "never alone, never anywhere unsafe" means learners go out in pairs to places and people they have already judged safe.
+- principle: "collaboration"
+  how: >-
+    The page is filled in by the pair together, so both partners share the plan and look out for each other in the field.
+competencyCodes:
+- "FLC1"
+- "FSI1"
+competencyDevelopment:
+- code: "FLC1"
+  how: >-
+    Listing what they carry, including the consent words, and the things they will never do is learners planning to conduct their research ethically and safely.
+- code: "FSI1"
+  how: >-
+    Choosing their one most important question and who they will ask is the last planning step before learners carry out primary research on their own.
+objectiveIds:
+- "research-project--o2"
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      The pair's go or no-go check before the primary research in planning and conducting ethical research. Filled in together after Practise interviewing, it confirms what they carry, their key question, who they will ask and who instead, and the things they will never do.
 relatedSlugs: [cb-rp-practise-interviewing, cb-rp-go-and-gather, cb-rp-asking-permission, cb-rp-our-questions-sheet]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition (August

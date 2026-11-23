@@ -160,7 +160,13 @@ competencyDevelopment:
     how: >-
       Naming who was talked over, and then writing a rule about it, is the practical form of fostering
       connection and belonging: not a sentiment but a change to how the group operates.
-objectiveIds: []
+objectiveIds: [peacebuilding--o3]
+objectiveRoles:
+  - objectiveId: peacebuilding--o3
+    how: >-
+      Sets up how the research group will work together. After building, each team discusses
+      how its decisions actually got made and whose ideas went unheard, then writes two or
+      three ground rules from what happened, which go into the group's agreements.
 relatedSlugs:
   - ypar-agreeing-how-we-decide
   - ypar-forms-of-decision-making

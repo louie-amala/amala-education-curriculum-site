@@ -196,7 +196,14 @@ competencyDevelopment:
     how: >-
       The wordless round forces a pair to negotiate a shared code before acting, which is a small,
       clean instance of a group agreeing how it will work before it works.
-objectiveIds: []
+objectiveIds: [research-project--o4]
+objectiveRoles:
+  - objectiveId: research-project--o4
+    how: >-
+      Prepares learners to communicate findings to people who do not share their picture. Run
+      before interviews or a presentation, it shows how quickly vague instructions fail, and
+      the debrief lists the kinds of instruction that worked, which learners carry into how
+      they explain their research to an audience.
 relatedSlugs:
   - ypar-tallest-tower
   - ypar-team-trail

@@ -60,15 +60,38 @@ agencyContribution:
     The move exists so learners leave with their own conclusions rather than yours, and so nobody
     carries an unresolved feeling out of the room. Both are conditions for a learner being willing to
     take a risk in the next activity.
+principlesForegrounded:
+- "safe-spaces"
+- "feedback-and-data"
+- "recognise-communicate-growth"
 principleAlignment:
-  - principle: safe-spaces
-    how: >-
-      Explicit de-roling, dealing with feelings before analysis, and owning any engineered inequality
-      are what make a deliberately uncomfortable simulation survivable.
-  - principle: feedback-and-data
-    how: >-
-      The facts pass builds a shared, evidenced account of what happened before anyone interprets it,
-      which is the same discipline the course teaches for analysing a conflict.
+- principle: "safe-spaces"
+  how: >-
+    Ending the roles with a physical marker, mixing the groups, dealing with feelings before
+    analysis and naming any engineered inequality as the facilitator's own are what let learners
+    leave a deliberately uncomfortable simulation without carrying it out of the room.
+- principle: "feedback-and-data"
+  how: >-
+    The facts pass, with observers reporting and the facilitator quoting what people said during the
+    simulation, builds an agreed account of what happened before anyone interprets it.
+- principle: "recognise-communicate-growth"
+  how: >-
+    The application pass asks each learner, specifically and in the future tense, how they will
+    behave differently, so the debrief ends with learners stating what they have learned.
+competencyCodes:
+- "FUS2"
+- "FSL1"
+competencyDevelopment:
+- code: "FUS2"
+  how: >-
+    In the feelings pass learners say what they noticed about the other group and what created good
+    feeling or resentment, then look for parallels in the world, which is practice in working out
+    what drives other people's behaviour.
+- code: "FSL1"
+  how: >-
+    The evaluation and application passes ask learners what they would do differently and how they
+    will act because of it, which has them examine their own behaviour in the simulation and name a
+    change.
 relatedSlugs:
   - cf-charged-discussions
   - cf-trauma-sensitive

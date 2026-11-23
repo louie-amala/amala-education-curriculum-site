@@ -30,20 +30,27 @@ agencyContribution:
   how: >-
     Early, honest tracking keeps a mentee within reach of the outcomes they are working towards,
     instead of finding out too late that a pathway has closed.
+principlesForegrounded:
+  - feedback-and-data
 principleAlignment:
   - principle: feedback-and-data
     how: >-
-      A regular read on real work, recorded over time, is the data that makes timely, targeted
-      intervention possible.
+      The mentor checks engagement, submissions, timeliness and quality against the
+      programme's milestones on a regular rhythm, looks at the mentee's actual work rather
+      than their account of it, and keeps a short record of what they found and did.
+competencyCodes:
+  - FSL2
+  - ASL2
 competencyDevelopment:
   - code: FSL2
     how: >-
-      Reviewing progress against milestones with a learner keeps them setting and pursuing their own
-      goals rather than drifting.
+      When a mentee slips, an early conversation reviews progress against their milestones and
+      agrees what happens next, so they keep pursuing the goal instead of discovering at the
+      deadline that it has gone.
   - code: ASL2
     how: >-
-      Regular tracking conversations help a learner manage their own time and priorities, and see
-      early when they are overloaded.
+      Regular checks against deadlines help a mentee see early when they are overloaded or
+      behind, and the follow-up conversation is where they rework their time and priorities.
 relatedSlugs:
   - mentor-coach-dont-rescue
   - mentor-feedback-that-moves-forward

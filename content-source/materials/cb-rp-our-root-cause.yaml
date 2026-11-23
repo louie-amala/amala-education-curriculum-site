@@ -36,7 +36,28 @@ agencyContribution:
   how: >-
     Recording the chain from a surface problem down to its root cause builds the habit of asking "why?"
     past the easy answer - a thinking tool learners keep for any problem they meet.
-objectiveIds: [research-project--o3]
+principlesForegrounded:
+- "authentic-challenges"
+- "lifeworthy-competencies"
+principleAlignment:
+- principle: "authentic-challenges"
+  how: >-
+    Learners start from a problem they can see on their own hills and ask "why?" until they reach what lies underneath it.
+- principle: "lifeworthy-competencies"
+  how: >-
+    The Five Whys is a thinking tool learners keep on a page in their own book and can use again on any problem they meet, long after this investigation.
+competencyCodes:
+- "FPS3"
+competencyDevelopment:
+- code: "FPS3"
+  how: >-
+    The chain from a visible problem down to its root cause is learners identifying the factors contributing to the challenge, in drawings, marks or words.
+objectiveIds:
+- "research-project--o3"
+objectiveRoles:
+  - objectiveId: research-project--o3
+    how: >-
+      The learner's page for Dig for the root cause. The Five Whys chain keeps the insights learners develop aimed at causes rather than symptoms, which is what makes them actionable.
 relatedSlugs: [cb-rp-root-cause, cb-rp-sort-and-theme]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

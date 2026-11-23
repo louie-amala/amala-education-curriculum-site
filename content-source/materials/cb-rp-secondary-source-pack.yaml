@@ -16,7 +16,6 @@ facilitationContext:
 - group
 - independent
 primaryContext: group
-objectiveIds: [research-project--o2]
 agencyContribution:
   indicators:
   - contribution-to-community
@@ -25,6 +24,37 @@ agencyContribution:
     Learners investigate a real challenge in their own community with credible evidence rather than
     assumption, and learn to judge how far a source can be trusted - a foundation for acting on the
     issues that shape their lives.
+principlesForegrounded:
+- "authentic-challenges"
+- "safe-spaces"
+principleAlignment:
+- principle: "authentic-challenges"
+  how: >-
+    Every source is about the trees on the learners' own hills, including what agencies and families are doing to help and whether it is working, so secondary research feeds the real local investigation.
+- principle: "safe-spaces"
+  how: >-
+    Each source comes at three reading levels with key words explained, so learners still building English can do real secondary research without being shut out by the text.
+competencyCodes:
+- "FSI1"
+- "FPS2"
+competencyDevelopment:
+- code: "FSI1"
+  how: >-
+    The pack is the offline material for the secondary half of the investigation, which in the camps cannot be done by searching online.
+- code: "FPS2"
+  how: >-
+    The printed trust signals on each card, and the deliberate mix of strong sources with a weak one and with interested "it is working" sources, give learners something real to check when judging how far to trust a source.
+objectiveIds:
+- "research-project--o2"
+- "research-project--o3"
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      Supplies the secondary research in planning and conducting ethical research, offline. Learners read it in Work the source pack and record what each source says about the question in their evidence log.
+  - objectiveId: research-project--o3
+    how: >-
+      Gives Checking our sources real material to evaluate. Learners run the three checks against the printed trust signals and against their own primary findings when judging credibility in evaluating evidence and developing actionable insights.
+relatedSlugs: [cb-rp-work-the-source-pack, cb-rp-source-pack-evidence-log, cb-rp-checking-our-sources, cb-rp-can-we-trust-it]
 educatorContent: |
   ## About this source pack
 
@@ -498,7 +528,7 @@ learnerContent: |
   ### Can we trust it?
 
   - Who? Scientists, in a science journal that other scientists checked before it was shared.
-  - When? 2024–2025 - new, and about our own area.
+  - When? 2024 to 2025 - new, and about our own area.
   - Why? To measure and understand what happened to our land - not to sell anything.
   - Do they show how they know? Yes - they measured it from satellite pictures, with numbers.
   - Check it another way: it agrees with what we feel (bare land is hotter) and with the other sources.

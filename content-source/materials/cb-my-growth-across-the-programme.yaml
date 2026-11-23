@@ -138,7 +138,43 @@ agencyContribution:
     only to the educator - and for a cohort whose schooling has been repeatedly interrupted, evidence that
     they moved is evidence that effort works, which is the ground everything else in the programme stands
     on.
-objectiveIds: []
+principlesForegrounded:
+- recognise-communicate-growth
+- feedback-and-data
+- safe-spaces
+principleAlignment:
+- principle: recognise-communicate-growth
+  how: >-
+    Learners mark the same two ladders at Week 6 and Week 12 with different marks, so they can see how far
+    they moved, then draw, write or say one thing they can do now that they could not at the start.
+- principle: feedback-and-data
+  how: >-
+    The educator runs the page before making each judgement, and where a learner's self-mark and the
+    provisional Week-6 judgement disagree, that gap becomes the next conversation and a pointer to evidence
+    not yet gathered.
+- principle: safe-spaces
+  how: >-
+    Each line is read aloud in the shared language, learners are told the page is not their grade, a
+    drawing is a full answer, and the educator scribes on request, so a learner who cannot yet read can
+    still take part.
+competencyCodes: [FSL1, FSL2]
+competencyDevelopment:
+- code: FSL1
+  how: >-
+    Choosing which of five first-person statements is most like them now, twice, and naming something
+    hard and what they did about it, is structured self-reflection a learner can do without reading a
+    rubric.
+- code: FSL2
+  how: >-
+    The goal ladder asks learners to place their own goal-setting and pursuit on the scale the educator
+    grades against, and "one thing I still want to get better at" seeds the next goal. The page is read
+    alongside the workbooks as FSL2 evidence.
+objectiveIds:
+- agency-in-learning--o4
+objectiveRoles:
+  - objectiveId: agency-in-learning--o4
+    how: >-
+      Evidence for tracking progress and reflecting on growth, filled at Week 6 and again at Week 12. The two marks on the goal ladder show learners their own progress against where they started, and the "in my own words" section is their reflection on how they have grown.
 relatedSlugs: [cb-ail-getting-better-at-goals, cb-ail-reflecting-on-your-growth, cb-rp-how-i-have-grown, cb-rp-researcher-growth-path, cb-my-mentoring-conversations]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) edition. The five steps in each ladder are the

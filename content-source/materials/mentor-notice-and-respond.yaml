@@ -30,11 +30,14 @@ agencyContribution:
   how: >-
     A mentee's safety sometimes depends on an adult noticing and acting on what the mentee cannot
     yet name or ask for themselves.
+principlesForegrounded:
+  - safe-spaces
 principleAlignment:
   - principle: safe-spaces
     how: >-
-      Acting on concerns promptly and correctly, within policy, is what makes a space actually safe
-      rather than merely welcoming.
+      When a mentor notices a change in a mentee's mood, attendance, appearance or what they
+      say, they record what they saw separately from what they think it means and refer it
+      promptly to the designated lead, rather than investigating or waiting for certainty.
 relatedSlugs:
   - mentor-know-your-safeguarding-policy
   - mentor-respond-to-disclosure

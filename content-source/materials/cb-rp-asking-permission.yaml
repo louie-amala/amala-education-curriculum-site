@@ -42,7 +42,32 @@ agencyContribution:
   how: >-
     Carrying the consent words and the rules keeps a learner steady and safe when they meet real people,
     and keeps the people they ask respected - the habit of gathering knowledge without doing harm.
-objectiveIds: [research-project--o2]
+principlesForegrounded:
+- "responsible-action"
+- "builds-on-identities"
+- "safe-spaces"
+principleAlignment:
+- principle: "responsible-action"
+  how: >-
+    The page holds the three rules learners keep every time they gather: ask first and say why, use no names, and let the person stop. Carrying it into the field makes consent a habit they act on, not a rule they heard once.
+- principle: "builds-on-identities"
+  how: >-
+    Learners write or draw the consent words in their own language, so they ask permission the way people in their community actually speak, warmly and in their own words.
+- principle: "safe-spaces"
+  how: >-
+    The "keep everyone safe" rule and the right to stop protect both the person being asked and the learner asking, which matters when research happens among neighbours in the camps.
+competencyCodes:
+- "FLC1"
+competencyDevelopment:
+- code: "FLC1"
+  how: >-
+    Learners practise and then use the consent words before every interview, and keep to no names and the right to stop. Each time they do, they are acting ethically towards the people whose knowledge they gather.
+objectiveIds:
+- "research-project--o2"
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      Carries the ethics strand of planning and conducting ethical research into the field. The consent words, in the learners' own language, and the three rules are practised in Two ways to find out, and the research book is checked before every gathering session.
 relatedSlugs: [cb-rp-two-ways-and-ethics, cb-rp-go-and-gather]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

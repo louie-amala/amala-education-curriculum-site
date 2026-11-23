@@ -28,9 +28,33 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    Naming strengths with real evidence, often from work, caring or home life, gives the learner
+    something solid to choose a goal from, so the goal is about them rather than handed to them.
+principlesForegrounded:
+- builds-on-identities
+- recognise-communicate-growth
+principleAlignment:
+- principle: builds-on-identities
+  how: >-
+    Learners record what they are already good at, backed by a real time it happened, which
+    often brings in skills from home, work and caring for others that school never counted.
+- principle: recognise-communicate-growth
+  how: >-
+    Every strength and every area to grow needs a time it actually happened, which starts the
+    habit of pointing to what they did, the same habit they will use to show growth later.
+competencyCodes:
+- FSL1
+competencyDevelopment:
+- code: FSL1
+  how: >-
+    Listing strengths and areas to grow, each tied to a specific time it happened, is an honest
+    look at their own knowledge and skills; the page is the record their later goal is drawn
+    from.
 objectiveIds: [agency-in-learning--o1]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o1
+    how: >-
+      The workbook page where learners record what they are good at and want to get better at, each backed by a time it actually happened. It holds the output of What I am good at, what I want to grow.
 relatedSlugs: [cb-ail-strengths-and-areas-to-grow]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

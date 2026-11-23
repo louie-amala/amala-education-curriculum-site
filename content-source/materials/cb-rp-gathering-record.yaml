@@ -39,7 +39,36 @@ agencyContribution:
   how: >-
     Keeping an honest, anonymous record of what they gathered and where it came from is how a researcher
     builds evidence they can stand behind - and it protects the people who helped them.
-objectiveIds: [research-project--o2]
+principlesForegrounded:
+- "responsible-action"
+- "authentic-challenges"
+principleAlignment:
+- principle: "responsible-action"
+  how: >-
+    Every page records the kind of person and when they were asked, never their name, and reminds learners to ask permission first and accept a refusal, so the record protects the people who helped.
+- principle: "authentic-challenges"
+  how: >-
+    The evidence on these pages comes from people in the learners' own community and from bare and green places they have looked at themselves, so the investigation rests on what is really happening on their hills.
+competencyCodes:
+- "FTS3"
+- "FSI1"
+- "FLC1"
+competencyDevelopment:
+- code: "FTS3"
+  how: >-
+    Learners log what each person said against the sub-question it answers, plus a page of their own observations, which organises primary qualitative data so it can be sorted later.
+- code: "FSI1"
+  how: >-
+    Three interview pages and an observation page are the learner's own primary research into the challenge, the evidence the rest of the investigation is built on.
+- code: "FLC1"
+  how: >-
+    Keeping the record anonymous, with no names written anywhere, is how learners carry consent and privacy through to the data they keep.
+objectiveIds:
+- "research-project--o2"
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      Where the primary research in planning and conducting ethical research is recorded: one page per person asked, answers logged by sub-question, and a page of direct observations, all without names, ready for sorting when learners evaluate the evidence.
 relatedSlugs: [cb-rp-go-and-gather, cb-rp-source-pack-evidence-log]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

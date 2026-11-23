@@ -139,7 +139,17 @@ agencyContribution:
 principlesForegrounded:
 - safe-spaces
 - builds-on-identities
-competencyCodes: [FUS1]
+principleAlignment:
+- principle: safe-spaces
+  how: >-
+    Every personal prompt in the course has a lighter everyday twin offered without comment, nobody speaks
+    alone in front of the group or is corrected while sharing, translanguaging is never policed, and the
+    facilitator has a five-step routine for stepping back when a prompt opens something painful.
+- principle: builds-on-identities
+  how: >-
+    Because the course content is the learner, the guide has facilitators ask how each learner says and
+    writes their name and use it that way, let learners choose which name goes on the card, and never
+    correct a name to a "proper" spelling.
 objectiveIds: []
 relatedSlugs: [cb-mv-running-this-offline, cb-mv-facilitator-playbook, cb-mv-design-my-name-my-voice, cb-ail-safeguarding-and-protection, cb-rp-safeguarding-and-protection, cb-mn-safeguarding-and-referral]
 provenanceNote: >-

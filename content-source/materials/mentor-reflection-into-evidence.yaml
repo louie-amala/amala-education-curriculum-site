@@ -30,24 +30,33 @@ agencyContribution:
   how: >-
     Learning to name what a piece of work demonstrates gives a learner a durable, transferable way of
     accounting for their own capability.
+principlesForegrounded:
+  - recognise-communicate-growth
+  - feedback-and-data
 principleAlignment:
   - principle: recognise-communicate-growth
     how: >-
-      Reflection that connects work to a named skill is exactly how growth is recognised and
-      communicated.
+      Prompts such as "what did that show you can do?" and "where else could you use this?"
+      help a mentee link a concrete piece of work to the skill or standard the programme
+      recognises, so they can claim it with evidence rather than assertion.
   - principle: feedback-and-data
     how: >-
-      Objective, criteria-referenced verification treats assessment as fair, usable feedback rather
-      than a verdict.
+      When the mentor verifies evidence, they show the standard and say clearly whether it is
+      met or "not yet, because...", giving the mentee a reason they can act on.
+competencyCodes:
+  - FSL1
+  - ASL1
 competencyDevelopment:
   - code: FSL1
     how: >-
-      Structured reflection on what work demonstrates develops a learner's capacity for
-      self-reflection.
+      Reflection prompts push mentees past describing what they did into what it showed, what
+      was hard and how they got through it, which is the self-reflection that turns a pile of
+      work into evidence.
   - code: ASL1
     how: >-
-      Weighing their work against a standard, and acting on the gap, develops a learner's ability to
-      use feedback.
+      A clear "not yet, because..." against a standard the mentee can see gives them a
+      specific gap to close, and acting on it before claiming the skill again is practice in
+      using feedback.
 relatedSlugs:
   - mentor-surface-skills-from-life
   - mentor-build-evidence-habit

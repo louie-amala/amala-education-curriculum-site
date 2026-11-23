@@ -31,22 +31,33 @@ agencyContribution:
   how: >-
     Helping a learner recognise the capability already present in their life turns lived experience
     into something they can name and build on, rather than something invisible.
+principlesForegrounded:
+  - builds-on-identities
+  - recognise-communicate-growth
 principleAlignment:
   - principle: builds-on-identities
     how: >-
-      Treating a learner's home, work and community life as a source of real skills makes their world
-      visible in the learning, rather than leaving it at the door.
+      The mentor asks the mentee to look at their life at home, at work and in their community
+      and name what they are becoming good at, such as a young carer for younger siblings
+      developing organisation and responsibility.
   - principle: recognise-communicate-growth
     how: >-
-      The move is precisely helping a learner notice and name growth they would otherwise overlook.
+      Mentor and mentee brainstorm how a lived experience could be documented, through a
+      reflection, a photo or a short account, so it can count as evidence of the competencies
+      the programme recognises.
+competencyCodes:
+  - FSL1
+  - FUS1
 competencyDevelopment:
   - code: FSL1
     how: >-
-      Guided reflection on lived experience develops a learner's ability to recognise and articulate
-      their own growth.
+      Mentees reflect on everyday responsibilities they usually take for granted and connect
+      them to skills they can name, which matters most for learners who assume skills only
+      happen in a classroom.
   - code: FUS1
     how: >-
-      Naming the skills they are developing in their own life builds a learner's self-awareness.
+      Naming what they are good at from their own life, like negotiating and budgeting on a
+      market stall, gives mentees a clearer and evidenced picture of their own strengths.
 relatedSlugs:
   - mentor-build-evidence-habit
   - mentor-reflection-into-evidence

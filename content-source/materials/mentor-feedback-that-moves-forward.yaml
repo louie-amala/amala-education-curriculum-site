@@ -29,20 +29,27 @@ agencyContribution:
   how: >-
     Feedback that hands the learner a next step they can take themselves, and the standard to judge
     by, builds their capacity to improve their own work.
+principlesForegrounded:
+  - feedback-and-data
+  - safe-spaces
 principleAlignment:
   - principle: feedback-and-data
     how: >-
-      Treating feedback as specific, forward-looking help - and closing the loop on what the learner
-      did with it - is this principle in practice.
+      The mentor gives specific feedback ("your argument loses the reader here, because..."),
+      shows the standard when assessing against criteria, and at the next meeting checks what
+      the mentee did with it, so feedback runs as a cycle.
   - principle: safe-spaces
     how: >-
-      Framing feedback as help rather than a verdict is what makes it safe to receive honestly and
-      act on.
+      Feedback names what is working as well as what is missing and ends with a concrete next
+      action, so the mentee hears it as help they can act on rather than a judgement of them.
+competencyCodes:
+  - ASL1
 competencyDevelopment:
   - code: ASL1
     how: >-
-      Modelling specific, actionable feedback and checking what the learner did with it develops
-      their own ability to seek out and use feedback.
+      Mentees leave each conversation with a next action and are asked next time what they did
+      with it, and seeing the standard behind the feedback builds their own eye for quality in
+      their work.
 relatedSlugs:
   - mentor-coach-dont-rescue
   - mentor-track-progress-intervene-early

@@ -172,12 +172,19 @@ competencyCodes: [FSL2, FUS1, FLC3]
 competencyDevelopment:
 - code: FSL2
   how: >-
-    Accounting for a goal, the steps taken, and what changed, to someone outside the programme, is the
-    fullest articulation of setting and pursuing goals a learner will be asked for.
+    The learner shows their goal and their book and explains the steps they took to someone outside the
+    programme, then all three agree one thing that would help in the weeks ahead, which the learner
+    records as their next step. What the adult has noticed at home is often new FSL2 evidence.
 - code: FUS1
   how: >-
-    Saying what has changed in you, to someone who has known you a long time, demands and develops
-    self-awareness.
+    The learner names one thing they can do now that they could not before, then hears what an adult who
+    has known them a long time has seen change at home, which tests their own reading of themselves
+    against someone else's.
+- code: FLC3
+  how: >-
+    The learner does the inviting, the showing and the talking for about fifteen minutes while the mentor
+    stays quiet, communicating their work to an adult whose belief shapes what they will be allowed to do
+    next.
 objectiveIds: []
 relatedSlugs: [cb-my-mentoring-conversations, cb-my-showcase, cb-my-growth-across-the-programme, mentor-surface-skills-from-life, mentor-pathways-conversations, mentor-respond-to-disclosure]
 provenanceNote: >-

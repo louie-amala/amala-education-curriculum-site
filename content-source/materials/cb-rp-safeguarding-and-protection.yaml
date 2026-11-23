@@ -92,17 +92,28 @@ agencyContribution:
   how: >-
     Protection is what makes agency possible: only in a space that is safe, consenting, and free of
     pressure can a learner take real ownership of an investigation into their own community.
-principlesForegrounded: [safe-spaces, responsible-action]
+principlesForegrounded:
+- "safe-spaces"
+- "responsible-action"
 principleAlignment:
-- principle: safe-spaces
-  how: The whole resource exists to keep the space physically, emotionally, and culturally safe - the precondition for everything else.
-- principle: responsible-action
-  how: Consent, anonymity, do-no-harm, and the referral pathway make the learners' research ethical and the facilitator accountable.
-competencyCodes: [FLC1]
+- principle: "safe-spaces"
+  how: >-
+    The guide gives the facilitator the hopeful tone, the rule that no learner speaks from their own life, and what to do if a learner becomes distressed, so learners can investigate a challenge that may touch landslides and lost homes.
+- principle: "responsible-action"
+  how: >-
+    It sets out the consent routine, no names, girls' safe participation in fieldwork, and the referral pathway, so the learners' research is ethical and the facilitator is accountable for it.
+competencyCodes:
+- "FLC1"
 competencyDevelopment:
-- code: FLC1
-  how: The consent and do-no-harm routines are how learners (and the facilitator) act ethically throughout the investigation.
-objectiveIds: []
+- code: "FLC1"
+  how: >-
+    The consent routine and no-names rule the facilitator teaches and holds every time are what learners practise when they gather evidence from people in their community, acting ethically towards participants.
+objectiveIds:
+- "research-project--o2"
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      The facilitator's reference for the ethics strand of planning and conducting ethical research. Its research ethics section is the consent routine learners are taught in Two ways to find out, and its guidance on girls and gathering sets the safe conditions for fieldwork.
 relatedSlugs: [cb-rp-running-this-offline, cb-rp-go-and-gather, cb-rp-two-ways-and-ethics]
 provenanceNote: >-
   Authored facilitator safeguarding resource for the Learning Bridge+ (Cox's Bazar) Research Project

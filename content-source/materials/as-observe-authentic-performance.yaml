@@ -27,15 +27,20 @@ agencyContribution:
   how: >-
     Assessing learners on real performance in authentic settings recognises the competencies they are
     actually using to act in the world, not just what they can write about.
+principlesForegrounded:
+- "authentic-challenges"
+- "feedback-and-data"
 principleAlignment:
-  - principle: authentic-challenges
-    how: >-
-      Observing performance in real tasks and real settings assesses competence where it genuinely
-      lives, in authentic challenges rather than proxies for them.
-  - principle: feedback-and-data
-    how: >-
-      Seeing a learner perform, against clear criteria, is direct evidence you can act on and feed
-      back.
+- principle: "authentic-challenges"
+  how: >-
+    The assessor watches learners present, facilitate or run a project, and on site visits goes to
+    where the project is actually happening, so competence is judged in the real work rather than
+    through a written proxy.
+- principle: "feedback-and-data"
+  how: >-
+    Planned observations have criteria agreed in advance, and chance observations are documented
+    against those criteria, giving direct evidence the assessor can probe with follow-up questions
+    on the spot.
 relatedSlugs:
   - as-see-the-work-they-produce
   - as-judge-against-the-scale

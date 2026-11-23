@@ -26,8 +26,21 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    Putting their own name or mark on the book, and hearing that nothing in it is graded, tells
+    the learner from the first day that the goals and records inside belong to them.
+principlesForegrounded:
+- builds-on-identities
+- safe-spaces
+principleAlignment:
+- principle: builds-on-identities
+  how: >-
+    Learners put their own name or mark on the front and say where they are from, so the book
+    that holds their goal work starts from who they are.
+- principle: safe-spaces
+  how: >-
+    The cover carries the promise that every answer can be drawn, written or said and that
+    nobody grades the book, which makes honest answers on later pages safe, including for
+    learners who cannot yet write.
 objectiveIds: []
 relatedSlugs: [cb-ail-keeping-a-learning-journal]
 provenanceNote: >-

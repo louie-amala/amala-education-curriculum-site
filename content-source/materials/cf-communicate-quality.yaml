@@ -1,3 +1,4 @@
+
 id: cf-communicate-quality
 slug: cf-communicate-quality
 access: public
@@ -38,15 +39,27 @@ agencyContribution:
   how: >-
     Learners who build and apply their own sense of quality can judge and improve their own work,
     rather than waiting for a verdict from the educator.
+principlesForegrounded:
+- "feedback-and-data"
+- "collaboration"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Comparing work samples and self-assessing against criteria turns quality into shared data
-      learners can act on.
-  - principle: collaboration
-    how: >-
-      Co-constructing success criteria makes quality something built with learners, not handed to
-      them.
+- principle: "feedback-and-data"
+  how: >-
+    Learners rank anonymous work samples, build success criteria from the comparison and self-assess
+    against them before handing work in. Where their ranking differs from the educator's, the
+    difference opens a conversation about what quality is.
+- principle: "collaboration"
+  how: >-
+    Success criteria are constructed by learners from the samples rather than handed down, so the
+    group's shared sense of good work is built with them.
+competencyCodes:
+- "FSL1"
+competencyDevelopment:
+- code: "FSL1"
+  how: >-
+    Self-assessing their own draft against criteria they built themselves is practice in spotting
+    the strengths and gaps in their own work, a skill that is harder than judging someone else's and
+    transfers to every task.
 relatedSlugs:
   - cf-learning-intentions-success-criteria
 sourceRefs:

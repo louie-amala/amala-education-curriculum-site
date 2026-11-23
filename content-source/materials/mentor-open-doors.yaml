@@ -30,24 +30,34 @@ agencyContribution:
   how: >-
     Concrete help to find, apply for and shape work towards real opportunities converts a learner's
     aspirations into pathways they can actually access.
+principlesForegrounded:
+  - connect-to-futures
+  - collaboration
 principleAlignment:
   - principle: connect-to-futures
     how: >-
-      Matching learners to real opportunities and shaping their work towards them is the direct
-      connection of learning to futures.
+      The mentor helps the mentee find real courses, jobs, funding or competitions, supports
+      the application itself, and helps them steer project work towards the pathway, for
+      example a learner aiming at nursing choosing a project on access to healthcare.
   - principle: collaboration
     how: >-
-      Drawing on the mentor's networks and the wider community to open doors is collaboration that
-      reaches beyond the classroom.
+      The mentor opens their own networks and, where asked, writes references from the
+      anecdote log, while the mentee does the finding, applying and preparing, so the step is
+      taken together but walked by the mentee.
+competencyCodes:
+  - ASL4
+  - ASL3
 competencyDevelopment:
   - code: ASL4
     how: >-
-      Working through finding, applying for and tailoring work towards an opportunity develops a
-      learner's ability to actualise a pathway.
+      Mentees practise the steps of actually reaching a pathway: finding a real opportunity,
+      writing a personal statement, rehearsing an interview, meeting a deadline, and shaping
+      their portfolio towards where they want to go.
   - code: ASL3
     how: >-
-      Helping a learner access and use networks to reach opportunities builds their own capacity to
-      leverage relationships.
+      Through the mentor's introductions and the contacts they reach together, mentees see how
+      relationships open opportunities they would not find alone, and start using those
+      connections for themselves.
 relatedSlugs:
   - mentor-anecdote-log
   - mentor-pathways-conversations

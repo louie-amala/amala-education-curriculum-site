@@ -26,9 +26,33 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    A learner who can test a goal against the four tests does not need a facilitator to approve
+    it: they can check and fix their own goal, now and every time they set one.
+principlesForegrounded:
+- lifeworthy-competencies
+- builds-on-identities
+principleAlignment:
+- principle: lifeworthy-competencies
+  how: >-
+    The four tests (small, clear, it matters, by-when) are a checklist learners keep and are
+    told to use every time they set a goal, in this course or outside it.
+- principle: builds-on-identities
+  how: >-
+    The 'it matters' test asks learners to check that the goal connects to something they care
+    about, so a goal that passes is rooted in their own life.
+competencyCodes:
+- FSL2
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    Checking a goal against the four tests and changing it until it passes is the move from a
+    vague wish to a clear objective for their own learning; the passed checklist is the
+    evidence.
 objectiveIds: [agency-in-learning--o2]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o2
+    how: >-
+      The checklist page of the four tests (small, clear, it matters, by-when). Learners check their goal against it and change the goal until it passes, and keep the page to reuse every time they set a goal.
 relatedSlugs: [cb-ail-what-makes-a-good-goal]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

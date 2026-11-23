@@ -38,7 +38,32 @@ agencyContribution:
   how: >-
     Pinning down the main message, the evidence behind each claim, and the honest limits is how learners
     make findings their community can trust - a discipline they carry into future investigations.
-objectiveIds: [research-project--o4]
+principlesForegrounded:
+- "responsible-action"
+- "recognise-communicate-growth"
+principleAlignment:
+- principle: "responsible-action"
+  how: >-
+    Learners write down what their evidence does not tell them, such as "we only spoke to a few people", and plan a presentation that names no one they spoke to, so what they share is honest and harms no one.
+- principle: "recognise-communicate-growth"
+  how: >-
+    Linking each claim to the place its evidence sits in the evidence log, and preparing answers to likely questions, gets learners ready to explain what they found and stand behind it in front of an audience.
+competencyCodes:
+- "FSI1"
+- "FLC3"
+competencyDevelopment:
+- code: "FSI1"
+  how: >-
+    The sheet turns the investigation into usable insight: one main message, the claims that support it, and the evidence for each, which is the communicating end of investigating a real-world issue.
+- code: "FLC3"
+  how: >-
+    Choosing the one thing the audience most needs to understand, and rehearsing answers to their questions, is how learners make findings that create interest and understanding.
+objectiveIds:
+- "research-project--o4"
+objectiveRoles:
+  - objectiveId: research-project--o4
+    how: >-
+      The working page for Build our research output, where learners structure their findings into a clear, evidence-based account. They fix their main message, list each claim with where its evidence sits, note the limits, and prepare answers to likely questions.
 relatedSlugs: [cb-rp-build-our-output, cb-rp-choose-format-and-audience]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

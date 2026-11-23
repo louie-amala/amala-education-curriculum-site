@@ -32,15 +32,34 @@ agencyContribution:
   how: >-
     Learning to disagree well - to hold a hard conversation as dialogue rather than combat - is a
     capability learners carry into every community they are part of.
+principlesForegrounded:
+- "safe-spaces"
+- "collaboration"
+- "responsible-action"
 principleAlignment:
-  - principle: safe-spaces
-    how: >-
-      Ground rules, neutrality and knowing when to pause keep a charged conversation safe enough for
-      learners to stay in it.
-  - principle: collaboration
-    how: >-
-      Dialogue over debate treats a disagreement as something the group thinks through together rather
-      than a contest to win.
+- principle: "safe-spaces"
+  how: >-
+    Ground rules agreed before the discussion, a facilitator who stays neutral, short breaks when it
+    overheats, and one-to-one follow-up afterwards let learners stay in a heated conversation
+    without anyone being hurt by it.
+- principle: "collaboration"
+  how: >-
+    Framing the talk as dialogue rather than debate, with paraphrasing and managed turn-taking, has
+    the group explore a disagreement together and steer towards common ground instead of trying to
+    win.
+- principle: "responsible-action"
+  how: >-
+    Real issues that learners care about fiercely carry ethical stakes, and the move keeps those
+    stakes in the room while modelling respectful language and "I" statements as the responsible way
+    to disagree.
+competencyCodes:
+- "ALC3"
+competencyDevelopment:
+- code: "ALC3"
+  how: >-
+    Learners practise paraphrasing an opponent's view, speaking in "I" statements and moving a
+    disagreement towards common ground and solutions, which are the working skills of conflict
+    transformation, used on a disagreement they actually hold.
 relatedSlugs:
   - cf-make-thinking-visible
   - cf-trauma-sensitive

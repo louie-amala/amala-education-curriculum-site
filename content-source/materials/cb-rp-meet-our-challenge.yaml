@@ -172,19 +172,32 @@ agencyContribution:
     Learners begin an investigation into a real challenge in their own community, starting from what
     they already notice and care about - the first step in turning concern into understanding they can
     act on.
-principlesForegrounded: [builds-on-identities, authentic-challenges, safe-spaces]
+principlesForegrounded:
+- "builds-on-identities"
+- "authentic-challenges"
+- "safe-spaces"
 principleAlignment:
-- principle: builds-on-identities
-  how: The challenge starts from the hills the learners live on and what they already know and feel about them.
-- principle: authentic-challenges
-  how: This is a real, local challenge the whole community shares, not a hypothetical case.
-- principle: safe-spaces
-  how: No learner has to speak from their own life; the facilitator holds a warm, hopeful tone and has referral guidance to hand.
-competencyCodes: [FSI1]
+- principle: "builds-on-identities"
+  how: >-
+    The challenge is introduced through a picture and story of the hills the learners live on, before and now, and starts from what they already notice and know.
+- principle: "authentic-challenges"
+  how: >-
+    Learners meet the one real, local challenge the whole group will investigate, what is happening to the trees on their hills, not a hypothetical case.
+- principle: "safe-spaces"
+  how: >-
+    No learner has to speak from their own life; the facilitator holds a warm, hopeful tone and has referral guidance to hand in case the hills bring back hard memories.
+competencyCodes:
+- "FSI1"
 competencyDevelopment:
-- code: FSI1
-  how: Meeting and reacting to a real-world challenge is the orientation from which the whole investigation grows.
-objectiveIds: []
+- code: "FSI1"
+  how: >-
+    Saying what they notice and wonder about the hills, and adding to the wonder-wall, is the learners' first move from a broad concern towards questions an investigation could answer.
+objectiveIds:
+- "research-project--o1"
+objectiveRoles:
+  - objectiveId: research-project--o1
+    how: >-
+      Opens framing a real-world challenge into a researchable focus. The before-and-now story gives the group a shared starting picture of the challenge, and the wonder-wall begins to surface what learners already know and want to find out.
 relatedSlugs: [cb-rp-set-up-research-book, cb-rp-my-first-thoughts]
 provenanceNote: >-
   Authored orientation activity for the Learning Bridge+ (Cox's Bazar) Research Project edition. Opens

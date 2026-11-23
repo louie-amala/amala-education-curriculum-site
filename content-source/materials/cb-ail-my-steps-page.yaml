@@ -26,9 +26,32 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    Breaking the goal down until one step is close enough to reach soon turns a big wish into
+    something the learner can start on by themselves.
+principlesForegrounded:
+- lifeworthy-competencies
+- responsible-action
+principleAlignment:
+- principle: lifeworthy-competencies
+  how: >-
+    The step ladder, with the goal at the top and steps down to one reachable soon, is a way of
+    breaking down any large goal that learners can reuse after the course.
+- principle: responsible-action
+  how: >-
+    Colouring in the first step is the learner committing to one specific action of their own
+    choosing, which they then take before the next session.
+competencyCodes:
+- FSL2
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    Breaking a goal into steps and picking out the first reachable one is the milestone part of
+    setting goals; the coloured step is what the learner then acts on.
 objectiveIds: [agency-in-learning--o2]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o2
+    how: >-
+      The workbook page for the step ladder: the goal at the top and the steps down to one the learner can reach soon, with the first step coloured in. It records Your steps, and your first step.
 relatedSlugs: [cb-ail-your-goal-steps]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

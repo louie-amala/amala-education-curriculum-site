@@ -26,9 +26,50 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
-objectiveIds: []
+    Saying in their own words why each of the four learning steps matters to them, and how they
+    would start, gives learners a stake in the direction of the course from the first session.
+principlesForegrounded:
+- builds-on-identities
+- feedback-and-data
+principleAlignment:
+- principle: builds-on-identities
+  how: >-
+    Learners say or write their own reason for each step, not the course's, and how they would
+    start, so the course begins from what they already do and care about.
+- principle: feedback-and-data
+  how: >-
+    How learners say they would start each step tells the facilitator what they already know, so
+    the pace and support in each phase can be adjusted for this group.
+competencyCodes:
+- FSL1
+competencyDevelopment:
+- code: FSL1
+  how: >-
+    Saying how they would start each of the four steps makes learners think about how they
+    already learn, a first honest look at themselves as learners that later goals build on.
+objectiveIds:
+- agency-in-learning--o1
+- agency-in-learning--o2
+- agency-in-learning--o3
+- agency-in-learning--o4
+objectiveRoles:
+  - objectiveId: agency-in-learning--o1
+    how: >-
+      One of the four steps on the page. Learners record why understanding themselves as a
+      learner matters to them and how they would start, a first baseline the facilitator can
+      return to.
+  - objectiveId: agency-in-learning--o2
+    how: >-
+      Learners record why setting their own goal matters to them before any goal is set, in
+      the words they will use when they choose one later.
+  - objectiveId: agency-in-learning--o3
+    how: >-
+      Learners record how they would go about planning and taking steps, which shows the
+      facilitator what they already do before the planning phase.
+  - objectiveId: agency-in-learning--o4
+    how: >-
+      Learners record why looking back at their growth matters to them, so they know from the
+      start that they will track and reflect on their progress.
 relatedSlugs: [cb-ail-exploring-our-objectives]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

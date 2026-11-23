@@ -93,16 +93,22 @@ agencyContribution:
     A facilitator who is set up to run the investigation well - orally, visually, safely, and offline -
     is what lets learners actually carry out a real investigation into their own community, which is the
     whole point of the course.
-principlesForegrounded: [authentic-challenges, safe-spaces]
+principlesForegrounded:
+- "authentic-challenges"
+- "safe-spaces"
 principleAlignment:
-- principle: authentic-challenges
-  how: The start-here keeps the facilitator focused on running one real, local investigation, not delivering content.
-- principle: safe-spaces
-  how: It sets up the oral, visual, unhurried, no-neat-writing conditions in which a protective space can hold.
-competencyCodes: [FSI1]
+- principle: "authentic-challenges"
+  how: >-
+    The start-here prepares the facilitator, phase by phase, to run one real investigation into the community's hills with no internet, using the supplied source pack instead of searching online.
+- principle: "safe-spaces"
+  how: >-
+    It shows how to run every session orally and visually, with no neat writing required, and how to hold the research book across stop-start attendance so a learner who misses weeks can rejoin.
+competencyCodes:
+- "FSI1"
 competencyDevelopment:
-- code: FSI1
-  how: Everything here exists so learners can conduct a genuine primary and secondary investigation offline - the anchor competency in action.
+- code: "FSI1"
+  how: >-
+    The kit list, phase-by-phase preparation and the pictures to make are what let learners actually carry out primary and secondary research offline, rather than only hearing about it.
 objectiveIds: []
 relatedSlugs: [cb-rp-safeguarding-and-protection, cb-rp-assessing-the-research, cb-rp-secondary-source-pack]
 downloads:

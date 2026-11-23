@@ -36,7 +36,28 @@ agencyContribution:
   how: >-
     Starting from what the learner themselves notices and wonders - rather than from a definition handed
     down - makes the investigation their own from the very first page.
-objectiveIds: []
+principlesForegrounded:
+- "builds-on-identities"
+- "safe-spaces"
+principleAlignment:
+- principle: "builds-on-identities"
+  how: >-
+    The page starts from what the learner already sees and knows about the hills where they live, rather than a definition handed to them.
+- principle: "safe-spaces"
+  how: >-
+    It says plainly that there is no wrong answer and that no one has to draw or say anything about their own life, since the hills can bring back memories of landslides or lost homes.
+competencyCodes:
+- "FSI1"
+competencyDevelopment:
+- code: "FSI1"
+  how: >-
+    Drawing what they notice and marking one thing they wonder is the learner's first question about the challenge, the seed of the research question the group goes on to frame.
+objectiveIds:
+- "research-project--o1"
+objectiveRoles:
+  - objectiveId: research-project--o1
+    how: >-
+      Opens framing a researchable focus. The learner's noticing and one wondering, made in Meet our challenge, feed the group's wonder-wall and the know and want-to-find-out work that leads to the research question, and they look back at it at the end.
 relatedSlugs: [cb-rp-meet-our-challenge]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

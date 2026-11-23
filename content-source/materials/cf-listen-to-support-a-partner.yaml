@@ -27,15 +27,18 @@ agencyContribution:
   how: >-
     Educators who coach each other's thinking keep improving the facilitation learners depend on - and
     model the very listening that lets learners think for themselves.
+principlesForegrounded:
+- "collaboration"
+- "feedback-and-data"
 principleAlignment:
-  - principle: collaboration
-    how: >-
-      Pausing, paraphrasing and clarifying are how colleagues genuinely think together rather than
-      trade advice.
-  - principle: feedback-and-data
-    how: >-
-      Listening to understand, rather than to judge, treats a partner's reflection as data for their
-      own next step.
+- principle: "collaboration"
+  how: >-
+    Educators pause, paraphrase and ask only the clarifying questions that help a colleague think,
+    so the conversation supports the colleague's own thinking rather than becoming a swap of advice.
+- principle: "feedback-and-data"
+  how: >-
+    Paraphrasing what a colleague said and checking it back helps them interpret their own
+    reflection or observation data and decide their own next step.
 relatedSlugs:
   - cf-deprivatise-practice
   - mentor-coach-dont-rescue

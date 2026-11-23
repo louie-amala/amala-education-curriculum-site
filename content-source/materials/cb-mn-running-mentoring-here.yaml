@@ -85,10 +85,10 @@ educatorContent: |
 
   | When | What the conversations are mostly for |
   |---|---|
-  | Weeks 1–2 | Getting known. Almost no business. Build the thing everything else runs on. |
-  | Weeks 3–5 | Keeping the goal alive between sessions. Coach, don't rescue. |
+  | Weeks 1-2 | Getting known. Almost no business. Build the thing everything else runs on. |
+  | Weeks 3-5 | Keeping the goal alive between sessions. Coach, don't rescue. |
   | Week 6 | The checkpoint conversation, alongside the supported assessment. |
-  | Weeks 7–11 | Surfacing growth, and naming the capability a learner already has. The optional significant adult meeting sits here. |
+  | Weeks 7-11 | Surfacing growth, and naming the capability a learner already has. The optional significant adult meeting sits here. |
   | Week 12 | Naming the growth, and an honest, near-term conversation about what is next. |
 
   The full guidance for each is in the mentoring plan.
@@ -120,7 +120,29 @@ principlesForegrounded:
 - safe-spaces
 - builds-on-identities
 - connect-to-futures
-competencyCodes: [FSL2, FUS1]
+principleAlignment:
+- principle: safe-spaces
+  how: >-
+    The caseload is set up so learners can speak freely: language matched to the one they use at home,
+    same-gender pairing where girls' attendance depends on it, a quiet way to change mentor, and
+    conversations held private in sound but visible in the room.
+- principle: builds-on-identities
+  how: >-
+    Mentoring is where a learner is known as one person across all three components, and where the skills
+    they already use in daily life, such as caring for siblings or translating, are named as capability
+    rather than left outside the programme.
+- principle: connect-to-futures
+  how: >-
+    The twelve-week arc ends with an honest, near-term conversation about what is next, and every
+    conversation before it closes on one step the learner chooses, so the link between the programme and
+    a pathway is kept concrete rather than left to a final week.
+competencyCodes: [FSL2]
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    Mentoring keeps the goal a learner set in Agency in Learning alive between sessions: each short
+    conversation ends with one step the learner agrees and records, and the mentor's record of those
+    steps feeds the Week-6 and Week-12 judgements.
 objectiveIds: []
 relatedSlugs: [cb-mn-the-conversation, cb-mn-mentor-record, cb-mn-safeguarding-and-referral, cb-mn-significant-adult-meeting, cb-my-mentoring-conversations, mentor-name-your-role, mentor-wellbeing-check-ins]
 provenanceNote: >-

@@ -178,27 +178,48 @@ principlesForegrounded:
 principleAlignment:
 - principle: recognise-communicate-growth
   how: >-
-    The whole event is learners narrating their own growth with evidence in their hands, to an audience
-    that did not see them learn it.
+    Each learner says or shows one way they are different from the person who started the programme, with
+    their card and their group's research in front of them, to an audience that did not see them learn it.
 - principle: authentic-challenges
   how: >-
-    The research is shown to the community the research is about, which is what makes it a contribution
+    The research on the hills and trees is shown to the community the research is about, including camp
+    committee members, majhis and people working on the hills, which is what makes it a contribution
     rather than an exercise.
 - principle: collaboration
   how: >-
     It brings families, neighbours and community members into the programme as an audience with a
-    stake, not as spectators of a school event.
+    stake, not as spectators of a school event, and each listener gives one kind response after each
+    piece.
 - principle: connect-to-futures
   how: >-
-    A learner who has been seen to do something by the person they chose has a different conversation
-    about what they do next - with that person, and with themselves.
+    Each learner chooses and invites at least one person themselves, and being seen by that person often
+    changes the conversation about what they do next, which mentors pick up in the closing conversations.
 competencyCodes: [FSI1, FSL2, FLC3]
 competencyDevelopment:
+- code: FSI1
+  how: >-
+    Groups present what they found out about the hills and what they think it means, then answer a question
+    or two from guests, which is the educator's last chance to see how a learner talks about and stands
+    behind their findings for the FSI1 judgement.
+- code: FSL2
+  how: >-
+    Naming one way they have grown, and choosing and inviting their own guest, asks learners to account for
+    their goal work and to plan and carry out a small real task. The educator notes it the same day as FSL2
+    evidence.
 - code: FLC3
   how: >-
     Presenting findings to a real audience, and holding their attention with something that matters to
     them, is influential communication at the scale this cohort can practise it.
-objectiveIds: []
+objectiveIds:
+- research-project--o4
+- efi-my-voice--o3
+objectiveRoles:
+  - objectiveId: research-project--o4
+    how: >-
+      The occasion for communicating findings and insights to an audience. The Research Project's sharing block is the spine of the event: each group presents what it found about the hills to guests including community figures, and takes questions.
+  - objectiveId: efi-my-voice--o3
+    how: >-
+      Where the personal identity artifact is presented. Each learner opens their individual slot with their "My Name, My Voice" card and their English introduction, to the whole room, a small group, or only their guest.
 relatedSlugs: [cb-rp-share-and-reflect, cb-mv-design-my-name-my-voice, cb-my-growth-across-the-programme, cb-mn-significant-adult-meeting, cb-my-mentoring-conversations]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) edition. Consolidates the three component closings

@@ -1,3 +1,4 @@
+
 id: cf-check-in-and-check-out
 slug: cf-check-in-and-check-out
 access: public
@@ -52,15 +53,24 @@ agencyContribution:
     A round where everyone speaks establishes that every person's presence is registered, and the
     check-out gives learners a sanctioned place to say that something was difficult without having to
     raise it themselves.
+principlesForegrounded:
+- "safe-spaces"
+- "collaboration"
+- "feedback-and-data"
 principleAlignment:
-  - principle: safe-spaces
-    how: >-
-      The check-out is the main mechanism for noticing that a session landed badly on someone, and the
-      check-in makes speaking normal before anything hard is asked.
-  - principle: collaboration
-    how: >-
-      Hearing every voice at the start of a session changes who contributes during it, particularly in
-      groups where a few learners would otherwise carry the discussion.
+- principle: "safe-spaces"
+  how: >-
+    The check-in makes speaking normal before anything hard is asked, and the one-word check-out
+    after a simulation or difficult discussion is often where the facilitator finds out that someone
+    is not fine and needs follow-up.
+- principle: "collaboration"
+  how: >-
+    Every learner speaks in the first two minutes, and someone who has spoken once is far more
+    likely to speak again, so the round changes who contributes for the rest of the session.
+- principle: "feedback-and-data"
+  how: >-
+    What learners say in the check-out is information to act on: it tells the facilitator how the
+    session landed and who to follow up with, faster and more honestly than a written evaluation.
 relatedSlugs:
   - cf-co-create-norms
   - cf-trauma-sensitive

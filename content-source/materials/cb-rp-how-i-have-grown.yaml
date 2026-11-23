@@ -40,7 +40,28 @@ agencyContribution:
     Naming their own growth, and one thing they still want to find out, lets learners read and own how far
     they have come as researchers - and see that finding out for themselves is a power they can keep
     using, on any question that matters to them.
-objectiveIds: []
+principlesForegrounded:
+- "recognise-communicate-growth"
+- "connect-to-futures"
+principleAlignment:
+- principle: "recognise-communicate-growth"
+  how: >-
+    Learners re-mark the growth path from the start of the course and draw or write one thing they can do now that they could not before, such as checking whether something is true.
+- principle: "connect-to-futures"
+  how: >-
+    Naming one thing about the hills they would still like to find out points learners towards using what they have learned on the next question that matters to them.
+competencyCodes:
+- "FSL1"
+competencyDevelopment:
+- code: "FSL1"
+  how: >-
+    Comparing their starting and final marks, and naming one way they have grown as a researcher, is the learner reflecting on their own research process and progress.
+objectiveIds:
+- "research-project--o4"
+objectiveRoles:
+  - objectiveId: research-project--o4
+    how: >-
+      Closes the reflection strand of communicating findings to an audience. Completed in Share our findings, and look back, it is where learners record how they have grown as researchers and what they would still find out.
 relatedSlugs: [cb-rp-share-and-reflect, cb-rp-researcher-growth-path, cb-rp-what-good-research-looks-like]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

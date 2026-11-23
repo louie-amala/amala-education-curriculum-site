@@ -264,21 +264,40 @@ agencyContribution:
     Learners build understanding of a real challenge in their community from evidence rather than
     assumption, and practise judging that evidence - the foundation for acting well on issues that
     affect their lives.
-principlesForegrounded: [authentic-challenges, feedback-and-data, builds-on-identities]
+principlesForegrounded:
+- "authentic-challenges"
+- "builds-on-identities"
+- "collaboration"
 principleAlignment:
-- principle: authentic-challenges
-  how: The sources are about a real, local challenge - the hills the learners live on - not a hypothetical case.
-- principle: feedback-and-data
-  how: Learners check what each source says against the others and against their own knowledge, rather than accepting it whole.
-competencyCodes: [FSI1, FTS3, FPS2]
+- principle: "authentic-challenges"
+  how: >-
+    Every source is read for what it says about the learners' own question: what happens to their hills without trees, and what changes when trees and plants grow back.
+- principle: "builds-on-identities"
+  how: >-
+    In pairs, learners mark where a source agrees or disagrees with what they already know about their hills, so their own knowledge is treated as evidence to set against published sources.
+- principle: "collaboration"
+  how: >-
+    Groups each take one sub-question and its sources from the pack, check them against one another, then teach the rest of the cohort, so together the group covers all four sub-questions.
+competencyCodes:
+- "FSI1"
+- "FTS3"
+- "FPS2"
 competencyDevelopment:
-- code: FSI1
-  how: Reading and interpreting secondary sources about the challenge is part of conducting the investigation.
-- code: FTS3
-  how: Learners gather and organise what sources say into an evidence log they can use.
-- code: FPS2
-  how: Learners begin to judge how far each source can be trusted before relying on it.
-objectiveIds: [research-project--o2]
+- code: "FSI1"
+  how: >-
+    Reading sources at their own level and pulling out what each says and does not say about the question is learners carrying out the secondary half of the investigation.
+- code: "FTS3"
+  how: >-
+    Learners start the evidence log, recording what they found and which source it came from, the organised record of secondary data that runs through the rest of the course.
+- code: "FPS2"
+  how: >-
+    Asking who made each source and how that might matter, and whether it agrees with the other sources and what they saw, is learners beginning to judge how far a source can be trusted.
+objectiveIds:
+- "research-project--o2"
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      Carries the secondary research in planning and conducting ethical research. After the educator models reading one source aloud, pairs read at their own level, pull out what helps the question, and start the evidence log that later feeds Checking our sources.
 relatedSlugs: [cb-rp-secondary-source-pack, cb-rp-source-pack-evidence-log]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) Research Project edition. The reading activity that

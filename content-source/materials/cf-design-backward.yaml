@@ -29,15 +29,25 @@ agencyContribution:
   how: >-
     Designing backward from lifeworthy learning, carried by real projects, means learners spend their
     effort on capabilities that matter in the lives they are actually leading.
+principlesForegrounded:
+- "lifeworthy-competencies"
+- "authentic-challenges"
+- "feedback-and-data"
 principleAlignment:
-  - principle: lifeworthy-competencies
-    how: >-
-      Starting from the understanding and evidence that matter keeps design anchored to learning worth
-      doing, not to activities for their own sake.
-  - principle: authentic-challenges
-    how: >-
-      Project-based learning roots the work in real, meaningful challenges rather than abstract
-      exercises.
+- principle: "lifeworthy-competencies"
+  how: >-
+    The designer decides first what learners should understand and be able to do, then what evidence
+    would show it, and only then chooses activities, so each session serves a capability rather than
+    filling time.
+- principle: "authentic-challenges"
+  how: >-
+    Units are carried by real, personally meaningful projects, so learners build the intended
+    capabilities while working on something that matters to them.
+- principle: "feedback-and-data"
+  how: >-
+    Deciding the evidence before the activities means assessment is planned into the unit and lines
+    up with the goal, so the educator knows what to look for to tell whether the learning has
+    happened.
 relatedSlugs:
   - cf-learning-intentions-success-criteria
 sourceRefs:

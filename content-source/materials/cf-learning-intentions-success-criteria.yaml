@@ -112,15 +112,26 @@ agencyContribution:
   how: >-
     When learners know where they are going and what success looks like, they can direct and
     self-assess their own learning rather than depending on the educator to tell them how they did.
+principlesForegrounded:
+- "feedback-and-data"
+- "lifeworthy-competencies"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Shared success criteria are the reference learners and educators use to judge progress and give
-      feedback that moves learning forward.
-  - principle: lifeworthy-competencies
-    how: >-
-      Getting clear on what is worth learning, and keeping intentions generic and transferable, keeps
-      the focus on learning that matters beyond the single task.
+- principle: "feedback-and-data"
+  how: >-
+    Shared success criteria are what learners use to self-assess before the educator gives feedback,
+    and knowing the intention clearly is what tells the educator whether an activity worked and what
+    to do next.
+- principle: "lifeworthy-competencies"
+  how: >-
+    Writing intentions free of the specific context, so "write instructions" rather than "write
+    instructions for a bicycle tyre", keeps the learning transferable to other tasks and settings.
+competencyCodes:
+- "FSL1"
+competencyDevelopment:
+- code: "FSL1"
+  how: >-
+    Learners judge their own work against the criteria before the educator steps in, which is
+    regular practice in seeing where their work meets the standard and where it does not yet.
 relatedSlugs:
   - cf-communicate-quality
   - cf-make-thinking-visible

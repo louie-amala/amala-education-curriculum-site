@@ -81,15 +81,26 @@ agencyContribution:
     is the most basic form of self-direction there is. For learners whose bodies have not always been
     their own to control, an activity that hands that decision back, quietly and without cost, teaches
     more than the exercise it is attached to.
+principlesForegrounded:
+- "safe-spaces"
+- "builds-on-identities"
+- "responsible-action"
 principleAlignment:
-  - principle: safe-spaces
-    how: >-
-      A space is not safe because it is declared safe; it is safe when a learner can decline something
-      without being seen to decline it. This move is the practical mechanism for that.
-  - principle: builds-on-identities
-    how: >-
-      Norms about touch, gender and personal space are part of what learners bring, and the move
-      treats them as facts to design around rather than obstacles to talk a group out of.
+- principle: "safe-spaces"
+  how: >-
+    The facilitator decides before the session, writes a non-contact version beside each physical
+    activity, and offers a real alternative role before the activity is announced, so no learner has
+    to refuse touch in public or explain why.
+- principle: "builds-on-identities"
+  how: >-
+    Asking a community colleague in advance whether contact across gender is acceptable treats
+    learners' norms about touch and personal space as facts to design around rather than something
+    to talk a group out of.
+- principle: "responsible-action"
+  how: >-
+    Watching physical risk separately, with firm footing and a facilitator positioned to stop an
+    activity, and dropping any activity with no safe substitute, makes the facilitator's own choices
+    visibly responsible to learners.
 relatedSlugs:
   - cf-trauma-sensitive
   - cf-co-create-norms

@@ -105,17 +105,40 @@ agencyContribution:
     A fair, evidence-based judgement of a learner's research proficiency is what makes the certificated
     competency real - it opens the readiness decision and the future pathways it unlocks, rather than
     ranking learners.
-principlesForegrounded: [feedback-and-data, recognise-communicate-growth]
+principlesForegrounded:
+- "feedback-and-data"
+- "recognise-communicate-growth"
 principleAlignment:
-- principle: feedback-and-data
-  how: The judgement is built from evidence gathered across the whole investigation, at two considered points, not from a single test.
-- principle: recognise-communicate-growth
-  how: Assessing against the proficiency scale turns a learner's investigation into recognised, certificated growth.
-competencyCodes: [FSI1]
+- principle: "feedback-and-data"
+  how: >-
+    The educator builds each judgement from evidence gathered across the research book at two points; the midway judgement is used to adjust support, so assessment data changes what happens next.
+- principle: "recognise-communicate-growth"
+  how: >-
+    Each learner receives a Competency Assessment Record with their level, what the educator saw or heard, and one next step, so their growth as a researcher is recognised and named back to them.
+competencyCodes:
+- "FSI1"
 competencyDevelopment:
-- code: FSI1
-  how: This resource is the instrument for judging FSI1 proficiency - the anchor competency the whole component develops and demonstrates.
-objectiveIds: []
+- code: "FSI1"
+  how: >-
+    The guide sets out FSI1 across the whole research cycle, the levels in FSI1's own language, and where in the research book to find each kind of evidence, so the educator can judge each learner's proficiency in investigating real-world issues.
+objectiveIds:
+- "research-project--o1"
+- "research-project--o2"
+- "research-project--o3"
+- "research-project--o4"
+objectiveRoles:
+  - objectiveId: research-project--o1
+    how: >-
+      Names the evidence for framing a researchable focus: the question and plan the learner made their own, and their sub-questions, read from the research book at both assessment points.
+  - objectiveId: research-project--o2
+    how: >-
+      Names the evidence for planning and conducting ethical research: the interview and survey questions the learner designed and the evidence of gathering with consent and no names.
+  - objectiveId: research-project--o3
+    how: >-
+      Names the evidence for evaluating evidence and developing actionable insights, the part it weights most: how the learner judged trust in each piece of evidence, and their insight statements with the evidence behind them.
+  - objectiveId: research-project--o4
+    how: >-
+      Names the evidence for communicating findings to an audience: the final research output and how the learner answers questions about it during the showcase, where the end judgement is made.
 relatedSlugs: [cb-rp-running-this-offline, cb-rp-share-and-reflect, cb-rp-researcher-growth-path]
 downloads:
 - label: "Competency Assessment Record (both competencies)"

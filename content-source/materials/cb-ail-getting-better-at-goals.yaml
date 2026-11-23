@@ -233,7 +233,14 @@ competencyDevelopment:
   how: >-
     Placing themselves honestly on the growth path, and naming a next step, is direct practice in
     reflecting on where they are now as a learner and what they want to develop.
-objectiveIds: []
+objectiveIds:
+- agency-in-learning--o4
+objectiveRoles:
+  - objectiveId: agency-in-learning--o4
+    how: >-
+      Opens and closes the look at growth in setting and pursuing goals: learners mark the
+      growth path in the first phase and again in the final phase, and the distance between
+      the two marks is how they recognise their progress.
 relatedSlugs:
 - cb-ail-exploring-our-objectives
 - cb-ail-reflecting-on-your-growth

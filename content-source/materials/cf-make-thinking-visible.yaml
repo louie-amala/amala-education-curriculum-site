@@ -42,15 +42,19 @@ agencyContribution:
   how: >-
     When every learner's thinking is surfaced and valued - not just the confident few - each learner
     is positioned as an active participant in, and owner of, their own learning.
+principlesForegrounded:
+- "feedback-and-data"
+- "safe-spaces"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Techniques that surface what learners really know generate the data an educator needs to adapt,
-      and treat a wrong answer as information rather than failure.
-  - principle: safe-spaces
-    how: >-
-      Normalising half-formed thinking, and not letting "I don't know" end the exchange, makes it safe
-      to think out loud.
+- principle: "feedback-and-data"
+  how: >-
+    The facilitator keeps asking how they know what learners are thinking and reaches for a specific
+    technique, such as a hinge question, no hands up or a sort, then treats wrong answers as
+    information for the next move.
+- principle: "safe-spaces"
+  how: >-
+    Making half-formed ideas normal to share, and not letting "I don't know" end the exchange, is
+    what lets every learner think out loud rather than only the confident few.
 relatedSlugs:
   - cf-no-hands-up
   - cf-think-pair-share

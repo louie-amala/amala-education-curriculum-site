@@ -138,19 +138,28 @@ agencyContribution:
     The research book gives each learner a place they own and control to hold their own thinking across
     the whole course - a visual-first record they build, keep, and return to, whatever their reading
     level.
-principlesForegrounded: [builds-on-identities, safe-spaces, recognise-communicate-growth]
+principlesForegrounded:
+- "builds-on-identities"
+- "safe-spaces"
 principleAlignment:
-- principle: builds-on-identities
-  how: The book is made theirs from the first page - their name or mark, their drawings - so it belongs to them, not to the course.
-- principle: safe-spaces
-  how: The book is private unless the learner chooses to share, and no one grades it right or wrong; no neat writing or reading is required.
-- principle: recognise-communicate-growth
-  how: Learners keep and control their own record of the investigation, and can pick it back up after a missed session.
-competencyCodes: [FSI1]
+- principle: "builds-on-identities"
+  how: >-
+    The book is made theirs from the first page, with their name or mark and their own drawings, so it belongs to the learner, not the course.
+- principle: "safe-spaces"
+  how: >-
+    The book is private unless the learner chooses to share, no one grades it right or wrong, and no neat writing or reading is required; the educator offers to keep books at the centre so no one has to explain why they cannot keep one at home.
+competencyCodes:
+- "FSI1"
 competencyDevelopment:
-- code: FSI1
-  how: Setting up and keeping a research record is a working habit of an investigator, and the book carries the evidence the whole investigation is built on.
-objectiveIds: []
+- code: "FSI1"
+  how: >-
+    Learners set up the book where their question, their evidence and their thinking will be kept, and agree to use it in the last five minutes of every session, the record-keeping habit the whole investigation depends on.
+objectiveIds:
+- "research-project--o2"
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      Prepares the systematic record-keeping in planning and conducting ethical research. Learners set up the book where every interview, observation and source note will be kept, agree when it gets used, and learn that a mark or drawing is a full entry.
 relatedSlugs: [cb-rp-meet-our-challenge, cb-rp-research-book-cover, cb-rp-my-first-thoughts]
 provenanceNote: >-
   Authored orientation activity for the Learning Bridge+ (Cox's Bazar) Research Project edition. Sets up

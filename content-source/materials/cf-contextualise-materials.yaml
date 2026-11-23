@@ -37,15 +37,24 @@ agencyContribution:
   how: >-
     When learning is routed through learners' own lives and communities, they can apply it where it
     matters and see themselves as agents in the world they know.
+principlesForegrounded:
+- "builds-on-identities"
+- "authentic-challenges"
+- "collaboration"
 principleAlignment:
-  - principle: builds-on-identities
-    how: >-
-      Adapting materials to learners' contexts, cultures and communities makes their world part of the
-      curriculum, not background to it.
-  - principle: authentic-challenges
-    how: >-
-      Connecting learning to local challenges and current events roots it in real problems that matter
-      to learners.
+- principle: "builds-on-identities"
+  how: >-
+    The facilitator adapts materials to the cohort's local challenges, cultural norms and current
+    events, and makes space for learners to contextualise the material for each other, so their
+    world is part of the content.
+- principle: "authentic-challenges"
+  how: >-
+    Bringing in local examples, readings and experts from learners' own communities ties each
+    activity to problems learners can see around them rather than to a distant case.
+- principle: "collaboration"
+  how: >-
+    Community experts and learners themselves become sources of the learning, which recognises them
+    as contributors to the programme as well as recipients of it.
 relatedSlugs:
   - cf-learner-surveys
 sourceRefs:

@@ -25,14 +25,19 @@ agencyContribution:
   how: >-
     Being asked to explain and justify their thinking helps a learner articulate what they know and
     can do - which both evidences proficiency and strengthens their ownership of it.
+principlesForegrounded:
+- "feedback-and-data"
+- "recognise-communicate-growth"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Probing questions generate direct evidence of understanding, and treat a wrong answer as
-      information about where the learner is rather than a mark against them.
-  - principle: recognise-communicate-growth
-    how: >-
-      Asking learners to explain their evidence helps them name and communicate their own proficiency.
+- principle: "feedback-and-data"
+  how: >-
+    The assessor asks learners to justify and explain, follows up rather than accepting the first
+    answer, and reads a hesitant or wrong answer as evidence of where the edge of their proficiency
+    lies.
+- principle: "recognise-communicate-growth"
+  how: >-
+    Questions such as "how did you work that out?" require learners to put into words what they did
+    and why, which is practice in describing their own proficiency as well as evidence of it.
 relatedSlugs:
   - cf-make-thinking-visible
   - as-competency-showcase

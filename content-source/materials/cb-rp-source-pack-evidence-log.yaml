@@ -36,7 +36,32 @@ agencyContribution:
   how: >-
     Keeping an honest record of what the evidence says, and where it came from, is how a researcher
     builds a claim they can stand behind - a habit learners carry into any future investigation.
-objectiveIds: [research-project--o2]
+principlesForegrounded:
+- "responsible-action"
+- "authentic-challenges"
+principleAlignment:
+- principle: "responsible-action"
+  how: >-
+    Recording where each finding came from keeps learners honest about their sources, so nothing they later claim about the hills is cut off from its origin.
+- principle: "authentic-challenges"
+  how: >-
+    The log gathers what published sources say about the learners' own hills and their research question.
+competencyCodes:
+- "FTS3"
+- "FSI1"
+competencyDevelopment:
+- code: "FTS3"
+  how: >-
+    For each source learners note what it tells them about the question and which source it came from, which is organising secondary data so it can be checked and themed.
+- code: "FSI1"
+  how: >-
+    The completed log is the learner's record of their secondary research into the challenge.
+objectiveIds:
+- "research-project--o2"
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      The record of the secondary research in planning and conducting ethical research, kept in Work the source pack. Findings and their origin stay together, ready for checking in Checking our sources and for theming later.
 relatedSlugs: [cb-rp-work-the-source-pack, cb-rp-secondary-source-pack]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

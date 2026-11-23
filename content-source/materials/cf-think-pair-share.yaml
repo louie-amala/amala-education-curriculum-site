@@ -33,14 +33,27 @@ agencyContribution:
   how: >-
     Everyone thinks and rehearses, so contributing to the room becomes something every learner can do,
     not just the quickest or most confident.
+principlesForegrounded:
+- "collaboration"
+- "safe-spaces"
 principleAlignment:
-  - principle: collaboration
-    how: >-
-      The pair step makes thinking a shared act - learners build and test ideas with each other before
-      the whole group.
-  - principle: safe-spaces
-    how: >-
-      Rehearsing with one partner first makes speaking to the whole group far less exposing.
+- principle: "collaboration"
+  how: >-
+    After thinking alone, learners talk the question through with a partner and may then share their
+    partner's idea rather than their own, so ideas are built and tested between learners before the
+    whole group hears them.
+- principle: "safe-spaces"
+  how: >-
+    Rehearsing with one partner first means a learner is never speaking an untested idea to the
+    whole room, which gives quieter learners a run-up.
+competencyCodes:
+- "FUS2"
+competencyDevelopment:
+- code: "FUS2"
+  how: >-
+    Being asked to voice a partner's thinking to the room means learners have to listen properly and
+    understand someone else's view well enough to explain it, which is a small, repeated chance to
+    build and show understanding of other people.
 relatedSlugs:
   - cf-make-thinking-visible
   - cf-no-hands-up

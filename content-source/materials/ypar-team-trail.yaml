@@ -1,3 +1,4 @@
+
 id: ypar-team-trail
 slug: ypar-team-trail
 access: public
@@ -153,7 +154,14 @@ competencyDevelopment:
     how: >-
       The debrief is explicitly about how learning happened, which turns an experience into a piece of
       knowledge about the learner's own process.
-objectiveIds: []
+objectiveIds: [peacebuilding--o3]
+objectiveRoles:
+  - objectiveId: peacebuilding--o3
+    how: >-
+      Builds the trust a group needs before it explores ideas in public. The debrief shows
+      that other people's wrong steps got everyone across, and the final step asks the group
+      to agree how wrong guesses will be treated in the project, adding it to the group's
+      agreements.
 relatedSlugs:
   - ypar-trust-walk
   - ypar-tallest-tower
