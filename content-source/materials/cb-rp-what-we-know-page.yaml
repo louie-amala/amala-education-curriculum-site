@@ -34,7 +34,28 @@ agencyContribution:
   how: >-
     Holding onto both what you know and what you still want to find out is how a researcher steers their
     own inquiry - a habit of self-directed learning learners carry beyond this course.
-objectiveIds: [research-project--o1]
+principlesForegrounded:
+- "builds-on-identities"
+- "recognise-communicate-growth"
+principleAlignment:
+- principle: "builds-on-identities"
+  how: >-
+    The "what I already know" side starts from learners' own knowledge of the hills and trees, in marks and drawings, before any source is read.
+- principle: "recognise-communicate-growth"
+  how: >-
+    Learners keep adding to both sides through the course, so the page shows what they have found out since the start and what they still want to know.
+competencyCodes:
+- "FSI1"
+competencyDevelopment:
+- code: "FSI1"
+  how: >-
+    Separating what they already know from what they still want to find out is the first move in scoping an investigation, and the second side becomes a list of things to research.
+objectiveIds:
+- "research-project--o1"
+objectiveRoles:
+  - objectiveId: research-project--o1
+    how: >-
+      The learner's personal copy of the know and want-to-find-out wall started while framing a researchable focus. They keep adding to it through the course, so it tracks how their understanding of the challenge grows.
 relatedSlugs: [cb-rp-what-we-already-know, cb-rp-meet-our-challenge]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

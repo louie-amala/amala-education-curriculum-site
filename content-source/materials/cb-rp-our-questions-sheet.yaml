@@ -49,7 +49,32 @@ agencyContribution:
   how: >-
     Holding their own list of questions, the learner carries the enquiry they helped shape into the
     community - deciding what gets asked, rather than reading someone else's script.
-objectiveIds: [research-project--o2]
+principlesForegrounded:
+- "authentic-challenges"
+- "feedback-and-data"
+principleAlignment:
+- principle: "authentic-challenges"
+  how: >-
+    The questions are the ones learners will really ask people in their community about the hills, grouped under the sub-questions their investigation needs answered.
+- principle: "feedback-and-data"
+  how: >-
+    Each question is put through a four-point check before use, and the survey comes with its own tally, so learners improve their questions in response to checking and gather numbers alongside people's words.
+competencyCodes:
+- "FSI1"
+- "FTS3"
+competencyDevelopment:
+- code: "FSI1"
+  how: >-
+    Designing their own interview questions and a short survey is planning the primary research their investigation depends on.
+- code: "FTS3"
+  how: >-
+    Grouping questions by sub-question, adding follow-ups, keeping a survey tally, and listing five different kinds of people to ask sets learners up to collect and organise both qualitative and quantitative data.
+objectiveIds:
+- "research-project--o2"
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      The learner's pages for Design our interview and survey questions, the instrument-design step of planning and conducting ethical research. It holds the guide to good questions, their own questions with follow-ups and a four-point check, the survey and tally, and who they will ask.
 relatedSlugs: [cb-rp-design-our-questions, cb-rp-practise-interviewing, cb-rp-go-and-gather, cb-rp-asking-permission]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

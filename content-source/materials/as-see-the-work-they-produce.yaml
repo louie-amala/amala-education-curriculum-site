@@ -27,15 +27,20 @@ agencyContribution:
   how: >-
     Judging real work against clear criteria, alongside other evidence, gives a learner an honest and
     usable account of what they can do and where to grow.
+principlesForegrounded:
+- "feedback-and-data"
+- "lifeworthy-competencies"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Evaluating products against shared criteria produces concrete, actionable evidence - as long as
-      it is triangulated rather than trusted alone.
-  - principle: lifeworthy-competencies
-    how: >-
-      Building towards real products means learners are assessed on making the kinds of things that
-      matter beyond the classroom.
+- principle: "feedback-and-data"
+  how: >-
+    Products are graded against criteria set with the task, then checked against questioning and
+    observation, so the evidence shows what the learner can do unaided and not only what a polished
+    artefact suggests.
+- principle: "lifeworthy-competencies"
+  how: >-
+    Tasks ask for products with a real use, such as a report with its interview transcripts
+    attached, so learners are assessed on making the kind of work their competencies will be applied
+    to beyond the course.
 relatedSlugs:
   - as-observe-authentic-performance
   - as-portfolios-and-rubrics

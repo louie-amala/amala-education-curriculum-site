@@ -38,7 +38,32 @@ agencyContribution:
     Writing down what we found, why it matters, and the evidence behind it gives learners something solid
     they can stand behind and share - the point where an investigation becomes a voice on a real
     community challenge.
-objectiveIds: [research-project--o3]
+principlesForegrounded:
+- "responsible-action"
+- "authentic-challenges"
+principleAlignment:
+- principle: "responsible-action"
+  how: >-
+    For each statement learners say whether it is backed by evidence or is opinion, so what they go on to tell their community about the hills is honest about what they know.
+- principle: "authentic-challenges"
+  how: >-
+    The page asks why each finding matters for the hills and the people who live on them, which is where the investigation starts to become something the community could act on.
+competencyCodes:
+- "FSI1"
+- "ATS1"
+competencyDevelopment:
+- code: "FSI1"
+  how: >-
+    Writing insight statements, each with what it means and why it matters, is the defining outcome of investigating a real-world issue: actionable insight rather than a list of findings.
+- code: "ATS1"
+  how: >-
+    Learners interpret their themes into a small number of claims and name the evidence behind each, which shows them analysing and interpreting the data they gathered.
+objectiveIds:
+- "research-project--o3"
+objectiveRoles:
+  - objectiveId: research-project--o3
+    how: >-
+      The drafting page for the insight statements in evaluating evidence and developing actionable insights. Each statement records what it means, why it matters, its evidence, and whether it is evidence or opinion, so the finished page is the main evidence the objective is judged on.
 relatedSlugs: [cb-rp-findings-to-insights, cb-rp-our-themes]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

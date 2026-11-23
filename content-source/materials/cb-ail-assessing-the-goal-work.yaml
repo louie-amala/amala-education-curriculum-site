@@ -115,8 +115,51 @@ agencyContribution:
 principlesForegrounded:
 - recognise-communicate-growth
 - feedback-and-data
-competencyCodes: [FSL2]
-objectiveIds: []
+principleAlignment:
+- principle: recognise-communicate-growth
+  how: >-
+    Educators judge the whole goal cycle, including the growth path marked at the start and end
+    and how learners account for their growth at the showcase, then give each learner the
+    judgement with a next step.
+- principle: feedback-and-data
+  how: >-
+    Educators keep a running note per learner, use the provisional Week 6 judgement to decide
+    where to put support in Weeks 7 to 11, and treat the gap between their judgement and the
+    learner's self-check as the conversation to have.
+competencyCodes:
+- FSL2
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    The guide sets out what FSL2 looks like across the cycle, from a goal that is genuinely the
+    learner's to adapting when a step fails, and how educators judge it at Week 6 and Week 12
+    against the four levels written for FSL2.
+objectiveIds:
+- agency-in-learning--o1
+- agency-in-learning--o2
+- agency-in-learning--o3
+- agency-in-learning--o4
+objectiveRoles:
+  - objectiveId: agency-in-learning--o1
+    how: >-
+      The Learner Profile and the opening check-ins are where educators look for a learner
+      knowing themselves well enough to say why the goal fits them, the first part of the
+      cycle they judge.
+  - objectiveId: agency-in-learning--o2
+    how: >-
+      The goal and steps pages are the evidence educators judge goal setting on: a goal that
+      is the learner's own, small enough to reach and clear enough to know when it is reached,
+      with a first step named.
+  - objectiveId: agency-in-learning--o3
+    how: >-
+      The action plan, the My weekly steps pages and what educators hear at check-ins are the
+      evidence of steps taken between sessions; most of it appears in Weeks 7 to 11, which is
+      why Week 6 judgements read low.
+  - objectiveId: agency-in-learning--o4
+    how: >-
+      The feedback page, the growth path marked twice, mentoring conversations and the
+      showcase are the evidence of using feedback, adapting and accounting for growth, judged
+      at Week 12 for the readiness decision.
 relatedSlugs: [cb-ail-running-this-offline, cb-ail-safeguarding-and-protection, cb-rp-assessing-the-research, cb-my-growth-across-the-programme, cb-ail-getting-better-at-goals]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) edition as the Agency in Learning sibling of

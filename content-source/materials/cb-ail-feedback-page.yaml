@@ -26,9 +26,33 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    Deciding for themselves whether to keep, hold or let go of what someone said keeps the
+    learner in charge of their goal: the feedback informs their choice but does not make it for
+    them.
+principlesForegrounded:
+- feedback-and-data
+- collaboration
+principleAlignment:
+- principle: feedback-and-data
+  how: >-
+    Learners record one piece of feedback on their work and what they decided to do with it, so
+    advice becomes information they act on rather than a verdict on them.
+- principle: collaboration
+  how: >-
+    The page starts from asking another person what could be better, so a learner's progress
+    draws on a peer's, mentor's or family member's view, not only their own.
+competencyCodes:
+- ASL1
+competencyDevelopment:
+- code: ASL1
+  how: >-
+    Recording who they asked, what was said, and whether to keep it, hold it or let it go is the
+    weighing step of using feedback; the decision on the page is the evidence.
 objectiveIds: [agency-in-learning--o4]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o4
+    how: >-
+      The workbook page for the feedback part of this objective: who the learner asked, what they said, and whether the learner will keep it, hold it or let it go. It records Asking for help to get better.
 relatedSlugs: [cb-ail-seeking-and-using-feedback]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

@@ -26,9 +26,32 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    Knowing when, where and with whom they learn best, and what gets in the way, lets a learner
+    arrange their own conditions for working on a goal between sessions.
+principlesForegrounded:
+- builds-on-identities
+- lifeworthy-competencies
+principleAlignment:
+- principle: builds-on-identities
+  how: >-
+    Learners mark the times, places and people that actually help them learn in their own lives,
+    so the plans they make later fit their real days rather than a school timetable.
+- principle: lifeworthy-competencies
+  how: >-
+    Knowing what helps their learning and what gets in its way is something learners can use for
+    any learning they take on after this course.
+competencyCodes:
+- FSL1
+competencyDevelopment:
+- code: FSL1
+  how: >-
+    Recording what helps and what hinders their learning is reflection on themselves as
+    learners; the page is the evidence they use when they choose a goal and plan time for it.
 objectiveIds: [agency-in-learning--o1]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o1
+    how: >-
+      The workbook page where learners mark when, where and with whom they learn best, and what helps or gets in the way. It records the output of How I learn best for use when goals are set.
 relatedSlugs: [cb-ail-how-you-learn-best]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

@@ -26,9 +26,37 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    Choosing which slot to protect, and the smaller thing to do in a hard week, gives the
+    learner control over when the goal gets worked on, even when camp life is unpredictable.
+principlesForegrounded:
+- lifeworthy-competencies
+- responsible-action
+principleAlignment:
+- principle: lifeworthy-competencies
+  how: >-
+    Protecting one regular time slot and planning a smaller fallback for a hard week is a habit
+    for managing time that learners can keep long after the course.
+- principle: responsible-action
+  how: >-
+    Naming the slot they will protect is a commitment learners make for themselves, and the
+    fallback means a hard week slows the goal down rather than ending it.
+competencyCodes:
+- ASL2
+- FSL2
+competencyDevelopment:
+- code: ASL2
+  how: >-
+    Marking when they will work on the goal, choosing one slot to protect and a smaller thing
+    for a hard week is direct practice in balancing their time and priorities.
+- code: FSL2
+  how: >-
+    The protected slot is when planned steps actually get taken between sessions, so the page
+    connects the plan to the pursuing of the goal.
 objectiveIds: [agency-in-learning--o3]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o3
+    how: >-
+      The workbook page for the slot the learner will protect, what matters most, and the smaller thing they will still do in a hard week. It records the output of One small slot for me.
 relatedSlugs: [cb-ail-managing-time-and-priorities]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

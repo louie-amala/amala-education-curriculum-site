@@ -1,3 +1,4 @@
+
 id: cf-trauma-sensitive
 slug: cf-trauma-sensitive
 access: public
@@ -31,15 +32,20 @@ agencyContribution:
   how: >-
     A predictable space with real choice lets a learner who has experienced trauma stay in control of
     their own participation, which is the precondition for them learning at all.
+principlesForegrounded:
+- "safe-spaces"
+- "builds-on-identities"
 principleAlignment:
-  - principle: safe-spaces
-    how: >-
-      Predictability, content warnings and the freedom to opt out are what make a space safe for
-      learners carrying trauma.
-  - principle: builds-on-identities
-    how: >-
-      Meeting learners where they are, without judgement, honours what they bring rather than
-      overriding it.
+- principle: "safe-spaces"
+  how: >-
+    A consistent agenda, content warnings that say learners will not be asked to share their own
+    experiences, the freedom to step out without explaining, and planned check-ins and breaks are
+    what make a session safe for learners carrying trauma.
+- principle: "builds-on-identities"
+  how: >-
+    Validating emotions and listening without judgement meets learners where they are, and referral
+    routes appropriate to the context recognise that what learners bring may need more support than
+    a session can give.
 relatedSlugs:
   - cf-charged-discussions
 sourceRefs:

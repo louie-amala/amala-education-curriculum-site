@@ -1,3 +1,4 @@
+
 id: mentor-respond-to-disclosure
 slug: mentor-respond-to-disclosure
 access: public
@@ -30,11 +31,15 @@ agencyContribution:
   how: >-
     A mentee who is met calmly and taken seriously when they disclose learns that reaching out for
     help is safe - which makes it possible again.
+principlesForegrounded:
+  - safe-spaces
 principleAlignment:
   - principle: safe-spaces
     how: >-
-      Responding to a disclosure without panic, judgement or false promises is the moment a "safe
-      space" is either real or revealed to be hollow.
+      When a mentee discloses something serious, the mentor listens, stays calm, uses only
+      open prompts such as "Can you tell me more about that?", does not promise secrecy,
+      explains what happens next, then records it factually and refers it to the designated
+      lead.
 relatedSlugs:
   - mentor-know-your-safeguarding-policy
   - mentor-notice-and-respond

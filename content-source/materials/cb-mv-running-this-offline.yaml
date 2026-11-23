@@ -145,8 +145,24 @@ agencyContribution:
     that builds handwriting.
 principlesForegrounded:
 - safe-spaces
+- builds-on-identities
 - lifeworthy-competencies
-competencyCodes: [FUS1]
+principleAlignment:
+- principle: safe-spaces
+  how: >-
+    The guide sets up speaking practice so nobody performs alone before they are ready: choral repetition
+    first, then pairs, same-gender pairs where that lets girls speak, and a returning learner given one
+    sound to hold rather than weeks of catching up.
+- principle: builds-on-identities
+  how: >-
+    The facilitator learns every learner's name before the first session because the name is the first
+    lesson's content, and makes picture-words for whatever the group cares about, ideally drawn by the
+    learners themselves.
+- principle: lifeworthy-competencies
+  how: >-
+    The course leads with the ear and the voice, and the guide protects the twenty independent hours as
+    real use of English in the rest of the programme and at home, opening each session by asking who
+    learners spoke English with.
 objectiveIds: []
 relatedSlugs: [cb-mv-safeguarding-and-protection, cb-mv-facilitator-playbook, cb-mv-practice-everywhere, cb-mv-phonics-progression, cb-ail-running-this-offline, cb-rp-running-this-offline]
 provenanceNote: >-

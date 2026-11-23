@@ -34,7 +34,32 @@ agencyContribution:
   how: >-
     Drawing the web of people and causes around a shared challenge, and who can be safely learned from, is
     how a young person begins to see where they could act within their own community.
-objectiveIds: [research-project--o1]
+principlesForegrounded:
+- "builds-on-identities"
+- "collaboration"
+principleAlignment:
+- principle: "builds-on-identities"
+  how: >-
+    The map is drawn from what learners already know about who and what in their own community is connected to the hills.
+- principle: "collaboration"
+  how: >-
+    Each learner keeps a copy of the map the whole group built together, so their own record holds everyone's contributions, including community members they could learn from.
+competencyCodes:
+- "FPS3"
+- "FSI1"
+competencyDevelopment:
+- code: "FPS3"
+  how: >-
+    The map records the people, places, and causes around the hills, what strips them and what helps them recover, which are the contributing factors behind the challenge.
+- code: "FSI1"
+  how: >-
+    Marking who learners could safely learn from turns the map into the list of people the investigation will draw evidence from.
+objectiveIds:
+- "research-project--o1"
+objectiveRoles:
+  - objectiveId: research-project--o1
+    how: >-
+      The learner's own copy of the shared community map made while framing a researchable focus. It records the people and factors connected to the challenge and stays with them as the list of who to ask when they go out to gather evidence.
 relatedSlugs: [cb-rp-community-mapping, cb-rp-our-research-question]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

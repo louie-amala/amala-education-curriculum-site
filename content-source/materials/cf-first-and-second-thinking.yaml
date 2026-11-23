@@ -1,3 +1,4 @@
+
 id: cf-first-and-second-thinking
 slug: cf-first-and-second-thinking
 access: public
@@ -52,15 +53,28 @@ agencyContribution:
     Learners see their own mind change, in their own handwriting, and have to account for what
     changed it. That is a direct experience of being someone whose views respond to evidence rather
     than being handed conclusions.
+principlesForegrounded:
+- "feedback-and-data"
+- "recognise-communicate-growth"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      The pair of answers is data on whether the input did anything, available to both the learner and
-      the facilitator, and immediately actionable.
-  - principle: recognise-communicate-growth
-    how: >-
-      A visible shift between two written answers is evidence of learning that a learner can point at,
-      which is more persuasive than being told they have progressed.
+- principle: "feedback-and-data"
+  how: >-
+    The two written answers to the same prompt show the facilitator whether the input moved anyone,
+    and an unchanged answer is itself worth asking about: either the input did nothing or the
+    learner had already arrived.
+- principle: "recognise-communicate-growth"
+  how: >-
+    Learners keep both answers in their own handwriting and explain how and why their thinking
+    changed, so the evidence of learning is something they can point at and describe, and across
+    several sessions it becomes a trajectory.
+competencyCodes:
+- "FSL1"
+competencyDevelopment:
+- code: "FSL1"
+  how: >-
+    Accounting for the distance between their first and second thinking asks learners to identify
+    what they now understand that they did not before, and what changed it, which is self-reflection
+    on their own learning.
 relatedSlugs:
   - cf-make-thinking-visible
   - cf-quick-checks

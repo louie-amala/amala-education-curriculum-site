@@ -119,7 +119,24 @@ agencyContribution:
 principlesForegrounded:
 - safe-spaces
 - builds-on-identities
-competencyCodes: [FSL2]
+principleAlignment:
+- principle: safe-spaces
+  how: >-
+    Facilitators learn the step-back routine, say the step-back options aloud in the first
+    session, agree same-gender grouping and know the referral pathway, so learners can answer
+    questions about strengths, help and growth without being exposed.
+- principle: builds-on-identities
+  how: >-
+    Facilitators are asked to notice skills learners bring from caring, translating and earning,
+    and to let warm memories from before displacement be told, without probing family or past.
+competencyCodes:
+- FSL2
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    The rule that goals stay near-term, learnable and inside the learner's control, with a
+    distant goal turned into its first reachable step, means learners set goals they can
+    actually pursue here rather than ones they are set up to fail.
 objectiveIds: []
 relatedSlugs: [cb-ail-running-this-offline, cb-ail-assessing-the-goal-work, cb-rp-safeguarding-and-protection, cb-my-mentoring-conversations, mentor-respond-to-disclosure]
 provenanceNote: >-

@@ -127,13 +127,24 @@ agencyContribution:
 principlesForegrounded:
 - safe-spaces
 - feedback-and-data
+principleAlignment:
+- principle: safe-spaces
+  how: >-
+    Every conversation opens with a real check-in, the hard question asked before the good one, and the
+    mentor waits five seconds after asking. A learner who says nothing is offered a choice or asked to
+    point at their book instead, and is never pressed.
+- principle: feedback-and-data
+  how: >-
+    Picking up last week's step treats "it did not happen" as information: the mentor asks what got in
+    the way, uses the answer to make the next step smaller, and notes patterns across weeks for the
+    coordinator.
 competencyCodes: [FSL2]
 competencyDevelopment:
 - code: FSL2
   how: >-
     Every conversation runs one small loop of the competency - review the step taken, notice what got in
     the way, adapt, commit to the next - which is the cycle Agency in Learning teaches, rehearsed weekly
-    with support.
+    with support. The learner names the step, not the mentor.
 objectiveIds: []
 relatedSlugs: [cb-mn-running-mentoring-here, cb-mn-mentor-record, cb-mn-re-anchoring-after-absence, cb-my-mentoring-conversations, mentor-coach-dont-rescue, mentor-wellbeing-check-ins]
 provenanceNote: >-

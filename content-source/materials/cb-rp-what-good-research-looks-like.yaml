@@ -173,21 +173,32 @@ agencyContribution:
     Seeing research as a growth path they can move along - and judging honestly where they are now -
     gives learners ownership of their own progress, rather than waiting to be graded right or wrong by
     someone else.
-principlesForegrounded: [feedback-and-data, safe-spaces, recognise-communicate-growth]
+principlesForegrounded:
+- "recognise-communicate-growth"
+- "safe-spaces"
 principleAlignment:
-- principle: feedback-and-data
-  how: Learners set an honest baseline for themselves that they will revisit, so their own growth becomes visible evidence they can read.
-- principle: safe-spaces
-  how: The self-check is framed as a growth path, not a test; marking "near the start" is named as normal, so no one is exposed or judged.
-- principle: recognise-communicate-growth
-  how: Learners judge their own place on the path and own their progress across the course, rather than receiving a grade from outside.
-competencyCodes: [FSI1, FSL1]
+- principle: "recognise-communicate-growth"
+  how: >-
+    Learners mark where they feel they are as researchers now, a baseline they return to on the last day to see and name how far they have moved.
+- principle: "safe-spaces"
+  how: >-
+    The self-check is framed as a growth path, not a test; marking "near the start" is named as normal, so no one is exposed or judged.
+competencyCodes:
+- "FSI1"
+- "FSL1"
 competencyDevelopment:
-- code: FSI1
-  how: Learners meet the anchor competency - investigating real-world issues - as a concrete, pictorial picture of what a researcher does, setting the direction for the whole course.
-- code: FSL1
-  how: Learners reflect honestly on where they are as a researcher now, and set a baseline they will return to at the end to see how they have grown.
-objectiveIds: []
+- code: "FSI1"
+  how: >-
+    Learners meet what a researcher does, finding out for ourselves instead of guessing, in pictures and plain words, which sets the direction for the whole investigation.
+- code: "FSL1"
+  how: >-
+    Learners reflect honestly on where they are as a researcher now and set a baseline they will return to at the end to see how they have grown.
+objectiveIds:
+- "research-project--o4"
+objectiveRoles:
+  - objectiveId: research-project--o4
+    how: >-
+      Opens the reflection strand of communicating findings to an audience. The starting mark on the growth path is what learners look back on in Share our findings, and look back, when they reflect on how they have grown as researchers.
 relatedSlugs: [cb-rp-set-up-research-book, cb-rp-researcher-growth-path]
 provenanceNote: >-
   Authored activity for the Learning Bridge+ (Cox's Bazar) Research Project edition. Introduces the

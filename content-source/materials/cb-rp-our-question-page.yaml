@@ -38,7 +38,28 @@ agencyContribution:
   how: >-
     Holding your research question and sub-questions where you can return to them keeps an inquiry on
     course - a self-directed research habit learners can use well beyond this one challenge.
-objectiveIds: [research-project--o1]
+principlesForegrounded:
+- "authentic-challenges"
+- "collaboration"
+principleAlignment:
+- principle: "authentic-challenges"
+  how: >-
+    The research question and sub-questions are about the learners' own hills: what changed, what happens to a bare hill in the rain and sun, and whether what people are doing to help is working.
+- principle: "collaboration"
+  how: >-
+    The page holds the whole group's shared question, so every learner works on one investigation and can see how their part fits.
+competencyCodes:
+- "FSI1"
+competencyDevelopment:
+- code: "FSI1"
+  how: >-
+    Writing or drawing the question, breaking it into four sub-questions, and marking for each whether to find it out by asking and looking or from the source pack is how learners scope an investigation they can actually carry out.
+objectiveIds:
+- "research-project--o1"
+objectiveRoles:
+  - objectiveId: research-project--o1
+    how: >-
+      The record of framing a real-world challenge into a researchable focus: the given research question, its four sub-questions in words and pictures, and how each will be found out. Learners return to it throughout the course to keep their research on course.
 relatedSlugs: [cb-rp-our-research-question, cb-rp-community-mapping]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

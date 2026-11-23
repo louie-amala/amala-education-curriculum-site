@@ -37,7 +37,28 @@ agencyContribution:
   how: >-
     Learning to ask how far a claim can be trusted, and to record that judgement, is a habit learners
     carry into any future decision that rests on what someone told them.
-objectiveIds: [research-project--o3]
+principlesForegrounded:
+- "responsible-action"
+- "authentic-challenges"
+principleAlignment:
+- principle: "responsible-action"
+  how: >-
+    Learners decide how far they can lean on each source before they rely on it, so the claims they later share about the hills rest on checked evidence rather than whatever sounded good.
+- principle: "authentic-challenges"
+  how: >-
+    The checks are run on real sources about the trees on their own hills, and on what people in their community told them, so source-checking is part of a real investigation rather than an exercise.
+competencyCodes:
+- "FPS2"
+competencyDevelopment:
+- code: "FPS2"
+  how: >-
+    For each piece of evidence learners answer who made it and why, how they know, and whether it agrees with other sources and their own findings, then record how much they can lean on it. That record is direct evidence of evaluating sources.
+objectiveIds:
+- "research-project--o3"
+objectiveRoles:
+  - objectiveId: research-project--o3
+    how: >-
+      The checking page used in Checking our sources. One page per piece of evidence carries the evaluating-the-evidence half of evaluating evidence and developing actionable insights, and the completed pages are what the educator reads when judging it.
 relatedSlugs: [cb-rp-checking-our-sources, cb-rp-secondary-source-pack]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

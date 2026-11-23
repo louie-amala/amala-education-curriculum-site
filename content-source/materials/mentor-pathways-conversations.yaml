@@ -29,24 +29,40 @@ agencyContribution:
   how: >-
     Regular, mentee-led conversations about the future build a learner's ability to picture, weigh
     and steer towards pathways of their own choosing.
+principlesForegrounded:
+  - connect-to-futures
+  - collaboration
+  - builds-on-identities
 principleAlignment:
   - principle: connect-to-futures
     how: >-
-      Sustained conversation about pathways is how learning gets connected to a learner's actual
-      future rather than left abstract.
+      Pathways become a regular thread in mentoring from early on, rather than a rush in the
+      final term: what the mentee is drawn to, what a next step would look like, and what it
+      would take.
   - principle: collaboration
     how: >-
-      Keeping the pathway the mentee's - weighed together rather than prescribed - keeps ownership
-      where it belongs.
+      The mentor helps the mentee identify and weigh options rather than installing their own
+      ambitions, and points out routes the mentee may not know exist, so the picture of where
+      they are heading stays the mentee's.
+  - principle: builds-on-identities
+    how: >-
+      Each pathway is grounded in what is actually accessible from the mentee's context while
+      their aspiration is taken seriously, and the mentor notes what they learn about the
+      mentee's interests for later references and opportunities.
+competencyCodes:
+  - ASL4
+  - FSL2
 competencyDevelopment:
   - code: ASL4
     how: >-
-      Helping a learner identify and weigh realistic pathway options develops their own capacity to
-      actualise pathways.
+      Over repeated conversations mentees name the further study, work or venture they are
+      drawn to and test it against what is realistic from where they are, building the picture
+      they need to pursue a pathway.
   - code: FSL2
     how: >-
-      Turning a pathway interest into concrete next steps keeps a learner setting and pursuing
-      longer-term goals.
+      Each conversation asks what a next step would look like and what it would take, so a
+      pathway interest becomes a longer-term goal with concrete first steps, and the projects
+      the mentee chooses start to point towards it.
 relatedSlugs:
   - mentor-anecdote-log
   - mentor-open-doors

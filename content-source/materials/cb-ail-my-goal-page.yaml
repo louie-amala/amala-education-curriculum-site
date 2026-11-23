@@ -26,9 +26,32 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    The goal on this page is chosen and drawn by the learner, with their own reason for it, so
+    it is theirs to pursue rather than a target someone else set.
+principlesForegrounded:
+- builds-on-identities
+- responsible-action
+principleAlignment:
+- principle: builds-on-identities
+  how: >-
+    Learners draw or write the thing they want to be able to do and say why it matters to them,
+    so the goal comes out of their own life and interests.
+- principle: responsible-action
+  how: >-
+    Saying who else the goal could help asks learners to think, from the start, about how their
+    learning might reach their family or community.
+competencyCodes:
+- FSL2
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    Drawing or writing a clear goal, with why it matters, is establishing an objective for their
+    own learning; the page is the evidence of the goal they set.
 objectiveIds: [agency-in-learning--o2]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o2
+    how: >-
+      The workbook page that holds the goal itself, drawn or written, with why it matters and who else it could help. It is the evidence produced in Choose and draw your goal.
 relatedSlugs: [cb-ail-setting-your-goals]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

@@ -90,7 +90,37 @@ agencyContribution:
     a habit of self-direction rather than dependence. Keeping only the step, and never the conversation,
     also makes the page safe to own: the learner controls what is written about them, which in a context
     where much is decided for them is itself an experience of agency.
-objectiveIds: []
+principlesForegrounded:
+- safe-spaces
+- feedback-and-data
+principleAlignment:
+- principle: safe-spaces
+  how: >-
+    The page holds only the step the learner chooses to carry forward, never what was talked about, because
+    the book goes home. It is never shared with the group, a drawing or mark is a full answer, and missed
+    weeks are simply left empty.
+- principle: feedback-and-data
+  how: >-
+    Each conversation opens by looking at last week's row together, and an untaken step is treated as
+    information about what got in the way, used to make the next step smaller rather than counted as a
+    failure.
+competencyCodes: [FSL2]
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    The learner draws or writes one step to take before the next conversation and ticks it when done, so
+    over twelve weeks the page shows the steps they set themselves and how they adjusted, which the
+    educator reads as FSL2 evidence at Week 6 and Week 12.
+objectiveIds:
+- agency-in-learning--o3
+- agency-in-learning--o4
+objectiveRoles:
+  - objectiveId: agency-in-learning--o3
+    how: >-
+      Carries taking deliberate steps between sessions. Every mentoring conversation ends with the learner recording one small step towards their Agency in Learning goal, ticked when done, so action continues outside the taught sessions.
+  - objectiveId: agency-in-learning--o4
+    how: >-
+      The learner's record of the feedback conversation with a mentor and what they did about it. Rows across the weeks show progress being tracked and plans adapted when a step did not happen or after an absence.
 relatedSlugs: [cb-ail-your-goal-steps, cb-ail-setting-your-goals, cb-my-growth-across-the-programme]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) edition to close a real gap: the programme's mentoring

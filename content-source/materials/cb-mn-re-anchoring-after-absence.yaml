@@ -127,14 +127,25 @@ agencyContribution:
     that, and it is where the promise that a plan can be picked back up either becomes real or does not.
 principlesForegrounded:
 - safe-spaces
-- builds-on-identities
+- recognise-communicate-growth
+principleAlignment:
+- principle: safe-spaces
+  how: >-
+    The returning learner is greeted as someone who was missed, never asked to account for the absence
+    in front of anyone, and asked once, privately, whether all is well at home, with "yes" accepted.
+    A "no" moves the mentor to the safeguarding page rather than further questions.
+- principle: recognise-communicate-growth
+  how: >-
+    For a learner who has missed a lot, the mentor turns back through their book to the first pages to
+    show the distance already covered, and says out loud that picking a broken plan back up is the skill
+    the course is teaching.
 competencyCodes: [FSL2]
 competencyDevelopment:
 - code: FSL2
   how: >-
-    Adapting a plan when circumstances break it, and choosing a smaller next step rather than
-    abandoning the goal, is a core part of setting and pursuing goals - and in this context it is the
-    part learners will most often be assessed on.
+    The return conversation has the learner decide whether their goal is still the one they want, change
+    it if not, and name the smallest step they could finish this week. Adapting a broken plan rather than
+    abandoning it is the part of setting and pursuing goals learners here most often have to show.
 objectiveIds: []
 relatedSlugs: [cb-mn-the-conversation, cb-mn-running-mentoring-here, cb-mn-safeguarding-and-referral, cb-ail-assessing-the-goal-work, mentor-coach-through-challenges, mentor-track-progress-intervene-early]
 provenanceNote: >-

@@ -696,6 +696,25 @@ export function validateGraph(): ValidationReport {
         errors.push(`Material "${m.slug}" develops unknown competency code "${cd.code}".`);
       }
     }
+    // Every link to the spine needs an explanation specific to this material (MATERIALS_STANDARD
+    // §3, §8). A bare code or principle renders with a generic gloss, which reads as a link but
+    // explains nothing.
+    if (!m.agencyContribution.how) {
+      warnings.push(`Material "${m.slug}" names agency indicators but does not say how it builds them.`);
+    }
+    if (m.principlesForegrounded.length === 0 && m.principleAlignment.length === 0) {
+      warnings.push(`Material "${m.slug}" is linked to no Learning Foundations principle.`);
+    }
+    for (const pid of m.principlesForegrounded) {
+      if (!m.principleAlignment.some((pa) => pa.principle === pid && pa.how)) {
+        warnings.push(`Material "${m.slug}" foregrounds principle "${pid}" without saying how.`);
+      }
+    }
+    for (const code of m.competencyCodes) {
+      if (!m.competencyDevelopment.some((cd) => cd.code === code && cd.how)) {
+        warnings.push(`Material "${m.slug}" lists competency "${code}" without saying how it develops it.`);
+      }
+    }
     for (const da of m.deliveryAdaptations) {
       if (!m.facilitationContext.includes(da.context)) {
         errors.push(

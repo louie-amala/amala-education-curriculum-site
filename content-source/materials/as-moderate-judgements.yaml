@@ -25,15 +25,19 @@ agencyContribution:
   how: >-
     Consistent, moderated judgements mean a learner's recognition depends on what they can do, not on
     who happened to assess them - which is what makes the whole system fair to trust.
+principlesForegrounded:
+- "feedback-and-data"
+- "collaboration"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Comparing judgements against shared descriptors turns individual decisions into calibrated,
-      trustworthy data.
-  - principle: collaboration
-    how: >-
-      Moderation makes fair assessment a shared professional responsibility rather than each assessor's
-      private call.
+- principle: "feedback-and-data"
+  how: >-
+    Assessors look at a sample of judgements and the evidence behind them together, dig into any
+    disagreement, and calibrate against a shared reading of the descriptors, so the results are
+    consistent enough to trust.
+- principle: "collaboration"
+  how: >-
+    Moderation is done with colleagues: comparing decisions surfaces biases, such as being swayed by
+    polish or by a learner you know well, that one assessor cannot see in their own judgements.
 relatedSlugs:
   - as-judge-against-the-scale
   - cf-deprivatise-practice

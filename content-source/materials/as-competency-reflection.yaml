@@ -52,15 +52,34 @@ agencyContribution:
   how: >-
     Explaining how their own evidence meets a competency helps learners recognise, own and articulate
     their proficiency - a skill they carry into every future application and interview.
+principlesForegrounded:
+- "recognise-communicate-growth"
+- "feedback-and-data"
+- "connect-to-futures"
 principleAlignment:
-  - principle: recognise-communicate-growth
-    how: >-
-      A competency reflection is the learner recognising and communicating their own growth, in their
-      own words.
-  - principle: feedback-and-data
-    how: >-
-      Reflections give the assessor evidence in the learner's own account, and a basis for a dialogue
-      about whether the link holds.
+- principle: "recognise-communicate-growth"
+  how: >-
+    The learner, not the assessor, names which piece of their work shows which competency and why,
+    in writing or a short spoken walk-through. Done regularly, this is repeated practice in telling
+    the story of their own growth with evidence attached.
+- principle: "feedback-and-data"
+  how: >-
+    The reflection sits alongside your own evidence when you judge the competency, and where the
+    learner's link does not hold yet it becomes the starting point for a conversation about what
+    further evidence would show it.
+- principle: "connect-to-futures"
+  how: >-
+    Explaining how concrete work shows an abstract competency is the same thing a learner will do in
+    an application or interview, so each reflection is practice for talking about their skills to
+    pathway providers.
+competencyCodes:
+- "FSL1"
+competencyDevelopment:
+- code: "FSL1"
+  how: >-
+    Learners pick a competency, choose the evidence, and explain which part of it shows what they
+    can do. That is direct practice in identifying and exemplifying their own skills, and the
+    completed reflection is evidence of self-reflection in its own right.
 relatedSlugs:
   - mentor-reflection-into-evidence
   - as-competency-showcase

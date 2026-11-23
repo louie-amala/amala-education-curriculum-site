@@ -1,3 +1,4 @@
+
 id: mentor-coach-through-challenges
 slug: mentor-coach-through-challenges
 access: public
@@ -29,24 +30,34 @@ agencyContribution:
   how: >-
     Being coached to build their own strategy, rather than having one imposed, is exactly how a
     mentee grows the capacity to act on their own wellbeing.
+principlesForegrounded:
+  - safe-spaces
+  - collaboration
 principleAlignment:
   - principle: safe-spaces
     how: >-
-      Coaching rather than correcting makes it safe for a mentee to admit where they are struggling,
-      which is precisely where support is needed.
+      Because the mentor coaches rather than corrects, a mentee can bring a wellbeing
+      challenge without being told what to do. The mentor also recognises when a challenge
+      needs a referral rather than a strategy, and passes it to the safeguarding moves.
   - principle: collaboration
     how: >-
-      Guiding through questions keeps the mentee the author of their own strategy while being
-      genuinely supported to build it.
+      The mentor helps the mentee name the challenge, weigh options and choose a next step,
+      offering tools such as the action-plan and time-and-priorities materials as options
+      rather than instructions.
+competencyCodes:
+  - AR3
+  - ASL2
 competencyDevelopment:
   - code: AR3
     how: >-
-      Coaching a learner to find alternative approaches to a barrier, rather than solving it for
-      them, is resilience built in practice.
+      Weighing their own options for a wellbeing challenge and choosing a next step gives the
+      mentee practice in working round a barrier, with a strategy they can use again when the
+      mentor is not there.
   - code: ASL2
     how: >-
-      Working through a challenge with a mentee develops their own toolkit for managing time,
-      priorities and wellbeing under pressure.
+      Where the challenge is time or pressure, the mentor can offer the managing time and
+      priorities and action-plan tools, so the mentee builds a strategy of their own choosing
+      for their workload and wellbeing.
 relatedSlugs:
   - mentor-wellbeing-check-ins
   - mentor-notice-and-respond

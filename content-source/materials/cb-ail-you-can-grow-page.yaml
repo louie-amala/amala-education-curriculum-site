@@ -25,9 +25,32 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    A learner's own proof that they once got better at something hard gives them a reason to
+    believe their goal is reachable, and to keep going when it gets difficult.
+principlesForegrounded:
+- recognise-communicate-growth
+- safe-spaces
+principleAlignment:
+- principle: recognise-communicate-growth
+  how: >-
+    Learners draw or write a real time they got better at something hard and what helped, their
+    own evidence that ability grows.
+- principle: safe-spaces
+  how: >-
+    The page asks for a memory of struggling; because it can be drawn, said or kept to an
+    everyday example, a learner does not have to share more of their past than they want.
+competencyCodes:
+- FSL1
+competencyDevelopment:
+- code: FSL1
+  how: >-
+    Recalling what they got better at and what helped is reflection on how they learn and grow,
+    kept on the page so they can draw on it when choosing how to pursue their goal.
 objectiveIds: [agency-in-learning--o1]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o1
+    how: >-
+      The workbook page where learners keep their own proof that ability grows: a time they got better at something hard and what helped. It records the output of You can grow.
 relatedSlugs: [cb-ail-growth-mindset]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

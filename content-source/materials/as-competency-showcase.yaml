@@ -1,3 +1,4 @@
+
 id: as-competency-showcase
 slug: as-competency-showcase
 access: public
@@ -27,15 +28,32 @@ agencyContribution:
   how: >-
     Presenting and defending their own evidence to real adults builds a learner's ability to account
     for what they can do - exactly the capability that opens further education and employment.
+principlesForegrounded:
+- "recognise-communicate-growth"
+- "connect-to-futures"
+- "collaboration"
 principleAlignment:
-  - principle: recognise-communicate-growth
-    how: >-
-      A showcase is the learner recognising and communicating their growth, publicly and under
-      questioning.
-  - principle: connect-to-futures
-    how: >-
-      Defending evidence to significant adults is rehearsal for the interviews and applications of a
-      learner's future pathway.
+- principle: "recognise-communicate-growth"
+  how: >-
+    Learners select the competencies, present the evidence they have met them, and answer live
+    follow-up questions about what they did themselves and what they would change. Their account of
+    their own growth is the thing being assessed.
+- principle: "connect-to-futures"
+  how: >-
+    Presenting to significant adults and answering unseen follow-ups, such as where else they have
+    used a skill, is close rehearsal for the interviews and applications on a learner's pathway.
+- principle: "collaboration"
+  how: >-
+    Significant adults or an audience can join the questioning, which brings people from outside the
+    programme into judging and recognising a learner's work.
+competencyCodes:
+- "FSL1"
+competencyDevelopment:
+- code: "FSL1"
+  how: >-
+    Answering "what would you do differently?" and "tell me about a time this did not go well" asks
+    learners to name their own strengths and areas for development, with evidence, in front of
+    others. The showcase is where that self-reflection is shown and judged.
 relatedSlugs:
   - as-question-for-proficiency
   - as-competency-reflection

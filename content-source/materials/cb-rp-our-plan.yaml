@@ -39,7 +39,32 @@ agencyContribution:
   how: >-
     Deciding who to reach and planning an honest message is how learners turn what they found into
     something their community can use - a choice they own.
-objectiveIds: [research-project--o4]
+principlesForegrounded:
+- "responsible-action"
+- "authentic-challenges"
+principleAlignment:
+- principle: "responsible-action"
+  how: >-
+    The plan asks learners to name what their evidence does not show and how they will present safely with no names, so honesty and protection are decided before the output is made.
+- principle: "authentic-challenges"
+  how: >-
+    Learners choose a real audience, such as their families, the wider community or a camp committee, and say why that audience should care about the hills.
+competencyCodes:
+- "FLC3"
+- "FPS1"
+competencyDevelopment:
+- code: "FLC3"
+  how: >-
+    Picking the audience, the one thing they must understand, and a format that fits are the choices that make findings generate interest and understanding.
+- code: "FPS1"
+  how: >-
+    Weighing formats such as a poster, a talk with pictures or a role-play against who will hear it is learners adapting how they present to suit their audience.
+objectiveIds:
+- "research-project--o4"
+objectiveRoles:
+  - objectiveId: research-project--o4
+    how: >-
+      The planning page for Choose our format and our audience in communicating findings to an audience. It records the audience, the one message, the format, and for each point where the evidence is and what it does not show, which then guides building the output.
 relatedSlugs: [cb-rp-choose-format-and-audience, cb-rp-build-our-output]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

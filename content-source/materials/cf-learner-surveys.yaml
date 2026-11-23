@@ -1,3 +1,4 @@
+
 id: cf-learner-surveys
 slug: cf-learner-surveys
 access: public
@@ -32,14 +33,19 @@ agencyContribution:
   how: >-
     Inviting learners to shape the learning - and acting on what they say - treats them as partners
     with real power over the classroom they are in.
+principlesForegrounded:
+- "feedback-and-data"
+- "collaboration"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      A survey read honestly and acted on is a disciplined feedback loop on your own practice.
-  - principle: collaboration
-    how: >-
-      Working out next steps with learners, not just for them, hands them genuine ownership of the
-      programme.
+- principle: "feedback-and-data"
+  how: >-
+    The educator surveys learners with rated statements and open questions, looks at promoters and
+    detractors to find the biggest weakness, acts on it, and checks with a follow-up or rerun
+    whether the change helped.
+- principle: "collaboration"
+  how: >-
+    Survey results are taken back to learners in class time to ask what surprises them and what
+    should change, so the next steps are worked out with them.
 relatedSlugs:
   - cf-deprivatise-practice
   - cf-contextualise-materials

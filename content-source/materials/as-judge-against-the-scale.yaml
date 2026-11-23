@@ -27,15 +27,20 @@ agencyContribution:
   how: >-
     A fair, well-evidenced judgement - and the credit or recognition that follows - is what turns a
     learner's proficiency into something that counts and opens the pathways ahead of them.
+principlesForegrounded:
+- "feedback-and-data"
+- "recognise-communicate-growth"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Weighing triangulated evidence against the scale, and returning a reasoned decision with a way
-      forward, treats assessment as data and feedback rather than a verdict.
-  - principle: recognise-communicate-growth
-    how: >-
-      Judging the person's proficiency against a shared scale is how growth is formally recognised and
-      communicated.
+- principle: "feedback-and-data"
+  how: >-
+    The assessor weighs everything gathered, from questioning, observation, products and knowledge
+    of the learner, against the scale's descriptors, then returns a reasoned decision with feedback
+    on the way forward rather than a bare grade.
+- principle: "recognise-communicate-growth"
+  how: >-
+    Showing the learner the standard and saying plainly whether their evidence meets it, and why,
+    gives them an account of their proficiency they can understand, accept or challenge, and build
+    on.
 relatedSlugs:
   - as-moderate-judgements
   - mentor-reflection-into-evidence

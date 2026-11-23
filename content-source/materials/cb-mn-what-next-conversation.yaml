@@ -120,7 +120,34 @@ principlesForegrounded:
 - connect-to-futures
 - recognise-communicate-growth
 - safe-spaces
+principleAlignment:
+- principle: connect-to-futures
+  how: >-
+    The conversation ends with a next step genuinely in the learner's hands, such as continuing the goal
+    cycle on something new or one person to stay in contact with, and asks who else will decide whether
+    their learning continues. A learner going on leaves knowing who to speak to.
+- principle: recognise-communicate-growth
+  how: >-
+    It opens by asking "Twelve weeks. What is different about you now?", then the mentor names one or two
+    specific things from the record, and hands the learner's book back open at its first pages so they
+    can see the distance they covered.
+- principle: safe-spaces
+  how: >-
+    The judgement is given plainly, with no promise of a place or timeline the mentor cannot keep, and
+    silence after bad news is left for the learner. An honest "I do not know" is said rather than a
+    reassurance that may turn out false.
 competencyCodes: [FSL2, FUS1]
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    Finding one next step inside the learner's control, whatever the readiness outcome, asks them to set a
+    new goal and plan its first step without the programme around them, the clearest sign that the method
+    is theirs.
+- code: FUS1
+  how: >-
+    The learner gives their own reading of what changed in them before hearing the mentor's or the
+    judgement, and the mentor records it in their words as the last self-awareness evidence for the
+    Week-12 judgements.
 objectiveIds: []
 relatedSlugs: [cb-mn-the-conversation, cb-mn-surfacing-growth, cb-mn-significant-adult-meeting, cb-mn-mentor-record, cb-my-growth-across-the-programme, mentor-pathways-conversations]
 provenanceNote: >-

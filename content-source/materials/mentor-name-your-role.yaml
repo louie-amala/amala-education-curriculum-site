@@ -54,15 +54,20 @@ agencyContribution:
   how: >-
     A mentee who understands what their mentor is for, and what is safe to bring, can actually use
     the support. Asking for help becomes a deliberate choice rather than a gamble.
+principlesForegrounded:
+  - safe-spaces
+  - collaboration
 principleAlignment:
   - principle: safe-spaces
     how: >-
-      Knowing the boundaries of a relationship, especially around confidentiality, is what makes it
-      safe to be honest inside it. The opening conversation sets those boundaries out loud.
+      In the first meeting the mentor says honestly what stays between them and what may have
+      to be passed on to keep the mentee or others safe, so the mentee can decide what to
+      share knowing that boundary in advance.
   - principle: collaboration
     how: >-
-      Framing mentoring as something done with the learner, with shared expectations agreed up
-      front, positions them as a partner in it rather than a recipient of it.
+      Mentor and mentee fill in the first-conversation agreement together: how often they
+      meet, that the mentee can ask for a conversation when stuck, and the mentee's hopes in
+      their own words, each keeping a copy to revisit.
 relatedSlugs:
   - mentor-wellbeing-check-ins
   - mentor-coach-through-challenges

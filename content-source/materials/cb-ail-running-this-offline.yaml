@@ -130,7 +130,24 @@ agencyContribution:
 principlesForegrounded:
 - safe-spaces
 - lifeworthy-competencies
-competencyCodes: [FSL2]
+principleAlignment:
+- principle: safe-spaces
+  how: >-
+    Facilitators keep the scaffolding up for every learner, treat a return after absence as
+    progress out loud, and point a returning learner to their own book rather than to what the
+    group did, so stop-start attendance shames nobody.
+- principle: lifeworthy-competencies
+  how: >-
+    The guide names adapting a plan when life interrupts it as the real skill being taught, and
+    has facilitators re-anchor a returning learner's goal and break the next step down smaller.
+competencyCodes:
+- FSL2
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    The guide protects the conditions for the whole goal cycle offline: the learning book opened
+    every session as the record of goal, plan and weekly steps, and the check-in where steps
+    taken between sessions become visible.
 objectiveIds: []
 relatedSlugs: [cb-ail-safeguarding-and-protection, cb-ail-assessing-the-goal-work, cb-rp-running-this-offline, cb-mv-facilitator-playbook]
 provenanceNote: >-

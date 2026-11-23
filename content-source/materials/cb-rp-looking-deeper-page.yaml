@@ -32,7 +32,32 @@ agencyContribution:
   how: >-
     Recording who holds power, what beliefs shape a problem, and who is helped or hurt trains a learner to
     see how change happens - understanding they can carry into acting on any challenge they care about.
-objectiveIds: [research-project--o3]
+principlesForegrounded:
+- "responsible-action"
+- "builds-on-identities"
+principleAlignment:
+- principle: "responsible-action"
+  how: >-
+    Learners name who has power, what people believe, and who is helped or hurt, with the explicit rule that this is about understanding and never blaming, so they weigh the social side of the challenge with care.
+- principle: "builds-on-identities"
+  how: >-
+    The questions about beliefs and who suffers most draw on what learners know of how families, agencies and the camp actually work, knowledge the source pack alone cannot give.
+competencyCodes:
+- "FPS3"
+- "ATS1"
+competencyDevelopment:
+- code: "FPS3"
+  how: >-
+    Recording who can make the problem worse or better, which beliefs help or hinder, and who is hurt adds people and systems to the contributing factors learners have found.
+- code: "ATS1"
+  how: >-
+    The closing note, one thing looking deeper showed that the plain evidence did not, asks learners to interpret their data rather than just list it.
+objectiveIds:
+- "research-project--o3"
+objectiveRoles:
+  - objectiveId: research-project--o3
+    how: >-
+      The learner's page for Looking deeper. Their answers on power, beliefs, and who is helped or hurt feed directly into the insight statements they draft when developing actionable insights into the challenge.
 relatedSlugs: [cb-rp-looking-deeper, cb-rp-root-cause]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

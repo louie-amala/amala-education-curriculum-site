@@ -25,15 +25,20 @@ agencyContribution:
   how: >-
     A learner assessed by someone who genuinely knows them is judged on what they can really do, not
     on how one artefact happened to land - which is what makes recognition of their growth fair.
+principlesForegrounded:
+- "builds-on-identities"
+- "feedback-and-data"
 principleAlignment:
-  - principle: builds-on-identities
-    how: >-
-      Knowing the whole learner - how they work, what they bring, what they can do in different
-      contexts - treats their proficiency as something rooted in who they are, not in a single output.
-  - principle: feedback-and-data
-    how: >-
-      An accumulated, triangulated picture of a learner is the data a sound judgement rests on, rather
-      than a one-off impression.
+- principle: "builds-on-identities"
+  how: >-
+    The assessor builds a picture of how a learner works across tasks and contexts, including what
+    they bring from outside the programme, so the judgement reflects the person rather than one
+    artefact.
+- principle: "feedback-and-data"
+  how: >-
+    Notes on what a learner can do with and without support, gathered over time through mentoring,
+    contact and records, are the evidence base a later judgement draws on instead of a single
+    snapshot.
 relatedSlugs:
   - mentor-surface-skills-from-life
   - as-see-the-work-they-produce

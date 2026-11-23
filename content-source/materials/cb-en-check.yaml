@@ -182,27 +182,46 @@ agencyContribution:
     a level, so the check gives a learner evidence of their own progress rather than a verdict on them.
     And because the ladder tops at B1 - the level the Global Secondary Diploma requires - it tells a
     learner honestly how far they have come toward a pathway they may want to take.
+principlesForegrounded:
+- recognise-communicate-growth
+- feedback-and-data
+- safe-spaces
 principleAlignment:
 - principle: recognise-communicate-growth
   how: >-
     The whole instrument exists to make growth visible and sayable: two sittings, three separate strands,
     a step number that moves, and a learner-facing "I can now" page that names the movement in the
     learner's own words.
+- principle: feedback-and-data
+  how: >-
+    The baseline and endline scores, entered in the class record spreadsheet, give a site hard evidence
+    of whether English improved, strand by strand, and the baseline tells a facilitator where each
+    learner starts before the first phonics session is planned.
+- principle: safe-spaces
+  how: >-
+    The facilitator says aloud that this is not an exam and nobody fails, any learner may stop, no prompt
+    asks where a learner is from, and every personal writing or speaking task has a lighter everyday
+    option that counts as a full answer.
 competencyCodes:
 - FLC3
 - FUS1
 competencyDevelopment:
 - code: FLC3
   how: >-
-    The check measures communication in English directly - reading, writing and speaking assessed and
-    reported separately, against what a learner can observably do.
+    The check measures communication in English directly: reading, writing and speaking are scored and
+    reported separately, against what a learner can observably do, from writing their own name up to
+    a short spoken conversation.
 - code: FUS1
   how: >-
-    Marking a learner's own "I can" profile at the start and revisiting it at the end is self-aware
-    reflection on one's own learning, and it is the anchor the component already uses for recognising
-    growth.
+    The learner profile at the end turns two sets of scores into "I can" statements in the learner's own
+    words, read through together, so the learner sees what they can now do that they could not at the
+    start and names what they still want to work on.
 objectiveIds:
 - efi-my-voice--o2
+objectiveRoles:
+  - objectiveId: efi-my-voice--o2
+    how: >-
+      Measures introducing yourself in simple spoken and written English at the start and the end. The baseline and endline papers score reading, writing and optional speaking separately, so the writing tasks (from the learner's name up) and the speaking prompts show how far learners have come.
 relatedSlugs:
 - cb-mv-i-can-checklist
 - cb-mv-facilitator-playbook

@@ -1,3 +1,4 @@
+
 id: cf-quick-checks
 slug: cf-quick-checks
 access: public
@@ -59,10 +60,14 @@ agencyContribution:
   how: >-
     Regular quick checks mean teaching adapts to where learners actually are, so they are neither left
     behind nor held back - the conditions under which they can keep making progress themselves.
+principlesForegrounded:
+- "feedback-and-data"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Hinge questions and exit tickets are fast, honest data that drive the very next teaching decision.
+- principle: "feedback-and-data"
+  how: >-
+    The spread of answers to a hinge question, whose wrong options each map to a misconception,
+    tells the facilitator in seconds whether to move on or reteach, and exit tickets read after the
+    session shape how the next one opens.
 relatedSlugs:
   - cf-make-thinking-visible
   - cf-examples-non-examples

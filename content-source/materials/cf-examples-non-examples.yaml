@@ -1,3 +1,4 @@
+
 id: cf-examples-non-examples
 slug: cf-examples-non-examples
 access: public
@@ -38,11 +39,19 @@ agencyContribution:
   how: >-
     Sorting and justifying forces learners to make their own understanding explicit - and lets them
     catch the edge of a concept themselves, rather than being told whether they "got it".
+principlesForegrounded:
+- "feedback-and-data"
+- "safe-spaces"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      A sort surfaces what learners really grasp, giving both educator and learner data to act on
-      immediately.
+- principle: "feedback-and-data"
+  how: >-
+    Where learners place the near-miss items, and how they justify it, shows the facilitator exactly
+    who has grasped the concept's boundary, and decides the next move: support individuals, reteach
+    the group, or move on.
+- principle: "safe-spaces"
+  how: >-
+    Sorting a list and arguing about the tricky item puts the focus on the list rather than on any
+    one learner's answer, so a wrong placement is easy to make and discuss.
 relatedSlugs:
   - cf-make-thinking-visible
   - cf-quick-checks

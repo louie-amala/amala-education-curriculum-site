@@ -26,9 +26,39 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
-objectiveIds: []
+    Marking their own place on the ladder, and marking it again at the end, lets learners judge
+    their own growth instead of waiting to be told how they are doing.
+principlesForegrounded:
+- recognise-communicate-growth
+- connect-to-futures
+principleAlignment:
+- principle: recognise-communicate-growth
+  how: >-
+    Learners mark the ladder step most like them now and mark it again at the end, so the two
+    marks on one page show their movement in their own reckoning.
+- principle: connect-to-futures
+  how: >-
+    The page opens with why setting your own goal matters in the camp and after the course, then
+    asks what the learner most wants to be able to do by the end.
+competencyCodes:
+- FSL1
+- FSL2
+competencyDevelopment:
+- code: FSL1
+  how: >-
+    Marking honestly where they are on the ladder today, not where they want to be, is self-
+    assessment that gives the learner a real starting point.
+- code: FSL2
+  how: >-
+    The ladder is the growth path for setting and pursuing goals in plain words; placing
+    themselves on it shows learners what the next step in that competency looks like.
+objectiveIds:
+- agency-in-learning--o4
+objectiveRoles:
+  - objectiveId: agency-in-learning--o4
+    how: >-
+      Holds both of the learner's marks on the growth ladder, at the start and at the end of
+      the course, so they can see how far they have moved and recognise their own progress.
 relatedSlugs: [cb-ail-getting-better-at-goals]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

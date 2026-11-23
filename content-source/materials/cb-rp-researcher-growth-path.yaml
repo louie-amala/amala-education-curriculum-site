@@ -42,7 +42,28 @@ agencyContribution:
   how: >-
     Marking their own place on the path, then returning to see how they moved, lets learners read and
     own their own growth as researchers rather than waiting to be told how they did.
-objectiveIds: []
+principlesForegrounded:
+- "recognise-communicate-growth"
+- "safe-spaces"
+principleAlignment:
+- principle: "recognise-communicate-growth"
+  how: >-
+    Learners mark their place on the path near the start and again at the end, so they can see for themselves how far they have moved from guessing to finding out carefully.
+- principle: "safe-spaces"
+  how: >-
+    The page says it is not a test, that near the start is a fine place to be, and that no one grades it, so learners can mark honestly.
+competencyCodes:
+- "FSL1"
+competencyDevelopment:
+- code: "FSL1"
+  how: >-
+    Placing themselves honestly on the path at the start, and returning to it at the end with one way they have grown, is self-reflection on their development as researchers.
+objectiveIds:
+- "research-project--o4"
+objectiveRoles:
+  - objectiveId: research-project--o4
+    how: >-
+      Gives the reflection in communicating findings to an audience a starting point. Marked first in What good research looks like and again in Share our findings, and look back, the two marks show learners how they have grown as researchers.
 relatedSlugs: [cb-rp-what-good-research-looks-like]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Research Project edition, paired to

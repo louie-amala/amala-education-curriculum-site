@@ -26,9 +26,39 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    The plan on this page is in the learner's own order and words, so they can pick up their
+    next step between sessions without waiting for a facilitator to remind them what they
+    decided.
+principlesForegrounded:
+- lifeworthy-competencies
+- feedback-and-data
+principleAlignment:
+- principle: lifeworthy-competencies
+  how: >-
+    Learners lay out the steps in order, say what each one needs and name the first one for this
+    week: a plain way of planning that they can reuse for any goal after the course.
+- principle: feedback-and-data
+  how: >-
+    The page is what learners and facilitators look back at in the check-ins: which step was
+    taken, which was not, and whether the plan needs to change.
+competencyCodes:
+- FSL2
+- ASL2
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    Writing or drawing the steps in order and naming a first step for this week is the plan
+    learners then act on; the page is the evidence that they have moved from a goal to a
+    concrete next action.
+- code: ASL2
+  how: >-
+    Choosing a first step that fits this week, and saying what each step needs, makes learners
+    weigh their goal against the time and things they actually have.
 objectiveIds: [agency-in-learning--o3]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o3
+    how: >-
+      The workbook page where the plan is recorded: the steps in order, what each needs, and the first step for this week. Learners draw, write or say it, and it is the record of the plan they act on.
 relatedSlugs: [cb-ail-making-an-action-plan]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

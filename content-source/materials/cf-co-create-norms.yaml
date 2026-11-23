@@ -51,15 +51,28 @@ agencyContribution:
     The group sets and can enforce the conditions of its own learning, including against the
     facilitator. That is a small, real experience of negotiating the terms of a shared space rather
     than receiving them.
+principlesForegrounded:
+- "safe-spaces"
+- "collaboration"
 principleAlignment:
-  - principle: safe-spaces
-    how: >-
-      Agreements written by the group, in observable terms, are what a facilitator can point at when
-      a discussion turns difficult, and what a learner can point at when it turns on them.
-  - principle: collaboration
-    how: >-
-      Reconciling many suggestions into one short agreed list is a genuine negotiation, and it happens
-      before the group is asked to negotiate anything harder.
+- principle: "safe-spaces"
+  how: >-
+    The group's agreements, pressed into observable actions like "listen without interrupting", stay
+    on the wall so the facilitator, or a learner, can point at them when a discussion turns raw.
+    Doing this before personal content arrives protects learners in advance.
+- principle: "collaboration"
+  how: >-
+    Learners draw out suggestions, negotiate them into one short list and act agreements out in
+    small groups. Letting learners point at the poster, including at the facilitator, shares
+    authority over the room.
+competencyCodes:
+- "FLC2"
+competencyDevelopment:
+- code: "FLC2"
+  how: >-
+    Turning many suggestions into shared agreements, then holding each other to them, is learners
+    setting up the conditions for everyone to feel part of the group. Revisiting how the group is
+    living by them gives a chance to show this over time.
 relatedSlugs:
   - cf-charged-discussions
   - cf-trauma-sensitive

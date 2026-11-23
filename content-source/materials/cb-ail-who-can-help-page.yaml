@@ -8,7 +8,7 @@ edition: learning-bridge-coxs-bazar
 type: resource
 title: "Who and what can help me"
 summary: >-
-  The person the learner will ask, what they will ask for, and the if–then plan for when something gets in the way.
+  The person the learner will ask, what they will ask for, and the if-then plan for when something gets in the way.
 facilitationContext:
 - group
 - independent
@@ -25,9 +25,32 @@ agencyContribution:
   indicators:
   - power-over-wellbeing-and-self-direction
   how: >-
-    Keeping their own record of what they decided, and why, is what lets a learner carry a goal
-    between sessions without an adult holding it for them.
+    Naming a person to ask, and what to do when something gets in the way, lets the learner keep
+    going by themselves when their usual route is blocked.
+principlesForegrounded:
+- collaboration
+- lifeworthy-competencies
+principleAlignment:
+- principle: collaboration
+  how: >-
+    Learners name a specific person they will ask and what they will ask for, making other
+    people around them part of how they reach their goal.
+- principle: lifeworthy-competencies
+  how: >-
+    The if-then plan, naming what usually stops them and the smaller step they will still take,
+    is a way of handling obstacles that learners can reuse for any goal.
+competencyCodes:
+- FR1
+competencyDevelopment:
+- code: FR1
+  how: >-
+    Naming who they will ask and what they need from that person is identifying a resource for
+    their goal; the committed request on the page is the evidence.
 objectiveIds: [agency-in-learning--o3]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o3
+    how: >-
+      The workbook page for the request a learner commits to: who they will ask, what for, and the if-then plan for when something gets in the way. It records Who and what can help me.
 relatedSlugs: [cb-ail-finding-help-and-resources]
 provenanceNote: >-
   Authored worksheet resource for the Learning Bridge+ (Cox's Bazar) Agency in Learning edition,

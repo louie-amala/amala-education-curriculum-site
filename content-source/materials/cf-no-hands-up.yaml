@@ -34,15 +34,19 @@ agencyContribution:
   how: >-
     When anyone might be asked, every learner stays engaged in the thinking - participation becomes an
     expectation they own, not a performance by the confident few.
+principlesForegrounded:
+- "feedback-and-data"
+- "safe-spaces"
 principleAlignment:
-  - principle: feedback-and-data
-    how: >-
-      Choosing who answers (rather than hearing only volunteers) gives a truer read of what the whole
-      group understands.
-  - principle: safe-spaces
-    how: >-
-      Building a culture where a wrong answer is welcome, and "I don't know" is not the end, is what
-      makes cold-calling safe rather than threatening.
+- principle: "feedback-and-data"
+  how: >-
+    The facilitator poses a question to everyone, gives thinking time, then picks names from a cup,
+    so the answers heard come from across the group rather than from the learners already sure they
+    are right.
+- principle: "safe-spaces"
+  how: >-
+    A culture where a wrong answer is welcome, and a way back in such as "if you did know, what
+    would you say?", is what keeps being chosen at random from feeling like a trap.
 relatedSlugs:
   - cf-make-thinking-visible
   - cf-think-pair-share

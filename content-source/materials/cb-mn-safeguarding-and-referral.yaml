@@ -131,7 +131,12 @@ agencyContribution:
     flinches, teaches the opposite to a whole cohort.
 principlesForegrounded:
 - safe-spaces
-competencyCodes: [FUS1]
+principleAlignment:
+- principle: safe-spaces
+  how: >-
+    The page gives the mentor the confidentiality line to say in the first conversation, the eight steps
+    for staying calm and referring the same day when something is disclosed, the protection risks common
+    in displacement, and a step-back routine for painful topics that are not safeguarding matters.
 objectiveIds: []
 relatedSlugs: [cb-mn-running-mentoring-here, cb-mn-the-conversation, cb-mn-mentor-record, cb-ail-safeguarding-and-protection, cb-rp-safeguarding-and-protection, mentor-respond-to-disclosure, mentor-know-your-safeguarding-policy]
 provenanceNote: >-
