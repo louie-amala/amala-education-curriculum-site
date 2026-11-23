@@ -76,10 +76,10 @@ objectives:
         - Learners gather feedback from peers or community members on their leadership approach.
         - Final products could include project reports, reflection logs, or community presentations highlighting both results and ethical processes.
     competencyEvidence:
-      - { code: FLC1, citedTitle: Ethical actions, condition: "If learners demonstrate consistent application of their moral principles in the project." }
-      - { code: FLC2, citedTitle: Fostering connection and belonging, condition: "If learners create conditions where others feel respected and included in the project." }
+      - { code: FLC1, core: true, citedTitle: Ethical actions, condition: "If learners demonstrate consistent application of their moral principles in the project." }
+      - { code: FLC2, core: true, citedTitle: Fostering connection and belonging, condition: "If learners create conditions where others feel respected and included in the project." }
       - { code: ALC2, citedTitle: Facilitating collaborative decision making, condition: "If learners design inclusive processes for project-related decisions." }
-      - { code: FSL2, citedTitle: Set and pursue goals, condition: "If learners plan and follow through on project milestones." }
+      - { code: FSL2, core: true, citedTitle: Set and pursue goals, condition: "If learners plan and follow through on project milestones." }
 
   - statement: >-
       Positively influence the ability of others to behave and lead more
@@ -97,10 +97,10 @@ objectives:
         - Design and run a short workshop, campaign, or awareness activity promoting ethical leadership.
         - Products could include campaign materials, workshop resources, or video testimonials from peers.
     competencyEvidence:
-      - { code: FLC3, citedTitle: Influential communication, condition: "If learners use persuasive and responsible communication to encourage ethical behaviour." }
-      - { code: ALC1, citedTitle: Empowering others to lead, condition: "If learners equip peers with confidence and skills to take leadership roles." }
+      - { code: FLC3, core: true, citedTitle: Influential communication, condition: "If learners use persuasive and responsible communication to encourage ethical behaviour." }
+      - { code: ALC1, core: true, citedTitle: Empowering others to lead, condition: "If learners equip peers with confidence and skills to take leadership roles." }
       - { code: ALC3, citedTitle: Conflict transformation, condition: "If learners model ethical approaches to resolving disagreements." }
-      - { code: ALC4, citedTitle: Inspiring others, condition: "If learners motivate peers to take ethical action." }
+      - { code: ALC4, core: true, citedTitle: Inspiring others, condition: "If learners motivate peers to take ethical action." }
       - { code: FUS2, citedTitle: Understanding other people, condition: "If learners demonstrate insight into what influences others' behaviour and use this to support ethical growth." }
 
 principleMappings:

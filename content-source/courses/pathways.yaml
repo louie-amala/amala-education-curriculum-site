@@ -57,9 +57,9 @@ objectives:
         - Lead group discussions and peer feedback sessions to help learners refine their choices.
         - Support learners to apply to pathways they are interested in.
     competencyEvidence:
-      - { code: FSL1, citedTitle: Self-reflection, condition: "If learners reflect on their personal strengths, interests, and goals." }
-      - { code: FSL2, citedTitle: Set and pursue goals, condition: "If learners establish clear objectives for their next steps." }
-      - { code: FUS1, citedTitle: Developing self-awareness, condition: "If learners connect pathway opportunities to contextual realities." }
+      - { code: FSL1, core: true, citedTitle: Self-reflection, condition: "If learners reflect on their personal strengths, interests, and goals." }
+      - { code: FSL2, core: true, citedTitle: Set and pursue goals, condition: "If learners establish clear objectives for their next steps." }
+      - { code: FUS1, core: true, citedTitle: Developing self-awareness, condition: "If learners connect pathway opportunities to contextual realities." }
       - { code: FPS1, citedTitle: Adaptable thinking, condition: "If learners adapt their plans when faced with constraints or new information." }
 
   - statement: >-
@@ -80,10 +80,10 @@ objectives:
         - Provide access to short courses, tutorials, or practice tasks linked to pathway-specific skills.
         - Encourage learners to document progress in a skills log or reflection journal.
     competencyEvidence:
-      - { code: FSL2, citedTitle: Set and pursue goals, condition: "If learners set clear skill development targets and take deliberate steps toward them." }
-      - { code: FSL3, citedTitle: Engage in continuous learning, condition: "If learners actively participate in formal or informal learning to build pathway-specific skills." }
+      - { code: FSL2, core: true, citedTitle: Set and pursue goals, condition: "If learners set clear skill development targets and take deliberate steps toward them." }
+      - { code: FSL3, core: true, citedTitle: Engage in continuous learning, condition: "If learners actively participate in formal or informal learning to build pathway-specific skills." }
       - { code: ASL1, citedTitle: Using feedback, condition: "If learners use feedback to refine their skills over time." }
-      - { code: FR2, citedTitle: Utilising resources, condition: "If learners make purposeful use of tools, mentors, or learning opportunities to close skill gaps." }
+      - { code: FR2, core: true, citedTitle: Utilising resources, condition: "If learners make purposeful use of tools, mentors, or learning opportunities to close skill gaps." }
 
   - statement: >-
       Develop transferable skills that strengthen learners' ability to access
@@ -126,9 +126,9 @@ objectives:
         - Provide opportunities for learners to contribute value to their networks (e.g., sharing information, offering peer support, volunteering).
         - Include reflection tasks where learners evaluate how they used and contributed to resources and networks.
     competencyEvidence:
-      - { code: FR1, citedTitle: Identifying resources, condition: "If learners identify people, materials, and opportunities that can support their progress." }
-      - { code: FR2, citedTitle: Utilising resources, condition: "If learners make effective and ethical use of available supports." }
-      - { code: AR1, citedTitle: Expanding resources, condition: "If learners grow their networks to access new opportunities." }
+      - { code: FR1, core: true, citedTitle: Identifying resources, condition: "If learners identify people, materials, and opportunities that can support their progress." }
+      - { code: FR2, core: true, citedTitle: Utilising resources, condition: "If learners make effective and ethical use of available supports." }
+      - { code: AR1, core: true, citedTitle: Expanding resources, condition: "If learners grow their networks to access new opportunities." }
       - { code: ALC2, citedTitle: Facilitating collaborative decision making, condition: "If learners strengthen relationships by contributing positively to their networks." }
       - { code: ASL1, citedTitle: Using feedback, condition: "If learners use insights from mentors, peers, or community contacts to improve their approach." }
 
@@ -149,9 +149,9 @@ objectives:
         - Encourage learners to adapt their portfolio for different applications (e.g., a university admission vs. a job application).
         - Provide opportunities for learners to record short reflections explaining why specific evidence was included.
     competencyEvidence:
-      - { code: FSL1, citedTitle: Self-reflection, condition: "If learners evaluate their own work and justify evidence selection." }
-      - { code: FSL3, citedTitle: Engage in continuous learning, condition: "If learners document growth and adapt their portfolio over time." }
-      - { code: ASL1, citedTitle: Using feedback, condition: "If learners refine portfolio content based on peer or mentor input." }
+      - { code: FSL1, core: true, citedTitle: Self-reflection, condition: "If learners evaluate their own work and justify evidence selection." }
+      - { code: FSL3, core: true, citedTitle: Engage in continuous learning, condition: "If learners document growth and adapt their portfolio over time." }
+      - { code: ASL1, core: true, citedTitle: Using feedback, condition: "If learners refine portfolio content based on peer or mentor input." }
       - { code: AR3, citedTitle: Resilience, condition: "If learners respond to rejection or feedback by improving their portfolio and reapplying." }
 
 principleMappings:

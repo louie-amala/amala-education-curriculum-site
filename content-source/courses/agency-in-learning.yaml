@@ -172,9 +172,9 @@ objectives:
         - A feedback conversation with a mentor, and acting on what is discussed.
         - An end-of-course reflection on growth against the original goals.
     competencyEvidence:
-      - { code: FSL2, citedTitle: Set and pursue goals, condition: "If learners track progress and sustain deliberate steps towards their goals over time." }
-      - { code: FSL1, citedTitle: Self-reflection, condition: "If learners reflect on their growth and use it to plan further progress." }
-      - { code: ASL1, citedTitle: Using feedback, condition: "If learners assess feedback from others and apply relevant insights to improve." }
+      - { code: FSL2, core: true, citedTitle: Set and pursue goals, condition: "If learners track progress and sustain deliberate steps towards their goals over time." }
+      - { code: FSL1, core: true, citedTitle: Self-reflection, condition: "If learners reflect on their growth and use it to plan further progress." }
+      - { code: ASL1, core: true, citedTitle: Using feedback, condition: "If learners assess feedback from others and apply relevant insights to improve." }
       - { code: FPS1, citedTitle: Adaptable thinking, condition: "If learners adjust their goals or plans in response to progress and feedback." }
 
 principleMappings:

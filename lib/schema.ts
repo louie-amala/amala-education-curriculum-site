@@ -80,6 +80,10 @@ export const CompetencyEvidenceSchema = z.object({
   code: z.string(),
   citedTitle: z.string().nullable().optional(),
   condition: z.string(),
+  // Marks one of the (at most three) competencies this objective mainly develops. Course and
+  // objective pages lead with these and fold the rest. Objectives with three or fewer
+  // competencies need no marks: all of them count as core.
+  core: z.boolean().optional(),
 });
 
 export const ObjectiveSchema = z.object({

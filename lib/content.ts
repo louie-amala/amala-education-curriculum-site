@@ -186,6 +186,23 @@ export function getObjectiveById(id: string) {
 export function getCourseObjectives(course: Course): ObjectiveEntity[] {
   return objectiveEntities.filter((o) => o.course.id === course.id);
 }
+// Split an objective's competency evidence into the (up to three) it mainly develops and the rest.
+// Uses the authored `core` marks; with none, falls back to the first three in authored order.
+// An anchored course's main competency always leads the core list when the objective cites it.
+export function splitObjectiveEvidence<E extends { code: string; core?: boolean }>(
+  evidence: E[],
+  anchorCode?: string,
+): { core: E[]; other: E[] } {
+  const marked = evidence.some((e) => e.core);
+  let core = marked ? evidence.filter((e) => e.core) : evidence.slice(0, 3);
+  if (anchorCode) {
+    const a = evidence.find((e) => e.code === anchorCode);
+    if (a) core = [a, ...core.filter((e) => e !== a)];
+  }
+  const other = evidence.filter((e) => !core.includes(e));
+  return { core, other };
+}
+
 export function objectiveId(courseId: string, index1: number) {
   return `${courseId}--o${index1}`;
 }
@@ -566,6 +583,16 @@ export function validateGraph(): ValidationReport {
   const validPrincipleIds = new Set(principles.map((p) => p.id));
 
   for (const course of courses) {
+    course.objectives.forEach((obj, i) => {
+      const coreCount = obj.competencyEvidence.filter((e) => e.core).length;
+      if (coreCount > 3) {
+        errors.push(`Course "${course.id}" objective ${i + 1} marks ${coreCount} competencies core; at most 3.`);
+      } else if (coreCount === 0 && obj.competencyEvidence.length > 3) {
+        warnings.push(
+          `Course "${course.id}" objective ${i + 1} has ${obj.competencyEvidence.length} competencies but none marked core; showing the first three.`,
+        );
+      }
+    });
     for (const obj of course.objectives) {
       for (const ev of obj.competencyEvidence) {
         const comp = competencyByCode.get(ev.code);

@@ -50,9 +50,9 @@ objectives:
         - Learners could investigate financial topics such as interest, inflation, or currency conversion and how they affect everyday life.
         - Learners could present short reflections or visual guides explaining how they used maths to solve a problem that mattered to them.
     competencyEvidence:
-      - { code: FTS1, citedTitle: Utilising Technology, condition: "If learners use digital or technological tools (e.g. calculators, spreadsheets, or measurement apps) to solve problems." }
-      - { code: FTS3, citedTitle: Gather and organise data, condition: "If learners collect and organise numerical information to support everyday decisions." }
-      - { code: APS2, citedTitle: Evidence informed decision making, condition: "If learners use calculations to justify choices in personal or community contexts." }
+      - { code: FTS1, core: true, citedTitle: Utilising Technology, condition: "If learners use digital or technological tools (e.g. calculators, spreadsheets, or measurement apps) to solve problems." }
+      - { code: FTS3, core: true, citedTitle: Gather and organise data, condition: "If learners collect and organise numerical information to support everyday decisions." }
+      - { code: APS2, core: true, citedTitle: Evidence informed decision making, condition: "If learners use calculations to justify choices in personal or community contexts." }
       - { code: FSL2, citedTitle: Set and pursue goals, condition: "If learners plan, act, and reflect on how they use mathematics to meet real needs." }
       - { code: FLC1, citedTitle: Ethical actions, condition: "If learners apply mathematical reasoning to make fair or responsible use of resources." }
 
@@ -74,10 +74,10 @@ objectives:
         - Learners could model probabilities or scenarios to discuss risk or fairness in real-world decisions.
         - Learners could reflect in writing or discussion on what the data suggests about fairness, opportunity, or responsibility.
     competencyEvidence:
-      - { code: FTS3, citedTitle: Gather and organise data, condition: "If learners collect and categorise primary or secondary quantitative data." }
-      - { code: ATS1, citedTitle: Analyze and Interpret Data, condition: "If learners examine and visualise data to uncover patterns and generate insights." }
+      - { code: FTS3, core: true, citedTitle: Gather and organise data, condition: "If learners collect and categorise primary or secondary quantitative data." }
+      - { code: ATS1, core: true, citedTitle: Analyze and Interpret Data, condition: "If learners examine and visualise data to uncover patterns and generate insights." }
       - { code: FTS2, citedTitle: Science informed action, condition: "If learners use quantitative understanding of systems to make better-informed decisions." }
-      - { code: APS2, citedTitle: Evidence informed decision making, condition: "If learners apply insights from data to support ethical and reasoned conclusions." }
+      - { code: APS2, core: true, citedTitle: Evidence informed decision making, condition: "If learners apply insights from data to support ethical and reasoned conclusions." }
       - { code: FLC1, citedTitle: Ethical actions, condition: "If learners recognise bias, limitations, or fairness issues when interpreting and presenting data." }
 
   - statement: >-
@@ -97,11 +97,11 @@ objectives:
         - Learners could gather feedback from peers or audiences on clarity and persuasiveness, refining their approach.
         - Learners could produce a reflective commentary linking their communication choices to ethical and social impact.
     competencyEvidence:
-      - { code: ATS1, citedTitle: Analyze and Interpret Data, condition: "If learners interpret and present data to support understanding or advocacy." }
-      - { code: ATS2, citedTitle: Science communication, condition: "If learners use quantitative evidence to positively influence others' thinking or behaviour." }
+      - { code: ATS1, core: true, citedTitle: Analyze and Interpret Data, condition: "If learners interpret and present data to support understanding or advocacy." }
+      - { code: ATS2, core: true, citedTitle: Science communication, condition: "If learners use quantitative evidence to positively influence others' thinking or behaviour." }
       - { code: FTS1, citedTitle: Utilising Technology, condition: "If learners use digital or visual tools to create accurate and engaging data presentations." }
       - { code: APS2, citedTitle: Evidence informed decision making, condition: "If learners integrate data and reasoning into persuasive, ethical communication." }
-      - { code: FLC3, citedTitle: Influential communication, condition: "If learners communicate quantitative reasoning clearly and compellingly to diverse audiences." }
+      - { code: FLC3, core: true, citedTitle: Influential communication, condition: "If learners communicate quantitative reasoning clearly and compellingly to diverse audiences." }
 
 principleMappings:
   # Guide lists 8 principles (see sourceIssues). Stored in guide order.

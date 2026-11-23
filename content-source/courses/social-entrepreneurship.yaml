@@ -49,9 +49,9 @@ objectives:
         - Learners prepare a research report or presentation and share it with classmates or community members.
         - Products could include posters, infographics, presentations or short videos summarising research findings.
     competencyEvidence:
-      - { code: FSI1, citedTitle: Investigate real-world issues, condition: "If learners conduct primary and secondary research into a social or environmental challenge." }
-      - { code: FPS2, citedTitle: Evaluating sources, condition: "If learners assess the credibility and reliability of sources during their research." }
-      - { code: FPS3, citedTitle: Identifying contributing factors, condition: "If learners identify, with evidence, the people, systems, and activities contributing to the challenge." }
+      - { code: FSI1, core: true, citedTitle: Investigate real-world issues, condition: "If learners conduct primary and secondary research into a social or environmental challenge." }
+      - { code: FPS2, core: true, citedTitle: Evaluating sources, condition: "If learners assess the credibility and reliability of sources during their research." }
+      - { code: FPS3, core: true, citedTitle: Identifying contributing factors, condition: "If learners identify, with evidence, the people, systems, and activities contributing to the challenge." }
       - { code: FLC1, citedTitle: Ethical actions, condition: "If learners consider the ethics of their primary research methods." }
       - { code: FTS3, citedTitle: Gather and organise data, condition: "If learners collect and structure data to better understand the challenge." }
       - { code: APS3, citedTitle: Pattern identification, condition: "If learners recognise patterns or trends from the data they have collected." }
@@ -77,9 +77,9 @@ objectives:
         - Refinement cycles leading to a clear social enterprise concept statement or prototype.
         - Participants might also explore how they can contribute effectively to existing social enterprises.
     competencyEvidence:
-      - { code: FSI2, citedTitle: Ideate sustainable solutions, condition: "If learners generate ideas for revenue-generating products or services that address a challenge." }
-      - { code: FSI3, citedTitle: Pilot sustainable solutions, condition: "If learners test elements of their proposed social enterprise with potential users." }
-      - { code: FLC1, citedTitle: Ethical actions, condition: "If learners explain how their enterprise concept is ethical and responsible." }
+      - { code: FSI2, core: true, citedTitle: Ideate sustainable solutions, condition: "If learners generate ideas for revenue-generating products or services that address a challenge." }
+      - { code: FSI3, core: true, citedTitle: Pilot sustainable solutions, condition: "If learners test elements of their proposed social enterprise with potential users." }
+      - { code: FLC1, core: true, citedTitle: Ethical actions, condition: "If learners explain how their enterprise concept is ethical and responsible." }
       - { code: FTS1, citedTitle: Utilising Technology, condition: "If learners make use of existing technology to develop their enterprise." }
       - { code: FTS2, citedTitle: Science informed action, condition: "If learners apply scientific understanding to inform their enterprise idea." }
       - { code: ATS3, citedTitle: Technological innovation, condition: "If learners create or adapt a new technological solution for their enterprise." }
@@ -105,10 +105,10 @@ objectives:
         - Final showcase where learners pitch their idea to an external or community audience.
     competencyEvidence:
       - { code: FR1, citedTitle: Identifying resources, condition: "If learners identify the types of support, people, and opportunities needed to advance their enterprise." }
-      - { code: FR2, citedTitle: Utilising resources, condition: "If learners make effective and ethical use of networks, partnerships, and resources to promote their enterprise." }
+      - { code: FR2, core: true, citedTitle: Utilising resources, condition: "If learners make effective and ethical use of networks, partnerships, and resources to promote their enterprise." }
       - { code: AR1, citedTitle: Expanding resources, condition: "If learners expand their networks to reach new supporters or investors." }
-      - { code: ASI3, citedTitle: Attract support and investment, condition: "If learners successfully persuade individuals or organisations to support their enterprise." }
-      - { code: FLC3, citedTitle: Influential communication, condition: "If learners adapt their communication to persuade different audiences." }
+      - { code: ASI3, core: true, citedTitle: Attract support and investment, condition: "If learners successfully persuade individuals or organisations to support their enterprise." }
+      - { code: FLC3, core: true, citedTitle: Influential communication, condition: "If learners adapt their communication to persuade different audiences." }
       - { code: FPS1, citedTitle: Adaptable thinking, condition: "If learners demonstrate flexibility in how they pitch or refine their enterprise concept." }
       - { code: ALC4, citedTitle: Inspiring others, condition: "If learners motivate others to commit to or champion their enterprise." }
       - { code: ATS2, citedTitle: Science communication, condition: "If learners use scientific understanding to strengthen their persuasive arguments." }

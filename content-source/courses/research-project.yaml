@@ -122,9 +122,9 @@ objectives:
         - Community interviews and surveys to gather local perspectives.
         - Building an evidence log or annotated bibliography while doing secondary research.
     competencyEvidence:
-      - { code: FSI1, citedTitle: Investigate real-world issues, condition: "If learners plan and carry out primary and secondary research into the challenge." }
-      - { code: FTS3, citedTitle: Gather and organise data, condition: "If learners collect and organise primary, secondary, qualitative, and quantitative data about the challenge." }
-      - { code: FLC1, citedTitle: Ethical actions, condition: "If learners plan and conduct their research ethically, considering consent, privacy, and the safety of participants." }
+      - { code: FSI1, core: true, citedTitle: Investigate real-world issues, condition: "If learners plan and carry out primary and secondary research into the challenge." }
+      - { code: FTS3, core: true, citedTitle: Gather and organise data, condition: "If learners collect and organise primary, secondary, qualitative, and quantitative data about the challenge." }
+      - { code: FLC1, core: true, citedTitle: Ethical actions, condition: "If learners plan and conduct their research ethically, considering consent, privacy, and the safety of participants." }
       - { code: FPS2, citedTitle: Evaluating sources, condition: "If learners assess the credibility and reliability of the secondary sources they choose to use." }
 
   - statement: >-
@@ -153,10 +153,10 @@ objectives:
         - Sorting and theming data to surface patterns and contributing factors.
         - Drafting an "insights statement" - what the evidence shows and why it matters.
     competencyEvidence:
-      - { code: FSI1, citedTitle: Investigate real-world issues, condition: "If learners interpret their research to develop actionable insights into the challenge." }
+      - { code: FSI1, core: true, citedTitle: Investigate real-world issues, condition: "If learners interpret their research to develop actionable insights into the challenge." }
       - { code: FPS2, citedTitle: Evaluating sources, condition: "If learners judge the credibility and reliability of their sources before relying on them." }
-      - { code: FPS3, citedTitle: Identifying contributing factors, condition: "If learners establish, with evidence, the factors contributing to the challenge." }
-      - { code: ATS1, citedTitle: Analyze and Interpret Data, condition: "If learners analyse and interpret the data they have gathered to uncover patterns and generate insights." }
+      - { code: FPS3, core: true, citedTitle: Identifying contributing factors, condition: "If learners establish, with evidence, the factors contributing to the challenge." }
+      - { code: ATS1, core: true, citedTitle: Analyze and Interpret Data, condition: "If learners analyse and interpret the data they have gathered to uncover patterns and generate insights." }
       - { code: APS3, citedTitle: Pattern identification, condition: "If learners identify trends or relationships in the data they have collected." }
 
   - statement: >-
@@ -185,9 +185,9 @@ objectives:
         - Sharing findings with classmates or community members and taking questions.
         - A structured reflection on the inquiry and the learner's growth as a researcher.
     competencyEvidence:
-      - { code: FSI1, citedTitle: Investigate real-world issues, condition: "If learners communicate the actionable insights from their investigation to an audience." }
-      - { code: FLC3, citedTitle: Influential communication, condition: "If learners communicate their findings in a way that generates interest and understanding." }
-      - { code: FPS1, citedTitle: Adaptable thinking, condition: "If learners adapt how they present their findings to suit different audiences." }
+      - { code: FSI1, core: true, citedTitle: Investigate real-world issues, condition: "If learners communicate the actionable insights from their investigation to an audience." }
+      - { code: FLC3, core: true, citedTitle: Influential communication, condition: "If learners communicate their findings in a way that generates interest and understanding." }
+      - { code: FPS1, core: true, citedTitle: Adaptable thinking, condition: "If learners adapt how they present their findings to suit different audiences." }
       - { code: FSL1, citedTitle: Self-reflection, condition: "If learners reflect on their research process, identifying strengths and areas for development." }
 
 principleMappings:

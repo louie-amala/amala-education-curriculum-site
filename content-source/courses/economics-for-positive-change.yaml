@@ -50,10 +50,10 @@ objectives:
         - Compare findings with the Doughnut Economics framework and discuss where local life sits within or beyond the safe and just space
         - Facilitate a short group discussion or forum to share findings and refine the collective map
     competencyEvidence:
-      - { code: FSI1, citedTitle: Investigate real-world issues, condition: "If learners analyse interactions within local economic systems." }
-      - { code: FPS3, citedTitle: Identifying contributing factors, condition: "If learners have problems in local economic activity." }
+      - { code: FSI1, core: true, citedTitle: Investigate real-world issues, condition: "If learners analyse interactions within local economic systems." }
+      - { code: FPS3, core: true, citedTitle: Identifying contributing factors, condition: "If learners have problems in local economic activity." }
       - { code: FSL3, citedTitle: Engage in continuous learning, condition: "If learners build understanding through inquiry and dialogue." }
-      - { code: FLC2, citedTitle: Fostering connection and belonging, condition: "If learners engage others in building shared understanding." }
+      - { code: FLC2, core: true, citedTitle: Fostering connection and belonging, condition: "If learners engage others in building shared understanding." }
 
   - statement: >-
       Develop and test initiatives to shape local economic systems to better meet
@@ -76,10 +76,10 @@ objectives:
         - Document learning through journals, photos, or short videos and link reflections to regenerative principles
         - Facilitate peer feedback sessions to evaluate how well initiatives address human needs within ecological limits
     competencyEvidence:
-      - { code: FSI3, citedTitle: Pilot sustainable solutions, condition: "If learners design, prototype, and test initiatives for regenerative change." }
-      - { code: APS2, citedTitle: Evidence informed decision making, condition: "If learners use data and feedback to improve initiatives." }
+      - { code: FSI3, core: true, citedTitle: Pilot sustainable solutions, condition: "If learners design, prototype, and test initiatives for regenerative change." }
+      - { code: APS2, core: true, citedTitle: Evidence informed decision making, condition: "If learners use data and feedback to improve initiatives." }
       - { code: FSL2, citedTitle: Set and pursue goals, condition: "If learners take deliberate action to achieve sustainable outcomes." }
-      - { code: FLC1, citedTitle: Ethical actions, condition: "If learners design solutions that balance human wellbeing and planetary health." }
+      - { code: FLC1, core: true, citedTitle: Ethical actions, condition: "If learners design solutions that balance human wellbeing and planetary health." }
 
   - statement: >-
       Engage and convince others to support, collaborate on, and/or co-create
@@ -102,11 +102,11 @@ objectives:
         - Host a dialogue circle or World Café inviting others to contribute ideas and commitments
         - Share a final reflection on what collective action can achieve and how values shape influence
     competencyEvidence:
-      - { code: FLC3, citedTitle: Influential communication, condition: "If learners communicate effectively to mobilise others." }
-      - { code: ALC2, citedTitle: Facilitating collaborative decision making, condition: "If learners support constructive cooperation among stakeholders." }
+      - { code: FLC3, core: true, citedTitle: Influential communication, condition: "If learners communicate effectively to mobilise others." }
+      - { code: ALC2, core: true, citedTitle: Facilitating collaborative decision making, condition: "If learners support constructive cooperation among stakeholders." }
       - { code: APS2, citedTitle: Evidence informed decision making, condition: "If learners use reasoning and data to strengthen their case for support." }
       - { code: FLC1, citedTitle: Ethical actions, condition: "If learners advocate transparently and responsibly." }
-      - { code: FLC2, citedTitle: Fostering connection and belonging, condition: "If learners strengthen community ownership of change." }
+      - { code: FLC2, core: true, citedTitle: Fostering connection and belonging, condition: "If learners strengthen community ownership of change." }
 
 principleMappings:
   # Guide lists 8 principles (see sourceIssues). Stored in guide order.

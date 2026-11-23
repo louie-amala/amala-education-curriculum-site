@@ -108,10 +108,10 @@ objectives:
         - Reflective writing on how identity shapes understanding of violence
         - Collaborative presentation synthesising collective understanding
     competencyEvidence:
-      - { code: FSI1, citedTitle: Investigate real-world issues, condition: "If learners conduct primary and secondary research into the causes of violence in a particular context." }
-      - { code: FPS3, citedTitle: Identifying contributing factors, condition: "If learners establish, with evidence, the people, activities, and/or systems that contribute to violence." }
+      - { code: FSI1, core: true, citedTitle: Investigate real-world issues, condition: "If learners conduct primary and secondary research into the causes of violence in a particular context." }
+      - { code: FPS3, core: true, citedTitle: Identifying contributing factors, condition: "If learners establish, with evidence, the people, activities, and/or systems that contribute to violence." }
       - { code: FUS2, citedTitle: Understanding other people, condition: "If learners identify factors influencing the behaviour of others in contexts of violence." }
-      - { code: FUS3, citedTitle: Exploring other cultures, condition: "If learners explore cultural beliefs, values, or behaviours that help explain causes of violence." }
+      - { code: FUS3, core: true, citedTitle: Exploring other cultures, condition: "If learners explore cultural beliefs, values, or behaviours that help explain causes of violence." }
       - { code: FSL1, citedTitle: Self-reflection, condition: "If learners explain how their own perspectives and experiences influence their understanding of violence." }
       - { code: FLC3, citedTitle: Influential communication, condition: "If learners contribute effectively to group dialogue to build a collective understanding." }
 
@@ -143,9 +143,9 @@ objectives:
         - Reflection journals / video logs on community influence
         - Final "idea profile" or portfolio entry
     competencyEvidence:
-      - { code: FSI2, citedTitle: Ideate sustainable solutions, condition: "If learners generate and develop multiple ideas to address causes of violence." }
-      - { code: FSI3, citedTitle: Pilot sustainable solutions, condition: "If learners test elements of their ideas on a small scale and gather data for improvements." }
-      - { code: FLC1, citedTitle: Ethical actions, condition: "If learners demonstrate consideration of ethical implications in the development and testing of ideas." }
+      - { code: FSI2, core: true, citedTitle: Ideate sustainable solutions, condition: "If learners generate and develop multiple ideas to address causes of violence." }
+      - { code: FSI3, core: true, citedTitle: Pilot sustainable solutions, condition: "If learners test elements of their ideas on a small scale and gather data for improvements." }
+      - { code: FLC1, core: true, citedTitle: Ethical actions, condition: "If learners demonstrate consideration of ethical implications in the development and testing of ideas." }
       - { code: ASL1, citedTitle: Using feedback, condition: "If learners refine their ideas by applying relevant feedback and insights, especially from community members." }
       - { code: FPS1, citedTitle: Adaptable thinking, condition: "If learners adjust their approaches when ideas don't work as expected." }
       - { code: FPS2, citedTitle: Evaluating sources, condition: "If learners assess the credibility and usefulness of perspectives from different stakeholders." }
@@ -174,9 +174,9 @@ objectives:
         - Ethical communication workshops (respect, inclusion, transparency)
         - Final "support pitch" (poster, speech, community forum, or video)
     competencyEvidence:
-      - { code: FLC2, citedTitle: Fostering connection and belonging, condition: "If learners create conditions where others feel included in dialogue about addressing violence." }
-      - { code: FLC3, citedTitle: Influential communication, condition: "If learners generate enthusiasm and commitment for their ideas in an ethical way." }
-      - { code: ALC2, citedTitle: Facilitating collaborative decision making, condition: "If learners enable others to contribute to shaping or refining the idea." }
+      - { code: FLC2, core: true, citedTitle: Fostering connection and belonging, condition: "If learners create conditions where others feel included in dialogue about addressing violence." }
+      - { code: FLC3, core: true, citedTitle: Influential communication, condition: "If learners generate enthusiasm and commitment for their ideas in an ethical way." }
+      - { code: ALC2, core: true, citedTitle: Facilitating collaborative decision making, condition: "If learners enable others to contribute to shaping or refining the idea." }
       - { code: ASL1, citedTitle: Using feedback, condition: "If learners respond to and apply input from stakeholders to improve their ideas." }
       - { code: FUS2, citedTitle: Understanding other people, condition: "If learners recognise and incorporate the perspectives of others into their communication." }
       - { code: AUS2, citedTitle: Intercultural understanding, condition: "If learners adapt communication to work constructively across cultural differences." }

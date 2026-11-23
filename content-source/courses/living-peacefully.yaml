@@ -47,9 +47,9 @@ objectives:
         - Discuss how culture and social norms influence emotional expression and coping strategies.
         - Develop a personal peace plan identifying triggers, early warning signs, and actions for maintaining calm and living according to their values.
     competencyEvidence:
-      - { code: FSL1, citedTitle: Self-reflection, condition: "If learners analyse their emotions, thoughts, and behaviours." }
-      - { code: FSL2, citedTitle: Set and pursue goals, condition: "If learners set and act on intentions to strengthen wellbeing." }
-      - { code: FLC1, citedTitle: Ethical actions, condition: "If learners make choices aligned with personal values." }
+      - { code: FSL1, core: true, citedTitle: Self-reflection, condition: "If learners analyse their emotions, thoughts, and behaviours." }
+      - { code: FSL2, core: true, citedTitle: Set and pursue goals, condition: "If learners set and act on intentions to strengthen wellbeing." }
+      - { code: FLC1, core: true, citedTitle: Ethical actions, condition: "If learners make choices aligned with personal values." }
       - { code: FUS1, citedTitle: Developing self-awareness, condition: "If learners recognise how experiences and identity shape perspectives." }
       - { code: ATS2, citedTitle: Science communication, condition: "If learners use their understanding of basic neuroscience to positively influence the behaviour of others." }
 
@@ -71,9 +71,9 @@ objectives:
         - Analyse examples of cooperation or dialogue between people or groups with differing beliefs.
         - Produce a short guide, infographic, or skit that demonstrates effective listening and constructive dialogue.
     competencyEvidence:
-      - { code: FLC2, citedTitle: Fostering connection and belonging, condition: "If learners build inclusive relationships." }
-      - { code: FLC3, citedTitle: Influential communication, condition: "If learners communicate effectively and respectfully." }
-      - { code: FUS2, citedTitle: Understanding other people, condition: "If learners demonstrate empathy and perspective-taking." }
+      - { code: FLC2, core: true, citedTitle: Fostering connection and belonging, condition: "If learners build inclusive relationships." }
+      - { code: FLC3, core: true, citedTitle: Influential communication, condition: "If learners communicate effectively and respectfully." }
+      - { code: FUS2, core: true, citedTitle: Understanding other people, condition: "If learners demonstrate empathy and perspective-taking." }
       - { code: AUS2, citedTitle: Intercultural understanding, condition: "If learners recognise and navigate cultural and belief-based differences." }
       - { code: FLC1, citedTitle: Ethical actions, condition: "If learners act with integrity and fairness when faced with conflict." }
 
@@ -95,9 +95,9 @@ objectives:
         - Design and implement a small collective action (e.g., art project, service activity, shared dialogue) that strengthens relationships and shared purpose.
         - Produce a reflection or presentation analysing the effects of their action on understanding and cooperation.
     competencyEvidence:
-      - { code: FLC2, citedTitle: Fostering connection and belonging, condition: "If learners help create inclusive environments." }
-      - { code: ALC2, citedTitle: Facilitating collaborative decision making, condition: "If learners support dialogue and cooperation between others." }
-      - { code: AUS2, citedTitle: Intercultural understanding, condition: "If learners apply understanding to strengthen cooperation across difference." }
+      - { code: FLC2, core: true, citedTitle: Fostering connection and belonging, condition: "If learners help create inclusive environments." }
+      - { code: ALC2, core: true, citedTitle: Facilitating collaborative decision making, condition: "If learners support dialogue and cooperation between others." }
+      - { code: AUS2, core: true, citedTitle: Intercultural understanding, condition: "If learners apply understanding to strengthen cooperation across difference." }
       - { code: FLC1, citedTitle: Ethical actions, condition: "If learners take action guided by fairness, compassion, and shared values." }
       - { code: APS1, citedTitle: Addressing unintended consequences, condition: "If learners consider the effects of their actions on relationships and communities." }
 

@@ -79,10 +79,10 @@ objectives:
         - Completion of a PIP planning template outlining the chosen focus, rationale, and intended direction.
         - Submission or sharing of a short "Project Focus Statement."
     competencyEvidence:
-      - { code: FSL1, citedTitle: Self-reflection, condition: "If learners identify and analyse their interests, strengths, and goals." }
-      - { code: FSI1, citedTitle: Investigate real-world issues, condition: "If learners explore challenges or opportunities relevant to themselves or their community." }
+      - { code: FSL1, core: true, citedTitle: Self-reflection, condition: "If learners identify and analyse their interests, strengths, and goals." }
+      - { code: FSI1, core: true, citedTitle: Investigate real-world issues, condition: "If learners explore challenges or opportunities relevant to themselves or their community." }
       - { code: FR1, citedTitle: Identifying resources, condition: "If learners identify people, materials, or opportunities that could support their PIP." }
-      - { code: FLC1, citedTitle: Ethical actions, condition: "If learners consider whether their chosen focus is responsible and appropriate for their context." }
+      - { code: FLC1, core: true, citedTitle: Ethical actions, condition: "If learners consider whether their chosen focus is responsible and appropriate for their context." }
 
   - statement: >-
       Investigate the chosen focus area to build understanding and identify
@@ -102,9 +102,9 @@ objectives:
         - Sharing insights in group discussions or progress updates.
         - Documenting learning through a research summary or reflective journal entry.
     competencyEvidence:
-      - { code: FSI1, citedTitle: Investigate real-world issues, condition: "If learners conduct structured research or inquiry." }
-      - { code: FPS2, citedTitle: Evaluating sources, condition: "If learners assess the credibility of information or perspectives." }
-      - { code: FUS2, citedTitle: Understanding other people, condition: "If learners consider perspectives or experiences of others." }
+      - { code: FSI1, core: true, citedTitle: Investigate real-world issues, condition: "If learners conduct structured research or inquiry." }
+      - { code: FPS2, core: true, citedTitle: Evaluating sources, condition: "If learners assess the credibility of information or perspectives." }
+      - { code: FUS2, core: true, citedTitle: Understanding other people, condition: "If learners consider perspectives or experiences of others." }
       - { code: FSL3, citedTitle: Engage in continuous learning, condition: "If learners demonstrate curiosity and persistence in developing understanding." }
 
   - statement: >-
@@ -125,10 +125,10 @@ objectives:
         - Risk and ethics discussions to assess appropriateness and feasibility.
         - Updating and submitting a refined project plan.
     competencyEvidence:
-      - { code: FSI2, citedTitle: Ideate sustainable solutions, condition: "If learners generate and evaluate ideas to guide their project." }
-      - { code: FR2, citedTitle: Utilising resources, condition: "If learners plan effective and ethical use of available resources." }
+      - { code: FSI2, core: true, citedTitle: Ideate sustainable solutions, condition: "If learners generate and evaluate ideas to guide their project." }
+      - { code: FR2, core: true, citedTitle: Utilising resources, condition: "If learners plan effective and ethical use of available resources." }
       - { code: FPS1, citedTitle: Adaptable thinking, condition: "If learners consider multiple possible paths forward." }
-      - { code: FLC1, citedTitle: Ethical actions, condition: "If learners design their approach responsibly and safely." }
+      - { code: FLC1, core: true, citedTitle: Ethical actions, condition: "If learners design their approach responsibly and safely." }
 
   - statement: >-
       Take action, test their approach, and adapt through reflection and feedback.
@@ -147,9 +147,9 @@ objectives:
         - Midpoint reflection or presentation to share learning so far.
         - Updates to the project plan showing adjustments made.
     competencyEvidence:
-      - { code: FSI3, citedTitle: Pilot sustainable solutions, condition: "If learners test and adapt parts of their approach." }
-      - { code: ASL1, citedTitle: Using feedback, condition: "If learners reflect on and apply input from others." }
-      - { code: AR3, citedTitle: Resilience, condition: "If learners persist and adjust when faced with obstacles." }
+      - { code: FSI3, core: true, citedTitle: Pilot sustainable solutions, condition: "If learners test and adapt parts of their approach." }
+      - { code: ASL1, core: true, citedTitle: Using feedback, condition: "If learners reflect on and apply input from others." }
+      - { code: AR3, core: true, citedTitle: Resilience, condition: "If learners persist and adjust when faced with obstacles." }
       - { code: FSL2, citedTitle: Set and pursue goals, condition: "If learners take sustained action toward their goals." }
       - { code: APS1, citedTitle: Addressing unintended consequences, condition: "If learners identify and respond to unanticipated outcomes." }
 
@@ -172,9 +172,9 @@ objectives:
     competencyEvidence:
       - { code: ASL2, citedTitle: "Managing time, priorities and wellbeing", condition: "If learners balance responsibilities to complete their project successfully." }
       - { code: ASL4, citedTitle: Actualising pathways, condition: "If learners use their PIP to advance education, career, or personal goals." }
-      - { code: FSL1, citedTitle: Self-reflection, condition: "If learners analyse their learning, decisions, and growth." }
-      - { code: FLC3, citedTitle: Influential communication, condition: "If learners communicate their process and insights clearly to others." }
-      - { code: APS2, citedTitle: Evidence informed decision making, condition: "If learners evaluate their results using evidence and reasoning." }
+      - { code: FSL1, core: true, citedTitle: Self-reflection, condition: "If learners analyse their learning, decisions, and growth." }
+      - { code: FLC3, core: true, citedTitle: Influential communication, condition: "If learners communicate their process and insights clearly to others." }
+      - { code: APS2, core: true, citedTitle: Evidence informed decision making, condition: "If learners evaluate their results using evidence and reasoning." }
 
 principleMappings:
   # Guide lists 8 principles (see sourceIssues). Stored in guide order.
