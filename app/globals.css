@@ -16,3 +16,42 @@ body {
 [data-toc-root] section[id] {
   scroll-margin-top: 4rem;
 }
+
+/* Print: a clean facilitator sheet. Keep the material itself (summary, time, prep, steps, closing,
+   learner content, downloads list); drop the site chrome and the curriculum/provenance metadata. */
+@media print {
+  @page {
+    margin: 15mm;
+  }
+  body {
+    background: #fff !important;
+    font-size: 11pt;
+  }
+  header,
+  footer,
+  nav,
+  [data-print-hide] {
+    display: none !important;
+  }
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+  li,
+  figure,
+  dl {
+    break-inside: avoid;
+  }
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+  * {
+    box-shadow: none !important;
+  }
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+}

@@ -33,11 +33,11 @@ export interface TypeMeta {
 
 const TYPE_META: Record<string, TypeMeta> = {
   activity: { label: "Activity", border: "border-navy", text: "text-navy", bg: "bg-navy/10" },
-  "case-study": { label: "Case study", border: "border-olive", text: "text-olive", bg: "bg-olive/10" },
-  "tools-approaches": { label: "Tool or approach", border: "border-teal", text: "text-teal", bg: "bg-teal/10" },
+  "case-study": { label: "Case study", border: "border-olive", text: "text-olive-ink", bg: "bg-olive/10" },
+  "tools-approaches": { label: "Tool or approach", border: "border-teal", text: "text-teal-ink", bg: "bg-teal/10" },
   concept: { label: "Concept or theory", border: "border-plum", text: "text-plum", bg: "bg-plum/10" },
   resource: { label: "Resource", border: "border-cool-grey", text: "text-ink-soft", bg: "bg-cool-grey/10" },
-  "educator-move": { label: "Educator move", border: "border-terracotta", text: "text-terracotta", bg: "bg-terracotta/10" },
+  "educator-move": { label: "Educator move", border: "border-terracotta", text: "text-terracotta-ink", bg: "bg-terracotta/10" },
 };
 
 export function typeMeta(type: string): TypeMeta {

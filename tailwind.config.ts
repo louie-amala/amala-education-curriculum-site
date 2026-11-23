@@ -16,6 +16,15 @@ const config: Config = {
         plum: "#893B67",
         "cool-grey": "#97999B",
         terracotta: "#BD472A",
+        // "Ink" shades: the same brand hues darkened until small text passes WCAG AA (4.5:1) on
+        // white and on the colour's own 15% tint. Use these for coloured TEXT (badges, eyebrows,
+        // labels); keep the brand hue itself for borders, dots, rules and fills.
+        "orange-ink": "#935C00",
+        "teal-ink": "#346F7B",
+        "olive-ink": "#666D2C",
+        "terracotta-ink": "#AA4026",
+        "aqua-ink": "#267568",
+        "gold-ink": "#8A6409",
         // Warm neutrals: a chosen, slightly warm paper/ink rather than stark white / cold grey.
         // paper matches the tinted panels on amalaeducation.org so the two sites read as one family.
         // ink-soft is the secondary-text colour (5.99:1 on white); cool grey is 2.86:1 and is kept

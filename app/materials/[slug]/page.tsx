@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
+import { fileSize } from "@/lib/file-size";
+import { PrintButton } from "@/components/PrintButton";
 import { notFound } from "next/navigation";
 import { ActivityVisuals } from "@/components/ActivityVisual";
 import { GlossedText } from "@/components/GlossedText";
@@ -14,8 +16,7 @@ import {
   getModulesForMaterial,
   getObjectiveById,
   getPrinciple,
-  materials,
-} from "@/lib/content";
+  materials, getUnitForMaterial } from "@/lib/content";
 import { CONTEXT_LABEL, downloadRoleMeta, tagMeta, typeMeta, rightsMeta} from "@/lib/ui";
 
 export function generateStaticParams() {
@@ -37,6 +38,9 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
   const t = typeMeta(m.type);
   const conditions = getEvidenceConditionsForMaterial(m);
   const inModules = getModulesForMaterial(m.slug);
+  // The component workbook that holds this activity's printable worksheet, so the worksheet callout
+  // links straight to it instead of only saying it exists.
+  const workbook = getUnitForMaterial(m.slug)?.downloads.find((d) => /workbook|voice book/i.test(d.label));
 
   // Plan glossary marking in reading order so each term links once per page.
   const usedTerms = new Set<string>();
@@ -63,7 +67,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
           .map((tag) => (
             <span
               key={tag.id}
-              className="inline-block rounded px-2 py-0.5 text-xs font-medium bg-terracotta/10 text-terracotta"
+              className="inline-block rounded px-2 py-0.5 text-xs font-medium bg-terracotta/10 text-terracotta-ink"
             >
               {tagMeta(tag.id).label}
             </span>
@@ -75,13 +79,30 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
           <GlossedText text={m.summary} skip={summarySkip} />
         </p>
       )}
-      <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-soft">
-        {m.duration && <span>⏱ {m.duration}</span>}
-        {m.grouping && <span>👥 {m.grouping}</span>}
-        {m.facilitationContext.length > 0 && (
-          <span>For: {m.facilitationContext.map((c) => CONTEXT_LABEL[c] ?? c).join(" · ")}</span>
-        )}
-      </p>
+      {(m.duration || m.grouping || m.facilitationContext.length > 0) && (
+        <dl className="mt-4 grid gap-x-6 gap-y-2 rounded-lg border-l-4 border-navy bg-white p-4 text-sm shadow-sm sm:grid-cols-[auto_1fr]">
+          {m.duration && (
+            <>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-ink-soft sm:pt-0.5">Time</dt>
+              <dd className="text-dark-navy">{m.duration}</dd>
+            </>
+          )}
+          {m.grouping && (
+            <>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-ink-soft sm:pt-0.5">Grouping</dt>
+              <dd className="text-dark-navy">{m.grouping}</dd>
+            </>
+          )}
+          {m.facilitationContext.length > 0 && (
+            <>
+              <dt className="text-xs font-semibold uppercase tracking-wide text-ink-soft sm:pt-0.5">Works for</dt>
+              <dd className="text-dark-navy">{m.facilitationContext.map((c) => CONTEXT_LABEL[c] ?? c).join(" · ")}</dd>
+            </>
+          )}
+        </dl>
+      )}
+
+      <PrintButton />
 
       {/* Student worksheet - the learner-facing sheet for this activity, surfaced prominently */}
       {m.worksheet &&
@@ -90,18 +111,26 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
           if (!ws) return null;
           return (
             <section className="mt-6 rounded-xl border-l-4 border-gold border-y border-r border-cool-grey/20 bg-gold/10 p-5">
-              <p className="text-xs font-semibold uppercase tracking-widest text-terracotta">
+              <p className="text-xs font-semibold uppercase tracking-widest text-terracotta-ink">
                 Student worksheet
               </p>
               <p className="mt-2">
                 <Link href={`/materials/${ws.slug}`} className="font-semibold text-navy hover:underline">
                   {ws.title} →
                 </Link>
-                {ws.summary && <span className="text-sm text-ink-soft"> &mdash; {ws.summary}</span>}
+                {ws.summary && <span className="block text-sm text-ink-soft">{ws.summary}</span>}
               </p>
               <p className="mt-2 text-sm text-ink-soft">
                 {m.worksheet.note ?? "The printable version is included in this component's downloadable workbook."}
               </p>
+              {workbook && (
+                <p className="mt-2 text-sm">
+                  <a href={workbook.file} download className="font-semibold text-navy hover:underline">
+                    Download the {workbook.label.replace(/^.* - /, "")}
+                  </a>
+                  {fileSize(workbook.file) && <span className="text-ink-soft"> ({workbook.format ?? "Word"}, {fileSize(workbook.file)})</span>}
+                </p>
+              )}
             </section>
           );
         })()}
@@ -127,7 +156,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                 : "Resources and tools for this activity";
           return (
             <section className="mt-6 rounded-xl border-l-4 border-teal border-y border-r border-cool-grey/20 bg-teal/5 p-5">
-              <p className="text-xs font-semibold uppercase tracking-widest text-teal">{heading}</p>
+              <p className="text-xs font-semibold uppercase tracking-widest text-teal-ink">{heading}</p>
               <ul className="mt-3 space-y-3">
                 {used.map((r) => (
                   <li key={r.slug}>
@@ -135,11 +164,11 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                       {r.title}
                     </Link>
                     {r.type === "tools-approaches" && (
-                      <span className="ml-2 rounded bg-white px-1.5 py-0.5 text-[11px] font-medium uppercase tracking-wide text-teal">
+                      <span className="ml-2 rounded bg-white px-1.5 py-0.5 text-[11px] font-medium uppercase tracking-wide text-teal-ink">
                         Tool
                       </span>
                     )}
-                    {r.summary && <span className="text-sm text-ink-soft"> &mdash; {r.summary}</span>}
+                    {r.summary && <span className="block text-sm text-ink-soft">{r.summary}</span>}
                     {r.links.length > 0 && (
                       <div className="mt-1.5 flex flex-wrap gap-2">
                         {r.links.map((l) => (
@@ -178,7 +207,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
           facilitator has to do before the session. See RightsSchema in lib/schema.ts. */}
       {m.rights?.status === "linked-not-reproduced" && (
         <section className="mt-6 rounded-xl border-l-4 border-terracotta border-y border-r border-cool-grey/20 bg-terracotta/5 p-5">
-          <p className="text-xs font-semibold uppercase tracking-widest text-terracotta">
+          <p className="text-xs font-semibold uppercase tracking-widest text-terracotta-ink">
             You will need the original
           </p>
           <p className="mt-2 text-sm text-dark-navy">
@@ -278,6 +307,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                             <span className="rounded bg-navy px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">{d.format ?? "File"}</span>
                             {d.label}
                           </a>
+                          {fileSize(d.file) && <span className="ml-2 text-sm text-ink-soft">{fileSize(d.file)}</span>}
                           {d.note && <p className="mt-0.5 text-sm text-ink-soft">{d.note}</p>}
                         </li>
                       ))}
@@ -305,7 +335,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                       {CONTEXT_LABEL[d.context] ?? d.context}
                     </span>
                     {isPrimary && (
-                      <span className="rounded-full bg-teal/15 px-2 py-0.5 text-xs font-medium text-teal">
+                      <span className="rounded-full bg-teal/15 px-2 py-0.5 text-xs font-medium text-teal-ink">
                         designed for this
                       </span>
                     )}
@@ -351,7 +381,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                 {step.visuals.length > 0 && <ActivityVisuals visuals={step.visuals} className="mt-3" />}
                 {step.keyPrompts.length > 0 && (
                   <div className="mt-3">
-                    <p className="text-xs font-semibold uppercase tracking-wide text-teal">Key prompts</p>
+                    <p className="text-xs font-semibold uppercase tracking-wide text-teal-ink">Key prompts</p>
                     <ul className="mt-1 list-disc space-y-0.5 pl-5 text-sm text-dark-navy/90">
                       {step.keyPrompts.map((p, j) => (
                         <li key={j}>{p}</li>
@@ -361,7 +391,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                 )}
                 {step.watchOuts.length > 0 && (
                   <div className="mt-3">
-                    <p className="text-xs font-semibold uppercase tracking-wide text-terracotta">Watch-outs</p>
+                    <p className="text-xs font-semibold uppercase tracking-wide text-terracotta-ink">Watch-outs</p>
                     <ul className="mt-1 list-disc space-y-0.5 pl-5 text-sm text-dark-navy/90">
                       {step.watchOuts.map((w, j) => (
                         <li key={j}>{w}</li>
@@ -371,7 +401,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                 )}
                 {step.adaptation && (
                   <div className="mt-3 rounded-md bg-olive/10 p-3 text-sm text-dark-navy/90">
-                    <span className="font-semibold text-olive">Low-bandwidth / async: </span>
+                    <span className="font-semibold text-olive-ink">Adapt it: </span>
                     {step.adaptation}
                   </div>
                 )}
@@ -408,7 +438,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
       {m.learnerTeaching && (
         <section className="mt-10">
           <h2 className="font-heading text-xl font-semibold text-dark-navy">
-            Learn it &mdash; {m.learnerTeaching.title}
+            Learn it: {m.learnerTeaching.title}
           </h2>
           <p className="mt-1 text-sm text-ink-soft">
             The method, taught to learners before they are asked to use it. Read it aloud; it is also in
@@ -418,14 +448,14 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
             <Prose text={m.learnerTeaching.readAloud} />
             {m.learnerTeaching.words.length > 0 && (
               <div className="mt-5 border-t border-aqua/30 pt-4">
-                <p className="text-xs font-semibold uppercase tracking-widest text-orange">
+                <p className="text-xs font-semibold uppercase tracking-widest text-orange-ink">
                   New words for the word wall
                 </p>
                 <dl className="mt-2 space-y-1 text-sm">
                   {m.learnerTeaching.words.map((w) => (
                     <div key={w.term} className="flex flex-wrap gap-x-2">
                       <dt className="font-semibold text-dark-navy">{w.term}</dt>
-                      <dd className="text-ink-soft">&mdash; {w.meaning}</dd>
+                      <dd className="text-ink-soft">{w.meaning}</dd>
                     </div>
                   ))}
                 </dl>
@@ -433,7 +463,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
             )}
             {m.learnerTeaching.tryIt && (
               <div className="mt-5 border-t border-aqua/30 pt-4">
-                <p className="text-xs font-semibold uppercase tracking-widest text-orange">
+                <p className="text-xs font-semibold uppercase tracking-widest text-orange-ink">
                   Try it yourself
                 </p>
                 <div className="mt-2">
@@ -445,7 +475,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                       <li key={i}>
                         <span className="text-dark-navy">{it}</span>
                         {m.learnerTeaching!.tryIt!.answers[i] && (
-                          <span className="text-ink-soft"> &mdash; {m.learnerTeaching!.tryIt!.answers[i]}</span>
+                          <span className="text-ink-soft"> (answer: {m.learnerTeaching!.tryIt!.answers[i]})</span>
                         )}
                       </li>
                     ))}
@@ -481,11 +511,11 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
       {/* How this fits the curriculum - the agency/principles/competency mapping. Demoted below the
           teaching content on purpose (MATERIALS_STANDARD.md §11): it is justification for the designer
           and moderator, read after an educator can already understand and run the material. */}
-      <section className="mt-10">
+      <section data-print-hide className="mt-10">
         <h2 className="font-heading text-xl font-semibold text-dark-navy">How this fits the curriculum</h2>
         <div className="mt-3 divide-y divide-cool-grey/15 overflow-hidden rounded-xl border border-cool-grey/20 bg-white">
           <div className="p-5">
-            <p className="text-xs font-semibold uppercase tracking-widest text-orange">
+            <p className="text-xs font-semibold uppercase tracking-widest text-orange-ink">
               Builds agency for positive change
             </p>
             <div className="mt-2 flex flex-wrap gap-2">
@@ -572,7 +602,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
 
       {/* Part of these modules (skill / competency modules) */}
       {inModules.length > 0 && (
-        <section className="mt-10">
+        <section data-print-hide className="mt-10">
           <h2 className="text-sm font-semibold text-dark-navy">Part of these modules</h2>
           <ul className="mt-2 flex flex-wrap gap-2">
             {inModules.map((mod) => (
@@ -593,7 +623,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
       )}
 
       {/* Links */}
-      <section className="mt-10 grid gap-6 sm:grid-cols-2">
+      <section data-print-hide className="mt-10 grid gap-6 sm:grid-cols-2">
         {m.objectiveIds.length > 0 && (
           <div>
             <h2 className="text-sm font-semibold text-dark-navy">Serves objectives</h2>
@@ -636,17 +666,17 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
           "where did this come from and may we publish it", which is a question for designers and
           moderators rather than for the person about to run the session. */}
       {(m.rights || m.provenanceNote || (m.sourceRefs && m.sourceRefs.length > 0)) && (
-        <section className="mt-10 border-t border-cool-grey/20 pt-6">
+        <section data-print-hide className="mt-10 border-t border-cool-grey/20 pt-6">
           <h2 className="text-sm font-semibold text-dark-navy">Provenance and rights</h2>
           {m.rights && (
             <p className="mt-2 text-sm text-ink-soft">
               <span
                 className={`mr-2 inline-block rounded px-2 py-0.5 text-xs font-medium ${
                   rightsMeta(m.rights.status).tone === "blocked"
-                    ? "bg-terracotta/15 text-terracotta"
+                    ? "bg-terracotta/15 text-terracotta-ink"
                     : rightsMeta(m.rights.status).tone === "notice"
                       ? "bg-gold/20 text-dark-navy"
-                      : "bg-teal/10 text-teal"
+                      : "bg-teal/10 text-teal-ink"
                 }`}
               >
                 {rightsMeta(m.rights.status).label}

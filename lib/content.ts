@@ -218,6 +218,11 @@ export function getProgramme(slug: string) {
 export function getUnit(slug: string) {
   return units.find((u) => u.slug === slug);
 }
+/** The unit plan whose phases use this material, if any (each material sits in at most one). */
+export function getUnitForMaterial(slug: string): Unit | undefined {
+  return units.find((u) => u.phases.some((ph) => ph.blocks.some((b) => b.materialSlug === slug)));
+}
+
 export function getUnitsForProgramme(programmeSlug: string): Unit[] {
   return units.filter((u) => u.programmeSlug === programmeSlug);
 }
