@@ -39,6 +39,15 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
   const t = typeMeta(m.type);
   const conditions = getEvidenceConditionsForMaterial(m);
   const inModules = getModulesForMaterial(m.slug);
+  // The course objectives this material serves, grouped by course (in objective order) for the
+  // "How this fits the curriculum" panel.
+  const objectivesByCourse = new Map<string, NonNullable<ReturnType<typeof getObjectiveById>>[]>();
+  for (const oid of m.objectiveIds) {
+    const o = getObjectiveById(oid);
+    if (!o) continue;
+    objectivesByCourse.set(o.course.id, [...(objectivesByCourse.get(o.course.id) ?? []), o]);
+  }
+  const servedCourses = [...objectivesByCourse.values()].map((os) => os.sort((a, b) => a.index - b.index));
   // The component workbook that holds this activity's printable worksheet, so the worksheet callout
   // links straight to it instead of only saying it exists.
   const workbook = getUnitForMaterial(m.slug)?.downloads.find((d) => /workbook|voice book/i.test(d.label));
@@ -534,6 +543,42 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
       <section data-print-hide className="mt-10">
         <h2 className="font-heading text-xl font-semibold text-dark-navy">How this fits the curriculum</h2>
         <div className="mt-3 divide-y divide-cool-grey/15 overflow-hidden rounded-xl border border-cool-grey/20 bg-white">
+          {servedCourses.length > 0 && (
+          <div className="p-5">
+            <p className="text-xs font-semibold uppercase tracking-widest text-aqua-ink">
+              Serves course objectives
+            </p>
+            <p className="mt-1 text-sm text-dark-navy/70">
+              The course objectives this {t.label.toLowerCase()} helps learners work towards.
+            </p>
+            <ul className="mt-3 space-y-4">
+              {servedCourses.map((os) => (
+                <li key={os[0].course.id}>
+                  <Link
+                    href={`/courses/${os[0].course.slug}`}
+                    className="font-heading text-sm font-semibold text-dark-navy hover:text-navy hover:underline"
+                  >
+                    {os[0].course.title}
+                  </Link>
+                  <ul className="mt-1.5 space-y-2 border-l-2 border-aqua/30 pl-3">
+                    {os.map((o) => (
+                      <li key={o.id}>
+                        <Link
+                          href={`/objectives/${o.id}`}
+                          className="font-medium text-dark-navy hover:text-navy hover:underline"
+                        >
+                          <span className="font-mono text-xs text-ink-soft">Objective {o.index}</span>{" "}
+                          {o.objective.statement}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ul>
+          </div>
+          )}
+
           <div className="p-5">
             <p className="text-xs font-semibold uppercase tracking-widest text-orange-ink">
               Builds agency for positive change
@@ -644,24 +689,6 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
 
       {/* Links */}
       <section data-print-hide className="mt-10 grid gap-6 sm:grid-cols-2">
-        {m.objectiveIds.length > 0 && (
-          <div>
-            <h2 className="text-sm font-semibold text-dark-navy">Serves objectives</h2>
-            <ul className="mt-2 space-y-1 text-sm">
-              {m.objectiveIds.map((oid) => {
-                const o = getObjectiveById(oid);
-                if (!o) return null;
-                return (
-                  <li key={oid}>
-                    <Link href={`/objectives/${oid}`} className="text-navy hover:underline">
-                      {o.course.title}: {o.objective.statement}
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        )}
         {m.relatedSlugs.length > 0 && (
           <div>
             <h2 className="text-sm font-semibold text-dark-navy">Related</h2>
