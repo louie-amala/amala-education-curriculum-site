@@ -39,7 +39,7 @@ export default async function AdminPage({
   return (
     <main className="mx-auto flex max-w-3xl flex-col px-6 py-16">
       <h1 className="font-heading text-2xl font-bold text-navy">Who can sign in</h1>
-      <p className="mt-3 text-cool-grey">
+      <p className="mt-3 text-ink-soft">
         Anyone with an {STAFF_DOMAIN} Google account can sign in without being listed here. This
         list is for everyone else - add the Google address someone already uses, and they can sign
         in with it. There is no password to issue.
@@ -90,7 +90,7 @@ export default async function AdminPage({
         </div>
         <div className="mt-4">
           <label htmlFor="note" className="font-heading text-sm font-semibold text-dark-navy">
-            Note <span className="font-body font-normal text-cool-grey">(optional)</span>
+            Note <span className="font-body font-normal text-ink-soft">(optional)</span>
           </label>
           <input
             id="note"
@@ -109,18 +109,18 @@ export default async function AdminPage({
       </form>
 
       <h2 className="mt-12 font-heading text-lg font-semibold text-dark-navy">
-        Invited people <span className="font-body font-normal text-cool-grey">({users.length})</span>
+        Invited people <span className="font-body font-normal text-ink-soft">({users.length})</span>
       </h2>
 
       {seeded.length > 0 && (
-        <p className="mt-2 text-sm text-cool-grey">
+        <p className="mt-2 text-sm text-ink-soft">
           Set in the server configuration and not removable here:{" "}
           <span className="text-dark-navy">{seeded.join(", ")}</span>
         </p>
       )}
 
       {users.length === 0 ? (
-        <p className="mt-4 text-cool-grey">
+        <p className="mt-4 text-ink-soft">
           Nobody has been invited yet. Amala staff can already sign in with their work account.
         </p>
       ) : (
@@ -131,7 +131,7 @@ export default async function AdminPage({
                 <p className="truncate font-heading text-sm font-semibold text-dark-navy">
                   {user.email}
                 </p>
-                <p className="mt-1 text-sm text-cool-grey">
+                <p className="mt-1 text-sm text-ink-soft">
                   {ROLE_LABEL[user.role]}
                   {user.note ? ` - ${user.note}` : ""} - added by {user.addedBy} on{" "}
                   {new Date(user.addedAt).toLocaleDateString("en-GB", {

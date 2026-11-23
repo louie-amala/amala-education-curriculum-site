@@ -17,7 +17,7 @@ import { areaStyle, typeMeta } from "@/lib/ui";
 
 // Step-kind encoding for a module's learning sequence.
 const STEP_KIND: Record<string, { label: string; badge: string }> = {
-  orientation: { label: "Orientation", badge: "bg-cool-grey/15 text-cool-grey" },
+  orientation: { label: "Orientation", badge: "bg-cool-grey/15 text-ink-soft" },
   activity: { label: "Activity", badge: "bg-navy/10 text-navy" },
   practice: { label: "Practice", badge: "bg-teal/10 text-teal" },
   bridge: { label: "Bridge", badge: "bg-gold/20 text-terracotta" },
@@ -58,7 +58,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
       {/* Breadcrumb: Modules / (parent competency module for a skill module) */}
-      <nav className="text-sm text-cool-grey">
+      <nav className="text-sm text-ink-soft">
         <Link href="/modules" className="hover:text-navy hover:underline">
           Modules
         </Link>
@@ -79,7 +79,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
         {comp && (
           <Link
             href={`/competencies/${comp.code.toLowerCase()}`}
-            className="font-mono text-xs font-semibold text-cool-grey hover:text-navy hover:underline"
+            className="font-mono text-xs font-semibold text-ink-soft hover:text-navy hover:underline"
           >
             {comp.code} - {comp.title}
           </Link>
@@ -93,7 +93,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
           <GlossedText text={mod.skill.description} />
         </p>
       )}
-      <p className="mt-4 text-cool-grey">
+      <p className="mt-4 text-ink-soft">
         <GlossedText text={mod.summary} />
       </p>
 
@@ -154,7 +154,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
                         href={`/competencies/${code.toLowerCase()}`}
                         className="font-medium text-dark-navy hover:text-navy hover:underline"
                       >
-                        <span className="font-mono text-xs text-cool-grey">{code}</span>{" "}
+                        <span className="font-mono text-xs text-ink-soft">{code}</span>{" "}
                         {c?.title ?? code}
                       </Link>
                       <p className="mt-0.5 text-sm text-dark-navy/70">
@@ -194,9 +194,9 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
                           {sk.title}
                         </Link>
                       </h3>
-                      {sk.skill && <p className="mt-0.5 text-sm text-cool-grey">{sk.skill.label}</p>}
+                      {sk.skill && <p className="mt-0.5 text-sm text-ink-soft">{sk.skill.label}</p>}
                     </div>
-                    <span className="shrink-0 text-xs tabular-nums text-cool-grey">
+                    <span className="shrink-0 text-xs tabular-nums text-ink-soft">
                       {mats.length} materials
                     </span>
                   </div>
@@ -234,7 +234,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
               `${mod.plan!.steps.length} steps`,
             ].filter(Boolean);
             return (
-              <p className={`${eyebrow} mt-3 text-cool-grey`}>{bits.join(" · ")}</p>
+              <p className={`${eyebrow} mt-3 text-ink-soft`}>{bits.join(" · ")}</p>
             );
           })()}
 
@@ -259,7 +259,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
                           {k.label}
                         </span>
                         {stepHrs.length > 0 && (
-                          <span className="text-xs text-cool-grey">{stepHrs.join(" · ")}</span>
+                          <span className="text-xs text-ink-soft">{stepHrs.join(" · ")}</span>
                         )}
                       </div>
                       <h3 className="mt-1.5 font-heading text-lg font-semibold text-dark-navy">
@@ -283,7 +283,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
                       <span className="min-w-0">
                         <span className="block font-medium text-dark-navy">{stepMat.title}</span>
                         {stepMat.summary && (
-                          <span className="mt-0.5 block text-sm text-cool-grey">{stepMat.summary}</span>
+                          <span className="mt-0.5 block text-sm text-ink-soft">{stepMat.summary}</span>
                         )}
                       </span>
                     </Link>
@@ -340,7 +340,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
       {/* Where the whole competency is developed and demonstrated */}
       {comp && (
         <section className="mt-10 rounded-xl border border-cool-grey/20 bg-white p-5">
-          <p className={`${eyebrow} text-cool-grey`}>Part of a bigger picture</p>
+          <p className={`${eyebrow} text-ink-soft`}>Part of a bigger picture</p>
           <p className="mt-1.5 text-sm text-dark-navy/80">
             This {isCompetency ? "module develops" : "skill builds toward"} the competency{" "}
             <Link
@@ -357,8 +357,8 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
 
       {mod.sourceNotes.length > 0 && (
         <section className="mt-10 border-t border-cool-grey/20 pt-6">
-          <p className={`${eyebrow} text-cool-grey`}>Notes on this module</p>
-          <ul className="mt-2 space-y-2 text-sm text-cool-grey">
+          <p className={`${eyebrow} text-ink-soft`}>Notes on this module</p>
+          <ul className="mt-2 space-y-2 text-sm text-ink-soft">
             {mod.sourceNotes.map((n, i) => (
               <li key={i}>{n}</li>
             ))}

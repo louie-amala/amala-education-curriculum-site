@@ -50,7 +50,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
-      <nav className="text-sm text-cool-grey">
+      <nav className="text-sm text-ink-soft">
         <Link href="/materials" className="hover:text-navy hover:underline">Materials</Link>
       </nav>
 
@@ -76,7 +76,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
           <GlossedText text={m.summary} skip={summarySkip} />
         </p>
       )}
-      <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-cool-grey">
+      <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-soft">
         {m.duration && <span>⏱ {m.duration}</span>}
         {m.grouping && <span>👥 {m.grouping}</span>}
         {m.facilitationContext.length > 0 && (
@@ -98,9 +98,9 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                 <Link href={`/materials/${ws.slug}`} className="font-semibold text-navy hover:underline">
                   {ws.title} →
                 </Link>
-                {ws.summary && <span className="text-sm text-cool-grey"> &mdash; {ws.summary}</span>}
+                {ws.summary && <span className="text-sm text-ink-soft"> &mdash; {ws.summary}</span>}
               </p>
-              <p className="mt-2 text-sm text-cool-grey">
+              <p className="mt-2 text-sm text-ink-soft">
                 {m.worksheet.note ?? "The printable version is included in this component's downloadable workbook."}
               </p>
             </section>
@@ -140,7 +140,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                         Tool
                       </span>
                     )}
-                    {r.summary && <span className="text-sm text-cool-grey"> &mdash; {r.summary}</span>}
+                    {r.summary && <span className="text-sm text-ink-soft"> &mdash; {r.summary}</span>}
                     {r.links.length > 0 && (
                       <div className="mt-1.5 flex flex-wrap gap-2">
                         {r.links.map((l) => (
@@ -169,7 +169,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={m.diagram.src} alt={m.diagram.alt} className="mx-auto h-auto w-full max-w-xl" />
           {m.diagram.caption && (
-            <figcaption className="mt-2 text-center text-xs text-cool-grey">{m.diagram.caption}</figcaption>
+            <figcaption className="mt-2 text-center text-xs text-ink-soft">{m.diagram.caption}</figcaption>
           )}
         </figure>
       )}
@@ -203,7 +203,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                 >
                   <span aria-hidden>↗</span> {l.label}
                 </a>
-                {l.note && <p className="mt-1 text-xs text-cool-grey">{l.note}</p>}
+                {l.note && <p className="mt-1 text-xs text-ink-soft">{l.note}</p>}
               </li>
             ))}
           </ul>
@@ -271,15 +271,15 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
               <div className="mt-3 space-y-5">
                 {ordered.map((g) => (
                   <div key={g.label}>
-                    <h3 className="text-xs font-semibold uppercase tracking-wide text-cool-grey">{g.label}</h3>
+                    <h3 className="text-xs font-semibold uppercase tracking-wide text-ink-soft">{g.label}</h3>
                     <ul className="mt-2 space-y-3">
                       {g.items.map((d) => (
                         <li key={d.file}>
                           <a href={d.file} download className="inline-flex items-baseline gap-2 font-medium text-navy hover:underline">
-                            <span className="rounded bg-olive px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">{d.format ?? "File"}</span>
+                            <span className="rounded bg-navy px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">{d.format ?? "File"}</span>
                             {d.label}
                           </a>
-                          {d.note && <p className="mt-0.5 text-sm text-cool-grey">{d.note}</p>}
+                          {d.note && <p className="mt-0.5 text-sm text-ink-soft">{d.note}</p>}
                         </li>
                       ))}
                     </ul>
@@ -338,10 +338,10 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
               <li key={i} className="rounded-lg border border-cool-grey/20 bg-white p-5 shadow-sm">
                 <div className="flex items-baseline justify-between gap-3">
                   <h3 className="font-heading font-semibold text-navy">
-                    <span className="text-cool-grey">Step {i + 1}.</span> {step.title}
+                    <span className="text-ink-soft">Step {i + 1}.</span> {step.title}
                   </h3>
                   {step.duration && (
-                    <span className="shrink-0 text-xs text-cool-grey">{step.duration}</span>
+                    <span className="shrink-0 text-xs text-ink-soft">{step.duration}</span>
                   )}
                 </div>
                 {step.guidance && (
@@ -411,7 +411,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
           <h2 className="font-heading text-xl font-semibold text-dark-navy">
             Learn it &mdash; {m.learnerTeaching.title}
           </h2>
-          <p className="mt-1 text-sm text-cool-grey">
+          <p className="mt-1 text-sm text-ink-soft">
             The method, taught to learners before they are asked to use it. Read it aloud; it is also in
             the learner&rsquo;s workbook so a learner who missed the session can read it again.
           </p>
@@ -426,7 +426,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                   {m.learnerTeaching.words.map((w) => (
                     <div key={w.term} className="flex flex-wrap gap-x-2">
                       <dt className="font-semibold text-dark-navy">{w.term}</dt>
-                      <dd className="text-cool-grey">&mdash; {w.meaning}</dd>
+                      <dd className="text-ink-soft">&mdash; {w.meaning}</dd>
                     </div>
                   ))}
                 </dl>
@@ -446,7 +446,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                       <li key={i}>
                         <span className="text-dark-navy">{it}</span>
                         {m.learnerTeaching!.tryIt!.answers[i] && (
-                          <span className="text-cool-grey"> &mdash; {m.learnerTeaching!.tryIt!.answers[i]}</span>
+                          <span className="text-ink-soft"> &mdash; {m.learnerTeaching!.tryIt!.answers[i]}</span>
                         )}
                       </li>
                     ))}
@@ -458,7 +458,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                   </div>
                 )}
                 {m.learnerTeaching.tryIt.answers.length > 0 && (
-                  <p className="mt-3 text-xs text-cool-grey">
+                  <p className="mt-3 text-xs text-ink-soft">
                     Answers are shown here for you; in the learner&rsquo;s workbook they are printed at the
                     back, so the learner can try it first and check themselves.
                   </p>
@@ -557,7 +557,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                       href={`/competencies/${code.toLowerCase()}`}
                       className="font-medium text-dark-navy hover:text-navy hover:underline"
                     >
-                      <span className="font-mono text-xs text-cool-grey">{code}</span> {c?.title ?? code}
+                      <span className="font-mono text-xs text-ink-soft">{code}</span> {c?.title ?? code}
                     </Link>
                     {(how || fallback) && (
                       <p className="mt-0.5 text-sm text-dark-navy/70">{how || fallback}</p>
@@ -582,7 +582,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
                   href={`/modules/${mod.slug}`}
                   className="inline-flex items-center gap-1.5 rounded-full border border-cool-grey/25 bg-white px-3 py-1 text-sm text-dark-navy transition hover:border-navy/40 hover:text-navy"
                 >
-                  <span className="text-[10px] font-semibold uppercase tracking-wide text-cool-grey">
+                  <span className="text-[10px] font-semibold uppercase tracking-wide text-ink-soft">
                     {mod.grain === "competency" ? "Competency" : "Skill"}
                   </span>
                   {mod.title}
@@ -640,7 +640,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
         <section className="mt-10 border-t border-cool-grey/20 pt-6">
           <h2 className="text-sm font-semibold text-dark-navy">Provenance and rights</h2>
           {m.rights && (
-            <p className="mt-2 text-sm text-cool-grey">
+            <p className="mt-2 text-sm text-ink-soft">
               <span
                 className={`mr-2 inline-block rounded px-2 py-0.5 text-xs font-medium ${
                   rightsMeta(m.rights.status).tone === "blocked"
@@ -657,14 +657,14 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
             </p>
           )}
           {m.rights?.note && (
-            <p className="mt-2 text-sm text-cool-grey">
+            <p className="mt-2 text-sm text-ink-soft">
               <span className="font-semibold text-dark-navy">Editorial note. </span>
               {m.rights.note}
             </p>
           )}
-          {m.provenanceNote && <p className="mt-2 text-sm text-cool-grey">{m.provenanceNote}</p>}
+          {m.provenanceNote && <p className="mt-2 text-sm text-ink-soft">{m.provenanceNote}</p>}
           {m.sourceRefs && m.sourceRefs.length > 0 && (
-            <ul className="mt-2 space-y-1 text-xs text-cool-grey">
+            <ul className="mt-2 space-y-1 text-xs text-ink-soft">
               {m.sourceRefs.map((r) => (
                 <li key={r}>Source: {r}</li>
               ))}

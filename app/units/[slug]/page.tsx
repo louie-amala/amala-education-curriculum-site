@@ -1,14 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Lato, Roboto } from "next/font/google";
 import { Prose } from "@/components/Prose";
 import { getMaterial, getObjectiveById, getProgramme, getUnit, units } from "@/lib/content";
-
-// Scoped to this page only: the Learning Bridge+ (Cox's Bazar) unit planner gets the brand faces
-// (Lato body, Roboto headings) so it reads warmly, without changing the rest of the site yet.
-const bodyFont = Lato({ subsets: ["latin"], weight: ["400", "700"], display: "swap" });
-const headFont = Roboto({ subsets: ["latin"], weight: ["500", "700"], display: "swap" });
 
 export function generateStaticParams() {
   return units.map((u) => ({ slug: u.slug }));
@@ -76,7 +70,7 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
   const total = u.totalFacilitatedHours + u.totalIndependentHours;
 
   return (
-    <div className={`${bodyFont.className} bg-[#F7F5F0] text-[#26303F]`}>
+    <div className={`font-body bg-paper text-ink`}>
       <div className="mx-auto max-w-3xl px-6 py-14 leading-relaxed">
 
         {/* Hero */}
@@ -91,7 +85,7 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
         </nav>
 
         <p className={`${eyebrow} mt-8 text-orange`}>Unit plan · {u.componentTitle}</p>
-        <h1 className={`${headFont.className} mt-2 text-4xl font-bold leading-[1.1] tracking-tight text-navy`}>
+        <h1 className={`font-heading mt-2 text-4xl font-bold leading-[1.1] tracking-tight text-navy`}>
           {u.title}
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-[#3C4655]">{u.summary}</p>
@@ -117,12 +111,12 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
         {u.downloads.length > 0 && (
           <section className="mt-8 rounded-2xl border border-[#E7E3DA] bg-white p-6 shadow-[0_1px_2px_rgba(4,30,66,0.04),0_10px_30px_-12px_rgba(4,30,66,0.12)]">
             <p className={`${eyebrow} text-olive`}>Ready to use, offline</p>
-            <h2 className={`${headFont.className} mt-1 text-lg font-bold text-navy`}>Download everything you need</h2>
+            <h2 className={`font-heading mt-1 text-lg font-bold text-navy`}>Download everything you need</h2>
             <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
               {u.downloads.map((d) => (
                 <li key={d.file}>
                   <a href={d.file} download className="group flex items-start gap-3 rounded-xl border border-[#E7E3DA] bg-[#FBFAF7] p-3.5 transition hover:border-navy/40 hover:bg-white">
-                    <span className={`${headFont.className} mt-0.5 rounded-lg bg-navy px-2 py-1 text-[10px] font-bold uppercase tracking-wide text-white`}>{d.format ?? "File"}</span>
+                    <span className={`font-heading mt-0.5 rounded-lg bg-navy px-2 py-1 text-[10px] font-bold uppercase tracking-wide text-white`}>{d.format ?? "File"}</span>
                     <span className="min-w-0">
                       <span className="block font-semibold text-navy group-hover:underline">{d.label}</span>
                       {d.note && <span className="mt-0.5 block text-[13px] leading-snug text-[#6B7482]">{d.note}</span>}
@@ -162,11 +156,11 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
             )}
             {u.aims.length > 0 && (
               <>
-                <h2 className={`${headFont.className} mt-6 text-lg font-bold text-navy`}>What it is working towards</h2>
+                <h2 className={`font-heading mt-6 text-lg font-bold text-navy`}>What it is working towards</h2>
                 <ol className="mt-3 space-y-4">
                   {u.aims.map((a, i) => (
                     <li key={i} className="rounded-xl border border-[#E7E3DA] bg-white p-5">
-                      <p className={`${headFont.className} font-bold text-[#26303F]`}>
+                      <p className={`font-heading font-bold text-[#26303F]`}>
                         <span className="text-orange">{i + 1}.</span> {a.aim}
                       </p>
                       <p className="mt-2 text-[15px] leading-relaxed text-[#3C4655]">
@@ -195,7 +189,7 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
               return (
                 <li key={pi}>
                   <a href={`#phase-${pi + 1}`} className="flex items-baseline gap-3 px-4 py-3 hover:bg-[#FBFAF7]">
-                    <span className={`${headFont.className} w-5 shrink-0 text-sm font-bold text-orange`}>{pi + 1}</span>
+                    <span className={`font-heading w-5 shrink-0 text-sm font-bold text-orange`}>{pi + 1}</span>
                     <span className="flex-1 font-semibold text-navy">{phase.title}</span>
                     {!u.cadence && (
                       <span className="shrink-0 text-[13px] tabular-nums text-[#8A93A1]">{hrs(fac)} · {hrs(ind)}</span>
@@ -217,12 +211,12 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
               <div className="flex items-center gap-3">
                 <p className={`${eyebrow} text-orange`}>Phase {pi + 1}</p>
                 {phase.lead && (
-                  <span className={`${headFont.className} rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide ${LEAD_STYLE[phase.lead] ?? ""}`}>
+                  <span className={`font-heading rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide ${LEAD_STYLE[phase.lead] ?? ""}`}>
                     {LEAD_LABEL[phase.lead] ?? phase.lead}
                   </span>
                 )}
               </div>
-              <h2 className={`${headFont.className} mt-1.5 text-[26px] font-bold leading-tight text-navy`}>{phase.title}</h2>
+              <h2 className={`font-heading mt-1.5 text-[26px] font-bold leading-tight text-navy`}>{phase.title}</h2>
               {objective && (
                 <p className="mt-2 text-sm text-[#6B7482]">
                   Develops objective {objective.index}:{" "}
@@ -241,8 +235,8 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
                     <article key={i} className="overflow-hidden rounded-2xl border border-[#E7E3DA] bg-white shadow-[0_1px_2px_rgba(4,30,66,0.03)]">
                       {/* header */}
                       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-[#F0ECE3] bg-[#FBFAF7] px-5 py-4">
-                        {b.kind && <span className={`${headFont.className} rounded-md bg-plum/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-plum`}>{KIND_LABEL[b.kind] ?? b.kind}</span>}
-                        <h3 className={`${headFont.className} text-lg font-bold text-[#26303F]`}>{b.title}</h3>
+                        {b.kind && <span className={`font-heading rounded-md bg-plum/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-plum`}>{KIND_LABEL[b.kind] ?? b.kind}</span>}
+                        <h3 className={`font-heading text-lg font-bold text-[#26303F]`}>{b.title}</h3>
                         {!u.cadence && (
                           <span className="ml-auto text-[13px] font-semibold tabular-nums text-[#5A6473]">
                             {hrs(b.facilitatedHours)} in-person{b.independentHours > 0 ? ` · ${hrs(b.independentHours)} independent` : ""}
@@ -274,7 +268,7 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
                               {m.downloads.map((d) => (
                                 <li key={d.file}>
                                   <a href={d.file} download className="group flex items-start gap-2.5">
-                                    <span className={`${headFont.className} mt-0.5 rounded-md bg-olive px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white`}>{d.format ?? "File"}</span>
+                                    <span className={`font-heading mt-0.5 rounded-md bg-navy px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white`}>{d.format ?? "File"}</span>
                                     <span className="min-w-0">
                                       <span className="font-semibold text-navy group-hover:underline">{d.label}</span>
                                       {d.note && <span className="mt-0.5 block text-[13px] leading-snug text-[#6B7482]">{d.note}</span>}
@@ -289,7 +283,7 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
                         {/* Progressive disclosure: the full run */}
                         {m && (m.steps.length > 0 || m.materialsAndPreparation.length > 0) && (
                           <details className="group mt-4">
-                            <summary className={`${headFont.className} flex cursor-pointer list-none items-center gap-2 text-sm font-bold text-navy`}>
+                            <summary className={`font-heading flex cursor-pointer list-none items-center gap-2 text-sm font-bold text-navy`}>
                               <svg className="h-4 w-4 shrink-0 text-orange transition-transform group-open:rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M9 6l6 6-6 6" /></svg>
                               Show the full run{m.steps.length ? ` · ${m.steps.length} steps` : ""}
                             </summary>
@@ -313,8 +307,8 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
                                 {m.steps.map((step, j) => (
                                   <li key={j}>
                                     <div className="flex items-baseline gap-2.5">
-                                      <span className={`${headFont.className} flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-navy text-[11px] font-bold text-white`}>{j + 1}</span>
-                                      <h4 className={`${headFont.className} font-bold text-[#26303F]`}>{step.title}</h4>
+                                      <span className={`font-heading flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-navy text-[11px] font-bold text-white`}>{j + 1}</span>
+                                      <h4 className={`font-heading font-bold text-[#26303F]`}>{step.title}</h4>
                                       {step.duration && <span className="ml-auto text-xs text-[#8A93A1]">{step.duration}</span>}
                                     </div>
                                     <div className="mt-1.5 pl-8 text-[14px] leading-relaxed text-[#3C4655]"><Prose text={step.guidance} /></div>

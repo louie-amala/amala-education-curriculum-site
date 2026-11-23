@@ -33,7 +33,7 @@ export default function FoundationsPage() {
 
         <section className="mt-12">
           <h2 className="font-heading text-2xl font-semibold text-navy">The nine principles</h2>
-          <p className="mt-2 max-w-3xl text-cool-grey">{agency.placement}</p>
+          <p className="mt-2 max-w-3xl text-ink-soft">{agency.placement}</p>
           <div className="mt-6 space-y-5">
             {principles.map((p) => (
               <div
@@ -48,7 +48,7 @@ export default function FoundationsPage() {
                 <p className="mt-2 text-dark-navy/90">{p.gloss}</p>
                 <div className="mt-4 grid gap-4 sm:grid-cols-2">
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wide text-cool-grey">
+                    <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">
                       In design and facilitation
                     </p>
                     <ul className="mt-1 list-disc pl-5 text-sm text-dark-navy/90">
@@ -58,7 +58,7 @@ export default function FoundationsPage() {
                     </ul>
                   </div>
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wide text-cool-grey">
+                    <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">
                       We know it is working when
                     </p>
                     <ul className="mt-1 list-disc pl-5 text-sm text-dark-navy/90">

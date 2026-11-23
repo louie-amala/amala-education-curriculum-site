@@ -27,7 +27,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">
-      <nav className="text-sm text-cool-grey">
+      <nav className="text-sm text-ink-soft">
         <Link href="/glossary" className="hover:text-navy hover:underline">
           Glossary
         </Link>
@@ -44,7 +44,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
 
       {term.explainer && (
         <section className="mt-8">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-cool-grey">In depth</h2>
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-soft">In depth</h2>
           <div className="mt-2 leading-relaxed">
             <Prose text={term.explainer} gloss skip={[term.slug]} />
           </div>
@@ -78,7 +78,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
 
       {related.length > 0 && (
         <section className="mt-8">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-cool-grey">Related terms</h2>
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-soft">Related terms</h2>
           <ul className="mt-2 flex flex-wrap gap-2">
             {related.map((r) => (
               <li key={r.slug}>
@@ -96,7 +96,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
 
       {term.furtherReading.length > 0 && (
         <section className="mt-8">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-cool-grey">Further reading</h2>
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-soft">Further reading</h2>
           <ul className="mt-2 space-y-3">
             {term.furtherReading.map((r, i) => (
               <li key={i} className="text-sm">
@@ -108,7 +108,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
                 >
                   {r.title}
                 </a>
-                {r.source && <span className="ml-2 text-xs text-cool-grey">{r.source}</span>}
+                {r.source && <span className="ml-2 text-xs text-ink-soft">{r.source}</span>}
                 {r.note && <span className="mt-0.5 block text-dark-navy/80">{r.note}</span>}
               </li>
             ))}
@@ -124,7 +124,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
           <h2 className="font-heading text-lg font-semibold text-dark-navy">Explored in</h2>
           {explored.courses.length > 0 && (
             <div className="mt-3">
-              <p className="text-xs font-semibold uppercase tracking-wide text-cool-grey">Courses</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">Courses</p>
               <ul className="mt-1 flex flex-wrap gap-2">
                 {explored.courses.map((c) => (
                   <li key={c.slug}>
@@ -138,7 +138,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
           )}
           {explored.competencies.length > 0 && (
             <div className="mt-3">
-              <p className="text-xs font-semibold uppercase tracking-wide text-cool-grey">Competencies</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">Competencies</p>
               <ul className="mt-1 flex flex-wrap gap-2">
                 {explored.competencies.map((c) => (
                   <li key={c.code}>
@@ -155,14 +155,14 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
           )}
           {explored.materials.length > 0 && (
             <div className="mt-4">
-              <p className="text-xs font-semibold uppercase tracking-wide text-cool-grey">Materials</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">Materials</p>
               <ul className="mt-1 space-y-1">
                 {explored.materials.map((m) => (
                   <li key={m.slug} className="text-sm">
                     <Link href={`/materials/${m.slug}`} className="text-navy hover:underline">
                       {m.title}
                     </Link>
-                    <span className="ml-2 text-xs text-cool-grey">{typeMeta(m.type).label}</span>
+                    <span className="ml-2 text-xs text-ink-soft">{typeMeta(m.type).label}</span>
                   </li>
                 ))}
               </ul>

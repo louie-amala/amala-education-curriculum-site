@@ -17,7 +17,7 @@ const AREA_STYLES: Record<string, AreaStyle> = {
   "problem-solving-critical-thinking": { text: "text-terracotta", bg: "bg-terracotta/10", border: "border-terracotta", dot: "bg-terracotta" },
 };
 
-const FALLBACK: AreaStyle = { text: "text-cool-grey", bg: "bg-cool-grey/10", border: "border-cool-grey", dot: "bg-cool-grey" };
+const FALLBACK: AreaStyle = { text: "text-ink-soft", bg: "bg-cool-grey/10", border: "border-cool-grey", dot: "bg-cool-grey" };
 
 export function areaStyle(areaId: string): AreaStyle {
   return AREA_STYLES[areaId] ?? FALLBACK;
@@ -36,7 +36,7 @@ const TYPE_META: Record<string, TypeMeta> = {
   "case-study": { label: "Case study", border: "border-olive", text: "text-olive", bg: "bg-olive/10" },
   "tools-approaches": { label: "Tool or approach", border: "border-teal", text: "text-teal", bg: "bg-teal/10" },
   concept: { label: "Concept or theory", border: "border-plum", text: "text-plum", bg: "bg-plum/10" },
-  resource: { label: "Resource", border: "border-cool-grey", text: "text-cool-grey", bg: "bg-cool-grey/10" },
+  resource: { label: "Resource", border: "border-cool-grey", text: "text-ink-soft", bg: "bg-cool-grey/10" },
   "educator-move": { label: "Educator move", border: "border-terracotta", text: "text-terracotta", bg: "bg-terracotta/10" },
 };
 

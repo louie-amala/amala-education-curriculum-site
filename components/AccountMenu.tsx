@@ -23,7 +23,7 @@ export function AccountMenu() {
           Access
         </Link>
       )}
-      <span className="hidden text-cool-grey sm:inline" title={session.user.email}>
+      <span className="hidden text-ink-soft sm:inline" title={session.user.email}>
         {session.user.email}
       </span>
       <button

@@ -8,7 +8,7 @@ export default function ProgrammesIndex() {
   return (
     <main className="mx-auto max-w-5xl px-6 py-12">
       <h1 className="font-heading text-3xl font-bold text-navy">Programmes</h1>
-      <p className="mt-2 max-w-2xl text-cool-grey">
+      <p className="mt-2 max-w-2xl text-ink-soft">
         Amala&apos;s programmes, from preparatory to full secondary qualification. Each one lists its
         structure, components, and what it takes to deliver.
       </p>
@@ -26,7 +26,7 @@ export default function ProgrammesIndex() {
                 </p>
               )}
               <h2 className="mt-1 font-heading text-xl font-semibold text-dark-navy">{p.title}</h2>
-              {p.tagline && <p className="mt-2 text-sm text-cool-grey">{p.tagline}</p>}
+              {p.tagline && <p className="mt-2 text-sm text-ink-soft">{p.tagline}</p>}
             </Link>
           </li>
         ))}

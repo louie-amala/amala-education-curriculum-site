@@ -58,7 +58,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
           {prog.accreditation && <Stat label="Accreditation" value="NEASC + CIS" />}
         </dl>
 
-        {prog.accreditation && <p className="mt-4 text-sm text-cool-grey">{prog.accreditation}</p>}
+        {prog.accreditation && <p className="mt-4 text-sm text-ink-soft">{prog.accreditation}</p>}
         {prog.targetContext && (
           <p className="mt-4 max-w-3xl text-sm text-dark-navy/90">{prog.targetContext}</p>
         )}
@@ -85,7 +85,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                     <span className="min-w-0">
                       <span className="block font-semibold text-navy group-hover:underline">{d.label}</span>
                       {d.note && (
-                        <span className="mt-0.5 block text-[13px] leading-snug text-cool-grey">{d.note}</span>
+                        <span className="mt-0.5 block text-[13px] leading-snug text-ink-soft">{d.note}</span>
                       )}
                     </span>
                   </a>
@@ -103,7 +103,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
               {prog.versions.map((v) => (
                 <div key={v.name} className="rounded-lg border-l-4 border-teal border-y border-r border-cool-grey/20 bg-white p-5 shadow-sm">
                   <h3 className="font-heading text-lg font-semibold text-dark-navy">{v.name}</h3>
-                  <p className="mt-2 text-sm text-cool-grey">{v.summary}</p>
+                  <p className="mt-2 text-sm text-ink-soft">{v.summary}</p>
                 </div>
               ))}
             </div>
@@ -142,7 +142,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
             {prog.agencyThread.inThisProgramme && (
               <p className="mt-3 max-w-3xl text-dark-navy/90">{prog.agencyThread.inThisProgramme}</p>
             )}
-            <p className="mt-4 text-sm text-cool-grey">
+            <p className="mt-4 text-sm text-ink-soft">
               Measured against the three indicators of agency -{" "}
               <Link href="/foundations" className="font-medium text-navy hover:underline">
                 see the Learning Foundations
@@ -267,7 +267,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                       <span className="font-heading text-sm font-semibold text-plum">
                         {c.structuredHours} hours
                         {c.facilitatedHours != null && c.independentHours != null && (
-                          <span className="font-normal text-cool-grey">
+                          <span className="font-normal text-ink-soft">
                             {" "}· {c.facilitatedHours} facilitated / {c.independentHours} independent
                           </span>
                         )}
@@ -278,9 +278,9 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                       )
                     )}
                   </div>
-                  {c.summary && <p className="mt-2 text-sm text-cool-grey">{c.summary}</p>}
+                  {c.summary && <p className="mt-2 text-sm text-ink-soft">{c.summary}</p>}
                   {c.deliveryOptions.length > 0 && (
-                    <p className="mt-3 text-xs text-cool-grey">
+                    <p className="mt-3 text-xs text-ink-soft">
                       <span className="font-medium text-dark-navy">Delivery: </span>
                       {c.deliveryOptions.join(" · ")}
                     </p>
@@ -335,7 +335,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                     className="rounded-lg border-l-4 border-plum border-y border-r border-cool-grey/20 bg-white p-5 shadow-sm"
                   >
                     <h3 className="font-heading text-lg font-semibold text-dark-navy">{c.title}</h3>
-                    <p className="mt-2 text-sm text-cool-grey">{c.detail}</p>
+                    <p className="mt-2 text-sm text-ink-soft">{c.detail}</p>
                   </div>
                 ))}
               </div>
@@ -406,7 +406,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                           >
                             <span className="font-medium text-dark-navy">{c?.title ?? ref.courseId}</span>
                             {ref.exampleProductTask && (
-                              <span className="mt-1 block text-xs text-cool-grey">
+                              <span className="mt-1 block text-xs text-ink-soft">
                                 Example task: {ref.exampleProductTask}
                               </span>
                             )}
@@ -431,7 +431,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                             className="block rounded-md border-l-4 border-plum border-y border-r border-cool-grey/20 p-3 hover:shadow-sm"
                           >
                             <span className="font-medium text-dark-navy">{c?.title ?? ref.courseId}</span>
-                            <span className="mt-1 block text-xs text-cool-grey">
+                            <span className="mt-1 block text-xs text-ink-soft">
                               {ref.structuredHours ? `${ref.structuredHours} hours` : ""}
                               {ref.graduationRequirement ? " · graduation requirement" : ""}
                             </span>
@@ -458,7 +458,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
               {prog.versionComparison.map((row) => (
                 <div key={row.aspect} className="grid gap-1 p-4 sm:grid-cols-3 sm:gap-4">
                   <dt className="font-heading text-sm font-semibold text-dark-navy">{row.aspect}</dt>
-                  <dd className="text-sm text-cool-grey sm:col-span-2">{row.detail}</dd>
+                  <dd className="text-sm text-ink-soft sm:col-span-2">{row.detail}</dd>
                 </div>
               ))}
             </dl>
@@ -473,9 +473,9 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
               {prog.delivery.map((d) => (
                 <div key={d.title} className="rounded-lg border border-cool-grey/20 bg-white p-5 shadow-sm">
                   <h3 className="font-heading text-lg font-semibold text-dark-navy">{d.title}</h3>
-                  {d.detail && <p className="mt-2 text-sm text-cool-grey">{d.detail}</p>}
+                  {d.detail && <p className="mt-2 text-sm text-ink-soft">{d.detail}</p>}
                   {d.items.length > 0 && (
-                    <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-cool-grey">
+                    <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-soft">
                       {d.items.map((it, i) => (
                         <li key={i}>{it}</li>
                       ))}
@@ -495,7 +495,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
               {prog.support.map((s) => (
                 <div key={s.title} className="rounded-lg border-l-4 border-olive border-y border-r border-cool-grey/20 bg-white p-5 shadow-sm">
                   <h3 className="font-heading text-lg font-semibold text-dark-navy">{s.title}</h3>
-                  <p className="mt-2 text-sm text-cool-grey">{s.detail}</p>
+                  <p className="mt-2 text-sm text-ink-soft">{s.detail}</p>
                 </div>
               ))}
             </div>
@@ -513,7 +513,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                 <div key={o.title} className="rounded-lg border-l-4 border-terracotta border-y border-r border-cool-grey/20 bg-white p-5 shadow-sm">
                   <h3 className="font-heading text-lg font-semibold text-dark-navy">{o.title}</h3>
                   {o.points.length > 0 && (
-                    <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-cool-grey">
+                    <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-soft">
                       {o.points.map((pt, i) => (
                         <li key={i}>{pt}</li>
                       ))}
@@ -537,7 +537,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                 {prog.grading.assessedCompetencies.map((c) => (
                   <div key={c.title} className="rounded-lg border-l-4 border-navy border-y border-r border-cool-grey/20 bg-white p-5 shadow-sm">
                     <h3 className="font-heading font-semibold text-dark-navy">{c.title}</h3>
-                    <p className="mt-2 text-sm text-cool-grey">{c.description}</p>
+                    <p className="mt-2 text-sm text-ink-soft">{c.description}</p>
                   </div>
                 ))}
               </div>
@@ -547,7 +547,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                 {prog.grading.scale.map((g) => (
                   <div key={g.grade} className="grid gap-1 p-4 sm:grid-cols-3 sm:gap-4">
                     <dt className="font-heading text-sm font-semibold text-plum">{g.grade}</dt>
-                    <dd className="text-sm text-cool-grey sm:col-span-2">{g.requirement}</dd>
+                    <dd className="text-sm text-ink-soft sm:col-span-2">{g.requirement}</dd>
                   </div>
                 ))}
               </dl>
@@ -585,7 +585,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                         </span>
                         <span className="min-w-0">
                           <span className="block font-semibold text-navy group-hover:underline">{d.label}</span>
-                          {d.note && <span className="mt-0.5 block text-[13px] leading-snug text-cool-grey">{d.note}</span>}
+                          {d.note && <span className="mt-0.5 block text-[13px] leading-snug text-ink-soft">{d.note}</span>}
                         </span>
                       </a>
                     </li>
@@ -599,7 +599,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                   <div key={r.role} className="rounded-lg border border-cool-grey/20 bg-white p-5 shadow-sm">
                     <h3 className="font-heading font-semibold text-dark-navy">{r.role}</h3>
                     <p className="mt-1 text-[13px] text-plum">{r.who}</p>
-                    <p className="mt-2 text-sm text-cool-grey">{r.does}</p>
+                    <p className="mt-2 text-sm text-ink-soft">{r.does}</p>
                   </div>
                 ))}
               </div>
@@ -613,7 +613,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                     <li key={s.title} className="rounded-lg bg-aqua/5 p-4">
                       <p className="font-heading text-xs font-bold uppercase tracking-wide text-olive">{s.when}</p>
                       <p className="mt-1 font-semibold text-dark-navy">{s.title}</p>
-                      <p className="mt-1 text-sm text-cool-grey">{s.purpose}</p>
+                      <p className="mt-1 text-sm text-ink-soft">{s.purpose}</p>
                     </li>
                   ))}
                 </ol>
@@ -629,7 +629,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
               ].map(([heading, items]) => (
                 <div key={heading as string} className="rounded-lg border border-cool-grey/20 bg-white p-5 shadow-sm">
                   <h4 className="font-heading text-sm font-semibold text-dark-navy">{heading as string}</h4>
-                  <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-cool-grey">
+                  <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-ink-soft">
                     {(items as string[]).map((t) => (
                       <li key={t}>{t}</li>
                     ))}
@@ -646,9 +646,9 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                     <div key={r.step} className="grid gap-1 p-4 sm:grid-cols-4 sm:gap-4">
                       <dt className="font-heading text-sm font-semibold text-plum">
                         {r.step}
-                        {r.time && <span className="block font-normal text-[12px] text-cool-grey">{r.time}</span>}
+                        {r.time && <span className="block font-normal text-[12px] text-ink-soft">{r.time}</span>}
                       </dt>
-                      <dd className="text-sm text-cool-grey sm:col-span-3">{r.detail}</dd>
+                      <dd className="text-sm text-ink-soft sm:col-span-3">{r.detail}</dd>
                     </div>
                   ))}
                 </dl>
@@ -663,7 +663,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                     <div key={o.outcome} className="rounded-lg border-l-4 border-navy border-y border-r border-cool-grey/20 bg-white p-4 shadow-sm">
                       <h4 className="font-heading font-semibold text-dark-navy">{o.outcome}</h4>
                       <p className="mt-1 text-sm text-dark-navy/90">{o.meaning}</p>
-                      <p className="mt-2 text-sm text-cool-grey">{o.then}</p>
+                      <p className="mt-2 text-sm text-ink-soft">{o.then}</p>
                     </div>
                   ))}
                 </div>
@@ -681,9 +681,9 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
                 <h3 className="mt-8 font-heading text-lg font-semibold text-navy">The facilitator&apos;s case to Amala</h3>
                 <p className="mt-2 max-w-3xl text-sm text-dark-navy/90">{prog.moderation.facilitatorCase.intro}</p>
                 <dl className="mt-3 max-w-3xl space-y-2 text-sm">
-                  <div><dt className="inline font-semibold text-navy">When. </dt><dd className="inline text-cool-grey">{prog.moderation.facilitatorCase.when}</dd></div>
-                  <div><dt className="inline font-semibold text-navy">How. </dt><dd className="inline text-cool-grey">{prog.moderation.facilitatorCase.format}</dd></div>
-                  <div><dt className="inline font-semibold text-navy">If Amala places it differently. </dt><dd className="inline text-cool-grey">{prog.moderation.facilitatorCase.ifDisagree}</dd></div>
+                  <div><dt className="inline font-semibold text-navy">When. </dt><dd className="inline text-ink-soft">{prog.moderation.facilitatorCase.when}</dd></div>
+                  <div><dt className="inline font-semibold text-navy">How. </dt><dd className="inline text-ink-soft">{prog.moderation.facilitatorCase.format}</dd></div>
+                  <div><dt className="inline font-semibold text-navy">If Amala places it differently. </dt><dd className="inline text-ink-soft">{prog.moderation.facilitatorCase.ifDisagree}</dd></div>
                 </dl>
               </>
             )}
@@ -712,7 +712,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
 function Stat({ label, value }: { label: string; value: string }) {
   return (
     <div className="rounded-lg border border-cool-grey/20 bg-white p-3">
-      <dt className="text-xs text-cool-grey">{label}</dt>
+      <dt className="text-xs text-ink-soft">{label}</dt>
       <dd className="mt-0.5 font-heading font-semibold text-dark-navy">{value}</dd>
     </div>
   );

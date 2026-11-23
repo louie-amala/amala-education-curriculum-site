@@ -45,7 +45,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
-      <nav className="text-sm text-cool-grey">
+      <nav className="text-sm text-ink-soft">
         <Link href="/courses" className="hover:text-navy hover:underline">
           Courses
         </Link>
@@ -69,7 +69,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {course.testimonial && (
         <blockquote className="mt-6 border-l-4 border-gold bg-gold/5 p-4 text-dark-navy">
           <p className="italic">“{course.testimonial.quote}”</p>
-          <footer className="mt-2 text-sm text-cool-grey">- {course.testimonial.attribution}</footer>
+          <footer className="mt-2 text-sm text-ink-soft">- {course.testimonial.attribution}</footer>
         </blockquote>
       )}
 
@@ -81,17 +81,17 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             <li className="rounded-full border border-olive bg-white px-3 py-1 font-medium text-olive">
               Agency for positive change
             </li>
-            <li aria-hidden className="text-cool-grey">→</li>
+            <li aria-hidden className="text-ink-soft">→</li>
             <li>
               <Link
                 href={`/competencies/${course.throughline.anchorCompetency.toLowerCase()}`}
                 className="inline-flex items-center gap-2 rounded-full border border-navy bg-white px-3 py-1 hover:shadow-sm"
               >
-                <span className="font-mono text-xs text-cool-grey">{course.throughline.anchorCompetency}</span>
+                <span className="font-mono text-xs text-ink-soft">{course.throughline.anchorCompetency}</span>
                 <span className="font-medium text-navy">{anchor?.title ?? "Anchor competency"}</span>
               </Link>
             </li>
-            <li aria-hidden className="text-cool-grey">→</li>
+            <li aria-hidden className="text-ink-soft">→</li>
             <li className="rounded-full border border-teal bg-white px-3 py-1 font-medium text-teal">
               {course.objectives.length} objectives
             </li>
@@ -119,7 +119,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             {req.durationWeeks != null && <Stat label="Duration (weeks)" value={String(req.durationWeeks)} />}
             {req.liveIndependentSplit && <Stat label="Live / independent" value={req.liveIndependentSplit} />}
           </dl>
-          {req.notes && <p className="mt-3 text-sm text-cool-grey">{req.notes}</p>}
+          {req.notes && <p className="mt-3 text-sm text-ink-soft">{req.notes}</p>}
         </section>
       )}
 
@@ -128,7 +128,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {keyConcepts.length > 0 && (
         <section className="mt-10 rounded-lg border border-teal/25 bg-teal/[0.04] p-5">
           <h2 className="font-heading text-xl font-semibold text-dark-navy">Key concepts for facilitators</h2>
-          <p className="mt-1 text-sm text-cool-grey">
+          <p className="mt-1 text-sm text-ink-soft">
             Understand these before planning. Hover for a definition, or open the term for an
             in-depth explanation and further reading.
           </p>
@@ -151,7 +151,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
 
           {/* The main competency this course develops and demonstrates */}
           <div className={`mt-4 rounded-lg border-l-4 ${areaStyle(anchor.areaId).border} border-y border-r border-cool-grey/20 bg-white p-5 shadow-sm`}>
-            <p className="text-xs font-semibold uppercase tracking-wide text-cool-grey">
+            <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">
               This course develops and demonstrates
             </p>
             <div className="mt-1 flex flex-wrap items-baseline gap-x-2 gap-y-1">
@@ -166,7 +166,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
                 {anchor.creditLevel}
               </span>
             </div>
-            {anchor.goal && <p className="mt-2 text-sm text-cool-grey">{anchor.goal}</p>}
+            {anchor.goal && <p className="mt-2 text-sm text-ink-soft">{anchor.goal}</p>}
             {course.throughline?.develops && (
               <div className="mt-4 border-t border-cool-grey/15 pt-4">
                 <p className="text-xs font-semibold uppercase tracking-wide text-navy">
@@ -211,7 +211,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
                         {c.creditLevel}
                       </span>
                     </div>
-                    {c.goal && <p className="mt-1 text-sm text-cool-grey">{explainGoal(c.goal)}</p>}
+                    {c.goal && <p className="mt-1 text-sm text-ink-soft">{explainGoal(c.goal)}</p>}
                   </li>
                 ))}
               </ul>
@@ -230,7 +230,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
                   href={`/competencies/${c.code.toLowerCase()}`}
                   className={`inline-flex items-center gap-2 rounded-full border px-3 py-1 text-sm ${areaStyle(c.areaId).border} bg-white hover:shadow-sm`}
                 >
-                  <span className="font-mono text-xs text-cool-grey">{c.code}</span>
+                  <span className="font-mono text-xs text-ink-soft">{c.code}</span>
                   <span className="text-dark-navy">{c.title}</span>
                 </Link>
               </li>
@@ -256,14 +256,14 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             return (
             <li key={id} className="rounded-lg border border-cool-grey/20 bg-white p-5 shadow-sm">
               <Link href={`/objectives/${id}`} className="group block">
-                <span className="text-xs font-semibold uppercase tracking-wide text-cool-grey">
+                <span className="text-xs font-semibold uppercase tracking-wide text-ink-soft">
                   Objective {index}
                 </span>
                 <h3 className="font-heading font-semibold text-navy group-hover:underline">
                   {obj.statement}
                 </h3>
               </Link>
-              <p className="mt-1 text-xs text-cool-grey">
+              <p className="mt-1 text-xs text-ink-soft">
                 {materialCount > 0
                   ? `${materialCount} material${materialCount === 1 ? "" : "s"} · view objective for activities, tools and resources`
                   : "View objective"}
@@ -271,7 +271,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
 
               {obj.supportedTo.length > 0 && (
                 <div className="mt-3">
-                  <p className="text-xs font-semibold uppercase tracking-wide text-cool-grey">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">
                     Learners are supported to
                   </p>
                   <ul className="mt-1 list-disc pl-5 text-sm text-dark-navy/90">
@@ -325,7 +325,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
 
               {otherEvidence.length > 0 && (
                 <div className="mt-4">
-                  <p className="text-xs font-semibold uppercase tracking-wide text-cool-grey">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-ink-soft">
                     {anchor
                       ? "Additional competencies that might be developed & demonstrated"
                       : "May evidence"}
@@ -400,7 +400,7 @@ function EvidenceRow({
           {comp.creditLevel}
         </span>
       )}
-      <span className={`mt-0.5 block ${emphasise ? "text-dark-navy/90" : "text-cool-grey"}`}>
+      <span className={`mt-0.5 block ${emphasise ? "text-dark-navy/90" : "text-ink-soft"}`}>
         {ev.condition}
       </span>
     </li>
@@ -417,7 +417,7 @@ function explainGoal(goal: string): string {
 function Stat({ label, value }: { label: string; value: string }) {
   return (
     <div className="rounded-lg border border-cool-grey/20 bg-white p-3">
-      <dt className="text-xs text-cool-grey">{label}</dt>
+      <dt className="text-xs text-ink-soft">{label}</dt>
       <dd className="mt-0.5 font-heading font-semibold text-dark-navy">{value}</dd>
     </div>
   );

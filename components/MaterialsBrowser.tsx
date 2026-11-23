@@ -54,7 +54,7 @@ export function MaterialsBrowser({
     <div>
       <div className="flex flex-wrap items-end gap-4 rounded-lg border border-cool-grey/20 bg-white p-4">
         <label className="flex min-w-[12rem] flex-1 flex-col gap-1 text-sm">
-          <span className="text-xs font-semibold uppercase tracking-wide text-cool-grey">Search</span>
+          <span className="text-xs font-semibold uppercase tracking-wide text-ink-soft">Search</span>
           <input
             type="search"
             value={query}
@@ -74,12 +74,12 @@ export function MaterialsBrowser({
         />
       </div>
 
-      <p className="mt-4 text-sm text-cool-grey">
+      <p className="mt-4 text-sm text-ink-soft">
         {filtered.length} {filtered.length === 1 ? "material" : "materials"}
       </p>
 
       {filtered.length === 0 ? (
-        <p className="mt-6 rounded-lg bg-cool-grey/5 p-4 text-cool-grey">No materials match these filters.</p>
+        <p className="mt-6 rounded-lg bg-cool-grey/5 p-4 text-ink-soft">No materials match these filters.</p>
       ) : (
         <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((m) => (
@@ -106,7 +106,7 @@ function Filter({
 }) {
   return (
     <label className="flex flex-col gap-1 text-sm">
-      <span className="text-xs font-semibold uppercase tracking-wide text-cool-grey">{label}</span>
+      <span className="text-xs font-semibold uppercase tracking-wide text-ink-soft">{label}</span>
       <select
         value={value}
         onChange={(e) => onChange(e.target.value)}

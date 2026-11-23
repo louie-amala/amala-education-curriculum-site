@@ -39,7 +39,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ id: 
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
-      <nav className="text-sm text-cool-grey">
+      <nav className="text-sm text-ink-soft">
         <Link href="/courses" className="hover:text-navy hover:underline">Courses</Link>
         {" · "}
         <Link href={`/courses/${course.slug}`} className="hover:text-navy hover:underline">
@@ -47,7 +47,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ id: 
         </Link>
       </nav>
 
-      <p className="mt-3 text-sm font-semibold uppercase tracking-wide text-cool-grey">
+      <p className="mt-3 text-sm font-semibold uppercase tracking-wide text-ink-soft">
         Objective {index}
       </p>
       <h1 className="mt-1 font-heading text-2xl font-bold text-navy">
@@ -56,7 +56,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ id: 
 
       {objective.supportedTo.length > 0 && (
         <section className="mt-6">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-cool-grey">
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-ink-soft">
             Learners are supported to
           </h2>
           <ul className="mt-2 list-disc pl-5 text-dark-navy/90">
@@ -73,7 +73,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ id: 
           Materials that develop this objective ({materials.length})
         </h2>
         {materials.length === 0 ? (
-          <p className="mt-2 rounded-lg bg-cool-grey/5 p-4 text-sm text-cool-grey">
+          <p className="mt-2 rounded-lg bg-cool-grey/5 p-4 text-sm text-ink-soft">
             No facilitation materials are linked to this objective yet.
           </p>
         ) : (
@@ -125,7 +125,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ id: 
                       {c.creditLevel}
                     </span>
                   )}
-                  <span className="mt-0.5 block text-cool-grey">{ev.condition}</span>
+                  <span className="mt-0.5 block text-ink-soft">{ev.condition}</span>
                 </li>
               );
             })}

@@ -39,7 +39,7 @@ export default function EducatorTrainingPage() {
             <section key={cat} className="mb-10">
               <div className="mb-4">
                 <h2 className="font-heading text-xl font-semibold text-dark-navy">{meta.label}</h2>
-                <p className="mt-1 text-sm text-cool-grey">{meta.blurb}</p>
+                <p className="mt-1 text-sm text-ink-soft">{meta.blurb}</p>
               </div>
               <div className="grid gap-5">
                 {mods.map((m) => {
@@ -53,7 +53,7 @@ export default function EducatorTrainingPage() {
                       <div className="flex flex-wrap items-center gap-3">
                         <h3 className="font-heading text-lg font-semibold text-dark-navy">{m.title}</h3>
                         {inDev ? (
-                          <span className="rounded-full bg-cool-grey/15 px-2.5 py-0.5 text-xs font-medium text-cool-grey">
+                          <span className="rounded-full bg-cool-grey/15 px-2.5 py-0.5 text-xs font-medium text-ink-soft">
                             In development
                           </span>
                         ) : (
@@ -67,7 +67,7 @@ export default function EducatorTrainingPage() {
                           {m.requirement}
                         </p>
                       )}
-                      <p className="mt-2 text-cool-grey">{m.summary}</p>
+                      <p className="mt-2 text-ink-soft">{m.summary}</p>
                       <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-dark-navy/70">
                         {m.hours?.total != null && <span>{m.hours.total} hrs total</span>}
                         {m.hours?.synchronous != null && <span>{m.hours.synchronous} hrs live</span>}

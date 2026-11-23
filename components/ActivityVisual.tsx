@@ -275,7 +275,7 @@ export function ActivityVisual({ visual }: { visual: Visual }) {
         {visual.title && <span className="text-sm font-medium text-dark-navy">{visual.title}</span>}
       </figcaption>
       <Diagram spec={visual.spec} />
-      {visual.caption && <p className="mt-2 text-xs text-cool-grey">{visual.caption}</p>}
+      {visual.caption && <p className="mt-2 text-xs text-ink-soft">{visual.caption}</p>}
     </figure>
   );
 }

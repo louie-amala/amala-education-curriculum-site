@@ -32,7 +32,7 @@ export default async function LoginPage({
   return (
     <main className="mx-auto flex max-w-lg flex-col px-6 py-20">
       <h1 className="font-heading text-2xl font-bold text-navy">Sign in to continue</h1>
-      <p className="mt-3 text-cool-grey">
+      <p className="mt-3 text-ink-soft">
         This site is shared with Amala colleagues and invited partners rather than published. Sign
         in with your {STAFF_DOMAIN} account, or with the Google account your invitation was sent to.
       </p>
@@ -58,7 +58,7 @@ export default async function LoginPage({
         </button>
       </form>
 
-      <p className="mt-8 text-sm text-cool-grey">
+      <p className="mt-8 text-sm text-ink-soft">
         Need access? Ask an Amala administrator to add your email address - there is no password to
         set up, you sign in with the Google account you already have.
       </p>

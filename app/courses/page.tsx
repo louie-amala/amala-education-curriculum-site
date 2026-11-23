@@ -40,7 +40,7 @@ export default function CoursesIndex() {
   return (
     <main className="mx-auto max-w-5xl px-6 py-12">
       <h1 className="font-heading text-3xl font-bold text-navy">Courses</h1>
-      <p className="mt-2 max-w-2xl text-cool-grey">
+      <p className="mt-2 max-w-2xl text-ink-soft">
         The Global Secondary Diploma&apos;s ten Changemaker Courses across five streams and its
         ongoing components, plus the Learning Bridge courses. Each course lists its objectives and the
         competencies they evidence.
@@ -123,7 +123,7 @@ export default function CoursesIndex() {
       {standaloneCourses.length > 0 && (
         <section className="mt-12">
           <h2 className="font-heading text-lg font-semibold text-dark-navy">Standalone courses</h2>
-          <p className="mt-1 max-w-2xl text-sm text-cool-grey">
+          <p className="mt-1 max-w-2xl text-sm text-ink-soft">
             Courses developed on their own, not yet placed within a programme.
           </p>
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -146,7 +146,7 @@ function CourseCard({ slug, title, purpose }: { slug: string; title: string; pur
       className="block h-full rounded-lg border-l-4 border-teal border-y border-r border-cool-grey/20 bg-white p-5 shadow-sm transition hover:shadow-md"
     >
       <h3 className="font-heading font-semibold text-dark-navy">{title}</h3>
-      <p className="mt-2 line-clamp-3 text-sm text-cool-grey">{purpose}</p>
+      <p className="mt-2 line-clamp-3 text-sm text-ink-soft">{purpose}</p>
     </Link>
   );
 }

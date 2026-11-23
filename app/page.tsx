@@ -44,12 +44,12 @@ export default function Home() {
                 className={`block rounded-lg border-l-4 ${e.accent} border-y border-r border-cool-grey/20 bg-white p-6 shadow-sm transition hover:shadow-md`}
               >
                 <h2 className="font-heading text-xl font-semibold text-dark-navy">{e.title}</h2>
-                <p className="mt-2 text-cool-grey">{e.desc}</p>
+                <p className="mt-2 text-ink-soft">{e.desc}</p>
               </Link>
             ))}
           </div>
 
-          <p className="mt-10 text-sm text-cool-grey">
+          <p className="mt-10 text-sm text-ink-soft">
             {publicProgrammes.length} programmes · {courses.length} courses · {areas.length} competency
             areas · {competencies.length} competencies · {principles.length} principles ·{" "}
             {objectives} objectives · {links} competency links - all validated at build time.

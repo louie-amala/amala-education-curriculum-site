@@ -30,7 +30,7 @@ export default function EducatorsPage() {
         <h2 className="mt-2 font-heading text-2xl font-bold text-dark-navy">
           The training an educator takes
         </h2>
-        <p className="mt-2 max-w-3xl text-cool-grey">
+        <p className="mt-2 max-w-3xl text-ink-soft">
           Self-contained training modules a trainer runs with a cohort &mdash; each with a
           session-by-session structure, a deliverable, and every resource to download. Modules are held
           by the person and carry across programmes.
@@ -43,7 +43,7 @@ export default function EducatorsPage() {
                 {moduleCount} {moduleCount === 1 ? "module" : "modules"} available
               </span>
             </div>
-            <p className="mt-2 text-cool-grey">
+            <p className="mt-2 text-ink-soft">
               Browse the modules, their session structure, and their trainer and participant resources.
             </p>
             <p className="mt-4 text-sm font-semibold text-navy">Browse the modules &rarr;</p>
@@ -57,7 +57,7 @@ export default function EducatorsPage() {
           The craft &amp; moves
         </p>
         <h2 className="mt-2 font-heading text-2xl font-bold text-dark-navy">Doing the job well</h2>
-        <p className="mt-2 max-w-3xl text-cool-grey">
+        <p className="mt-2 max-w-3xl text-ink-soft">
           An educator performs one or more of three functions: mentor, course facilitator, and assessor
           of competencies. These pages collect the <span className="font-semibold">moves</span> for each
           &mdash; small, named, repeatable things a good educator does, written to work in any programme.
@@ -78,7 +78,7 @@ export default function EducatorsPage() {
                       {count} {count === 1 ? "move" : "moves"}
                     </span>
                   </div>
-                  <p className="mt-2 text-cool-grey">{f.blurb}</p>
+                  <p className="mt-2 text-ink-soft">{f.blurb}</p>
                   <p className="mt-3 text-sm text-dark-navy/70">
                     {areas.map((a) => a.meta.label).join(" · ")}
                   </p>
@@ -89,7 +89,7 @@ export default function EducatorsPage() {
           })}
         </div>
 
-        <p className="mt-10 text-sm text-cool-grey">
+        <p className="mt-10 text-sm text-ink-soft">
           Every move is also a material in the{" "}
           <Link href="/materials" className="font-medium text-navy hover:underline">
             library
