@@ -1,0 +1,56 @@
+# Changemaker Courses for Changemaker Partners.
+# Amala's Changemaker Courses (the courses of the Global Secondary Diploma) are also run as standalone
+# courses by Changemaker Partners - mostly local and refugee-led organisations, several founded by Amala
+# alumni (e.g. Girl Power Action Initiative, Teach for Community, The Discover, URISE, Faulu Productions).
+# This entry is the home for the ready-made partner versions: one component per course, each linking to
+# its course guide and an hours-based unit plan. Social Entrepreneurship is the first (November 2026);
+# add further courses as components when their unit plans exist.
+# Component-based programme shape (like Learning Bridge and WELP): streams/ongoingComponents stay empty.
+id: changemaker-courses
+slug: changemaker-courses
+access: public
+title: Changemaker Courses for Changemaker Partners
+shortName: Changemaker Courses
+tagline: >-
+  Ready-made versions of Amala's Changemaker Courses, for partner organisations to run in their own
+  communities.
+summary: >-
+  Changemaker Partners are organisations that run Amala's Changemaker Courses with young people in
+  their own communities. Many are local and refugee-led, and several were founded by Amala alumni. For
+  each course, this page gives the course guide (what the course is for and the competencies it
+  develops) and a ready-made unit plan: every session in order, with its hours and the material that
+  runs it. Plans are set out in hours rather than weeks, so each partner can build the schedule that
+  fits its learners, and each ends with learners sharing their work with their community.
+targetContext: >-
+  Young people, typically 16 and over, in refugee, displacement-affected and under-served communities,
+  taught by a partner organisation's own educators. No prior qualification is needed. Courses are
+  designed to run with limited connectivity and resources.
+structure: >-
+  Each Changemaker Course is about 100 hours: about 60 hours with a facilitator and 40 hours of
+  independent work. Partners choose how to spread the hours; ten weeks of 6 hours with a facilitator
+  and 4 hours independent is a common shape.
+
+studentGains:
+  - Competencies from Amala's framework, developed by acting on a real problem in their own community.
+  - Evidence of what they can do - a product or performance shared with a real audience - rather than an exam result.
+  - Connections to local people, organisations and mentors who can support what they do next.
+
+components:
+  - title: Social Entrepreneurship
+    summary: >-
+      Learners research a social or environmental problem in their community, develop and test a
+      social enterprise idea that earns money while addressing it, and pitch it at a community
+      showcase to local people, entrepreneurs, mentors and potential supporters.
+    structuredHours: 100
+    facilitatedHours: 60
+    independentHours: 40
+    courseSlug: social-entrepreneurship
+    deliveryOptions:
+      - In-person, with independent fieldwork
+      - Blended, where learners can meet online
+
+downloads:
+  - label: "Social Entrepreneurship unit plan for Changemaker Partners"
+    file: /downloads/changemaker-social-entrepreneurship-unit-plan.docx
+    format: Word
+    note: The whole Social Entrepreneurship plan in one editable document, with a blank schedule table to build your own weeks.

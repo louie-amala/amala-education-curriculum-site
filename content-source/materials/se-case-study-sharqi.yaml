@@ -1,0 +1,142 @@
+id: se-case-study-sharqi
+slug: se-case-study-sharqi
+access: public
+type: case-study
+title: "Case study: Sharqi Shop (an online market for Syrian and Jordanian craftspeople)"
+summary: >-
+  Learners look at an online platform in Amman that sells the work of Syrian and Jordanian artisans
+  and handles the selling for them, and work out what a marketplace enterprise does.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Read the profile, then ask small groups to list every job between "a craftsperson makes a bag"
+      and "a customer receives it". Mark which jobs Sharqi takes on. Comparing it with Sitti, which
+      makes and sells its own soap, works well as a follow-up.
+  - context: independent
+    how: >-
+      The profile and questions work alone. Ask the learner to draw the chain from maker to customer
+      and mark the jobs Sharqi does. The question of how Sharqi earns is better argued with others, so
+      bring the learner's guesses to a mentor or group.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups of 3-4
+whatLearnersDo:
+  - Read or listen to a short profile of Sharqi Shop.
+  - Map the jobs between a craftsperson making something and a customer receiving it.
+  - Identify which jobs Sharqi does and why that helps craftspeople.
+  - Suggest how a marketplace like this could earn money, and notice what the profile does not say.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board or read aloud. No device is needed.
+  - Paper and pens, or a board, for the maker-to-customer chain.
+facilitationNotes: |
+  The one thing to get right is what a marketplace enterprise actually does. Sharqi does not make
+  anything. It takes on the jobs many small craftspeople find hardest: delivery, customer service
+  and marketing, and it reaches buyers they could not reach alone. The source does not say how Sharqi
+  earns money, so do not tell learners it takes a commission. Ask them to suggest how it might earn,
+  then say plainly that we do not know. Learners who make crafts often recognise this problem from
+  their own families.
+educatorContent: |
+  **Revenue model illustrated:** marketplace or link to buyers (model 7 on the revenue models page).
+  How Sharqi earns is not stated in the source [to verify].
+
+  **What the source says (British Council, *Scoping for Social Enterprise Programming in Iraq,
+  Jordan, Palestine and Yemen*, 2021, list of start-ups and social enterprises in Jordan)**
+  - Sharqi Shop is based in Amman, Jordan.
+  - It is an online platform for Syrian and Jordanian artisans.
+  - It lets craftspeople start, manage and grow handmade businesses without worrying about delivery
+    and logistics, customer service or marketing, so they can focus on their goods and craft
+    supplies.
+  - It aims to put craftspeople back on the local and international map.
+
+  The report gives no figures, prices, commission, founding date or number of artisans. Whether
+  Sharqi still operates is [to verify]. The report also says, more generally, that small Jordanian
+  enterprises found export fees very high, which is relevant to selling abroad.
+
+  **How to run it**
+  1. Read the profile aloud. Check the words "artisan", "platform", "logistics" and "marketing".
+  2. Groups draw the chain from maker to customer: buy materials, make, photograph, describe, set a
+     price, find buyers, take payment, pack, deliver, answer questions, handle returns.
+  3. Groups circle the jobs Sharqi does. Ask: why are these jobs hard for one craftsperson?
+  4. Ask: how could Sharqi earn money? Take ideas (a share of each sale, a monthly fee, selling
+     supplies). Then say: the report does not tell us.
+  5. Compare with Sitti if learners have met it: Sitti makes its own product; Sharqi sells other
+     people's.
+
+  **What to draw out**
+  - Some social enterprises create value by connecting people, not by making things.
+  - The craftspeople are both the people served and Sharqi's suppliers. How fairly the money is split
+    matters a great deal.
+  - Selling online and abroad brings new customers but also costs, such as delivery and export fees.
+learnerContent: |
+  Read this short profile, then discuss the questions.
+
+  **Sharqi Shop, Amman, Jordan**
+
+  Sharqi Shop is a website that sells handmade goods made by **Syrian and Jordanian craftspeople**.
+
+  Many craftspeople are very good at making things, but selling is hard. You have to find buyers,
+  advertise, answer customers' questions and deliver the goods.
+
+  Sharqi does these jobs for them. It handles **delivery, customer service and marketing**, so the
+  craftspeople can focus on making. Through Sharqi, they can sell to customers in Jordan and in other
+  countries.
+
+  (This information comes from a report about social enterprise in Jordan and nearby countries
+  published in 2021.)
+
+  **Questions to explore**
+  - List all the jobs between making a handmade bag and a customer receiving it. Which ones does
+    Sharqi do?
+  - Why might these jobs be hard for one craftsperson?
+  - How could Sharqi earn money? (The report does not say. What do you think?)
+  - Sharqi sells other people's work. How should the money be shared fairly?
+  - Do you know craftspeople who could sell more with help like this?
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Learners see an enterprise that helps refugee and host community craftspeople reach buyers they
+    could not reach alone, and think about the skills they or their families already have that a
+    connecting service could help them sell.
+principlesForegrounded: [builds-on-identities, responsible-action]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      Craft skills are common in learners' families and communities; the case treats them as the
+      foundation of an enterprise rather than a hobby.
+  - principle: responsible-action
+    how: >-
+      Learners are asked how money should be shared fairly between the platform and the makers, the
+      central ethical question for any marketplace enterprise.
+competencyCodes: [FPS3, FR2]
+competencyDevelopment:
+  - code: FPS3
+    how: >-
+      Mapping every step from maker to customer shows learners the system around a product and where
+      small producers get stuck.
+  - code: FR2
+    how: >-
+      Seeing how Sharqi uses an online platform and shared services to reach markets helps learners
+      think about which resources and partners could carry their own product further.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      A marketplace model explored through the jobs between maker and customer. Learners identify which jobs Sharqi takes on for craftspeople and suggest how it could earn from them, a way of finding the paid role in their own idea.
+relatedSlugs:
+  - se-mena-social-enterprise-landscape
+  - se-social-enterprise-revenue-models
+  - se-case-study-sitti
+  - se-case-study-aqabawi
+  - se-customers-and-beneficiaries
+sourceRefs: [social_enterprise_scoping_report_in_jordan_yemen_iraq_and_palestine_final_0.pdf]
+provenanceNote: >-
+  Adapted in November 2026 from the entry for Sharqi Shop in the "List of start-ups and social
+  enterprises in Jordan" in the British Council report "Scoping for Social Enterprise Programming in
+  Iraq, Jordan, Palestine and Yemen" (2021). Rewritten in plain English; no facts added. The
+  enterprise's own website was not checked.
+rights:
+  status: own-expression
+  holder: British Council
+  basis: Facts from the report summarised in Amala's words; the report's text is not reproduced.
+  note: Do not state how Sharqi earns, or how many artisans it works with, unless checked and dated.

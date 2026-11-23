@@ -1,0 +1,139 @@
+id: se-case-study-aqabawi
+slug: se-case-study-aqabawi
+access: public
+type: case-study
+title: "Case study: Aqabawi (youth-led community tourism in Aqaba, Jordan)"
+summary: >-
+  Learners look at a youth-led enterprise in Aqaba that shows visitors local food, art, nature and
+  history while employing local people, and test how its income depends on visitors.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Read the profile, then ask small groups to design one "Aqabawi-style" experience for visitors to
+      their own area, using local skills and stories. Groups present in one minute. This works well
+      with learners who say their community has nothing to sell.
+  - context: independent
+    how: >-
+      The profile and questions work alone. Ask the learner to list three things in their own area a
+      visitor might pay to experience, and who locally would earn from each. Check the list with a
+      mentor, especially on whether anyone would be uncomfortable being visited.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups of 3-4
+whatLearnersDo:
+  - Read or listen to a short profile of Aqabawi.
+  - Identify how Aqabawi earns money and how that money reaches local people.
+  - Discuss what could happen to the income if visitors stop coming.
+  - Design one local experience a visitor might pay for, and say who would earn from it.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board or read aloud. No device is needed.
+  - "Sensitivity: in some camps or settlements, the idea of outsiders visiting can feel intrusive. If you use the design task, ask learners who would agree to be visited and who would not, and accept \"nothing here should be shown to visitors\" as an answer."
+facilitationNotes: |
+  The one thing to get right is the link between the service and the impact. Aqabawi sells
+  experiences to visitors, and the impact comes from who it employs and pays: local community
+  members, including people who need income. Learners often think tourism is only for famous places;
+  use the design task to show that local food, crafts and stories can be the product. Raise the risk
+  plainly: an enterprise that depends on visitors earns nothing when visitors stop. The source says
+  little about Aqabawi, so do not add facts.
+educatorContent: |
+  **Revenue model illustrated:** fee for a service (paid experiences), combined with an employment
+  model (local people are employed and paid).
+
+  **What the source says (British Council, *Scoping for Social Enterprise Programming in Iraq,
+  Jordan, Palestine and Yemen*, 2021, list of start-ups and social enterprises in Jordan)**
+  - Aqabawi is a community-based, youth-led enterprise in Aqaba, on Jordan's Red Sea coast.
+  - It introduces visitors from Jordan and abroad to Aqaba's culture and history.
+  - Its experiences connect visitors with local food, art, nature and history.
+  - It employs local community members and is a source of income for people in need.
+  - It develops tourism products that use the cultural, environmental and heritage resources of
+    southern Jordan to raise the income of local communities.
+
+  The report gives no figures, founding date, prices or team size. Whether Aqabawi still operates is
+  [to verify]. Do not add details unless you have checked and dated them.
+
+  **How to run it**
+  1. Read the profile aloud. Check the words "tourism", "heritage" and "community-based".
+  2. Ask: what do visitors pay for? Who earns from it?
+  3. Ask: what would happen if visitors stopped coming, for example during an illness outbreak or
+     conflict nearby? What could the team do to protect its income? (Sell food or crafts online,
+     serve local schools, keep costs low.)
+  4. Design task: each group designs one experience from their own area and says who would earn.
+  5. Close: "youth-led" and "community-based" are words a funder will look for. What would show a
+     funder that an idea really is both?
+
+  **What to draw out**
+  - The product can be something the community already has: food, crafts, stories, places.
+  - Impact depends on where the money goes: who is employed, who is paid, who decides.
+  - Relying on one kind of customer is a risk worth planning for.
+learnerContent: |
+  Read this short profile, then discuss the questions.
+
+  **Aqabawi, Aqaba, Jordan**
+
+  Aqabawi is an enterprise led by young people in Aqaba, a city on the Red Sea in the south of
+  Jordan. It is **community-based**: it works with and for local people.
+
+  Aqabawi offers **experiences** to visitors from Jordan and other countries. Visitors learn about
+  Aqaba through its **food, art, nature and history**.
+
+  Aqabawi **employs local people**, and the money it earns gives income to people who need it.
+
+  (This information comes from a report about social enterprise in Jordan and nearby countries
+  published in 2021.)
+
+  **Questions to explore**
+  - What do visitors pay for?
+  - Who earns money from Aqabawi?
+  - What would happen if visitors stopped coming? What could the team do?
+  - What does your area have that a visitor might want to see, taste or learn? Who would earn from
+    it?
+  - Would everyone in your community be happy to have visitors? Why or why not?
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Learners see young people turning their own community's food, art and history into income for
+    local people, and design an experience from their own area, which shows that what they already
+    know can be the basis of an enterprise.
+principlesForegrounded: [builds-on-identities, responsible-action]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      The design task asks learners to start from the food, crafts, places and stories of their own
+      community, treating local knowledge as something of value.
+  - principle: responsible-action
+    how: >-
+      Learners consider who would and would not want to be visited, and what happens to people's
+      income if visitors stop, before treating tourism as an easy answer.
+competencyCodes: [FSI2, APS1]
+competencyDevelopment:
+  - code: FSI2
+    how: >-
+      Designing an experience from local resources, and saying who would earn from it, is generating
+      an idea that links income to community benefit.
+  - code: APS1
+    how: >-
+      Asking what happens when visitors stop, and who might feel intruded on, is thinking through the
+      unintended consequences of an enterprise before it starts.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      A youth-led community tourism model. Learners trace how income reaches local people, test what happens if visitors stop coming, and design one local experience a visitor might pay for, a first try at an idea of their own.
+relatedSlugs:
+  - se-mena-social-enterprise-landscape
+  - se-social-enterprise-revenue-models
+  - se-ethical-enterprise-check
+  - se-case-study-sharqi
+  - se-case-study-sitti
+sourceRefs: [social_enterprise_scoping_report_in_jordan_yemen_iraq_and_palestine_final_0.pdf]
+provenanceNote: >-
+  Adapted in November 2026 from the two entries for Aqabawi in the "List of start-ups and social
+  enterprises in Jordan" in the British Council report "Scoping for Social Enterprise Programming in
+  Iraq, Jordan, Palestine and Yemen" (2021). Rewritten in plain English; no facts added. The
+  enterprise's own website and social media were not checked.
+rights:
+  status: own-expression
+  holder: British Council
+  basis: Facts from the report summarised in Amala's words; the report's text is not reproduced.
+  note: Do not add prices, founding date or current status unless checked and dated.

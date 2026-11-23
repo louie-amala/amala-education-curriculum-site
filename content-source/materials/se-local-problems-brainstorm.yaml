@@ -1,0 +1,202 @@
+id: se-local-problems-brainstorm
+slug: se-local-problems-brainstorm
+access: public
+type: activity
+title: "Local problems brainstorm: listing and sorting the challenges you know"
+summary: >-
+  Learners list problems in communities they belong to, sort them by the Sustainable Development Goals
+  and then as simple, complicated or complex, and choose which they want to learn more about.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The brainstorm gets much wider when learners hear each other's communities, and the
+      sorting arguments ("is this complicated or complex?") are where the learning happens. Groups of 3
+      to 5 work best.
+  - context: independent
+    how: >-
+      A learner can list and sort problems alone, but will produce a shorter list and miss the sorting
+      arguments. Ask them to add problems from two conversations with family or neighbours, and to
+      explain their sorting to a peer or mentor afterwards.
+duration: About 2 hours facilitated
+grouping: Individual, then groups of 3-5, then whole group; works with 6-35 learners
+whatLearnersDo:
+  - Write about communities you belong to and the challenges they face.
+  - Brainstorm as many problems as you can with your group, one per sticky note.
+  - Sort the problems under the Sustainable Development Goals and add more.
+  - Sort them again into simple, complicated and complex.
+  - Discuss which problems interest you most, and why.
+materialsAndPreparation:
+  - "Sticky notes or small pieces of paper, and large sheets of paper, or a shared Miro board."
+  - "The list of 17 Sustainable Development Goals in the educator content, written on a large sheet or printed. With connectivity, the UN goals page in the links below has the icons."
+  - "A phone to photograph each group's sorted sheets, which learners use again when they choose a focus."
+  - "Optional: [Wicked problems](/materials/wicked-problems) and its self-assessment, for step 5."
+  - "Sensitivity: learners may name problems they live with, such as violence, discrimination, hunger or lack of documents. Say that problems can be written in general terms ('people cannot get papers') without personal stories, and that nobody has to say which problems affect them."
+facilitationNotes: |
+  This starts Part 2. Learners surface problems from their own experience before any research, then
+  learn two ways to organise them. The one thing to get right is the simple, complicated and complex
+  sort, because it decides how learners research and design later. Complex problems have many causes
+  and no single fix, so they need research and small tests, not a quick answer. Keep the photos of
+  the sorted sheets: learners come back to them when they choose a focus. Short of time: skip the SDG
+  sort and go straight from brainstorm to the three categories (about 60 minutes).
+steps:
+  - title: Reflect alone on your communities
+    duration: 10-15 min
+    guidance: |
+      Say that the course starts with what learners already know: their own experience. If you can,
+      share a short example of a community you belong to and one challenge it faces. Then learners write
+      answers to the three questions in their notebook. Encourage them to think of several communities:
+      neighbourhood, school, faith group, workplace, sports team, online groups.
+    keyPrompts:
+      - What are some communities you are part of and care about?
+      - What challenges do these communities face?
+      - How do you know these problems exist?
+    watchOuts:
+      - Learners list only one community, usually where they live; prompt them with a list of community types so their list has more than one starting point.
+  - title: Brainstorm problems with your group
+    duration: 15-20 min
+    guidance: |
+      In groups, learners write as many problems as they can, one per sticky note, and put them on a
+      large sheet. Remind them of brainstorm rules: quantity first, no judging, build on each other.
+      Ask each group to aim for at least 20 notes. Walk round and push for specific problems ("girls
+      leave school at 14") rather than topics ("education").
+    keyPrompts:
+      - What problem do you see every day on the way here?
+      - Who in your community struggles most, and with what?
+    watchOuts:
+      - Notes are single words like "health" or "jobs"; ask "what exactly is the problem, and for whom?" and rewrite one together as an example.
+  - title: Sort the problems by the Sustainable Development Goals
+    duration: 20-25 min
+    guidance: |
+      Introduce the 17 goals as global goals agreed at the UN in 2015 to help people and the planet
+      thrive. Groups first use the goals to spark new problems ("what about clean water? decent work?"),
+      then move their notes under the goal or goals each relates to. Some fit under more than one. Ask
+      groups to photograph the result.
+    keyPrompts:
+      - Which goals have the most notes, and which have none?
+      - Did any goal remind you of a problem you had forgotten?
+    watchOuts:
+      - Groups spend the whole time debating where one note goes; say a note can sit across two goals, and move on.
+    adaptation: |
+      With no printing, write the 17 short goal names on a sheet by hand, or read them aloud and let
+      groups write the ones they need.
+  - title: Sort the problems as simple, complicated or complex
+    duration: 25-30 min
+    guidance: |
+      Explain the three types with the examples in the educator content: simple has a clear cause and
+      fix; complicated has many steps but can be solved with expertise; complex has many causes, keeps
+      changing and has no single fix. Groups brainstorm one new example of each, then sort all their
+      notes into the three types. Check examples as you circulate. Each group shares one example from
+      each type and why.
+    keyPrompts:
+      - Would an expert with enough money fix this, or would it keep coming back?
+      - How many different people or causes are involved in this problem?
+      - Why did you put this one in complex rather than complicated?
+    watchOuts:
+      - Groups put almost everything in "simple" because they can imagine a fix; ask whether that fix has been tried and why the problem is still there.
+      - Learners confuse "complicated" with "complex"; use the event-planning example again ("hard, but if you follow the steps it works") against the school dropout example.
+  - title: Discuss what the sorting showed
+    duration: 15-20 min
+    guidance: |
+      Run a discussion in groups or as a class using the prompts, then ask a spokesperson from each group
+      to share one idea. If you have time and interest, introduce wicked problems as complex problems
+      where people even disagree on what the problem is, and let groups test one problem with the
+      self-assessment on the Wicked problems page.
+    keyPrompts:
+      - How did hearing other people's experiences help you find problems?
+      - How useful were the goals as a way to sort problems?
+      - How will knowing a problem is complex change how you research and solve it?
+      - What kinds of problems are you most interested in working on, and why?
+    watchOuts:
+      - Learners feel the complex problems are hopeless; say that social enterprises usually work on one part of a complex problem, and that the course will show how to find that part.
+closing: |
+  Set a short journal reflection as independent work: what have you learned about identifying and
+  sorting problems, and which problem are you most curious to learn more about, and why? Keep the
+  photos. Learners use the shortlist when they research problems and again when they choose a focus.
+educatorContent: |
+  **The 17 Sustainable Development Goals** (short names, for writing up by hand)
+  1 No poverty. 2 Zero hunger. 3 Good health and well-being. 4 Quality education. 5 Gender equality.
+  6 Clean water and sanitation. 7 Affordable and clean energy. 8 Decent work and economic growth.
+  9 Industry, innovation and infrastructure. 10 Reduced inequalities. 11 Sustainable cities and
+  communities. 12 Responsible consumption and production. 13 Climate action. 14 Life below water.
+  15 Life on land. 16 Peace, justice and strong institutions. 17 Partnerships for the goals.
+
+  **Simple, complicated and complex** (examples from the planner)
+  - **Simple:** a clear cause and a clear fix. A broken school desk: repair it.
+  - **Complicated:** many steps, may need expertise, but can be solved. Planning a community event,
+    or designing a new course.
+  - **Complex:** many causes, conditions change, no single fix, and fixing one part can cause new
+    problems. School dropout, youth unemployment, gender inequality.
+
+  A useful test: if you solve a complicated problem once, it stays solved. A complex problem keeps
+  changing as people respond to what you do.
+learnerContent: |
+  **Problems I know about**
+
+  1. **My communities.** Which communities am I part of? (Where I live, school, faith group, work,
+     sport, family, online.)
+  2. **Their challenges.** What problems do these communities face? How do I know?
+  3. **Sort by the goals.** Which of the 17 Sustainable Development Goals does each problem connect to?
+  4. **Sort by type.**
+     - **Simple:** clear cause, clear fix. Example: a broken desk.
+     - **Complicated:** many steps, but it can be solved. Example: planning an event.
+     - **Complex:** many causes, keeps changing, no single fix. Example: young people leaving school
+       early.
+  5. **My interest.** Which problem am I most curious about, and why?
+
+  You can describe problems in general terms. You do not have to say which ones affect you.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners start from problems in their own communities, which they know better than any outsider,
+    so the work that follows is aimed at contributing to places and people they care about.
+principlesForegrounded: [builds-on-identities, authentic-challenges, collaboration]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      The first step is learners' own communities and experience, so what they already know is treated
+      as the starting evidence for the course.
+  - principle: authentic-challenges
+    how: >-
+      The problems are real ones from learners' lives, not examples from a book, and one of them will
+      become the focus of their enterprise.
+  - principle: collaboration
+    how: >-
+      Groups pool problems from different communities and argue over how to sort them, which widens
+      what each learner sees.
+competencyCodes: [FSI1, FPS3, FSL1]
+competencyDevelopment:
+  - code: FSI1
+    how: >-
+      Surfacing problems from observation and community knowledge, and saying how they know each one
+      exists, is the start of investigating real-world issues.
+  - code: FPS3
+    how: >-
+      Sorting problems as simple, complicated or complex makes learners think about how many causes and
+      people are involved, which prepares them to identify contributing factors.
+  - code: FSL1
+    how: >-
+      Learners reflect on the communities they belong to and which problems they care about most, which
+      helps them choose a problem that fits who they are.
+objectiveIds: [social-entrepreneurship--o1]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      Opens this objective. Learners list the problems in communities they belong to, sort them by the SDGs and as simple, complicated or complex, and choose which to learn more about, giving the class a shared starting map of challenges.
+relatedSlugs: [wicked-problems, dc-brainstorm-rules, se-identifying-a-focus, pip-challenges-brainstorm, systems-thinking-iceberg-model]
+links:
+  - label: "The 17 Goals (United Nations)"
+    url: https://sdgs.un.org/goals
+    note: "The official list with icons. Checked live on 23 November 2026."
+  - label: "What are some differences among simple, complicated and complex problems and work? (Scrum.org)"
+    url: https://www.scrum.org/resources/blog/what-are-some-differences-among-simple-complicated-and-complex-problems-and-work
+    note: "The article the 2025 planner gives learners to read. It refused an automated check in November 2026, so open it before the session; the educator content covers the same idea if it is unavailable."
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (2.1 Local problems brainstorm and categorisation)"
+provenanceNote: >-
+  Rewritten from planner session 2.1, parts 1 to 7. The optional wicked problems part points to the
+  existing Wicked problems page and its self-assessment rather than repeating them.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's 2025 Social Entrepreneurship course planner and student workbook; rewritten in house style in November 2026."

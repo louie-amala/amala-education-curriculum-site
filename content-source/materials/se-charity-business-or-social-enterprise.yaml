@@ -1,0 +1,162 @@
+id: se-charity-business-or-social-enterprise
+slug: se-charity-business-or-social-enterprise
+access: public
+type: activity
+title: "Charity, business or social enterprise? A sorting activity"
+summary: >-
+  Learners sort real and local organisations into charity, NGO, business and social enterprise, then
+  argue over the borderline cases until they can say what makes an enterprise social.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Small groups sort the cards, then the whole group argues over the cards that
+      landed in different places. The disagreement is where the learning is, so leave time for it.
+  - context: independent
+    how: >-
+      A learner can sort the cards alone and write one sentence of reasoning per card, but nobody
+      challenges their placements. Ask them to pick the two hardest cards and test their reasoning
+      with a peer, mentor or family member before the next session.
+duration: 60-75 min facilitated
+grouping: Small groups of 3-4, then whole group; works with 8-35 learners
+whatLearnersDo:
+  - Sort a set of organisation cards into four groups - charity, NGO, business, social enterprise - giving a reason for each.
+  - Compare sorts with another group and argue over the cards you placed differently.
+  - Agree three or four questions that tell you whether an organisation is a social enterprise.
+  - Add one organisation from your own community and sort it using your questions.
+materialsAndPreparation:
+  - "One set of organisation cards per group, ready-made in [Organisation cards](/materials/se-charity-business-or-social-enterprise-cards): 16 cards, each saying what the organisation does and where its money comes from, nine from case studies in this bank and seven invented, with notes on where each might land. Use them as they are, or swap in local organisations learners will recognise."
+  - "Keep at least three deliberately borderline cards if you change the set. The ready-made set has a business that gives 1% of profit to charity, a charity that runs a shop, an NGO that charges a small fee for training and a cooperative owned by its workers."
+  - Four headings written on paper or a board - Charity, NGO, Business, Social enterprise - and space between them for cards that do not fit.
+  - No printing? Read each card aloud and have groups hold up a hand signal or write the card number under a heading.
+facilitationNotes: |
+  This activity is how learners stop treating "social enterprise" as a label and start using it as a
+  test. The one thing to get right is the borderline cards: an easy sort teaches nothing. The
+  questions learners agree at the end (Where does the money come from? What is the purpose? Where do
+  the profits go? Who has a say?) are what they will use on their own idea for the rest of the
+  course, so write them up and keep them visible. Short of time, cut the comparison between groups
+  and debate only the three borderline cards as a whole group.
+steps:
+  - title: Sort the cards into four groups
+    duration: 15-20 min
+    guidance: |
+      Give each group a set of [the organisation cards](/materials/se-charity-business-or-social-enterprise-cards)
+      and the four headings. Ask them to place every card and agree one reason for each placement. Do not define the four terms first: let groups work from what they
+      already think, and listen for the reasons they give. Tell them a "we can't decide" pile is
+      allowed, and that you expect some cards to land there.
+    keyPrompts:
+      - What made you put this one under business rather than social enterprise?
+      - Where does this organisation's money come from?
+      - Which cards did your group disagree about?
+    watchOuts:
+      - Groups place cards by how kind the organisation sounds; ask where the money comes from and where the profit goes, every time.
+      - One confident learner sorts the whole set; ask each person to place at least two cards and explain them to the group.
+    adaptation: |
+      No printing: read each card aloud and have groups write the card number under a heading on one
+      sheet of paper.
+  - title: Compare sorts and argue over the differences
+    duration: 15-20 min
+    guidance: |
+      Pair each group with another and ask them to find the cards they placed differently. Each side
+      explains its reason. Then bring the whole group together and take the three most disputed cards
+      one at a time. Your job is to keep the argument about evidence on the card, not to give the
+      answer. Some cards really are borderline, and saying so is a good answer. The notes on the
+      cards page say where each card might land and what to ask.
+    keyPrompts:
+      - Which card did your two groups disagree about most, and why?
+      - What would you need to know about this organisation to decide?
+      - Can something be a business and do good at the same time? What makes it a social enterprise?
+    watchOuts:
+      - Learners want you to rule on the right answer; ask what extra fact would settle it instead, and accept "it depends on X" when X is named.
+  - title: Agree the questions that make the test
+    duration: 15-20 min
+    guidance: |
+      Ask the whole group: what questions did you keep asking to decide? Write them up as they come,
+      then narrow to three or four. They will usually be close to: Is the main purpose social or
+      environmental? Does it earn most of its money by selling something? Where do the profits go? Who
+      benefits, and do they have a say? Check the questions against two or three cards to see if they
+      give a clear answer.
+    keyPrompts:
+      - What question did you ask most often when you were deciding?
+      - If we use these questions on the "can't decide" pile, do they help?
+      - Is there a question missing that would catch the 1%-to-charity business?
+    watchOuts:
+      - The group writes a definition to memorise instead of questions to use; turn each statement back into a question learners can ask about any organisation.
+  - title: Sort an organisation from your own community
+    duration: 10-15 min
+    guidance: |
+      Ask each learner, or each pair, to think of one organisation in their own community that sells
+      something and does some good: a shop, a cooperative, a clinic, a training centre. Have them run
+      it through the agreed questions and say where it sits. Finish by asking whether their own idea,
+      if they have one yet, would pass the test.
+    keyPrompts:
+      - Which organisation near you might be a social enterprise without calling itself one?
+      - What would it need to change to be a clearer social enterprise?
+      - If you started something, which of these four would you want it to be, and why?
+    watchOuts:
+      - Learners name only big international organisations; ask about the small ones they walk past every day, which are the more useful models.
+      - A learner names a business run by a family member and gets defensive when it does not pass; make clear the test sorts types of organisation, not good and bad people.
+closing: |
+  Keep the agreed questions on the wall or in learners' books. They come back when learners shape
+  their own concept, and again before the showcase, when someone in the audience will ask what makes
+  their idea a social enterprise rather than a business.
+learnerContent: |
+  Charities, NGOs, businesses and social enterprises can all do good. What makes them different is
+  mostly about money and purpose.
+
+  - A **charity** or **NGO** usually gets most of its money from donations or grants, and gives its
+    help for free or very cheaply.
+  - A **business** sells products or services. Its main aim is usually profit for its owners.
+  - A **social enterprise** sells products or services too, but its main aim is a social or
+    environmental purpose, and it puts most of its profit back into that purpose.
+
+  Many real organisations sit in between. When you are not sure, ask:
+
+  1. What is its main purpose?
+  2. Where does most of its money come from?
+  3. Where do the profits go?
+  4. Who benefits, and do they have a say?
+
+  Use these questions on organisations you know, and on your own idea.
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Sorting organisations from their own community shows learners that social enterprise is something
+    people near them already do, often without the name. Agreeing the test questions themselves gives
+    them a tool to judge their own idea and the organisations they might work for or start.
+principlesForegrounded: [builds-on-identities, lifeworthy-competencies]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      The last step asks learners to sort an organisation from their own community, so the categories
+      are tested against shops, cooperatives and centres they know rather than only international
+      examples.
+  - principle: lifeworthy-competencies
+    how: >-
+      The four test questions are reusable: learners can apply them to any employer, funder or
+      organisation they meet, long after the course.
+competencyCodes: [APS4, FPS3]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Comparing organisations on purpose, money and profit, and justifying where each sits, is the
+      analysis learners later apply when choosing a model for their own enterprise. The sorted cards
+      and stated reasons are the evidence.
+  - code: FPS3
+    how: >-
+      Asking where the money comes from and who benefits trains learners to look at the systems behind
+      an organisation, not just what it says it does.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Opens this objective by defining the target. Learners sort organisations into charity, NGO, business and social enterprise, argue over borderline cards, and agree the three or four test questions that their own concept will later have to pass.
+relatedSlugs: [se-charity-business-or-social-enterprise-cards, social-enterprise-triple-bottom-line, se-social-enterprise-revenue-models, se-case-study-fair-for-you, se-case-study-green-hope-harvest]
+provenanceNote: >-
+  Authored November 2026 to cover the Social Entrepreneurship guide's supportedTo item "distinguish
+  between social enterprises, traditional businesses, charities, and NGOs", which had no dedicated
+  material. Card sort is a standard method; all wording is Amala's.
+rights:
+  status: amala-own
+  basis: Written by Amala in November 2026; no third-party expression on the page.

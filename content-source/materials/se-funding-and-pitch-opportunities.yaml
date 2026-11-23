@@ -1,0 +1,128 @@
+id: se-funding-and-pitch-opportunities
+slug: se-funding-and-pitch-opportunities
+access: public
+type: resource
+title: "Where young social entrepreneurs find funding and pitch opportunities"
+summary: >-
+  A guide to the kinds of seed funding, prizes and accelerators open to young and refugee social
+  entrepreneurs, with real examples, eligibility traps to check, and the local routes that usually work best.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Use it in the fundraising session or before the showcase. Give each team one example opportunity
+      and ask them to find what it asks applicants to show; the answers are a checklist for their pitch.
+  - context: independent
+    how: >-
+      Learners can browse the opportunities board and this list alone. Ask them to check eligibility
+      line by line, and to bring one opportunity they could realistically apply to in the next year.
+facilitationNotes: |
+  Learners often hear about big international prizes and assume that is where funding comes from. In
+  practice, most early funding for small social enterprises is local: a seed fund at the end of a
+  course, a small grant from an NGO or UNHCR office, a partner organisation, family and community.
+  Use the international examples to show what funders ask for, not as live deadlines: most run once a
+  year, and many exclude applicants without a passport, national ID or university place. Never promise
+  learners funding, and make sure any showcase guests who offer money go through the partner
+  organisation.
+educatorContent: |
+  **Start with the opportunities board.** This site's [opportunities board](/opportunities) lists
+  entrepreneurship programmes, funding and competitions open to Amala learners, with eligibility
+  checked. Filter by "Entrepreneurship" and "Funding".
+
+  **Kinds of opportunity, from most to least likely for a new team:**
+  1. **Course or programme seed funds.** Several Amala partners run a seed fund at the end of the
+     Social Entrepreneurship course; Kocho's soap business and the YES Pitch Day teams were funded this
+     way (see their case studies).
+  2. **Local small grants.** UNHCR country offices and NGOs regularly post calls for refugee-led
+     groups; for example, a September 2026 call in Kakuma offered grants of up to US$5,000. Check the
+     help.unhcr.org page for your country.
+  3. **Refugee-focused accelerators and bootcamps**, such as those on the opportunities board.
+  4. **Regional and global prizes.** Examples checked in November 2026 (all between cycles at the time):
+     - Anzisha Fellowship: for founders aged 15 to 22 from African countries with a running venture;
+       needs a valid ID or passport. The 2027 intake closed on 17 November 2026.
+     - Tony Elumelu Foundation Entrepreneurship Programme: US$5,000 seed capital for founders from
+       any African country; applications usually open in January. Refugee eligibility is unclear, so
+       ask the foundation.
+     - Cartier Women's Initiative: grants for women-led impact businesses, any country, aged 18+; the
+       2027 call closed in June 2026.
+     - MIT Solve: technology-based solutions at prototype stage or later; the 2027 round closed in
+       November 2026.
+     - UNHCR Refugee-led Innovation Fund: for organisations led by displaced people; not accepting
+       applications when checked.
+     - Hult Prize: university students only.
+
+  **Eligibility traps to check before anyone applies:** age limits, nationality or residence,
+  passport or national ID, registration as an organisation, university enrolment, language of the
+  application, and whether a venture must already be trading.
+
+  **What almost every funder asks for** (use this as a pitch checklist): the problem and who has it;
+  evidence the problem is real; the solution and who has tested it; how it earns or keeps going; what
+  the money is for, item by item; who is in the team; and how you will know it worked.
+learnerContent: |
+  Most money for a new social enterprise comes from **close to home**: a seed fund at the end of your
+  course, a small local grant, a partner organisation, or your community.
+
+  Big international prizes exist too, but most open once a year and many ask for a passport, national
+  ID, or a university place. Always check the rules before you spend time on an application.
+
+  Almost every funder asks the same questions:
+  1. What is the problem, and who has it?
+  2. How do you know it is real?
+  3. What is your solution, and who has tried it?
+  4. How will it earn money or keep going?
+  5. What exactly is the money for?
+  6. Who is in your team?
+  7. How will you know it worked?
+
+  If you can answer these, you are ready to pitch.
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Knowing where funding realistically comes from, and how to check eligibility, lets learners plan
+    their next step without depending on luck or on a prize they cannot enter.
+principlesForegrounded: [connect-to-futures, responsible-action]
+principleAlignment:
+  - principle: connect-to-futures
+    how: >-
+      The guide points learners to opportunities they could actually apply to after the course and to
+      the board where new ones are listed.
+  - principle: responsible-action
+    how: >-
+      It is honest that most international prizes are closed or exclude many refugees, and tells
+      facilitators never to promise funding.
+competencyCodes: [FR1, ASI3]
+competencyDevelopment:
+  - code: FR1
+    how: >-
+      Mapping the kinds of funding and checking which ones a team is eligible for is identifying the
+      resources and opportunities needed to advance an enterprise.
+  - code: ASI3
+    how: >-
+      The funder questions double as a pitch checklist, preparing learners to attract support and
+      investment.
+objectiveIds: [social-entrepreneurship--o3]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o3
+    how: >-
+      Gives the pitch a real audience to aim at. Teams find the local seed funds, grants and prizes they could apply to, check the eligibility traps, and learn what funders ask for before they shape their ask.
+relatedSlugs: [dc-fundraising, final-showcase-pitch, pitch-deck-and-concept-brief, se-case-study-kakuma-soap, se-case-study-yes-pitch-day, se-case-study-when-plans-change]
+links:
+  - label: "Anzisha Fellowship - apply"
+    url: https://anzisha.org/apply/
+  - label: "Tony Elumelu Foundation Entrepreneurship Programme"
+    url: https://www.tonyelumelufoundation.org/?p=28248
+  - label: "Cartier Women's Initiative"
+    url: https://www.cartierwomensinitiative.com/regional-awards
+  - label: "MIT Solve - Global Challenges"
+    url: https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge
+  - label: "UNHCR Refugee-led Innovation Fund"
+    url: https://www.unhcr.org/innovation/refugee-led-innovation-fund/
+  - label: "Hult Prize"
+    url: https://www.hultprize.org/register
+provenanceNote: >-
+  Compiled November 2026. Opportunity details and statuses were checked on 23 November 2026 and will
+  date quickly; the opportunities board is the place to keep live information.
+rights:
+  status: amala-own
+  basis: Written by Amala from public programme information; no third-party text reproduced.

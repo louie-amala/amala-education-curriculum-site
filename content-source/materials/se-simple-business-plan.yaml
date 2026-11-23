@@ -1,0 +1,181 @@
+id: se-simple-business-plan
+slug: se-simple-business-plan
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "A simple business plan: bringing your idea together in nine questions"
+summary: >-
+  Teams bring their research, testing, canvas and costings together into a short, nine-section business
+  plan that explains their social enterprise clearly and invites feedback and support.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Teams draft together and swap draft sections with another team for feedback. Circulate
+      and point teams back to work they have already done.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well for a learner working alone or a team that needs close support. The mentor reads each
+      section as a potential supporter would and asks the questions a funder might.
+  - context: independent
+    how: >-
+      The template works alone if the learner has done the earlier work. What is lost is a reader, so
+      ask the learner to give the draft to one person outside the course and note what confused them.
+duration: About 2 hours facilitated, plus independent time to finish
+grouping: Project teams of 2-5, then paired teams; works with any group size
+whatLearnersDo:
+  - Hear that a business plan is a way to think and a way to explain your idea.
+  - Find where in your earlier work you already have each section.
+  - Draft the nine sections in clear, plain language.
+  - Swap sections with another team and answer their questions.
+  - Note what is missing and what you will do next.
+materialsAndPreparation:
+  - The business plan template in the learner content, one per team, on paper or as a shared document.
+  - "Each team's earlier work: focus worksheet, research notes, [Social Lean Canvas](/materials/se-social-lean-canvas) or canvas, [costs and break-even](/materials/se-costs-pricing-and-break-even) sheet, testing log, impact measures."
+  - "For a worked example of a short concept document, see [Concept note examples](/materials/concept-note-and-refinement-examples)."
+facilitationNotes: |
+  The business plan is both a process, which helps teams think their idea through, and a product,
+  which helps them explain it, get feedback and ask for support. The one thing to get right is that
+  teams already have most of the pieces: the problem from their focus work, the model from their
+  canvas, the numbers from their costing, the evidence from testing. Today they bring those together.
+  A short, honest plan that says "we have not tested this yet" is better than a long one that hides
+  gaps. Short of time: draft sections 1, 2, 5, 6 and 9 only (about 60 minutes).
+steps:
+  - title: Explain what the plan is for
+    duration: 10 min
+    guidance: |
+      Say that teams will now bring their idea together in one place. Explain the two jobs of a business
+      plan: it helps you think through your idea, and it helps you explain it to people who might give
+      feedback, time or money. Tell teams the plan can be short, and that they can adapt the template to
+      fit their idea.
+    keyPrompts:
+      - Who might read your business plan, and what would they want to know?
+      - Which part of your idea do you understand least well right now?
+    watchOuts:
+      - Teams think a business plan must be long and formal; show the template and say two or three short paragraphs per section is plenty.
+  - title: Walk through the sections and find your earlier work
+    duration: 20 min
+    guidance: |
+      Go through the nine sections one by one. For each, say what goes there and ask teams where in their
+      earlier work they already have it: the ecosystem map, iceberg, testing log, canvas, costing sheet.
+      Teams note the source next to each heading. Where a team has not thought about a section yet, run a
+      quick brainstorm or model how you would start it.
+    keyPrompts:
+      - Where in your earlier work did you already answer this?
+      - Which section can you not answer yet?
+    watchOuts:
+      - Teams start writing from scratch and repeat work; ask them to open their earlier sheets before writing a word.
+  - title: Draft the nine sections
+    duration: 50-60 min
+    guidance: |
+      Teams draft their plan, sharing out sections if they want to. Circulate and help with confusing
+      sections, point teams back to earlier activities ("you already explored this in your testing log"),
+      and push for clear, plain language a supporter would understand. Section 5, what they have tested,
+      should include real evidence: numbers, quotes or observations.
+    keyPrompts:
+      - Would someone who has never met you understand this sentence?
+      - What evidence from your testing supports this claim?
+      - Which numbers are estimates, and have you said so?
+    watchOuts:
+      - Teams promise impact they cannot show; ask "how do you know?" and help them say what they have evidence for and what they hope for.
+      - One team member writes everything; ask the team to show which sections each person drafted, which the pitch assessment also needs.
+    adaptation: |
+      With no devices, teams draft on paper. A plan in a notebook is as useful as a typed one.
+  - title: Swap sections for feedback
+    duration: 20 min
+    guidance: |
+      Teams swap draft sections with another team, who read them as potential supporters and answer the
+      feedback questions in writing. Then teams talk for five minutes. Ask the readers to be specific:
+      which sentence confused them, which part made them want to help.
+    keyPrompts:
+      - Is it clear what this enterprise does and why it matters?
+      - What is confusing or missing?
+      - Does the plan make you want to get involved, and why or why not?
+      - What would you ask if you were a potential supporter?
+    watchOuts:
+      - Feedback is only praise; ask each reader team to name one question a supporter would ask that the plan does not answer.
+  - title: Note gaps and next steps
+    duration: 10 min
+    guidance: |
+      Teams list what is missing from their plan and decide who will finish each part and by when.
+      Remind them that the plan does not need to be perfect, just clear, purposeful and based on what
+      they have learned. The plan feeds directly into their pitch deck, and a copy can be offered to
+      interested guests on Pitch Day.
+    keyPrompts:
+      - What is the one section that most needs more work?
+      - Who will finish it, and by when?
+    watchOuts:
+      - Teams leave without deadlines and the plan is never finished; write each team's deadline on the board before they go.
+closing: |
+  Set a deadline for the finished plan before pitch development begins. Teams use sections 1, 2, 4, 5
+  and 9 as the backbone of their pitch, and section 9 becomes their ask. Keep a copy of each plan:
+  it is a product learners can use as evidence in their course reflection.
+learnerContent: |
+  **Our social enterprise business plan**
+
+  Project name: ______ Team: ______ Date: ______
+
+  Keep it short and clear. Use what you have already done.
+
+  1. **The problem.** What social or environmental problem do you address? Who is affected, and how?
+  2. **Your solution.** What will your enterprise do? What product, service or action will you offer?
+  3. **Who benefits.** Who will you serve? Who are your users, customers or community members? (Are the
+     people who pay the same as the people who benefit?)
+  4. **Impact.** What positive change will you create? How will you know it is working?
+  5. **What you have tested.** What small tests have you done? What worked, what did not, and what did
+     you change? Include evidence.
+  6. **How it works.** How will you earn money (if at all)? What will it cost to run? Who will help (partners,
+     mentors, team)?
+  7. **Resources.** What people, materials, tools or spaces do you need to get started?
+  8. **Others doing something similar.** Who else works on this? How is your idea different, or why is it
+     needed where you are?
+  9. **Next steps.** What will you do after your pitch? What support, feedback or connections would help
+     most?
+
+  If you work in a team, write each member's name next to the sections they drafted.
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    A clear plan lets learners explain their idea to people who can help it happen, so they leave the
+    course with a document they can take to mentors, partners and funders.
+principlesForegrounded: [feedback-and-data, connect-to-futures]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      The plan rests on evidence from testing, and draft sections are read by another team who say what
+      a supporter would still need to know.
+  - principle: connect-to-futures
+    how: >-
+      The finished plan is a real document learners can share with mentors and guests on Pitch Day and
+      use after the course.
+competencyCodes: [FSI2, FR2, FLC3]
+competencyDevelopment:
+  - code: FSI2
+    how: >-
+      Bringing research, testing and the business model into one structure refines the idea and shows
+      whether it holds together; the plan is the evidence.
+  - code: FR2
+    how: >-
+      Sections 6 and 7 make teams set out the people, money and materials the enterprise needs and how
+      they will use them.
+  - code: FLC3
+    how: >-
+      Writing for a potential supporter, and revising after another team says what confused them, is
+      practice in communicating an idea so others want to support it.
+objectiveIds: [social-entrepreneurship--o3]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o3
+    how: >-
+      Brings the concept work together into a nine-question plan teams can use to explain the idea, get feedback and ask for support, alongside the pitch deck.
+relatedSlugs: [se-social-lean-canvas, business-model-canvas-concept-note, concept-note-and-refinement, se-costs-pricing-and-break-even, se-measuring-social-impact, se-customers-and-beneficiaries, pitch-deck-and-concept-brief, final-showcase-pitch]
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (5.2 Producing a Business Plan)"
+  - "Social Entrepreneurship Course - Student Workbook (Social Enterprise Business Plan Template)"
+provenanceNote: >-
+  Rewritten from planner session 5.2 and the workbook's nine-section Social Enterprise Business Plan
+  Template. The note on who drafted each section reflects the planner's requirement that individual
+  contributions to group work are made clear.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's 2025 Social Entrepreneurship course planner and student workbook; rewritten in house style in November 2026."

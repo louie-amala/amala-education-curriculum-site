@@ -1,0 +1,206 @@
+id: se-referencing-your-sources
+slug: se-referencing-your-sources
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Referencing your sources: giving credit and showing your evidence"
+summary: >-
+  Learners find out why and when to cite a source, what a reference must include, and practise citing
+  a fact from their own research by hand or with a word processor's citation tool.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The sorting task in step 2 and the checking in pairs in step 5 work best in a group,
+      and you can circulate while learners try citing for the first time.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well, especially for a learner writing a report or literature review. The mentor can check
+      the learner's real references as they go. The "when to cite" sort becomes a quick conversation.
+  - context: independent
+    how: >-
+      The guide and checklist work alone, and a learner with a laptop can follow the video tutorial. What
+      is lost is someone checking the first attempt, so ask the learner to send one cited paragraph to
+      their educator or mentor.
+duration: 45-60 min facilitated
+grouping: Whole group, then individuals or pairs; works with any group size
+whatLearnersDo:
+  - Discuss why people cite their sources, and what happens when they do not.
+  - Sort examples into "cite this" and "no need to cite".
+  - Learn the four things every reference includes.
+  - Cite one fact or quote from your own research, in the text and in a reference list.
+  - Check your work against the citation checklist.
+materialsAndPreparation:
+  - The citation guide and checklist in the learner content, printed or copied into notebooks.
+  - "One source each learner has already used in their research, ideally from their research log."
+  - "With laptops and connectivity: a Google Doc each, and the two videos below. With no devices, learners write references by hand; nothing in the session needs a computer."
+  - The sorting examples in step 2, written on the board or read aloud.
+facilitationNotes: |
+  When learners use someone else's words, ideas or data, they must say where it came from. The one
+  thing to get right is the reason: referencing gives credit, lets readers check the evidence, and
+  makes learners' own claims more believable to a pitch audience or funder. Keep the tone practical.
+  Universities and employers do treat copying without credit seriously, but fear of plagiarism is not
+  the point. Use one style (APA is suggested) and do not drill formats. Short of time: skip step 2
+  and teach the four parts with one worked example (about 30 minutes).
+steps:
+  - title: Discuss why we reference
+    duration: 10 min
+    guidance: |
+      Ask learners why a reader might want to know where a fact came from. Draw out three reasons: it
+      gives credit to the person who did the work; it lets other people find and check the source; and
+      it builds trust in your own work. Mention that in universities and many jobs, using other people's
+      work without credit is treated as a serious matter. Show the "why" video if you have connectivity.
+    keyPrompts:
+      - If someone told you a surprising fact, how would you decide whether to believe it?
+      - Why do you think some people do not cite their sources?
+    watchOuts:
+      - The session becomes a warning about punishment and learners stop using sources at all; say that using sources well makes your work stronger, as long as you show where they came from.
+  - title: Sort what needs citing
+    duration: 10 min
+    guidance: |
+      Read out the examples below and ask learners to say "cite" or "no need". Cite: a direct quote; a
+      statistic from a report; an idea you rewrote in your own words; someone's opinion or theory. No
+      need: common knowledge such as "the sun rises in the east"; your own experience; data from your
+      own interviews or survey (though you describe how you collected it).
+    keyPrompts:
+      - "\"Half of the young people in our area are out of work\", from an NGO report: cite or not?"
+      - What about something your interviewee told you?
+      - If you rewrite an idea in your own words, do you still need to cite it?
+    watchOuts:
+      - Learners think rewriting in their own words removes the need to cite; give a clear example of a paraphrase that still needs a reference.
+  - title: Learn the four parts of a reference
+    duration: 10-15 min
+    guidance: |
+      Show the four parts on the board: who wrote it (author or organisation), the year, the title, and
+      where it can be found (website, book or report). Then show the short in-text form, author and year
+      in brackets, and how it points to the full reference in a list at the end. Use the invented worked
+      example from the learner content so nobody mistakes it for a real source.
+    keyPrompts:
+      - Which of the four parts is missing from this reference?
+      - If there is no author's name, what can you use instead?
+    watchOuts:
+      - Learners spend the time worrying about commas and italics; say that getting the four parts right matters far more than perfect punctuation.
+  - title: Cite one fact from your own research
+    duration: 15 min
+    guidance: |
+      Learners take one quote or fact from a source in their research log, write a sentence that uses
+      it, add an in-text citation, and write the full reference underneath. With laptops, they can use
+      the citation tool in Google Docs (Tools, then Citations) to insert the citation and a reference
+      list. Walk round and check the first attempt of every learner.
+    keyPrompts:
+      - Can someone else find this source from what you have written?
+      - Does your sentence make clear which part came from the source?
+    watchOuts:
+      - Learners paste a long quote with a citation and no words of their own; ask them to add one sentence saying what the quote shows for their problem.
+    adaptation: |
+      With no devices, do the whole step by hand in notebooks. The Google Docs tool is a convenience, not
+      a requirement.
+  - title: Check against the checklist
+    duration: 5-10 min
+    guidance: |
+      In pairs, learners check each other's citation against the checklist in the learner content and
+      fix anything missing. Then ask the three reflection questions. Remind learners to cite as they go
+      in their research log and reports, because finding sources again later is slow.
+    keyPrompts:
+      - How does citing your sources make your work stronger?
+      - Was it easier or harder than you expected?
+    watchOuts:
+      - Learners plan to "add the references at the end"; ask them to add the four parts to their research log now for every source they have, so nothing is lost.
+learnerContent: |
+  **Referencing: a guide and checklist**
+
+  **Why cite your sources?** It shows respect for other people's work, helps your reader find the
+  original, and makes people trust your research.
+
+  **When to cite**
+  - When you quote someone's exact words.
+  - When you rewrite someone's idea in your own words.
+  - When you use facts, numbers or examples you did not find yourself.
+  - When you refer to someone else's opinion or research.
+
+  **You do not need to cite** common knowledge ("the sun rises in the east") or your own experience. For
+  your own interviews or survey, say how you collected the information instead.
+
+  **Every reference has four parts:** who wrote it (a person or an organisation), the year, the title,
+  and where to find it.
+
+  **Example** (invented for practice, not a real report):
+  - In your text: Most young people in the survey wanted work close to home (Youth Futures Network, 2024).
+  - In your reference list: Youth Futures Network (2024). *Young people and work in our district.*
+    Report, available from the network's website.
+
+  **Using Google Docs:** Tools, then Citations. Choose APA, add the source details, insert the citation,
+  then insert a bibliography at the end.
+
+  **Checklist**
+  - I gave credit every time I used someone else's words or ideas.
+  - I put quotation marks around exact quotes.
+  - I added an in-text citation for each source I used.
+  - I made a reference list at the end.
+  - All my references use the same style.
+  - I only listed sources I actually used.
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Referencing is expected in further study, many jobs and funding applications. Learning it on their
+    own research gives learners a skill that opens those routes and lets them present their evidence
+    with authority.
+principlesForegrounded: [lifeworthy-competencies, responsible-action]
+principleAlignment:
+  - principle: lifeworthy-competencies
+    how: >-
+      Learners practise a skill they will need in university, at work and in grant applications, on
+      sources from their own research rather than an exercise.
+  - principle: responsible-action
+    how: >-
+      Giving credit for other people's work, and letting readers check claims, is honest use of
+      information.
+competencyCodes: [FR2, FSI1]
+competencyDevelopment:
+  - code: FR2
+    how: >-
+      Learners use other people's work ethically by crediting it, and use it to strengthen their own
+      argument rather than replace it.
+  - code: FSI1
+    how: >-
+      Citing the secondary sources behind their claims makes learners' research checkable and more
+      credible; the cited paragraph and reference list are the evidence.
+downloads:
+  - label: "Referencing guide and checklist"
+    file: /downloads/se-referencing-your-sources-handout.docx
+    format: Word
+    role: explainer
+    note: >-
+      The learner guide as one printable page: why and when to cite, the four parts of a reference,
+      the worked example and the checklist. Print one each or copy it into notebooks.
+  - label: "Referencing practice worksheet (guided)"
+    file: /downloads/se-referencing-your-sources-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      One page: find the four parts of a source the learner has used, write the in-text citation and
+      the full reference, sort five cite-or-not examples, and peer-check against the checklist.
+objectiveIds: [social-entrepreneurship--o1]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      Makes the research report checkable. Learners learn the four parts of a reference and cite a fact from their own research, so their findings carry weight with a pitch audience or funder later.
+relatedSlugs: [evidence-log-and-source-evaluation, evidence-log-and-source-evaluation-sources, dc-secondary-research-methods, rp-writing-a-research-report, challenge-research-report-and-presentation]
+links:
+  - label: "Citing Sources: Why and How to Do It (video)"
+    url: https://www.youtube.com/watch?v=IMhMuVvXCVw
+    note: "The planner's video on why referencing matters. Checked available on 23 November 2026; preview before use."
+  - label: "Insert citations and a bibliography (Google Docs Help)"
+    url: https://support.google.com/docs/answer/6281888?hl=en-GB
+    note: "Official help page for the Google Docs citation tool. The planner's video tutorial on this could not be confirmed as available in November 2026, so this page replaces it."
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (3.6 Academic Referencing)"
+  - "Social Entrepreneurship Course - Student Workbook (Citation Guide and Checklist)"
+provenanceNote: >-
+  Rewritten from planner session 3.6 and the workbook's Citation Guide and Checklist. The worked
+  reference is invented and labelled as such. A no-device route is added; the planner assumed Google
+  Docs.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's 2025 Social Entrepreneurship course planner and student workbook; rewritten in house style in November 2026."

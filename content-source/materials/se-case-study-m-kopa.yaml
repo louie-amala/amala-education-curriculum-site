@@ -1,0 +1,162 @@
+id: se-case-study-m-kopa
+slug: se-case-study-m-kopa
+access: public
+type: case-study
+title: "Case study: M-KOPA (pay a little at a time - but what is the total?)"
+summary: >-
+  Learners examine a pay-as-you-go company that lets customers pay for phones and solar devices in
+  small amounts, then debate whether paying more in total is a fair price for access.
+facilitationContext: [group, independent, one-to-one-mentoring]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the profile, then run the price question as a debate: half the groups argue
+      the model is fair, half argue it is not, then everyone drops their side and says what they
+      really think.
+  - context: independent
+    how: >-
+      The reading and questions work alone. The debate is weaker without others, so ask the learner to
+      write the strongest argument on each side before deciding, then share it with a peer or mentor.
+  - context: one-to-one-mentoring
+    how: >-
+      Useful when a learner plans to let customers pay in instalments. Work through the total-cost
+      comparison together and ask how they would explain the total price to their own customers.
+duration: 45-60 min facilitated
+grouping: Whole group for the reading, then small groups of 3-4 for the debate
+whatLearnersDo:
+  - Read or listen to the profile of M-KOPA.
+  - Explain how pay-as-you-go works, step by step.
+  - Compare the total cost of a financed phone with buying it outright, using reported estimates.
+  - Debate whether a higher total price is fair if it gives people access they would not otherwise have.
+  - Decide how they would show the full price to customers of their own idea.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board, or read aloud. No device is needed.
+  - "Write the two cost estimates on the board before the session: about USD 268 when paid over time, about USD 206-221 when bought outright with data."
+  - "Sensitivity: debt and paying for things over time can be personal. Keep the discussion on M-KOPA's customers, not on learners' own households or debts."
+facilitationNotes: |
+  The main idea is that paying in small amounts can make something possible for people who cannot
+  pay all at once, but it usually costs more in total. Both things are true. Let groups disagree
+  about whether that is fair. Push them to say what would make it fairer: showing the total price
+  clearly, a reasonable difference, help for customers who miss payments. The cost figures are
+  estimates from one 2022 study and are marked to be checked, so present them as "one study
+  suggested", not as fact. Keep examples about the business, not learners' own debts.
+educatorContent: |
+  **Revenue model illustrated:** pay-as-you-go. Customers pay a deposit, take the device home, and pay
+  the rest in small daily, weekly or monthly amounts. Here the customers are also the beneficiaries.
+  Use it on the revenue models page as the main "pay-as-you-go" example.
+
+  **How to run it**
+  1. Read the profile aloud. Check the words "deposit", "instalment", "credit" and "credit history".
+  2. Ask a learner to explain the steps of pay-as-you-go back to the group.
+  3. Put the two cost estimates on the board. Ask: which is more? By about how much? (Roughly
+     USD 50-60 more when paid over time, using these estimates.)
+  4. Run the debate: "Paying more in total is a fair price for getting a phone now." Half the groups
+     argue for, half against.
+  5. Ask: what would make this model fairer for customers? Collect ideas on the board.
+  6. Close: if learners' own customers pay in instalments, how will they show the total price?
+
+  **What to draw out**
+  - Small payments open access. Without them, many customers could not buy at all.
+  - The customer usually pays more in total. An ethical enterprise makes the total clear.
+  - Building a credit history can help a customer later, which is part of the value the company
+    claims to offer.
+  - A large company can still be a social enterprise, or not. Use se-ethical-enterprise-check to test it.
+
+  **Accuracy note:** countries and the founding date (around 2011) are from public profiles. "More
+  than 10 million customers", "more than USD 2 billion in credit" and "more than 35,000 agents" are
+  from m-kopa.com (undated, viewed November 2026). The total-cost comparison (about USD 268 financed,
+  compared with about USD 206-221 for buying the phone and data separately) is from a 2022 GSMA case
+  study as reported by our researcher; we have not checked the exact figures, what they include or
+  whether prices have changed [to verify]. Present them as one study's estimate. Do not use any other
+  percentage or interest-rate figure you may see quoted elsewhere, as none has been checked.
+learnerContent: |
+  Read this profile, then discuss the questions.
+
+  **M-KOPA: pay a little at a time**
+
+  Many people want a smartphone or a solar light, but they cannot pay the full price at once. Banks
+  often will not lend to them, because they have no record of borrowing and paying back. This
+  record is called a **credit history**.
+
+  **M-KOPA** started in Kenya around 2011. It now also works in Ghana, Nigeria, South Africa and
+  Uganda.
+
+  How it works:
+  - The customer pays a small first payment, called a **deposit**.
+  - They take the phone or device home straight away.
+  - They pay the rest in small amounts every day, week or month, often by mobile money.
+  - When they pay on time, they build a credit history. This can help them borrow later.
+
+  M-KOPA's website says it has more than **10 million customers**, has given more than
+  **USD 2 billion** of credit, and works with more than **35,000 agents** who sell for it.
+
+  But there is a question about price. In 2022, a study by GSMA (an organisation for mobile phone
+  companies) estimated that a phone paid for over time with M-KOPA cost about **USD 268** in total.
+  Buying the same phone and data separately cost about **USD 206 to 221**. These numbers still need
+  checking, but they show something common: paying a little at a time usually costs more in total.
+
+  **Questions to explore**
+  - Explain pay-as-you-go in your own words, step by step.
+  - Who are the customers? Who are the beneficiaries? Are they the same people?
+  - In the study, how much more did a customer pay in total? Is that fair if it means they can have
+    a phone now? Give reasons on both sides.
+  - What could M-KOPA do to make sure customers understand the full price?
+  - What would be different if a company tried this where you live? Think about mobile money and
+    how people earn.
+  - Could your customers pay in small amounts? How would you show them the total price?
+agencyContribution:
+  indicators: [control-of-future-pathways, power-over-wellbeing-and-self-direction]
+  how: >-
+    Working out what a customer really pays, and deciding what is fair, gives learners a habit they
+    can use as customers as well as founders: asking for the total price before signing up to pay
+    over time. It also prepares them to make an honest pricing choice in their own enterprise.
+principlesForegrounded: [responsible-action, lifeworthy-competencies]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      The debate makes learners weigh access for people who cannot pay upfront against a higher total
+      price, and say what an enterprise owes its customers in honesty about cost.
+  - principle: lifeworthy-competencies
+    how: >-
+      Comparing the cost of paying over time with paying upfront is a skill learners will use in their
+      own lives whenever they are offered credit or instalments.
+competencyCodes: [FLC1, APS4, FSI2]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      Learners judge whether charging more in total for access is ethical and propose what would make
+      it fairer. Their stated position and conditions are the evidence of ethical reasoning about an enterprise.
+  - code: APS4
+    how: >-
+      Learners compare paying over time with paying outright using two estimates, and argue for and
+      against before choosing a position, which is the comparison and justification APS4 looks for.
+  - code: FSI2
+    how: >-
+      The final question asks whether learners' own customers could pay in small amounts and how the
+      price would be shown, which shapes a more realistic and fairer revenue idea.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Tests the ethics of a pay-as-you-go model. Learners compare the total cost of a financed phone with buying outright and debate whether paying more for access is fair, a question to put to their own pricing.
+relatedSlugs: [se-social-enterprise-revenue-models, se-costs-pricing-and-break-even, se-ethical-enterprise-check, se-customers-and-beneficiaries, se-case-study-solar-sister, se-case-study-grameen-bank, se-case-study-kakuma-ventures]
+links:
+  - label: M-KOPA website
+    url: https://m-kopa.com
+    note: Source of the 10 million customers, USD 2 billion credit and 35,000 agents figures (undated, viewed November 2026).
+  - label: "GSMA - M-KOPA: applying the pay-as-you-go model to smartphones in Africa (2022)"
+    url: https://www.gsma.com/mobilefordevelopment/resources/m-kopa-applying-the-pay-as-you-go-model-to-smartphones-in-africa/
+    note: Case study reported to contain the total-cost comparison. Check the figures before quoting them.
+sourceRefs:
+  - "https://m-kopa.com"
+  - "https://www.gsma.com/mobilefordevelopment/resources/m-kopa-applying-the-pay-as-you-go-model-to-smartphones-in-africa/"
+provenanceNote: >-
+  Written by Amala in November 2026 from the public sources listed, using facts checked by an Amala
+  researcher on 23 November 2026. Rewritten in plain English for A2-B1 readers. The total-cost
+  figures from the 2022 GSMA case study are marked [to verify]. A percentage figure seen in some
+  secondary sources was deliberately left out because it could not be checked.
+rights:
+  status: amala-own
+  basis: "Written by Amala from publicly reported facts; no third-party text reproduced. Facts are not subject to copyright."
+  note: "Re-check figures before reuse; do not paste text from the sources."

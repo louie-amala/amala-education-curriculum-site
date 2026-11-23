@@ -1,0 +1,169 @@
+id: se-circle-of-influence
+slug: se-circle-of-influence
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Circles of concern, influence and control: where can you act?"
+summary: >-
+  Learners sort parts of their chosen problem into three circles, what concerns them, what they can
+  influence and what they control, then decide where their solution could realistically begin.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Project teams map their problem together; the class discussion shows that other teams
+      found room to act on problems that looked just as large.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. A mentor can challenge a learner who puts everything in "concern" by asking who they
+      know and what they already do. It also suits a learner who feels overwhelmed by their problem.
+  - context: independent
+    how: >-
+      The template works alone. A learner working alone tends to underrate their influence, so ask them
+      to show their circles to a peer or mentor and ask "what have I put too far out?"
+duration: About 60 min facilitated
+grouping: Project teams or individuals, then whole group; works with any group size
+whatLearnersDo:
+  - Learn the three circles with an example.
+  - Sort specific parts of your problem into concern, influence and control.
+  - Say why each part belongs where you put it, and what you could do there.
+  - Discuss what surprised you and where action is within reach.
+  - Decide where your solution might begin.
+materialsAndPreparation:
+  - "Three concentric circles drawn on large paper for each team, or the table in the learner content."
+  - "Learners' research so far: ecosystem map, iceberg, notes. The circles work best with specific parts of the problem."
+  - "Optional, with connectivity: the summary article linked below."
+  - "Sensitivity: the circle of concern may hold war, displacement, legal status and lack of rights. Name these as real and serious. The point is not that they do not matter, but that action often starts closer in, and that small actions can still reach the big things over time."
+facilitationNotes: |
+  Big social and environmental problems can feel overwhelming. Even when learners cannot solve the
+  whole problem, they can usually influence parts of it, and their enterprise should start there.
+  The one thing to get right is specificity: "climate change" goes in concern, but "how much
+  plastic our market throws away" may sit in influence. Push learners from broad topics to parts they
+  can name. Do not let the circle of concern be dismissed: enterprises sometimes do shift it, slowly.
+  Short of time: skip the class discussion and go straight from mapping to the reflection (about 35
+  minutes).
+steps:
+  - title: Introduce the three circles
+    duration: 10 min
+    guidance: |
+      Draw three circles inside each other. The outer circle is **concern**: everything that worries or
+      affects you but you have little power over, such as war, climate change or national policy. The
+      middle is **influence**: things you cannot control but can affect through relationships, action or
+      speaking up, such as school rules or what neighbours think. The centre is **control**: your own
+      actions, decisions, time and resources. Fill in the education example from the learner content.
+    keyPrompts:
+      - What is one thing you worry about that sits in your circle of concern?
+      - What is one thing you have changed by talking to someone?
+    watchOuts:
+      - Learners think "influence" means having power or money; give an example of influence through a conversation, a good example set, or a group acting together.
+  - title: Map your own problem
+    duration: 20 min
+    guidance: |
+      Teams write specific parts of their problem into each circle, or into the table, with a reason for
+      each and any action they could take there. Ask them to use what they found in their research,
+      including their ecosystem map and iceberg. Circulate and push broad items inwards by making them
+      more specific and local.
+    keyPrompts:
+      - Which part of your problem could you affect through people you already know?
+      - Where are you already having some influence?
+      - Where do you want to increase your influence?
+    watchOuts:
+      - Everything goes in concern and the control circle is empty; ask what the team decides each week, such as how they spend time, what they say and who they talk to.
+      - Teams put things in control that depend on other people agreeing; ask "who else has to say yes?" and move those items to influence.
+  - title: Discuss what you found
+    duration: 15 min
+    guidance: |
+      Bring the class together and ask teams to share what surprised them and what opportunities for
+      action are within reach. Draw out why it can help to start in influence and control: you can act
+      without waiting for permission or large amounts of money. Then remind learners that actions in
+      the inner circles can grow outwards and reach concerns over time.
+    keyPrompts:
+      - What surprised you as you mapped this out?
+      - What opportunities for action are within your reach?
+      - Why might it help to start with influence or control?
+    watchOuts:
+      - Learners conclude their problem is too big and give up on it; show how another team found a small part they could act on, and ask them to find one too.
+  - title: Decide where your solution could begin
+    duration: 10-15 min
+    guidance: |
+      Learners write a short reflection or discuss in teams: based on the map, where might the solution
+      begin, and what is one small but meaningful change they could act on? Ask them to keep the map with
+      their leverage points and idea notes, because it helps decide which ideas are worth testing first.
+    keyPrompts:
+      - Based on your map, where might your solution begin?
+      - What is one small but meaningful change you could act on?
+      - Is there something you thought was out of reach that you might actually influence?
+    watchOuts:
+      - The "small change" is too vague to act on; ask what the first step would be, who would do it, and when.
+learnerContent: |
+  **Circles of concern, influence and control**
+
+  - **Concern:** things that worry or affect you, but you have little power over.
+  - **Influence:** things you cannot control, but can affect through relationships, action or speaking up.
+  - **Control:** things you decide yourself: your actions, your time, how you use what you have.
+
+  **Example** (for a problem about education)
+  - Concern: not enough national money for schools.
+  - Influence: what local school leaders and families think about girls staying in school.
+  - Control: our team's study circle, the information we share, the people we talk to.
+
+  **My problem**
+
+  | Circle | What parts of my problem belong here? | Why here? | What could I do here? |
+  |---|---|---|---|
+  | Concern | | | |
+  | Influence | | | |
+  | Control | | | |
+
+  **Then think**
+  - Which areas look most promising for starting a solution? Why?
+  - Is there something I thought was out of reach that I might actually influence?
+  - What is one small step I could take in my circle of influence or control?
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Separating what learners can control and influence from what they cannot gives them a realistic
+    place to act on a large problem, which turns worry into a first step they choose themselves.
+principlesForegrounded: [authentic-challenges, responsible-action]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Learners map the real problem they have researched, using their own evidence, and find where they
+      in particular can act.
+  - principle: responsible-action
+    how: >-
+      Starting from what is within reach leads to actions learners can carry out and be accountable for,
+      rather than promises about problems they cannot affect.
+competencyCodes: [FPS3, FR2]
+competencyDevelopment:
+  - code: FPS3
+    how: >-
+      Learners sort which parts of the problem come from wider systems and which from local behaviours,
+      conditions and relationships they might affect; the reasons column shows their thinking.
+  - code: FR2
+    how: >-
+      Focusing on what they can act on with the people, access and resources already around them is the
+      start of using resources effectively for their enterprise.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Narrows the challenge to a starting point for the concept. Learners sort their problem into what they can control, influence or only be concerned about, and decide where in the circle of influence their enterprise could begin.
+relatedSlugs: [leverage-points, idea-generation-and-prioritisation, iceberg-model, stakeholder-community-mapping, effort-impact-matrix]
+links:
+  - label: "The Power of Covey's Circle of Concern, Influence and Control (modern.works)"
+    url: https://modern.works/blog/the-power-of-coveys-circle-of-concern-influence-and-control
+    note: "The summary the 2025 planner suggests. Checked live on 23 November 2026."
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (Part 4: Circle of Influence)"
+  - "Social Entrepreneurship Course - Student Workbook (Circle of Concern, Influence, and Control - Student Template)"
+provenanceNote: >-
+  Rewritten from the planner's Circle of Influence session (Part 4, 1 hour) and the workbook template.
+  The circles of concern and influence come from Stephen Covey's The 7 Habits of Highly Effective
+  People (1989); the circle of control is a widely used addition. All wording and the example are
+  Amala's.
+rights:
+  status: own-expression
+  holder: "Stephen R. Covey (circles of concern and influence)"
+  basis: "The method is Covey's; every word on the page is Amala's, descended from the 2025 Social Entrepreneurship course planner and student workbook and rewritten in house style in November 2026."

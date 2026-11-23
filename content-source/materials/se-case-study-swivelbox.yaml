@@ -1,0 +1,146 @@
+id: se-case-study-swivelbox
+slug: se-case-study-swivelbox
+access: public
+type: case-study
+title: "Case study: swivelBox (teaching young Kenyans to start businesses)"
+summary: >-
+  Learners look at a Nairobi social enterprise that runs a five-day entrepreneurship academy for
+  teenagers, and work out who pays, who benefits and what happens to its profit.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Read the short profile together, then run the "who pays?" question in small groups. Groups
+      usually come up with different answers, which shows that the same work can be paid for in
+      several ways. Compare answers as a whole group.
+  - context: independent
+    how: >-
+      The profile and questions work alone. Ask the learner to write two different ways swivelBox
+      could earn money and say who would pay in each. Without others to compare with, ask them to
+      check their ideas with a mentor.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups of 3-4
+whatLearnersDo:
+  - Read or listen to a short profile of swivelBox.
+  - Identify who swivelBox serves and what it offers them.
+  - Suggest who might pay for its work, and notice what the profile does not tell us.
+  - Compare swivelBox's academy with their own course and pitch.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board or read aloud. No device is needed.
+  - "Optional: the Kenya report (link below), page 35, for facilitators who want the source. It is not needed to run the session."
+facilitationNotes: |
+  The profile is short because the source is short: the British Council's 2017 Kenya report gives
+  swivelBox one paragraph. The one thing to get right is honesty about what we do not know. The report
+  does not say who pays for the academy or the curriculum work, so do not invent an answer. Instead,
+  use the gap: ask learners to suggest possible payers (schools, parents, sponsors, the young people
+  themselves) and say what each would change. Point out that swivelBox's academy, where teenagers
+  pitch to established entrepreneurs, is close to what learners are doing in this course.
+educatorContent: |
+  **Revenue model illustrated:** fee for service, probably, but the source does not say who pays
+  [to verify]. Use it to discuss who pays when the people served are young and may not be able to.
+
+  **What the source says (British Council, *The State of Social Enterprise in Kenya*, 2017)**
+  - swivelBox is based in Nairobi.
+  - It provides entrepreneurship training for young people, including young people from
+    disadvantaged communities.
+  - It helps schools, colleges and other education providers design entrepreneurship content for
+    their courses.
+  - Its five-day Entrepreneurial Academy supports students aged 14 to 18 to develop business ideas,
+    which they pitch to established entrepreneurs.
+  - It puts its profit or surplus into growth and development.
+
+  That is all the report says. It does not give prices, numbers of students, staff, dates or who
+  pays. The information dates from 2016-17; whether swivelBox still operates, and in what form, is
+  [to verify]. Do not add details from memory or elsewhere unless you have checked them.
+
+  **How to run it**
+  1. Read the profile aloud. Check the words "academy", "curriculum" and "surplus".
+  2. Ask: who does swivelBox serve? (Young people aged 14 to 18; also schools and colleges.)
+  3. Small groups list possible payers and what each would mean. For example: if schools pay, the
+     academy reaches students in those schools; if sponsors pay, it can reach students who cannot
+     afford it, but depends on the sponsor; if students pay, poorer students may be left out.
+  4. Ask: why might the report count swivelBox as a social enterprise rather than a training
+     business? (Its purpose includes disadvantaged young people, and profit goes back into growth.)
+  5. Close: what does swivelBox's academy have in common with this course?
+
+  **What to draw out**
+  - The people who benefit are not always the people who pay. Many social enterprises serve one
+    group and are paid by another.
+  - Putting profit back into growth is one of the signs researchers look for.
+  - A pitch to experienced entrepreneurs is a real step used in Kenya's start-up world, and learners
+    will make one too.
+learnerContent: |
+  Read this short profile, then discuss the questions.
+
+  **swivelBox, Nairobi, Kenya**
+
+  swivelBox is a social enterprise in Nairobi. It teaches young people how to start businesses,
+  including young people from poorer communities.
+
+  It runs a **five-day Entrepreneurial Academy** for students aged 14 to 18. The students develop a
+  business idea and then **pitch** it to entrepreneurs who already run successful businesses.
+
+  swivelBox also helps schools and colleges plan what to teach about entrepreneurship.
+
+  When it makes a profit, it uses the money to grow its work.
+
+  (This information comes from a report about social enterprise in Kenya published in 2017.)
+
+  **Questions to explore**
+  - Who does swivelBox help?
+  - The report does not say who pays for the academy. Who could pay? Think of three possibilities.
+  - What would change if students paid? If schools paid? If a sponsor paid?
+  - Why is swivelBox a social enterprise and not just a business?
+  - How is the academy like this course? How is it different?
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Learners see a Kenyan enterprise built around exactly the step they are working towards, young
+    people pitching ideas to experienced entrepreneurs, which makes their own pitch feel like part of
+    a real pathway rather than a classroom exercise.
+principlesForegrounded: [connect-to-futures, lifeworthy-competencies]
+principleAlignment:
+  - principle: connect-to-futures
+    how: >-
+      The case shows that entrepreneurship training and pitching to investors are part of Kenya's
+      working world, linking the course to opportunities learners might seek later.
+  - principle: lifeworthy-competencies
+    how: >-
+      Working out who could pay for a service, and what each choice changes, is a question learners
+      will need for their own idea and for any organisation they join.
+competencyCodes: [APS4, FSI2]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Learners compare several possible ways the enterprise could be paid for and judge the effect of
+      each on who it reaches. Their stated choice and reasons are the evidence.
+  - code: FSI2
+    how: >-
+      Thinking about who pays when the people served cannot helps learners design a more sustainable
+      income model for their own idea.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      A youth entrepreneurship academy whose profile leaves gaps. Learners work out who it serves, suggest who might pay and notice what the profile does not say, a check on whether their own concept has a clear payer.
+relatedSlugs:
+  - se-kenya-social-enterprise-landscape
+  - se-social-enterprise-revenue-models
+  - se-customers-and-beneficiaries
+  - se-case-study-yes-pitch-day
+  - se-what-counts-as-a-social-enterprise
+links:
+  - label: "British Council - The State of Social Enterprise in Kenya (2017, PDF)"
+    url: https://www.britishcouncil.org/sites/default/files/state_of_social_enterprise_in_kenya_british_council_final.pdf
+    note: The case appears as a short box in the section on social impact and profit.
+sourceRefs: [state_of_social_enterprise_in_kenya_british_council_final.pdf]
+provenanceNote: >-
+  Adapted in November 2026 from the one-paragraph case box "swivelBox" in the British Council report
+  "The State of Social Enterprise in Kenya" (2017), section "Social impact - Profit". Rewritten in
+  plain English; no facts added. The enterprise's own website was not checked.
+rights:
+  status: own-expression
+  holder: British Council
+  basis: Facts from the report summarised in Amala's words; the report's text is not reproduced.
+  note: Do not add prices, student numbers or current status unless checked and dated.

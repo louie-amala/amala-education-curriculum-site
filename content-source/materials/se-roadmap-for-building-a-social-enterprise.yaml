@@ -1,0 +1,197 @@
+id: se-roadmap-for-building-a-social-enterprise
+slug: se-roadmap-for-building-a-social-enterprise
+access: public
+type: activity
+title: "How do you build a social enterprise? Compare guides and make your own roadmap"
+summary: >-
+  Groups review one guide to starting a social enterprise, compare its steps with other groups', then
+  make their own visual roadmap for building a social enterprise in their context.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Each group reviews a different guide, so the comparison in step 3 shows that guides
+      disagree and that context matters. Keep at least two different sources in the room.
+  - context: independent
+    how: >-
+      A learner can read two sources and make a roadmap alone. The loss is the comparison across several
+      guides and the argument about which steps matter, so ask them to read the step sequence in the
+      educator content as a second source and note where it differs from theirs.
+duration: About 2 hours facilitated
+grouping: Small groups of 3-5, then whole group; works with 9-35 learners
+whatLearnersDo:
+  - Review one guide or video about starting a social enterprise and list its steps.
+  - Decide which steps you agree with and which fit your context.
+  - Compare the steps across groups and find what they share.
+  - Make your own roadmap for building a social enterprise, as a poster, guide or slides.
+  - Keep the roadmap to use when you develop your own idea.
+materialsAndPreparation:
+  - "One source per group. With no connectivity, use the [Start Your Social Enterprise guide](/materials/se-start-your-social-enterprise-guide), printed in sections, and the step sequence in the educator content below. With connectivity, add the planner's sources in the links below (two articles and two videos)."
+  - The planning template in the learner content, one per group.
+  - "Large paper and pens for posters, or a phone or laptop for slides or a digital board."
+  - "Localisation: the Start Your Social Enterprise guide is written for the UK. Its legal and funding steps will not apply as written; ask groups to note them as questions for the legal requirements session."
+facilitationNotes: |
+  Learners have defined social enterprise and looked at founders. Now they look at how one is
+  actually built. The one thing to get right is that there is no single correct sequence: guides
+  from different countries order the steps differently, and some leave out steps that matter where
+  learners live. The roadmap is a working plan learners return to when they build their own idea.
+  Short of time: give every group the same printed source, skip step 3, and make roadmaps in
+  notebooks (about 60 minutes).
+steps:
+  - title: Connect to what learners already know
+    duration: 5-10 min
+    guidance: |
+      Remind learners what they have done so far: defined a social enterprise, looked at what makes
+      founders successful, and reflected on themselves. Say that today they connect all of that to how
+      a social enterprise actually gets built. Ask what they think the first step is, and note the
+      answers to return to at the end.
+    keyPrompts:
+      - If you wanted to start a social enterprise tomorrow, what would you do first?
+      - What do you think most people forget to do?
+    watchOuts:
+      - Learners say the first step is "get money"; note it without correcting, and return to it when the guides suggest other first steps.
+  - title: Review one guide in groups
+    duration: 25-30 min
+    guidance: |
+      Give each group one source. They read or watch it and complete sections 1 to 4 of the template:
+      the steps the source suggests, which they agree with and why, which fit their context, and what
+      they would change or add. If one source is a video, ask that group to pause and list steps as
+      they go. Circulate and ask "why does this step come before that one?"
+    keyPrompts:
+      - What steps does this guide suggest, and in what order?
+      - Which of these steps would be hard where you live, and why?
+      - What is missing that a founder in your community would need?
+    watchOuts:
+      - Groups copy the guide's headings without thinking about them; ask each group to name one step they disagree with or would move.
+    adaptation: |
+      With no connectivity, split the printed Start Your Social Enterprise guide between groups and give
+      one group the step sequence from the educator content.
+  - title: Present and compare the approaches
+    duration: 25-30 min
+    guidance: |
+      Each group presents its source's steps in two minutes. Write the steps from all groups on the
+      board in parallel columns. Then run a whole-group discussion about what the sources share and
+      where they differ. Draw out that most guides start with understanding the problem and the people,
+      and that legal registration usually comes later than learners expect.
+    keyPrompts:
+      - Which steps appear in every guide?
+      - What differences do you notice between guides from different countries?
+      - What do you think is essential for any social enterprise, anywhere?
+    watchOuts:
+      - Presentations run long and there is no time to compare; hold each group to two minutes and do the comparing on the board.
+  - title: Make your own roadmap
+    duration: 30-40 min
+    guidance: |
+      Each group, or each learner, makes a roadmap for building a social enterprise in their own
+      context, using sections 5 and 6 of the template. It can be a poster, a one-page illustrated
+      guide, slides or a digital board. It should have a title, the steps in order, and a final message
+      for someone starting out. Encourage drawings and arrows rather than paragraphs.
+    keyPrompts:
+      - What would your first three steps be, and why in that order?
+      - Where in your roadmap would you test your idea before spending money?
+      - What would you tell a friend who wanted to start tomorrow?
+    watchOuts:
+      - Roadmaps are a copy of one guide; ask each group to include at least one step that came from their own context or from a founder they studied.
+  - title: Share and keep the roadmaps
+    duration: 10 min
+    guidance: |
+      Display the roadmaps, or ask groups to share them in small groups or on a shared platform. Tell
+      learners to keep a photo or copy: they will use it later as a checklist when they develop their
+      own idea, and it can go in their portfolio. Return to the answers from step 1 and ask what
+      changed.
+    keyPrompts:
+      - How has your answer about the first step changed since the start of this session?
+      - Which step in your roadmap are you most curious to try?
+    watchOuts:
+      - Roadmaps are left on the wall and forgotten; tell learners now which later session will use them, and photograph them yourself as a backup.
+closing: |
+  Ask each learner to mark on their roadmap where they think they are now ("I have not started", "I
+  have a problem in mind"). Most will be at the start, which is the right place. Bring the roadmaps
+  back out at the start of Part 4 and again before learners write their business plan.
+educatorContent: |
+  **A step sequence many guides share** (use as a source with no device, or as a second source for
+  comparison). This is Amala's own summary, not taken from any one guide.
+
+  1. Understand the problem and the people affected by it. Listen before you design.
+  2. Find out what already exists: who else is working on this problem, and what has been tried.
+  3. Shape an idea, and decide who it serves and who pays for it.
+  4. Test a small, cheap version with real people.
+  5. Learn from the test and change the idea. Test again.
+  6. Work out costs, income and the resources and partners you need.
+  7. Choose a legal form and register when you are ready to grow or need it for funding.
+  8. Measure your impact and grow what works.
+
+  Point out to learners that steps 4 and 5 can repeat many times, and that some founders register
+  first because funders require it.
+learnerContent: |
+  **How to build a social enterprise: planning template**
+
+  Our names: ______ The source we explored: ______
+
+  1. **What steps does the source suggest?** List them in order. Step 1: ___ Step 2: ___ Step 3: ___
+     (add more as needed)
+  2. **Which steps do you agree with, and why?**
+  3. **Which steps fit your context?** Think about where you live and the resources you can reach.
+  4. **Would you change or add any steps?** What is missing? Think about the founders and enterprises
+     you have studied.
+  5. **Plan your roadmap.** Title: ______ How will you show it? Poster / slides / illustrated page /
+     video / other: ______
+  6. **Sketch your roadmap.** Title. Step 1. Step 2. Step 3 (and more). A final message for someone
+     starting out.
+
+  Keep your roadmap. You will use it when you build your own idea.
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Learners build their own plan for how a social enterprise gets made in their context, rather than
+    accepting one imported model, which gives them a route they can follow with their own idea later
+    in the course and beyond it.
+principlesForegrounded: [collaboration, connect-to-futures]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      Each group brings a different source and the comparison only works when groups listen to each
+      other, so the class builds a better roadmap together than any group could alone.
+  - principle: connect-to-futures
+    how: >-
+      The roadmap is a practical plan for starting an enterprise in the learner's own context, which
+      they can use after the course as well as during it.
+competencyCodes: [APS4, FR1]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Learners compare approaches from several guides and justify which steps fit their context; the
+      annotated template and the roadmap show their reasoning.
+  - code: FR1
+    how: >-
+      Building the roadmap makes learners name the people, money, partners and permissions a social
+      enterprise needs, which is the first map of resources they will need for their own idea.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Gives teams a process to follow. Groups compare published guides to starting a social enterprise and make their own visual roadmap for their context, which they keep and use as they develop their concept.
+relatedSlugs: [se-start-your-social-enterprise-guide, se-legal-requirements-research, se-social-enterprise-profile, se-social-lean-canvas, prototype-testing-with-users]
+links:
+  - label: "6 Social Entrepreneurship Examples and How to Set Up a Social Enterprise (Futurize)"
+    url: https://www.futurize.studio/blog/social-entrepreneurship-examples-and-how-to-set-up-a-social-enterprise
+    note: "Article suggested in the 2025 planner. Checked live on 23 November 2026."
+  - label: "Beginner's Guide to Starting a Social Enterprise (Make The Change, Singapore)"
+    url: https://www.makethechange.sg/post/beginner-s-guide-to-starting-a-social-enterprise
+    note: "Article suggested in the 2025 planner. Checked live on 23 November 2026."
+  - label: "How to Start a Social Enterprise: How Social Enterprises Work (video)"
+    url: https://youtu.be/h0jhpKXCZmE
+    note: "Video suggested in the 2025 planner. Checked available on 23 November 2026; preview before use."
+  - label: "How to create a successful social enterprise, Marquis Cabrera (TEDxTeachersCollege)"
+    url: https://youtu.be/M3fl1R2lZFk
+    note: "Talk suggested in the 2025 planner. Checked available on 23 November 2026; preview before use."
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (1.4 What Are Some Processes for Developing a Social Enterprise?)"
+  - "Social Entrepreneurship Course - Student Workbook (Planning Template: How to Develop a Social Enterprise)"
+provenanceNote: >-
+  Rewritten from planner session 1.4 and the workbook's planning template. The step sequence in the
+  educator content is Amala's own, added so the session can run with no device.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's 2025 Social Entrepreneurship course planner and student workbook; rewritten in house style in November 2026."

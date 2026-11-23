@@ -1,0 +1,160 @@
+id: se-what-counts-as-a-social-enterprise
+slug: se-what-counts-as-a-social-enterprise
+access: public
+type: concept
+title: "What counts as a social enterprise? Three tests researchers use"
+summary: >-
+  Three real tests that researchers have used to decide what counts as a social enterprise, from
+  Europe, Kenya and the Middle East, so learners can test organisations and their own idea.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Use it after the card sort, once learners have agreed their own test questions. Give each group
+      one of the three tests and two or three organisations from the case studies, and ask whether
+      each passes. Then compare: did the three tests give the same answer?
+  - context: independent
+    how: >-
+      A learner can read the three tests and run their own idea through each one. Ask them to note
+      where the tests disagree about their idea, and bring that to a mentor or the next session,
+      because the disagreement is the useful part.
+facilitationNotes: |
+  Learners often want one correct definition. This page shows that careful researchers use different
+  tests, and why. The one thing to get right is that each test reflects what its authors cared about:
+  Kenya's survey asked about money and mission, the European network added who holds power, and the
+  Middle East study added governance and local resources. Use it to strengthen the test questions
+  learners agreed in the card sort, especially by adding "who has a say?". Do not ask learners to
+  memorise the lists.
+educatorContent: |
+  This concept builds on the card sort ([Charity, business or social
+  enterprise?](/materials/se-charity-business-or-social-enterprise)), where learners agree their own
+  test questions, and on the [triple bottom line](/materials/social-enterprise-triple-bottom-line),
+  which gives the idea of judging on more than money. What it adds is three published tests, each
+  from real research, so learners can see how experts handle the same problem.
+
+  **Test 1: Europe, late 1990s (EMES network, reported by the OECD in 1999).** The OECD report
+  *Social Enterprises* (1999) describes a European research network, EMES, that set out signs of a
+  social enterprise on two sides:
+  - *The business side:* it produces goods or services as a continuous activity; it is independent
+    (not run by government); it takes economic risk (it can fail); it has at least some paid workers.
+  - *The social side:* it was started by a group of citizens; power is not based on who owns the most
+    capital; the people affected take part in decisions; profit sharing is limited; it has a clear
+    aim to benefit the community.
+  The OECD report itself focuses on enterprises that train and employ people shut out of work, in
+  OECD countries. It stresses that there is no single accepted definition and that legal forms differ
+  from country to country.
+
+  **Test 2: Kenya, 2016 (British Council survey).** Simpler, so it could be used in a survey. An
+  organisation did **not** count if it said it put profit first, or if 75% or more of its income came
+  from grants. The researchers considered, but did not use, a third question about what happens to
+  profit. They say their test is for their study only, not a universal definition.
+
+  **Test 3: Jordan, Iraq, Palestine and Yemen, 2021 (British Council scoping study).** Judges three
+  things: the **social outcome** (what problem it solves, in its local setting), the **governance**
+  (whether it is inclusive, transparent and participatory) and **sustainability** (whether the
+  business model can keep it going, and how it uses local resources). The study also roots social
+  enterprise in older solidarity practices such as zakat and cooperatives.
+
+  **What to draw out**
+  - All three ask about **purpose** and **money**. Two (Europe and the Middle East) also ask **who
+    has a say**, which learners often leave out.
+  - The Kenya test lets grant-funded organisations count as long as grants are under three quarters
+    of income. Ask: is that a fair line? Where would Girl Power Action Initiative or Green Hope
+    Harvest fall?
+  - A test is a tool for a purpose. A survey needs a simple one; a funder or a law may need a stricter
+    one. Learners will meet funders and showcase guests who use their own test.
+
+  **Dates and limits.** The OECD report is from 1999 and describes Europe and other OECD countries;
+  later OECD and EU work has moved on, so present Test 1 as an early, influential version. The Kenya
+  and Middle East tests are from 2016 and 2021.
+learnerContent: |
+  People do not all agree on what a social enterprise is. Here are three tests that researchers used.
+
+  **Test 1 (Europe, 1990s).** A social enterprise:
+  - sells goods or services, all the time, not once
+  - is independent, and can fail like any business
+  - has at least some paid workers
+  - was started by a group of people
+  - lets the people it serves have a say
+  - does not give most of its profit to owners
+  - aims to help the community.
+
+  **Test 2 (Kenya, 2016).** It is **not** a social enterprise if:
+  - it says profit comes first, **or**
+  - most of its money (3 out of every 4 shillings or more) comes from grants.
+
+  **Test 3 (Jordan, Iraq, Palestine and Yemen, 2021).** Look at three things:
+  - **Impact:** what problem does it solve here?
+  - **Say:** is it fair and open, and do people take part in decisions?
+  - **Keeping going:** can it pay for itself? Does it use local resources?
+
+  **Try it**
+  - Choose one organisation you know. Does it pass all three tests?
+  - Now try your own idea. Which test is hardest for it to pass? Why?
+  - Which question would you add to your group's own test?
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Testing their own idea against three published tests shows learners where it is strong and where
+    it is thin, especially on who has a say, so they can shape it into something that serves the
+    community it is for.
+principlesForegrounded: [lifeworthy-competencies, collaboration]
+principleAlignment:
+  - principle: lifeworthy-competencies
+    how: >-
+      Learners practise comparing definitions and seeing that each reflects what its authors needed,
+      a habit they can use whenever a funder, employer or law defines a term for them.
+  - principle: collaboration
+    how: >-
+      Two of the tests ask whether the people affected share in decisions, which pushes learners to
+      design their enterprise with the community rather than for it.
+competencyCodes: [APS4, FLC1]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Running organisations and their own idea through three tests and explaining why the results
+      differ is comparing options against criteria and justifying a judgement.
+  - code: FLC1
+    how: >-
+      The governance and profit questions make learners decide how power and profit will be shared in
+      their own enterprise, which is an ethical choice they then have to defend.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Gives learners three published tests for what counts as a social enterprise, from Europe, Kenya and the Middle East, to apply to real organisations and then to their own concept, checking it is a social enterprise and not a charity or ordinary business.
+relatedSlugs:
+  - se-charity-business-or-social-enterprise
+  - se-charity-business-or-social-enterprise-cards
+  - social-enterprise-triple-bottom-line
+  - se-social-enterprise-revenue-models
+  - se-kenya-social-enterprise-landscape
+  - se-mena-social-enterprise-landscape
+  - se-case-study-girl-power-action-initiative
+  - se-case-study-green-hope-harvest
+links:
+  - label: "OECD - Social Enterprises (1999)"
+    url: https://doi.org/10.1787/9789264182332-en
+    note: The OECD report that describes the EMES criteria. Optional background for facilitators.
+  - label: "British Council - The State of Social Enterprise in Kenya (2017, PDF)"
+    url: https://www.britishcouncil.org/sites/default/files/state_of_social_enterprise_in_kenya_british_council_final.pdf
+    note: See "Social enterprise classification" for Test 2.
+sourceRefs:
+  - Social Enterprises OECD.pdf
+  - state_of_social_enterprise_in_kenya_british_council_final.pdf
+  - social_enterprise_scoping_report_in_jordan_yemen_iraq_and_palestine_final_0.pdf
+provenanceNote: >-
+  Written November 2026. Test 1 from the OECD report "Social Enterprises" (1999, OECD LEED
+  Programme, written by Antonella Noya and Genevieve Lecamp), section "How to be or become a social
+  enterprise" (problems with definitions; Box 1). Test 2 from the Kenya report's "Social enterprise
+  classification" section. Test 3 from the scoping report's "Social entrepreneurship definition"
+  section. Criteria are paraphrased and simplified; nothing is quoted.
+rights:
+  status: own-expression
+  holder: OECD (Test 1 source); British Council (Tests 2 and 3 sources)
+  basis: >-
+    Criteria described in Amala's words; a set of definitional criteria is an idea copyright does not
+    reach, and no text, boxes or tables are reproduced. The OECD report is "© OECD 1999" and requires
+    permission to reproduce any portion, so nothing from it is quoted.
+  note: Do not paste Box 1 or other passages from the OECD report into this page.

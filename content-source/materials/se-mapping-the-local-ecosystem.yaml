@@ -1,0 +1,179 @@
+id: se-mapping-the-local-ecosystem
+slug: se-mapping-the-local-ecosystem
+access: public
+type: activity
+title: "Mapping the social enterprise ecosystem where you live"
+summary: >-
+  Learners list the social enterprises, founders, supporters and influencers in their area, draw them
+  as a map with labelled connections, and look for gaps, energy and possible partners.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Small groups pool what they know, which is usually far more than any one learner,
+      and the class discussion compares maps. Mix learners from different parts of the area if you can.
+  - context: independent
+    how: >-
+      A learner can make a map alone, but one person usually knows only a few actors. Ask them to read
+      one of the landscape summaries first and to ask two people in their community who they know of,
+      then compare their map with a peer's.
+duration: 60-75 min facilitated
+grouping: Individuals or small groups of 3-4, then whole group; works with 6-35 learners
+whatLearnersDo:
+  - List the social enterprises and impact-driven organisations you know of in your area.
+  - Note what problems they work on, who they serve and what support they rely on.
+  - Draw a map of these actors with lines that say how they are connected.
+  - Look for where there is most activity, where the gaps are, and who is left out.
+  - Note people or organisations who could help your own idea later.
+materialsAndPreparation:
+  - "Large paper, sticky notes and pens, or a shared digital board such as Miro or Google Drawings."
+  - The worked example in the educator content, drawn on the board or read aloud.
+  - "For learners who know few local actors, a landscape summary to read: [Social enterprise in Kenya](/materials/se-kenya-social-enterprise-landscape) or [Social enterprise in Jordan, Iraq, Palestine and Yemen](/materials/se-mena-social-enterprise-landscape). Both describe support ecosystems from reports that are several years old, so treat names as starting points to check."
+  - "Sensitivity: maps may include aid agencies, camp authorities or government offices that control learners' lives. Keep descriptions factual and about organisations, not individuals, and do not ask learners to criticise named officials."
+facilitationNotes: |
+  Every social enterprise works inside a wider system of customers, funders, partners, authorities
+  and other organisations. The one thing to get right is the labelled lines: a map of names with no
+  connections teaches little, while a line that says "gives seed grants to" or "buys from" shows how
+  support actually flows. The map is also a list of people learners may approach later as mentors,
+  partners or pitch guests, so ask them to keep it. Short of time: skip the separate list in step 2
+  and build the map directly on sticky notes (about 40 minutes).
+steps:
+  - title: Introduce the idea of an ecosystem
+    duration: 5-10 min
+    guidance: |
+      Explain that a social enterprise works within a wider system of people, organisations, funders,
+      authorities and customers who support it, influence it, or are affected by it. Draw the worked
+      example from the educator content on the board, reading the labels on the lines aloud. Point out
+      that the lines matter more than the circles.
+    keyPrompts:
+      - Who does the recycling enterprise in the example depend on?
+      - What would happen to it if the NGO stopped its training?
+    watchOuts:
+      - Learners think the ecosystem means only the natural environment; say that here it means the people and organisations around an enterprise.
+  - title: List the actors you know
+    duration: 15-20 min
+    guidance: |
+      In groups, learners list social enterprises and impact-driven organisations in their community or
+      region, social entrepreneurs they know of, the problems these work on, who they serve, the support
+      they rely on (donors, incubators, government, families), and anyone else who influences them,
+      for better or worse. Groups who run dry can read a landscape summary for ideas.
+    keyPrompts:
+      - Which enterprises near you try to solve a problem as well as earn money?
+      - Who gives them money, training, space or customers?
+      - Who makes their work harder?
+    watchOuts:
+      - Groups list only big international NGOs; ask about small, local and informal groups too, such as savings groups, women's groups and youth clubs.
+  - title: Draw the map with labelled connections
+    duration: 20 min
+    guidance: |
+      Groups place every actor on a large sheet and draw lines between those that work together or
+      influence each other. On each line they write what the connection is, for example "provides
+      funding", "runs workshops together", "shares volunteers" or "buys products from". Ask them to mark
+      with a question mark any connection they are guessing.
+    keyPrompts:
+      - "What does this line actually carry: money, training, customers, rules?"
+      - Which actor has the most lines, and what does that tell you?
+    watchOuts:
+      - Maps become a list of names with lines but no words; refuse to accept a line without a label.
+    adaptation: |
+      Sticky notes on a wall or on the floor, joined with string or chalk lines, work as well as any
+      digital board. Photograph the finished map.
+  - title: Discuss gaps, energy and partners
+    duration: 15 min
+    guidance: |
+      Bring the class together and compare maps using the four discussion questions. Draw out gaps:
+      problems nobody is working on, communities nobody serves, and connections that are missing. Finish
+      by asking each learner to circle one or two actors who might help their own idea later, as a
+      mentor, partner or guest at Pitch Day.
+    keyPrompts:
+      - Where do you see the most activity or energy on your map?
+      - Are there clear gaps or missing connections?
+      - Which communities or problems are not being served?
+      - What kinds of support seem most important for an enterprise to succeed here?
+    watchOuts:
+      - Learners conclude that nothing is happening locally; ask what informal groups do, because much social enterprise in many places is not registered or labelled as such.
+closing: |
+  Learners keep a photo of their map. Return to it when they look for mentors, when they review
+  existing solutions to their problem, and when they choose guests for Pitch Day. The circled actors
+  are their first list of people to approach.
+educatorContent: |
+  **Worked example** (invented for teaching; draw it on the board)
+
+  At the centre: **a youth-run plastic recycling enterprise** in a town.
+
+  - Waste collectors **sell plastic to** the enterprise.
+  - The enterprise **sells recycled pellets to** a local manufacturer.
+  - A local NGO **runs business training for** the founders.
+  - The town council **gives a permit for** the collection point.
+  - A youth savings group **lent start-up money to** the founders.
+  - A radio station **talks about the enterprise on** a weekly show.
+  - Households **separate plastic for** the waste collectors.
+
+  Ask: which line, if it broke, would hurt the enterprise most? (Usually the buyer or the collectors.)
+  Which actors are missing? (Perhaps a school, or other recyclers it competes with.)
+learnerContent: |
+  **Map the social enterprise world around you**
+
+  1. **List** the social enterprises and organisations near you that try to solve problems. For each,
+     note: what problem it works on, who it serves, and what support it gets (money, training, space,
+     customers).
+  2. **Add** anyone else who helps them or makes things harder: funders, councils, schools, media,
+     families, other businesses.
+  3. **Draw** them on a big sheet. Join actors that work together with a line. On every line, write
+     what the connection is, for example "gives training to" or "buys from". Put a question mark on any
+     line you are guessing.
+  4. **Look** at your map. Where is there a lot happening? What is missing? Who is not being served?
+  5. **Circle** one or two actors who might help your own idea later.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see who is already working on problems in their community and where the gaps are, so any
+    enterprise they design can fill a real gap and connect to existing efforts instead of duplicating
+    them.
+principlesForegrounded: [authentic-challenges, collaboration, connect-to-futures]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      The map is of learners' own area and its real organisations, not an imagined one, so the gaps they
+      find are real gaps.
+  - principle: collaboration
+    how: >-
+      Groups pool local knowledge to build one map, and the class compares maps from different parts of
+      the area.
+  - principle: connect-to-futures
+    how: >-
+      The circled actors become learners' first list of possible mentors, partners and Pitch Day guests.
+competencyCodes: [FPS3, FR1, FR2]
+competencyDevelopment:
+  - code: FPS3
+    how: >-
+      Labelling each connection shows which people and organisations are involved in addressing, or
+      failing to address, local challenges, and the question marks separate evidence from guesses.
+  - code: FR1
+    how: >-
+      Learners find the people, organisations and support available in their area that could help a
+      social enterprise make progress.
+  - code: FR2
+    how: >-
+      Circling actors who could support their own idea, and discussing what support matters most, is the
+      first step in using those resources well and responsibly.
+objectiveIds: [social-entrepreneurship--o2, social-entrepreneurship--o3]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Grounds the concept in what already exists locally. The labelled map of enterprises, founders and supporters shows where the gaps are, so teams can position their idea instead of duplicating someone else's.
+  - objectiveId: social-entrepreneurship--o3
+    how: >-
+      The partners, supporters and influencers on the map become the people a team might pitch to or work with. Step 4, on gaps, energy and partners, identifies who to convince.
+relatedSlugs: [se-kenya-social-enterprise-landscape, se-mena-social-enterprise-landscape, stakeholder-community-mapping, se-finding-a-mentor, dc-build-partnerships, se-legal-requirements-research]
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (1.5 Mapping the Local Social Entrepreneurship Landscape/Ecosystem)"
+provenanceNote: >-
+  Rewritten from planner session 1.5. The worked example is Amala's own, invented for teaching. For
+  context on two regions, it points to the landscape summaries rather than repeating them. This map
+  is of the social enterprise world; mapping the people around a chosen problem is covered by
+  Stakeholder and community mapping.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's 2025 Social Entrepreneurship course planner and student workbook; rewritten in house style in November 2026."

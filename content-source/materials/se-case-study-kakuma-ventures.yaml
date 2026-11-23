@@ -1,0 +1,180 @@
+id: se-case-study-kakuma-ventures
+slug: se-case-study-kakuma-ventures
+access: public
+type: case-study
+title: "Case study: Kakuma Ventures (solar Wi-Fi sold by refugee entrepreneurs)"
+summary: >-
+  Learners examine a refugee-founded enterprise in Kakuma camp that helps local entrepreneurs buy
+  solar Wi-Fi equipment on credit and sell internet to neighbours, then work through its numbers.
+facilitationContext: [group, independent, one-to-one-mentoring]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the profile aloud, then pairs work out roughly how long a node takes to pay
+      back. Bring the groups together for the questions about restrictions and their own ideas.
+  - context: independent
+    how: >-
+      The reading and the payback calculation work well alone. Ask the learner to write down every
+      assumption they make, then check the calculation with a peer or mentor.
+  - context: one-to-one-mentoring
+    how: >-
+      Useful for a learner whose idea needs equipment they cannot pay for upfront. Work through how
+      the "hold the money until the equipment is repaid" rule protects both sides.
+duration: 45-60 min facilitated
+grouping: Whole group for the reading, pairs for the calculation, then whole group
+whatLearnersDo:
+  - Read or listen to the profile of Kakuma Ventures.
+  - Explain how entrepreneurs get equipment on credit and repay it from subscriptions.
+  - Estimate how many monthly subscriptions it takes to repay one node, stating their assumptions.
+  - Discuss how limits on refugees' right to work and move affect the business.
+  - Consider whether their own idea could use a similar way to pay for equipment.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board, or read aloud. No device is needed.
+  - Paper and pens for the calculation. Calculators help but are not needed.
+  - "Optional: the Ashden video (3 min 19 s, link below) for groups with connectivity. Download it in advance if the connection is slow. It is not needed to run the session."
+  - "Sensitivity: limits on the right to work and move may affect learners directly. Keep the discussion on how the enterprise works within these limits, and do not ask learners about their own legal status."
+facilitationNotes: |
+  The main idea is the repayment rule: the entrepreneur gets equipment without paying upfront,
+  Kakuma Ventures holds the subscription money until the equipment is paid off, and after that the
+  income belongs to the entrepreneur. Make sure learners can explain why this protects both sides.
+  Then do the payback estimate. Accept any answer where the learner states how many customers they
+  assumed. For learners in camps this case may feel close to home, which is a strength. Keep talk of
+  restrictions on the enterprise, not on learners' own situations.
+educatorContent: |
+  **Revenue models illustrated:** pay-as-you-go (entrepreneurs pay for equipment from their earnings)
+  combined with a fee for a service (neighbours pay a monthly internet subscription). Use it on the
+  revenue models page as a refugee-led example of pay-as-you-go. It also supports objective 1: the
+  founder started from a problem he lived with.
+
+  **How to run it**
+  1. Read the profile aloud. Check the words "node", "subscription", "on credit" and "repay".
+  2. Ask a learner to explain the repayment rule. Why does Kakuma Ventures hold the money first?
+  3. Pairs estimate payback. Using the 2022 figures: a node costs about USD 400, and unlimited internet
+     costs a little under USD 5 a month. If one node has 10 customers paying about USD 5, that is
+     about USD 50 a month, so about 8 months to repay, before any other costs. Pairs choose their own
+     number of customers and write it down. These are illustrative calculations, not company figures.
+  4. Ask: what costs are left out? (Maintenance, broken equipment, customers who do not pay.)
+  5. Discuss restrictions on refugees' right to work and move. How might these affect the business?
+  6. Close with the question about learners' own ideas.
+
+  **What to draw out**
+  - Credit for equipment, repaid from earnings, lets people start without savings.
+  - Holding the money until repayment protects the lender; giving the income to the entrepreneur
+    afterwards keeps them motivated.
+  - The founder knew the problem because he lived it. Learners can start from problems they know too.
+
+  **Accuracy note:** founder Innocent Tshilombo, a Congolese refugee who arrived in Kakuma in 2009,
+  and the business model are from Ashden (2022 award page). "More than 1,500 people online", "more
+  than 400 students supported" and "more than 60 young people trained" are from the Ashden page,
+  viewed November 2026. The GBP 25,000 prize amount was reported by our researcher but is not stated
+  on the Ashden page as viewed [to verify]. "17 nodes", "about 1,700 people", "a little under USD 5 a
+  month" and "a node costs USD 400" are from Context News, November 2022. The two counts of people
+  online (1,500+ and about 1,700) are close but not the same, and may be from different months.
+  Video: Ashden, 3 min 19 s. A UNHCR clip on a refugee-led clean energy business in a camp is listed
+  as related only; we could not confirm it features Kakuma Ventures.
+learnerContent: |
+  Read this profile, then work out the numbers with a partner.
+
+  **Kakuma Ventures: internet from the sun**
+
+  Innocent Tshilombo came to Kakuma Refugee Camp in Kenya from the Democratic Republic of Congo in
+  2009. Like many people in the camp, he found it hard to get online. Without the internet it is
+  hard to study, find work or stay in touch with family.
+
+  He started **Kakuma Ventures** to help people in the camp get online and earn money.
+
+  How it works:
+  - A local entrepreneur gets solar power equipment and Wi-Fi equipment **on credit**. This means
+    they do not pay for it upfront. One set of equipment is called a **node**.
+  - The entrepreneur sells internet **subscriptions** to neighbours. A subscription is a payment
+    every month.
+  - Kakuma Ventures keeps the subscription money until the equipment is paid for.
+  - After that, the subscription money belongs to the entrepreneur.
+
+  In 2022, Ashden, a UK organisation that gives awards for clean energy, gave Kakuma Ventures an
+  award. Ashden said the business had brought more than **1,500 people** online, supported more than
+  **400 students**, and trained more than **60 young people**.
+
+  Also in 2022, a news website, Context News, said there were **17 nodes** and about **1,700 people**
+  online. Unlimited internet cost a little under **USD 5 a month**. One node cost about **USD 400**.
+
+  Refugees in Kenya face limits on where they can work and travel. This makes running and growing a
+  business harder.
+
+  **Questions to explore**
+  - Explain the business in your own words. Who pays whom, and when?
+  - Why does Kakuma Ventures keep the money until the equipment is paid for? Is this fair to the
+    entrepreneur?
+  - A node costs about USD 400. If one node has 10 customers paying about USD 5 a month, how long
+    until it is paid for? What if it has 5 customers? Write down what you assumed.
+  - What costs does the story not mention?
+  - How could limits on work and travel make this business harder? What could help?
+  - Does your own idea need equipment you cannot pay for upfront? How could you pay for it from
+    what you earn?
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    A refugee in Kakuma built an enterprise that lets other people in the camp own a business and
+    connects their neighbours. For learners in similar settings this shows a real route to income
+    and to serving their community, and the payback calculation gives them a method to test their own idea.
+principlesForegrounded: [connect-to-futures, authentic-challenges]
+principleAlignment:
+  - principle: connect-to-futures
+    how: >-
+      The founder was a refugee in the same kind of setting as many learners. The last question asks
+      how learners could pay for their own equipment from what they earn, linking the case to their plans.
+  - principle: authentic-challenges
+    how: >-
+      Learners work with the real cost of a node and the real monthly price, and discuss real limits
+      on refugees' right to work and move, rather than an idealised version of the business.
+competencyCodes: [FSI2, APS4, FR1]
+competencyDevelopment:
+  - code: FSI2
+    how: >-
+      The case shows a solution to a problem the founder lived with, paid for by the people it serves.
+      Learners' answer on paying for their own equipment from earnings is early evidence of a sustainable idea.
+  - code: APS4
+    how: >-
+      Learners estimate payback under different numbers of customers and list the costs the story
+      leaves out. Their written estimate with stated assumptions is the evidence of solution analysis.
+  - code: FR1
+    how: >-
+      Asking what equipment and credit their own idea needs, and who could provide it, helps learners
+      identify the resources their enterprise depends on.
+objectiveIds: [social-entrepreneurship--o2, social-entrepreneurship--o1]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      A refugee-led pay-as-you-go model combined with a subscription service. Learners explain the repayment rule and estimate how many subscriptions repay one node, stating their assumptions, then ask whether their idea could fund equipment the same way.
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      A secondary role: the founder started from a problem he lived with, and the discussion of limits on refugees' right to work and move adds to learners' understanding of the conditions any solution has to work within.
+relatedSlugs: [se-social-enterprise-revenue-models, se-costs-pricing-and-break-even, se-customers-and-beneficiaries, se-case-study-m-kopa, se-case-study-natakallam, se-case-study-kakuma-soap, se-case-study-eco-briquettes]
+links:
+  - label: "Ashden - Kakuma Ventures, award winner (2022)"
+    url: https://ashden.org/awards/winners/kakuma-ventures/
+    note: Source of the business model and the 1,500 people, 400 students and 60 young people figures.
+  - label: "Context News - Solar-powered Wi-Fi helps African refugees to become entrepreneurs (November 2022)"
+    url: https://www.context.news/net-zero/solar-powered-wi-fi-helps-african-refugees-to-become-entrepreneurs
+    note: Source of the 17 nodes, 1,700 people, monthly price and node cost figures.
+  - label: "Ashden video - Kakuma Ventures (3 min 19 s)"
+    url: https://www.youtube.com/watch?v=YDzjWDgBShU
+    note: Optional short video for groups with connectivity. Not needed to run the session.
+  - label: "UNHCR video - Refugee-led business provides clean energy to camp residents (1 min 23 s)"
+    url: https://www.youtube.com/watch?v=o-7s7ANneGQ
+    note: Related only. We could not confirm that this clip features Kakuma Ventures or its founder; watch it before using it.
+sourceRefs:
+  - "https://ashden.org/awards/winners/kakuma-ventures/"
+  - "https://www.context.news/net-zero/solar-powered-wi-fi-helps-african-refugees-to-become-entrepreneurs"
+  - "https://www.youtube.com/watch?v=YDzjWDgBShU"
+provenanceNote: >-
+  Written by Amala in November 2026 from the public sources listed, using facts checked by an Amala
+  researcher on 23 November 2026 and the Ashden page checked again by Amala on 23 November 2026.
+  Rewritten in plain English for A2-B1 readers. The payback calculation is illustrative and uses
+  invented customer numbers. The prize amount was left out of the learner profile because the Ashden
+  page does not state it. The sentence on why internet matters is general context, not a source claim.
+rights:
+  status: amala-own
+  basis: "Written by Amala from publicly reported facts; no third-party text reproduced. Facts are not subject to copyright."
+  note: "Re-check figures before reuse; do not paste text from the sources."

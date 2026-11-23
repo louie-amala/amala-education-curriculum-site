@@ -1,0 +1,164 @@
+id: se-case-study-eco-briquettes
+slug: se-case-study-eco-briquettes
+access: public
+type: case-study
+title: "Case study: Peace's eco briquettes (a cheaper charcoal in Kakuma)"
+summary: >-
+  Learners use the published numbers on one woman's charcoal briquette business in Kakuma to
+  estimate her monthly revenue and find the costs the story leaves out, a product-sales model.
+facilitationContext: [group, independent, one-to-one-mentoring]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the profile, then pairs do the revenue estimate on paper and compare answers.
+      The hidden-costs list is best built as a whole group on the board, because each pair finds
+      different ones.
+  - context: independent
+    how: >-
+      The calculation works well alone and suits between-session work. The weak part is the hidden
+      costs: one person usually spots only two or three. Ask the learner to bring their list to a
+      peer or mentor to add to it before the next session.
+  - context: one-to-one-mentoring
+    how: >-
+      A good fit for a mentor checking whether a learner can use the break-even tool on a real case
+      before using it on their own idea. Push on each assumption ("how many days a month does she
+      sell?") rather than giving the answer.
+duration: 45-60 min facilitated
+grouping: Pairs for the calculation, then whole group for the hidden costs
+whatLearnersDo:
+  - Read or listen to the profile of Peace and her eco briquettes.
+  - Estimate her daily and monthly revenue from the numbers in the story.
+  - List the costs the story does not mention, including her own time.
+  - Discuss what "keeping all the profit" really means once those costs are counted.
+  - Use the same questions on the costs and price of their own idea.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board, or read aloud. No device is needed.
+  - Paper and pens. Calculators or phones help but are not required; the numbers are small.
+  - "Teach or recap the four words from the costs, price and break-even tool first: cost, price, revenue, profit. This case works best straight after that tool."
+  - "Optional: the original blog post (link below) for learners with connectivity. It is not needed to run the session."
+facilitationNotes: |
+  The one thing to get right is the gap between revenue and profit. The story says Peace keeps all
+  the profit because her costs are very low. Learners will often repeat that. Push them to list what
+  she still pays for, in money or in time: paper, sawdust, water, transport to the market, and the
+  hours of mixing, shaping and drying. Her own time is the cost most often missed, in her case and in
+  theirs. There is no single right answer for monthly revenue. Accept any estimate where the learner
+  can say how many days a month they assumed. Money can be sensitive, so keep examples about the
+  enterprise, not learners' own households.
+educatorContent: |
+  **Revenue model illustrated:** product sales. One person makes a low-cost product from waste and
+  sells it directly to households. It is the clearest unit-economics case in the bank: a price per
+  kilo, a usual daily amount, and very low material costs. Use it straight after
+  se-costs-pricing-and-break-even.
+
+  **How to run it**
+  1. Recap the four words: cost, price, revenue, profit.
+  2. Read the profile aloud. Write the three numbers on the board: 30 KSh per kilo, about 10 kilos a
+     day, burns for about 2 days.
+  3. Pairs estimate daily revenue (10 x 30 = 300 KSh), then monthly revenue. They must choose how
+     many days a month she sells and write that down. For example, 25 selling days gives 7,500 KSh.
+     Compare answers and the assumptions behind them.
+  4. Whole group: "The story says she keeps all the profit. What does she still pay for?" Build a
+     list on the board. Prompt with: materials that might not stay free, water, transport, storage,
+     a place to dry the briquettes, rain, and her time.
+  5. Ask: if her time were paid, even at a small rate, would there still be a profit? This is the
+     question that matters most.
+  6. Close by asking each pair to name one cost they have probably left out of their own idea.
+
+  **What to draw out**
+  - Revenue (money in) is not profit (money left).
+  - Cheap inputs are a strength, but "next to nothing" is not nothing, and a supply that is free
+    today may not be free when others copy the idea.
+  - The product beats charcoal on price and on how long it burns. That is a clear reason for a
+    customer to switch, which is worth naming before learners pitch their own product.
+
+  **Accuracy note:** all figures come from Amala's blog post about Peace (November 2026) and are as
+  published at that date. The dollar conversion (about $0.25 per kilo) is the post's own. The post
+  does not give her selling days, her costs in money, or her monthly income, so any monthly figure is
+  the learners' estimate, not a fact. The claim that briquettes burn twice as long as standard
+  charcoal is as reported in the post and has not been tested. Do not add facts beyond the profile.
+learnerContent: |
+  Read this profile, then work out the numbers with a partner.
+
+  **Peace and her eco briquettes**
+
+  In Kakuma Refugee Camp and Kalobeyei Settlement, families use charcoal every day for cooking and
+  warmth. A small pile of charcoal is used up in about a day, and buying it every day costs a lot.
+
+  Peace took part in the Women's Entrepreneurship and Leadership Programme (WELP), run by Amala and
+  a partner. She saw a gap in the market: a cheaper charcoal that is also better for the
+  environment. So she made one.
+
+  How she makes **briquettes** (charcoal balls):
+  - She buys charcoal dust at the local market for very little money.
+  - She soaks recycled paper in water.
+  - She mixes the paper and dust with sawdust and soil, and shapes it into balls.
+  - She leaves the balls to dry in the sun for two days.
+
+  The numbers in the story:
+  - One kilo costs a customer **30 Kenyan shillings** (about $0.25).
+  - She usually sells **about 10 kilos a day**.
+  - One briquette stays alight for **about 2 days**. The story says this is double the time of
+    standard charcoal.
+  - The story says her production costs are very low, so she keeps all the profit.
+
+  With this business, Peace supports herself and gives her community a cheaper fuel.
+
+  **Questions to explore**
+  - How much money comes in on a usual day? How much in a month? Write down how many days a month
+    you think she sells.
+  - Peace "keeps all the profit". What does she still pay for, in money or in time? Make a list.
+  - If you paid Peace for her own hours, even a small amount, would the business still make a profit?
+  - Why might a family switch from charcoal to her briquettes? Give two reasons from the story.
+  - What could happen to her costs if many other people start making briquettes too?
+  - What costs have you left out of your own idea? Which one is your own time?
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Working out what Peace earns from 30 shillings a kilo, and what she spends that the story does
+    not show, gives learners a method they can use on any small business they might start. Seeing
+    a fuel made from waste sold below the price of charcoal also shows that one person's income and
+    a cheaper option for neighbours can come from the same product.
+principlesForegrounded: [authentic-challenges, connect-to-futures]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Learners work with a real price, a real daily volume and a real product sold in Kakuma and
+      Kalobeyei, and they have to find the costs the published story skips over, as they would with
+      any real business.
+  - principle: connect-to-futures
+    how: >-
+      The calculation is the one learners will need to cost their own idea. The last question turns
+      it on their own plan by asking which costs, including their own time, they have left out.
+competencyCodes: [APS4, FSI2]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Learners test the story's claim that Peace keeps all the profit by listing hidden costs and
+      recalculating with her time paid. Their written estimate with its stated assumptions is the
+      evidence of solution analysis.
+  - code: FSI2
+    how: >-
+      The case shows a product that turns waste into a cheaper fuel and still earns. Asking why a
+      family would switch helps learners see what makes an idea for a product sustainable, which
+      they then apply to their own.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      A product-sales model with real numbers. Learners estimate monthly revenue from the story and list the costs it leaves out, including the founder's own time, which prepares them to cost their own concept honestly.
+relatedSlugs: [se-costs-pricing-and-break-even, se-social-enterprise-revenue-models, se-customers-and-beneficiaries, se-case-study-kakuma-soap, se-case-study-green-hope-harvest]
+links:
+  - label: "Amala blog - A business from dust: Peace's eco briquette story (November 2026)"
+    url: https://www.amalaeducation.org/news-blog/peaces-story
+    note: The original post this case is adapted from. Optional extra reading; the profile above is enough to run the session.
+sourceRefs: ["https://www.amalaeducation.org/news-blog/peaces-story"]
+provenanceNote: >-
+  Adapted from Amala's blog post about Peace and her eco briquettes (November 2026). Rewritten in
+  plain English for A2-B1 readers, with calculation questions added. Nothing was removed for privacy;
+  the post uses her first name only and names no other individuals. The WELP partner is not named in
+  the learner profile to keep it short.
+rights:
+  status: amala-own
+  basis: "Adapted from Amala Education's own published blog post(s); rewritten in Amala's words for teaching."
+  note: Do not add details about Peace beyond the published post, such as her income, family or exact location.

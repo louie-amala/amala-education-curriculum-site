@@ -10,9 +10,9 @@ deliveryAdaptations:
   - context: group
     how: >-
       As designed. Pick one or two talks, watch them together, then discuss what problem the
-      founder is addressing, how their model works or earns, and which traits carried them. The
-      UNHCR collection also runs as gallery-walk stations with learners rotating and recording
-      takeaways.
+      founder is addressing, how their model works or earns, and which traits carried them. With
+      several screens or printed summaries, the talks also run as gallery-walk stations with
+      learners rotating and recording takeaways.
   - context: independent
     how: >-
       Each learner picks one talk and writes a short reflection linking it to their own idea, which
@@ -26,23 +26,27 @@ educatorContent: |
   enterprise is and what makes one successful, and to give learners models to compare
   when they start shaping their own concept.
 
-  The talks and videos referenced in the planner include:
-  - Muhammad Yunus, "The Power of Social Business" (roughly 15 minutes). Introduces
-    business as a force for social good; useful for discussing the difference between
-    charity, traditional business, and social enterprise, using the Grameen Bank model
-    as a reference point.
-  - William Kamkwamba, "How I Harnessed the Wind" (TED, roughly 6 minutes). A story of
-    resilience and local problem solving by a young changemaker.
-  - Walid Isse, "Entrust Our Future to Our Youth" (via UNHCR, roughly 15 minutes). A
-    call to action from a refugee youth leader; useful for looking at how a speaker
-    builds a persuasive message.
-  - Yamin Ohnmar, Kanthari Dream Speech (roughly 9 minutes). A vision for change rooted
-    in lived experience.
-  - Dr Alice de Koning, "Social Enterprise Models That Work" (webinar, roughly 90
-    minutes). Watch a 10 to 15 minute segment and ask learners which model fits their
-    context.
-  - UNHCR TED Talk collection on refugee resilience. Works well as gallery-walk stations
-    where learners rotate and record takeaways.
+  The talks on this list (all links checked in November 2026; preview before use):
+  - Muhammad Yunus explains the social business model (Devex, 7 minutes). The 2025 planner named
+    a 15-minute Yunus talk; this is the closest verified short version. Useful for discussing the
+    difference between charity, traditional business and social enterprise, using Grameen Bank as a
+    reference point (see the Grameen Bank case study). In Bangladesh, Yunus is a prominent political
+    figure, so judge whether it suits your group.
+  - William Kamkwamba, "How I harnessed the wind" (TED, 6 minutes). Resilience and local problem
+    solving by a young changemaker. It is about invention rather than enterprise models.
+  - Walid Issa, "Entrusting our future to our youth" (TEDxUMN, 15 minutes). The speaker grew up in a
+    refugee camp near Bethlehem. Useful for looking at how a speaker builds a persuasive message.
+    The planner listed this as a UNHCR talk; it is a TEDx talk. Preview it, as the Palestinian context
+    may be sensitive in some settings.
+  - Yamin Ohnmar, kanthari Dream Speech (9 minutes). A visually impaired woman from Myanmar pitches a
+    bakery training centre for blind women: a vision for change rooted in lived experience, and a
+    good short model for the showcase pitch.
+  - Dr Alice de Koning, "Social Enterprise Models That Work" (webinar, 1 hour 36 minutes, aimed at
+    Canadian charities). For educators, or cue a 10 to 15 minute segment and ask learners which model
+    fits their context.
+
+  For more short videos grouped by course objective (refugee entrepreneurs, explainers, pitches),
+  see the social enterprise video library.
 
   Suggested use in a group session: pick one or two talks, watch together, then discuss
   what problem the founder is addressing, how their model works or makes money, and which
@@ -50,12 +54,9 @@ educatorContent: |
   write a short reflection connecting it to their own idea or context, or compare two
   founders' models on impact, funding, and sustainability.
 
-  Access note for facilitators: the exact links live in the course planner and may
-  change over time. Confirm each video is available and appropriate before assigning it,
-  and prepare an offline alternative (for example, reading a short written profile aloud)
-  in case connectivity is limited. Titles, presenters, and running times are recorded
-  from the planner and marked [to verify] because the specific URLs were not confirmed
-  here.
+  Access note for facilitators: links can break over time. Confirm each video is still
+  available before assigning it, and prepare an offline alternative (for example, reading
+  a short written profile aloud) in case connectivity is limited.
 agencyContribution:
   indicators: [control-of-future-pathways]
   how: >-
@@ -92,14 +93,33 @@ competencyDevelopment:
       before they generate their own ideas. As a viewing list it feeds ideation rather than
       producing an idea, which happens in the idea generation and concept work.
 objectiveIds: [social-entrepreneurship--o2]
-relatedSlugs: [se-start-your-social-enterprise-guide, se-case-study-fair-for-you, se-case-study-hisbe-food]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Supplies the models for this objective. Learners watch real founders find a problem, build a response and keep it going, then use those journeys as comparisons when they start shaping their own concept.
+relatedSlugs: [se-video-library, se-case-study-grameen-bank, se-start-your-social-enterprise-guide, se-case-study-fair-for-you, se-case-study-hisbe-food]
+links:
+  - label: "Muhammad Yunus explains the social business model (Devex, 2017, 7 min)"
+    url: https://www.youtube.com/watch?v=XcCI93KIIVw
+  - label: "William Kamkwamba - How I harnessed the wind (TED, 2009, 6 min)"
+    url: https://www.ted.com/talks/william_kamkwamba_how_i_harnessed_the_wind
+    note: Subtitles in many languages on the TED page.
+  - label: "Walid Issa - Entrusting our future to our youth (TEDxUMN, 2013, 15 min)"
+    url: https://www.youtube.com/watch?v=1Kb0QCQ_QMw
+  - label: "Yamin Ohnmar - kanthari Dream Speech (kanthariTV, 2014, 9 min)"
+    url: https://www.youtube.com/watch?v=AcdO_h6Wopc
+  - label: "Dr Alice de Koning - Social Enterprise Models That Work (Haskayne School of Business, 2021, 1 h 36 min)"
+    url: https://www.youtube.com/watch?v=SOvFuyJygRM
+    note: For educators, or cue a short segment.
 sourceRefs: [planner-new.txt]
 provenanceNote: >-
   Grounded in the 2025 course planner, which lists these talks as additional resources
-  for the early sessions on understanding social enterprise. Presenters, titles, and
-  approximate running times are taken from the planner; specific URLs are not reproduced
-  and each source is marked [to verify]. Do not treat the descriptions as endorsements
-  of current availability.
+  for the early sessions on understanding social enterprise. Links were found and checked
+  in November 2026. Two planner details were corrected then: the Walid Issa talk is a
+  TEDxUMN talk, not a UNHCR one, and the de Koning webinar runs over 90 minutes. The
+  planner's 15-minute Yunus talk could not be identified, so a verified 7-minute
+  explainer replaces it. The planner's "UNHCR TED collection" could not be identified
+  and was dropped.
 rights:
   status: amala-own
   basis: >-

@@ -1,0 +1,202 @@
+id: se-tragedy-of-the-commons
+slug: se-tragedy-of-the-commons
+access: public
+type: activity
+title: "The tragedy of the commons: does it help explain your problem?"
+summary: >-
+  Learners meet the tragedy of the commons through a story and an optional quick game, then test
+  whether overuse or neglect of a shared resource helps explain the problem they are researching.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The game only works with a group, and the discussion about learners' own problems is
+      stronger in project teams. If you skip the game, the story and discussion still work.
+  - context: independent
+    how: >-
+      A learner can read the story, watch the video if they have connectivity, and answer the five
+      questions about their own problem in writing. They lose the game, which is where most learners
+      feel the idea rather than just hear it, so suggest they play it later with family or friends.
+duration: 60 min facilitated (90 min with the game)
+grouping: Whole group, then project teams or pairs; the game needs groups of 4-5
+whatLearnersDo:
+  - Hear a story about a shared resource that gets used up.
+  - Optionally, play a quick game where groups share a stock that can run out.
+  - Learn what the tragedy of the commons is and where it shows up.
+  - Discuss whether it applies to the problem you are researching.
+  - Write new questions to research.
+materialsAndPreparation:
+  - The story in the educator content, to read or tell in your own words.
+  - "Optional, with connectivity: the TED-Ed video on the tragedy of the commons (about 5 minutes, link below). Preview it first."
+  - "Optional game: 20 small items per group (beans, seeds, stones, bottle tops) and a cup or cloth to hold them. The rules are in the educator content. The Waters Center's bean game (link below) is a longer published version."
+  - "Sensitivity: in some settings shared resources such as water points, firewood or grazing land are scarce and are a real source of tension between groups. Keep the discussion on how the system works, not on blaming neighbours or particular communities."
+facilitationNotes: |
+  The tragedy of the commons describes how a shared resource gets overused when each person gains
+  from taking a bit more, even though everyone loses in the end. Nobody has to mean harm. The one
+  thing to get right is that learners apply the idea to their own problem, and that they decide
+  whether it fits. For many problems it will not, and saying "no, because..." is a good answer. Also
+  make sure learners hear that communities often do manage shared resources well. Short of time:
+  skip the game and the video and use the story (about 40 minutes).
+steps:
+  - title: Tell the story of the shared pond
+    duration: 5-10 min
+    guidance: |
+      Tell the story from the educator content, or show the TED-Ed video if you have connectivity. Ask
+      learners what went wrong and whose fault it was. Let them notice that each family acted sensibly
+      for itself and nobody intended harm. Then say that this pattern has a name: the tragedy of the
+      commons.
+    keyPrompts:
+      - Why did each family take more fish?
+      - Whose fault was it that the pond emptied?
+    watchOuts:
+      - Learners blame one greedy family; ask what would have happened if that family had taken less while everyone else carried on.
+  - title: Play the shared stock game (optional)
+    duration: 20-30 min
+    guidance: |
+      Run the game in the educator content in groups of 4 or 5. Do not explain the lesson first: let
+      groups play three to five rounds and see what happens to the stock. Some groups will run out
+      quickly; others will make a rule. Afterwards, ask each group to report how many items were left
+      and what they did.
+    keyPrompts:
+      - What happened to your stock, and why?
+      - Did your group make any rules? Who suggested them?
+      - What would have made it easier to keep the stock going?
+    watchOuts:
+      - The game becomes very competitive and someone gets upset; stop the round, remind the group it is about the system and not about who is greedy, and debrief early if needed.
+    adaptation: |
+      With no items, play it with tally marks on paper, or skip the game and use only the story.
+  - title: Explain the idea and where it shows up
+    duration: 10 min
+    guidance: |
+      Explain the idea in plain words: when people share a resource such as water, land, air or even time
+      and attention, each person may gain from using more, and the whole group suffers. Name common
+      examples: overfishing, cutting trees, pollution, overgrazing, even burnout in a team. Then add the
+      other half: the economist Elinor Ostrom showed that many communities manage shared resources well
+      through their own rules, trust and monitoring.
+    keyPrompts:
+      - Where have you seen a shared resource get used up?
+      - Where have you seen a community share something well, and what made it work?
+    watchOuts:
+      - Learners conclude that people are selfish and nothing can be done; give a local example of good shared management, or ask learners for one.
+  - title: Test the idea against your own problem
+    duration: 15-20 min
+    guidance: |
+      In project teams or pairs, learners discuss the five questions about the problem they are
+      researching and take notes. Make clear that "it does not apply" is fine if they can say why.
+      Circulate and help teams think about less obvious shared resources: trust, attention, public
+      space, a teacher's time, a good reputation.
+    keyPrompts:
+      - Does the tragedy of the commons apply to your problem, and why or why not?
+      - What resources, seen or unseen, are being overused, neglected or poorly managed?
+      - Who is affected, and who benefits?
+      - How does this idea change how you think about the causes?
+      - What could you research to learn more about this part of the problem?
+    watchOuts:
+      - Teams force the idea onto a problem it does not fit; accept a reasoned "no" and ask what other cause-and-effect pattern might explain their problem.
+  - title: Share insights and new questions
+    duration: 10 min
+    guidance: |
+      Invite two or three teams to share whether the idea fits their problem and one insight or question
+      it raised. Ask every team to add at least one new research question to their list, and to mark any
+      new stakeholder on their ecosystem map.
+    keyPrompts:
+      - What is one new question you now want to research?
+      - What kind of solution might encourage people to share fairly and think long term?
+    watchOuts:
+      - Insights stay in the discussion and are lost; give one minute for every team to write their new question down before they leave.
+closing: |
+  Close by saying that understanding how shared resources are used and misused helps learners research
+  their problem more deeply, and points to solutions that encourage cooperation, fairness and
+  long-term thinking. The new questions go into their research plan.
+educatorContent: |
+  **The story of the shared pond** (Amala's own, to tell in your own words)
+
+  Five families lived around a pond full of fish. Each family caught a few fish a day, and the fish
+  kept breeding, so there were always enough. One dry year, one family started catching a few more to
+  sell at the market. The others saw this and thought, "If we do not catch more, they will get the
+  fish anyway." Soon every family was catching as many as it could. Each family earned more for a few
+  months. Then the pond had too few fish left to breed, and within a year it was empty. No family
+  wanted the pond to die. Each one did what made sense for itself.
+
+  **The shared stock game** (groups of 4 or 5; Amala's own simple version)
+
+  1. Put 20 items in the middle. This is the group's shared stock, for example fish in a pond.
+  2. Each round, every player takes 0, 1, 2 or 3 items, one at a time around the circle. Players may
+     talk.
+  3. At the end of the round, count what is left in the middle and add the same number again, up to a
+     maximum of 20. (If 8 are left, add 8, making 16.) If nothing is left, the stock is gone for good.
+  4. Play 3 to 5 rounds. Each player keeps what they took.
+
+  The stock lasts only if the group takes no more than half of it each round. Do not tell players
+  this; let them find out.
+learnerContent: |
+  **The tragedy of the commons**
+
+  A **commons** is something people share, like water, land, fish, trees, clean air, or a public space.
+
+  The **tragedy** happens when each person gains by taking a bit more, so everyone takes more, and the
+  shared thing is used up. Nobody has to mean harm.
+
+  It does not always happen. Many communities share resources well, with their own rules, trust and
+  people who check that the rules are kept.
+
+  **Think about your problem**
+  - Does the tragedy of the commons help explain it? Why or why not?
+  - What shared things (seen or unseen) are being overused or neglected?
+  - Who is affected? Who benefits?
+  - How does this change how you see the causes?
+  - What new question will you research?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Seeing that a problem can come from many people acting sensibly for themselves points learners
+    towards solutions that change shared rules and habits, which is how they can contribute to their
+    community without blaming individuals.
+principlesForegrounded: [authentic-challenges, responsible-action]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      The concept is tested against the real problem each team is researching, and teams decide for
+      themselves whether it fits.
+  - principle: responsible-action
+    how: >-
+      Learners look for solutions that encourage fair sharing and long-term thinking, and consider who
+      benefits and who loses from how a resource is used.
+competencyCodes: [FPS3, FSI1, FSL1]
+competencyDevelopment:
+  - code: FPS3
+    how: >-
+      Learners examine how individual and group behaviour around a shared resource may contribute to
+      their problem, and record their reasoning either way.
+  - code: FSI1
+    how: >-
+      The session ends with new research questions about how shared resources affect the problem, which
+      feed the team's investigation.
+  - code: FSL1
+    how: >-
+      The game and discussion invite learners to notice their own choices in a shared system, even when
+      their intentions are good.
+objectiveIds: [social-entrepreneurship--o1]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      Adds a lens to the research in this objective. Learners test whether overuse or neglect of a shared resource helps explain the problem they are researching, and leave with new questions to investigate.
+relatedSlugs: [fishbanks-simulation, systems-thinking-iceberg-model, iceberg-model, stakeholder-community-mapping, wicked-problems, leverage-points]
+links:
+  - label: "What is the tragedy of the commons? Nicholas Amendolare (TED-Ed)"
+    url: https://www.youtube.com/watch?v=CxC161GvMPc
+    note: "The video the 2025 planner uses, about 5 minutes. Checked available on 23 November 2026; preview before use."
+  - label: "The Bean Game: exercise procedure (Waters Center for Systems Thinking)"
+    url: https://thinkingtoolsstudio.waterscenterst.org/resources/bean-game/exercise-procedure
+    note: "The planner's optional activity: a longer published game on the same idea. Follow the Waters Center's own instructions and credit them. Checked live on 23 November 2026."
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (3.3 The Tragedy of the Commons; Optional activities and resources: the bean game)"
+provenanceNote: >-
+  Rewritten from planner session 3.3 and its optional bean game. The pond story and the simple shared
+  stock game are Amala's own, added so the session runs with no device; the Waters Center bean game
+  is linked, not reproduced. The note on Elinor Ostrom is a general reference to her well-known work
+  on managing commons, added for balance.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's 2025 Social Entrepreneurship course planner and student workbook; rewritten in house style in November 2026."

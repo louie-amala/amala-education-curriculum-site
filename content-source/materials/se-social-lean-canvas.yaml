@@ -1,0 +1,185 @@
+id: se-social-lean-canvas
+slug: se-social-lean-canvas
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Social Lean Canvas: the whole enterprise on one page"
+summary: >-
+  A one-page canvas built for social enterprises, starting from purpose and problem, that teams fill
+  in to see their whole idea and spot the boxes they cannot yet answer.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Teams fill the canvas on large paper with sticky notes, then pin it up for a gallery
+      walk where other teams add questions. Seeing several canvases side by side shows learners what a
+      specific box looks like compared with a vague one.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well for reviewing one team's canvas. The mentor can work box by box and ask for evidence.
+      The team misses comparing with other canvases, so show them one finished example.
+  - context: independent
+    how: >-
+      A team or learner can fill it in alone once the boxes are explained, and update it between
+      sessions as they test. Alone, learners tend to fill every box with confident guesses, so ask them
+      to mark guesses with a question mark and have a mentor review it.
+duration: 75-90 min facilitated
+grouping: Enterprise teams of 2-4; works with 6-35 learners
+whatLearnersDo:
+  - Start with the purpose and the problem, using what you found in your research.
+  - Fill in who you serve, your solution, and what makes it different.
+  - Add how you will reach people, earn money, what it costs, and how you will know it is working.
+  - Mark every box as known or guessed, and choose the guesses to test first.
+materialsAndPreparation:
+  - A large copy of the canvas per team (draw the 11 boxes on flipchart paper, or use the free template from socialleancanvas.com), plus sticky notes or pens.
+  - Each team's research findings, customer and beneficiary profiles, and costing sheet if done.
+  - "One finished example to show. Kakuma Ventures or Kocho's soap business (see their case studies) work well."
+facilitationNotes: |
+  The Social Lean Canvas is an open adaptation of Ash Maurya's Lean Canvas, made for social
+  enterprises by Rowan Yeoman and Dave Moskovitz. It starts from purpose and problem, which suits
+  learners who began the course by researching a challenge. Use it instead of, or after, the Business
+  Model Canvas: it is better at the questions social enterprises struggle with, such as impact and who
+  pays. The one thing to get right is honesty: most boxes will be guesses at this stage, and that is
+  the point. The guesses become the plan for testing. Short of time, fill only purpose, problem,
+  customer segments, solution and revenue.
+steps:
+  - title: Start with purpose and problem
+    duration: 15 min
+    guidance: |
+      Draw the canvas and explain that teams fill it in a set order. Start with Purpose (why the
+      enterprise exists) and Problem (the top one to three problems, with what people do about them
+      now). Teams use their research from the first part of the course. Push for the problem as the
+      people affected would describe it, not as a solution in disguise.
+    keyPrompts:
+      - Why does this enterprise need to exist?
+      - What do people do about this problem now?
+      - Is this a problem, or is it your solution written as a problem?
+    watchOuts:
+      - Teams write "there is no soap shop" as the problem; ask what goes wrong for people because of that, and write that instead.
+  - title: Fill in who, what and why you
+    duration: 20 min
+    guidance: |
+      Teams fill Customer Segments (who pays and who benefits, with early adopters named), Solution
+      (the simplest version that would help), Unique Value Proposition (one sentence on why people
+      would choose it) and Key Metrics (two or three numbers that show it is working). Link back to the
+      customer and beneficiary profiles if teams have done them.
+    keyPrompts:
+      - Who will be your very first customers, and why them?
+      - What is the simplest version of your solution you could test next week?
+      - What one sentence would make someone choose you?
+    watchOuts:
+      - The solution box describes a big finished organisation; ask for the smallest version that could be tried with a few people.
+  - title: Add channels, money and impact
+    duration: 20-25 min
+    guidance: |
+      Teams fill Channels (how they will reach customers), Revenue (how money comes in), Cost Structure
+      (main costs), Unfair Advantage (something hard to copy, such as trust in the community or language
+      skills) and Impact (the change they expect). If teams have done the costing tool, copy the numbers
+      across. An empty Unfair Advantage box is fine and honest at this stage.
+    keyPrompts:
+      - How will your first customers hear about you?
+      - Who pays, how much, and how often?
+      - What do you have that others would find hard to copy?
+    watchOuts:
+      - Revenue says "donations" only; ask what the enterprise will sell, and treat donations as one possible extra.
+    adaptation: |
+      No sticky notes: write directly on the drawn canvas in pencil so boxes can be changed.
+  - title: Mark guesses and choose what to test
+    duration: 15-20 min
+    guidance: |
+      Teams mark each box: known (they have evidence) or guessed. Then pin canvases up for a gallery
+      walk. Other teams leave one question on each canvas. Each team finishes by choosing the two
+      guesses that would hurt most if wrong, and plans how to test them.
+    keyPrompts:
+      - Which boxes are you sure about, and how do you know?
+      - Which guess, if it is wrong, would end the idea?
+      - How could you test that guess cheaply this week?
+    watchOuts:
+      - Teams mark everything as known; ask who told them, and how many people.
+closing: |
+  Keep the canvas and update it after each round of testing. It becomes the backbone of the concept
+  note and the pitch deck: most pitch slides map onto one or two boxes. The Business Model Canvas
+  material in this bank covers the same ground in a different shape, so use whichever suits your
+  group, not both.
+learnerContent: |
+  The **Social Lean Canvas** puts your whole enterprise on one page. Fill it in this order:
+
+  1. **Purpose** - why does your enterprise exist?
+  2. **Problem** - the top 1 to 3 problems. What do people do about them now?
+  3. **Customer segments** - who pays, and who benefits? Who will be your first customers?
+  4. **Unique value proposition** - one sentence: why would people choose you?
+  5. **Solution** - the simplest version that would help.
+  6. **Channels** - how will people hear about you and get it?
+  7. **Revenue** - how does money come in? Who pays, how much, how often?
+  8. **Cost structure** - your main costs.
+  9. **Key metrics** - 2 or 3 numbers that show it is working.
+  10. **Unfair advantage** - something you have that others would find hard to copy.
+  11. **Impact** - the change you want to see.
+
+  Mark each box: **known** (you have evidence) or **guess**. Your biggest guesses are what you test
+  next.
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Seeing the whole enterprise on one page, with the guesses marked, lets learners decide for
+    themselves what to test and change next. Starting from purpose keeps the community problem at the
+    centre of the plan.
+principlesForegrounded: [feedback-and-data, connect-to-futures]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      Every box is marked known or guessed, and the session ends with a plan to test the riskiest
+      guesses, so the canvas is updated by evidence.
+  - principle: connect-to-futures
+    how: >-
+      The canvas sets out what it would actually take to run the enterprise, so learners judge a
+      possible future with the gaps visible.
+competencyCodes: [FSI2, APS4]
+competencyDevelopment:
+  - code: FSI2
+    how: >-
+      Filling every box forces a team to turn an idea into a sustainable concept with revenue, costs and
+      impact; the completed canvas is the evidence.
+  - code: APS4
+    how: >-
+      Marking guesses and choosing which to test first is analysing a proposed solution for its
+      weakest points.
+downloads:
+  - label: Social Lean Canvas worksheet (guided)
+    file: /downloads/se-social-lean-canvas-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: the fill-in order with a prompt for each of the 11 boxes and the known/guess
+      rule, the landscape canvas with numbered boxes and a known/guess tick on each, and a table
+      turning the biggest guesses into tests, plus space for gallery-walk questions. Carries the
+      CC BY-SA attribution on every page.
+  - label: Social Lean Canvas template (blank)
+    file: /downloads/se-social-lean-canvas-template.docx
+    format: Word
+    role: template
+    note: >-
+      The numbered canvas and the guesses-to-test table. Carries the CC BY-SA attribution.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      The working document for this objective. Teams set out the whole concept on one page, from purpose and problem to channels, money and impact, then mark which boxes are guesses and choose what to test next.
+relatedSlugs: [business-model-canvas-concept-note, se-customers-and-beneficiaries, se-costs-pricing-and-break-even, se-measuring-social-impact, concept-note-and-refinement]
+links:
+  - label: "Social Lean Canvas (free template, CC BY-SA 3.0)"
+    url: https://socialleancanvas.com/
+    note: The official template and guide by Rowan Yeoman and Dave Moskovitz.
+provenanceNote: >-
+  Authored November 2026. The Social Lean Canvas was created by Rowan Yeoman and Dave Moskovitz
+  (Akina Foundation, 2013), adapted from Ash Maurya's Lean Canvas, and is published under CC BY-SA 3.0
+  Unported (licence checked on socialleancanvas.com in November 2026). Box names follow the canvas;
+  all explanation, steps and prompts are Amala's.
+rights:
+  status: openly-licensed
+  holder: Rowan Yeoman and Dave Moskovitz (Social Lean Canvas), adapted from Ash Maurya's Lean Canvas
+  basis: >-
+    Social Lean Canvas is licensed CC BY-SA 3.0 Unported, which permits adaptation and republication
+    with attribution under the same licence. The canvas structure used here is attributed above.
+  note: Keep the attribution to the canvas creators. Do not add Lean Canvas (leanstack) material, whose licence was not confirmed.

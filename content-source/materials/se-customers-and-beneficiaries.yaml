@@ -1,0 +1,188 @@
+id: se-customers-and-beneficiaries
+slug: se-customers-and-beneficiaries
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Customers and beneficiaries: who pays, who benefits, and why they would choose you"
+summary: >-
+  Learners separate the people who pay from the people who benefit, then describe what each group
+  needs, worries about and hopes for, and write the value their idea offers each one.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Teams draw the two profiles on large paper and present them to another team, who
+      challenge anything that sounds like a guess. Having another team ask "how do you know?" is what
+      moves the profiles from assumption to evidence.
+  - context: one-to-one-mentoring
+    how: >-
+      A good fit for refining one team's profiles. The mentor plays the customer and asks why they
+      would pay. What is lost is hearing how other teams solved the same problem, so share one example
+      profile from another idea.
+  - context: independent
+    how: >-
+      A learner can fill in both profiles alone, especially after doing customer interviews. On their
+      own, learners tend to describe the customer they wish they had, so ask them to mark every point
+      as "heard it from a real person" or "my guess".
+duration: 60-75 min facilitated
+grouping: Enterprise teams of 2-4; works with 6-35 learners
+whatLearnersDo:
+  - Name who pays for your product or service and who benefits from it, and notice whether they are the same people.
+  - For each group, write what they are trying to get done, what gets in their way, and what they would be glad of.
+  - Write one sentence for each group saying why they would choose your idea over what they do now.
+  - Mark which points you have heard from real people and which are still guesses.
+materialsAndPreparation:
+  - Large paper and markers, or a page in learners' books, divided into two profiles side by side - "People who pay" and "People who benefit".
+  - One worked example to show, for instance the solar lamp example in the learner content, or one of the case studies in this bank.
+  - Any notes from community research or customer interviews learners have already done.
+facilitationNotes: |
+  In a social enterprise the people who pay and the people who benefit are often different: a
+  government pays for a service that helps young people; tourists buy crafts that provide income to
+  refugee women. Learners who see this have more ways to make an idea pay. The one thing to get
+  right is evidence: profiles fill up quickly with guesses. Keep asking "who told you that?" and send
+  teams out to check their biggest guesses with customer interviews. The structure draws on the
+  customer-profile idea popularised by Strategyzer's Value Proposition Canvas, described here in our
+  own words. Short of time, do only the "who pays / who benefits" step and the value sentences.
+steps:
+  - title: Name who pays and who benefits
+    duration: 10-15 min
+    guidance: |
+      Ask each team to write two lists: everyone who would pay money for what they offer, and everyone
+      who would benefit from it. Then ask whether the lists are the same. Show two examples where they
+      differ, such as a business that sells to hotels and employs refugee women, or a lamp sold to a
+      parent so a child can study. Teams choose the main payer and the main beneficiary to work on.
+    keyPrompts:
+      - Who hands over the money for this?
+      - Who is better off because it exists?
+      - Are those the same people? If not, why would the payer pay?
+    watchOuts:
+      - Teams assume the people they want to help must also pay; ask who else cares enough about the problem to pay part of the cost.
+  - title: Describe what each group is trying to get done
+    duration: 15-20 min
+    guidance: |
+      For each group, teams write three short lists: what they are trying to do or achieve (a job to
+      get done), what gets in their way or worries them (pains), and what would make them glad (gains).
+      Write in the group's own words, as if they were speaking. Push for specific points: "they are
+      tired" is weaker than "they walk 40 minutes to buy kerosene".
+    keyPrompts:
+      - What is this person trying to get done in their day?
+      - What gets in the way, or what do they worry about?
+      - What would make them say "that is exactly what I needed"?
+    watchOuts:
+      - Teams list the problem they want to solve instead of the customer's own concerns; ask what the customer would say if you asked them, not what you think they need.
+  - title: Write why each group would choose you
+    duration: 15-20 min
+    guidance: |
+      Ask teams to write one sentence for each group, starting "Our idea helps ... who want to ... by
+      ... unlike ...". Read out the solar lamp example on the learner page first. The "unlike" part
+      names what people do now instead: an existing product, a workaround, or doing nothing. If a team cannot say why someone would switch from what they do
+      now, the idea needs more work, and that is useful to know now.
+    keyPrompts:
+      - What do these people do now instead of using your idea?
+      - Why would they switch? What would they give up?
+      - Does your sentence still make sense if you say it to one of them?
+    watchOuts:
+      - Teams write that their idea is "better" or "cheaper" without saying how; ask for the one specific thing a customer would notice first.
+  - title: Mark what you know and what you are guessing
+    duration: 10-15 min
+    guidance: |
+      Teams go back over both profiles and mark each point: a tick if they heard it from a real person,
+      a question mark if it is a guess. Then each team presents to another team, who must find the
+      biggest guess. Each team leaves with the two or three guesses they most need to check, which
+      become questions for customer interviews.
+    keyPrompts:
+      - Which of these points did a real person tell you?
+      - Which guess, if it is wrong, would sink the idea?
+      - Who could you ask this week to check it?
+    watchOuts:
+      - Every point gets a tick because the team is attached to its idea; ask for the name or description of the person who said it.
+closing: |
+  The two profiles and value sentences feed straight into the Business Model Canvas (customer and
+  value boxes) and the pitch. The guesses become the questions for customer interviews. Teams should
+  update the profiles after every round of testing.
+learnerContent: |
+  In a social enterprise, **the people who pay** and **the people who benefit** are not always the
+  same.
+
+  Example: a team sells solar lamps. Parents pay for the lamps. Children benefit, because they can
+  study after dark. A charity also pays to give some lamps free to families who cannot afford them.
+
+  For each group, write:
+
+  - **What they are trying to get done.** ("I want my children to do their homework at night.")
+  - **What gets in their way or worries them.** ("Kerosene is expensive and the smoke makes us cough.")
+  - **What would make them glad.** ("A light that is cheap to run and safe for children.")
+
+  Then finish this sentence for each group:
+  "Our idea helps ... who want to ... by ... unlike ..."
+
+  Example: "Our idea helps parents who want their children to study at night by selling solar lamps
+  that cost little to run, unlike kerosene, which is expensive and smoky."
+
+  Last, mark each point: a tick if a real person told you, a question mark if it is your guess. Your
+  biggest guesses are the questions to ask in your customer interviews.
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Describing what real people in their community are trying to get done keeps the idea anchored to
+    their needs, not the team's assumptions. Seeing that payers and beneficiaries can differ gives
+    learners more realistic routes to an enterprise that can keep going.
+principlesForegrounded: [collaboration, feedback-and-data]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      Profiles are built from what community members say and are challenged by another team, so the
+      idea is shaped by more voices than the founders'.
+  - principle: feedback-and-data
+    how: >-
+      Marking every point as heard or guessed, and leaving with the guesses to check, makes evidence
+      the basis for the next decision.
+competencyCodes: [FSI2, FUS2]
+competencyDevelopment:
+  - code: FSI2
+    how: >-
+      Writing why each group would choose the idea over what they do now tests whether the idea is a
+      workable solution, not just a good intention. The value sentences are the evidence.
+  - code: FUS2
+    how: >-
+      Writing the customer's job, worries and hopes in their own words is practice at understanding
+      other people's situations from their side.
+downloads:
+  - label: Customers and beneficiaries worksheet (guided)
+    file: /downloads/se-customers-and-beneficiaries-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: the solar-lamp example and the three things to write for each group, a
+      landscape page with people who pay and people who benefit side by side (get done, worries,
+      glad, and the "Our idea helps..." sentence), and a table turning question-mark guesses
+      into customer interview questions.
+  - label: Customers and beneficiaries template (blank)
+    file: /downloads/se-customers-and-beneficiaries-template.docx
+    format: Word
+    role: template
+    note: >-
+      The pay/benefit profile page and the guesses-to-questions table. Print the profile page
+      twice for a third group.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Builds the value proposition of the concept. Learners name who pays and who benefits, describe what each group is trying to get done, write why each would choose them, and mark what they know against what they are guessing, which sets up customer interviews.
+relatedSlugs: [se-customer-discovery-interviews, business-model-canvas-concept-note, dc-creating-personas, se-costs-pricing-and-break-even]
+links:
+  - label: "Strategyzer - Value Proposition Canvas"
+    url: https://www.strategyzer.com/library/the-value-proposition-canvas
+    note: The original canvas this tool's customer profile draws on. The canvas itself is Strategyzer's; this page describes the idea in Amala's own words.
+provenanceNote: >-
+  Authored November 2026. The customer profile (jobs, pains, gains) draws on the Value Proposition
+  Canvas by Strategyzer; the payer/beneficiary split is standard in social enterprise teaching. No
+  Strategyzer text or artwork is reproduced.
+rights:
+  status: own-expression
+  holder: Strategyzer AG (Value Proposition Canvas, customer profile method)
+  basis: >-
+    The method is described entirely in Amala's words and no canvas artwork is reproduced. Copyright
+    reaches expression, not method.
+  note: Do not add the Strategyzer canvas image or its printed wording to this page.

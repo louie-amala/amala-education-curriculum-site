@@ -1,0 +1,152 @@
+id: se-case-study-hello-tractor
+slug: se-case-study-hello-tractor
+access: public
+type: case-study
+title: "Case study: Hello Tractor (sharing tractors instead of selling them)"
+summary: >-
+  Learners examine an app that lets small farmers hire tractors by the job, and how its founder
+  changed course after his first idea, selling cheap tractors, did not work.
+facilitationContext: [group, independent, one-to-one-mentoring]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the first idea, ask groups why it might fail, then read what the founder did
+      next. The question on changing course works well as a whole-group discussion.
+  - context: independent
+    how: >-
+      The reading and questions work alone. Ask the learner to write why the first idea might have
+      failed before reading on, then check their thinking with a peer or mentor.
+  - context: one-to-one-mentoring
+    how: >-
+      Useful when a learner is stuck on a first idea that is not working. Ask what problem the customer
+      really has, and whether there is a different way to solve it.
+duration: 45-60 min facilitated
+grouping: Whole group for the reading, then small groups of 3-4 for the questions
+whatLearnersDo:
+  - Read or listen to the profile of Hello Tractor.
+  - Explain how farmers pay per job instead of buying a tractor.
+  - Suggest why selling low-cost tractors did not work.
+  - Discuss how a founder changes course when a first idea fails.
+  - Ask whether their own customers need to own something or only to use it.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board, or read aloud. No device is needed.
+  - "If learners know local farming, ask before the session how farmers there prepare land, so you can connect the case to it."
+facilitationNotes: |
+  The main idea is that the founder's first idea was a product (a cheap tractor) and his better idea
+  was access (hiring a tractor when you need it). Small farmers needed a tractor for a few days a
+  year, not all year. Help learners see that he changed course after the first idea did not work,
+  and that he calls it a mistake openly. Connect this to their own ideas: what do their customers
+  really need? Many learners come from farming families, so invite their knowledge.
+educatorContent: |
+  **Revenue models illustrated:** marketplace or link to buyers, with a fee for a service. The app
+  connects tractor owners with smallholder farmers, and farmers pay for each job. The company also
+  offers fleet data and help with financing for tractor owners. Use it on the revenue models page as
+  a marketplace example, and with se-case-study-when-plans-change on changing course.
+
+  **How to run it**
+  1. Read part one aloud. Check the words "smallholder", "tractor owner" and "app".
+  2. Ask: why might selling cheap tractors to small farmers fail? (Even a cheap tractor costs a lot
+     for one family; they only need it for a few days a year.)
+  3. Read part two. Ask: what changed? (From owning to hiring.)
+  4. Ask: who are the customers now? (Farmers who hire, and tractor owners who use the app.) Who
+     benefits?
+  5. Discuss: the founder calls his first idea a mistake. Is it good to say that openly?
+  6. Close with the question about owning versus using in learners' own ideas.
+
+  **What to draw out**
+  - Customers may need to use something, not own it. Sharing can make it affordable.
+  - A first idea that fails gives information for a better one.
+  - A marketplace has two sets of customers (here farmers and tractor owners), and both must find it worth using.
+
+  **Accuracy note:** founder (Jehiel Oliver), starting country (Nigeria), founding date (around 2014
+  [to verify]), the business model, and the early attempt to sell low-cost tractors, which he
+  describes as a mistake, are from public profiles and Fortune. "More than 500,000 farmers in 17
+  countries" is from Fortune, 1 December 2021. The claim that small farmers need a tractor only a few
+  days a year is a reasonable teaching point, not a figure from the source; do not give a number of days.
+learnerContent: |
+  Read part one, then stop and discuss. Then read part two.
+
+  **Part one: The first idea**
+
+  In many parts of Africa, small farmers prepare their land by hand. It is slow and hard work, and
+  it limits how much they can grow. A tractor can do the work much faster.
+
+  Around 2014, Jehiel Oliver started **Hello Tractor** in Nigeria. His first idea was to sell
+  low-cost tractors to small farmers.
+
+  Stop here. Why might this idea not work?
+
+  **Part two: What he did next**
+
+  The first idea did not work. Jehiel Oliver later called it a mistake. So he changed course.
+
+  Instead of selling tractors, Hello Tractor made an **app** (a program on a phone):
+  - People who own tractors put them on the app.
+  - Small farmers use the app to book a tractor for a job, like ploughing their field.
+  - The farmer pays for each job, not for the whole tractor.
+  - Hello Tractor also gives tractor owners information about their tractors and helps with
+    finance.
+
+  In 2021, the magazine Fortune said Hello Tractor had reached more than **500,000 farmers** in
+  **17 countries**.
+
+  **Questions to explore**
+  - Why might selling cheap tractors to small farmers not work?
+  - How is hiring a tractor for one job better for a small farmer?
+  - Who are the customers of the app? Who benefits? (There is more than one group.)
+  - The founder says his first idea was a mistake. Is it good to say that? What did he learn?
+  - What would be different if someone started Hello Tractor where you live? Who owns tractors or
+    other machines there?
+  - Do your customers need to own your product, or only use it sometimes? Could you rent or share it?
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    The founder's first idea failed and he built a better one from what he learned. This shows
+    learners that a plan that does not work is a step, not an end, and gives them a question - own or
+    use? - they can apply to reshape their own idea.
+principlesForegrounded: [connect-to-futures, feedback-and-data]
+principleAlignment:
+  - principle: connect-to-futures
+    how: >-
+      Changing course after a first idea fails is something learners may face in their own ventures.
+      The last question asks them to look again at what their customers really need.
+  - principle: feedback-and-data
+    how: >-
+      The case turns on the founder learning from a failed first idea and redesigning around how
+      farmers actually use tractors, which is acting on evidence from customers.
+competencyCodes: [FPS1, FSI2, APS4]
+competencyDevelopment:
+  - code: FPS1
+    how: >-
+      Learners explain why the founder changed course and ask whether their own idea needs a similar
+      change. Their answer shows whether they can adapt a plan in response to what they learn.
+  - code: FSI2
+    how: >-
+      The own-or-use question helps learners generate a different form of their idea - renting,
+      sharing or paying per use - that could be more affordable and sustainable.
+  - code: APS4
+    how: >-
+      Comparing selling tractors with hiring them by the job, and saying why one works better for small
+      farmers, is a direct comparison of two solutions.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Shows a concept changing after its first version failed, from selling cheap tractors to hiring them by the job. Learners suggest why the first idea did not work and ask whether their own idea assumes people can afford to buy.
+relatedSlugs: [se-social-enterprise-revenue-models, se-customers-and-beneficiaries, se-customer-discovery-interviews, se-case-study-when-plans-change, se-case-study-m-kopa, se-case-study-playpumps]
+links:
+  - label: "Fortune - Hello Tractor and smallholder farmers in Africa (1 December 2021)"
+    url: https://fortune.com/2021/12/01/hello-tractor-smallhold-farmers-africa/
+    note: Source of the 500,000 farmers and 17 countries figures and the account of the first idea. May be behind a paywall.
+sourceRefs:
+  - "https://fortune.com/2021/12/01/hello-tractor-smallhold-farmers-africa/"
+provenanceNote: >-
+  Written by Amala in November 2026 from the public sources listed, using facts checked by an Amala
+  researcher on 23 November 2026. Rewritten in plain English for A2-B1 readers, split into two parts
+  so learners can predict. The opening sentences on farming by hand are general context, not claims
+  from the source.
+rights:
+  status: amala-own
+  basis: "Written by Amala from publicly reported facts; no third-party text reproduced. Facts are not subject to copyright."
+  note: "Re-check figures before reuse; do not paste text from the sources."

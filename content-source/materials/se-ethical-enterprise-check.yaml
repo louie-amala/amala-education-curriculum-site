@@ -1,0 +1,173 @@
+id: se-ethical-enterprise-check
+slug: se-ethical-enterprise-check
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Ethical enterprise check: could this idea do harm?"
+summary: >-
+  A set of questions enterprise teams use to test their idea for harm to customers, workers,
+  communities and the environment, and to decide what they will change before they pitch.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Teams check their own idea, then swap with another team who look for harms the
+      first team missed. Outsiders spot harms more easily than founders, so keep the swap.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The mentor can ask the harder questions and press on vague answers. Without another
+      team the learner may not hear how the idea looks to a stranger, so ask them to imagine one person
+      who could be harmed and speak as that person.
+  - context: independent
+    how: >-
+      A learner can work through the questions alone, but founders are usually too close to their idea
+      to see its harms. Treat independent use as a first pass, then have the answers read by a peer or
+      mentor.
+duration: 45-60 min facilitated
+grouping: Enterprise teams of 2-4, then paired teams; works with 6-35 learners
+whatLearnersDo:
+  - Work through the check questions for your own enterprise idea.
+  - Swap with another team and look for harms in their idea that they missed.
+  - Choose the one or two biggest risks and decide what you will change or watch for.
+  - Write a short ethics statement you can use in your concept note and pitch.
+materialsAndPreparation:
+  - The check questions in the learner content, in learners' books or written up.
+  - Each team's current concept, for example their Business Model Canvas, concept note or customer profiles.
+  - "Sensitivity: questions about who could be harmed can bring up experiences of exploitation, unfair work or being treated as a charity case. Keep the focus on the enterprise idea, and let learners give examples in general terms."
+facilitationNotes: |
+  A social enterprise can still do harm: a product priced so the poorest cannot afford it, workers
+  paid too little, photos of beneficiaries used without dignity, waste that ends up in someone else's
+  neighbourhood. The one thing to get right is that teams change something. A check that ends with
+  "we found no problems" usually has not been done properly. Run it after the idea has a shape (once
+  teams have a canvas or concept note) and again before the showcase. Short of time, do only the
+  swap: each team reads another team's idea against the questions and names one risk.
+steps:
+  - title: Check your own idea
+    duration: 15-20 min
+    guidance: |
+      Teams go through the five groups of questions for their own idea, writing a short answer to each.
+      Ask them to be specific: name the people, the price, the material. Circulate and push on any
+      answer that says "no harm" without a reason. Teams mark the answers they are least sure about.
+    keyPrompts:
+      - Who could be worse off because your enterprise exists?
+      - Can the people you want to help afford what you are selling?
+      - Who did you not ask about this idea, and might they see it differently?
+    watchOuts:
+      - Teams answer "no harm" to every question because they believe in their idea; ask them to name one person who might disagree and why.
+  - title: Swap and look for missed harms
+    duration: 15 min
+    guidance: |
+      Each team gives its idea and answers to another team. The second team's job is to find one or two
+      harms the first team missed or underplayed, and suggest a change. Make clear this is to help, not
+      to attack: every good enterprise has had someone ask these questions.
+    keyPrompts:
+      - What harm did this team miss?
+      - Who might feel used or talked down to by this idea?
+      - What one change would make it fairer?
+    watchOuts:
+      - The reviewing team is too polite to name anything; ask them for at least one risk, however small, before they hand back.
+      - The swap turns into criticising the people rather than the idea; stop and restate that the questions are about the enterprise.
+  - title: Decide what to change and write an ethics statement
+    duration: 15-20 min
+    guidance: |
+      Teams choose the one or two most serious risks and decide what they will do: change the idea,
+      add a safeguard, or watch for the risk during testing. Then they write a three-sentence ethics
+      statement: who might be harmed, what they are doing about it, and how they will know. Read out
+      the solar lamp example on the learner page as a model. This goes into the concept note and can
+      be used when a showcase audience asks about ethics.
+    keyPrompts:
+      - Which risk would you be most ashamed of if it happened?
+      - What will you actually change, starting now?
+      - How will you find out if the harm is happening anyway?
+    watchOuts:
+      - The statement promises something the team cannot check; ask how they would know in practice, and simplify the promise until they can.
+closing: |
+  Keep the ethics statement with the concept note. Run the check again before the showcase, because
+  ideas change during testing. A team that can say "we found this risk and changed this" shows an
+  audience that it takes responsibility seriously.
+learnerContent: |
+  A social enterprise aims to do good, but it can still cause harm. Use these questions to check your
+  idea. Be specific.
+
+  **People you serve**
+  - Can the people you want to help afford it, or reach it?
+  - Do they get a say in how it works?
+  - Are they shown with dignity in your photos, stories and pitch?
+
+  **People who work with you**
+  - Are they paid fairly and kept safe?
+  - Could anyone be pressured to work for nothing?
+
+  **The wider community**
+  - Could your enterprise take customers or income away from people who are already struggling?
+  - Who did you not ask, and might they see it differently?
+
+  **The environment**
+  - What waste does it make, and where does that waste go?
+  - Does it use up something that others need, like water or wood?
+
+  **Honesty**
+  - Are you promising more impact than you can show?
+  - If someone gives you money, will they know exactly what it is for?
+
+  Then write three sentences: **who might be harmed**, **what you will do about it**, and **how you
+  will know**.
+
+  Example, from a team selling solar lamps: "The poorest families may not be able to afford our
+  lamps. We will let families pay in small weekly amounts. Each month we will count how many of our
+  customers pay this way, and ask two of them if the payments are manageable."
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Testing their own idea for harm, and changing it as a result, means learners act on their community
+    with care rather than good intentions alone. It builds the habit of asking who could lose out
+    before acting.
+principlesForegrounded: [responsible-action, safe-spaces]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      The check is a structured way of asking whether an idea is ethical, inclusive and sustainable, and
+      it ends with a concrete change rather than a statement of good intent.
+  - principle: safe-spaces
+    how: >-
+      The sensitivity note and the rule that critique is about the idea, not the people, keep a
+      conversation about harm from becoming personal.
+competencyCodes: [FLC1, APS1]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      Learners judge their enterprise against ethical questions and commit to a change; the ethics
+      statement is the evidence that they can explain how their concept is responsible.
+  - code: APS1
+    how: >-
+      Looking for harms the founders did not intend, and planning how to detect them, is practice at
+      addressing unintended consequences.
+downloads:
+  - label: Ethical enterprise check worksheet (guided)
+    file: /downloads/se-ethical-enterprise-check-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Two pages: the eleven check questions across five areas with space for specific answers,
+      dated for the two runs (after the canvas, before the showcase), then the three sentences -
+      who might be harmed, what we will do, how we will know - with the solar lamp example.
+  - label: Ethical enterprise check template (blank)
+    file: /downloads/se-ethical-enterprise-check-template.docx
+    format: Word
+    role: template
+    note: >-
+      The check table and the three sentences without the example.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Carries the ethical part of this objective. Teams check their concept for harm to customers, workers, communities and the environment, swap to find missed harms, choose what to change and write a short ethics statement before they pitch.
+relatedSlugs: [concept-note-and-refinement, social-enterprise-triple-bottom-line, se-costs-pricing-and-break-even]
+provenanceNote: >-
+  Authored November 2026 to give learners a concrete way to evidence FLC1 ("explain how their
+  enterprise concept is ethical and responsible"), which the course cites but no material directly
+  supported.
+rights:
+  status: amala-own
+  basis: Written by Amala in November 2026; no third-party expression on the page.

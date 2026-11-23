@@ -1,0 +1,164 @@
+id: se-case-study-grameen-bank
+slug: se-case-study-grameen-bank
+access: public
+type: case-study
+title: "Case study: Grameen Bank (small loans - how much do they help?)"
+summary: >-
+  Learners examine the bank that made small loans to poor women famous, then compare its own figures
+  with what careful studies of microcredit found, to judge how big its impact really is.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the profile aloud, then small groups work on the questions. The contrast
+      between the bank's own numbers and the research findings is the core of the discussion.
+  - context: independent
+    how: >-
+      The reading and questions work alone. Ask the learner to write what the bank's figures show and
+      what they do not show, then check it with a peer or mentor. The video is optional and long for a
+      slow connection.
+duration: 45-60 min facilitated
+grouping: Whole group for the reading, then small groups of 3-4 for the questions
+whatLearnersDo:
+  - Read or listen to the profile of Grameen Bank.
+  - Explain how a bank can earn from lending to people who are poor.
+  - Separate what the bank's own figures show (size) from what studies found (impact).
+  - Discuss what "small positive effects, not big changes" means for a social enterprise.
+  - Decide how they would measure the impact of their own idea, not just its size.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board, or read aloud. No device is needed.
+  - "Optional: the Devex video of Muhammad Yunus (7 min 21 s, link below). It is long for a slow connection, so download it in advance or skip it."
+  - "Sensitivity: debt and borrowing can be personal and painful topics. Keep the discussion on the bank and its customers, not on learners' own families or debts."
+  - "Political caution: Muhammad Yunus is a prominent political figure in Bangladesh (Chief Adviser of the interim government from August 2024; this may have changed). Partners working in Bangladesh, or with learners from Bangladesh or Myanmar, should decide whether to use this case and how."
+facilitationNotes: |
+  The main idea is the difference between size and impact. The bank's figures show it is very big:
+  billions of dollars lent and millions of members. Studies ask a different question: did life get
+  better for borrowers? Six careful studies found small positive effects, not big changes. Help
+  learners see that both can be true. Keep the discussion on the bank, not on anyone's own debts.
+  The founder is politically prominent in Bangladesh, so judge whether to use this case in your
+  setting before you run it.
+educatorContent: |
+  **Revenue model illustrated:** lending with interest. The bank lends small amounts, mostly to
+  women, and earns from the interest borrowers pay. This is close to a fee for a service (the
+  service is a loan) and is the model behind much of microfinance. Most of the bank is owned by its
+  borrowers. Use it with se-measuring-social-impact to separate size from impact.
+
+  **How to run it**
+  1. Read the profile aloud. Check the words "loan", "interest", "microcredit", "member" and "impact".
+  2. Ask: how does the bank earn money? (From interest on loans.)
+  3. Write two headings on the board: "How big?" and "Did it help?" Put the bank's figures under the
+     first and the research finding under the second.
+  4. Ask: what does "small positive effects, not big changes" mean? Is that good enough?
+  5. Discuss: the bank is owned mostly by its borrowers. Why might that matter?
+  6. Close with the question about measuring the impact of learners' own idea.
+
+  **What to draw out**
+  - Size (how many, how much) is not the same as impact (did life improve?).
+  - Careful studies compare people who got loans with similar people who did not.
+  - A modest effect can still be worthwhile, but claims of ending poverty need evidence.
+  - Owners and customers being the same people is one way to keep a business serving its customers.
+
+  **Political and sensitivity notes:** Muhammad Yunus became Chief Adviser of Bangladesh's interim
+  government in August 2024 (this may have changed [to verify]). In some settings the case will be
+  heard as political. Decide before the session whether to use it, and keep the discussion on the
+  bank's model and evidence. Debt can be painful for learners whose families borrow.
+
+  **Accuracy note:** start as a project in 1976, founder (Muhammad Yunus), lending mostly to women,
+  and borrower ownership of about 94-95% are from public profiles and grameenbank.org.bd.
+  "Cumulative loans of USD 42.70 billion (1976 to October 2026)" and "about 10.67 million members"
+  are from grameenbank.org.bd, viewed November 2026. The research finding is from Banerjee, Karlan and
+  Zinman, "Six Randomized Evaluations of Microcredit", American Economic Journal: Applied Economics,
+  2015, which reviewed studies in several countries; it did not study Grameen Bank alone. Video:
+  Devex, "Muhammad Yunus explains the social business model", 7 min 21 s.
+learnerContent: |
+  Read this profile, then discuss the questions.
+
+  **Grameen Bank: small loans for poor women**
+
+  Many poor people cannot borrow money from a bank. Banks say they are too risky, because they have
+  no property or savings. Without a loan, it is hard to start or grow a small business.
+
+  In 1976, Muhammad Yunus started a project in Bangladesh to lend very small amounts to poor people,
+  mostly women. This became **Grameen Bank**. Lending very small amounts like this is called
+  **microcredit**.
+
+  How it works:
+  - The bank lends a small amount of money, for example to buy animals or materials for a small business.
+  - The borrower pays the money back over time, with **interest** (an extra amount for borrowing).
+  - The interest is how the bank earns money.
+  - Most of the bank, about 94 to 95%, is owned by its borrowers.
+
+  How big is it? In 2026, Grameen Bank's website said it had lent a total of **USD 42.70 billion**
+  since 1976, and had about **10.67 million members**.
+
+  Did it help? In 2015, researchers looked at six careful studies of microcredit in different
+  countries. They found that small loans had **small positive effects** on people's lives. They did
+  not find big changes, like lifting most borrowers out of poverty.
+
+  **Questions to explore**
+  - How does Grameen Bank earn money?
+  - The bank's numbers show it is very big. Do they show that people's lives got better? Why or why not?
+  - The studies found small positive effects. Is that good enough? What would you want to know more about?
+  - The bank is owned mostly by its borrowers. Why might that matter?
+  - What would be different if someone started a bank like this where you live?
+  - How will you show that your own idea makes life better, not just that many people use it?
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Separating how big an enterprise is from whether it helps gives learners a question they can ask
+    of any organisation that claims to serve their community, and a standard for their own idea: show
+    that it improves lives, not only that many people use it.
+principlesForegrounded: [feedback-and-data, responsible-action]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      Learners put the bank's size figures next to the findings of careful studies, and then plan how
+      they would measure the impact of their own idea.
+  - principle: responsible-action
+    how: >-
+      Asking whether a modest effect justifies large claims, and keeping debt in view as a real risk to
+      borrowers, asks learners to describe impact honestly.
+competencyCodes: [FPS2, APS4, ASI3]
+competencyDevelopment:
+  - code: FPS2
+    how: >-
+      Learners sort the bank's own figures and the research findings into "how big?" and "did it help?"
+      and explain which source answers which question. That sorting is the evidence of evaluating sources.
+  - code: APS4
+    how: >-
+      Judging whether small positive effects are good enough asks learners to analyse a solution
+      against what it set out to do, rather than accept it because it is large.
+  - code: ASI3
+    how: >-
+      The last question asks how learners will show their idea improves lives. Funders ask for this,
+      so it prepares learners to build the evidence a pitch needs.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Teaches learners to separate size from impact before claiming impact for their own concept. They explain how a bank earns from lending to poor people, then compare its own figures with what careful studies of microcredit found.
+relatedSlugs: [se-measuring-social-impact, se-social-enterprise-revenue-models, se-charity-business-or-social-enterprise, se-customers-and-beneficiaries, se-case-study-grameen-danone, se-case-study-m-kopa, se-case-study-aarong]
+links:
+  - label: Grameen Bank website
+    url: https://grameenbank.org.bd
+    note: Source of the USD 42.70 billion and 10.67 million members figures (viewed November 2026).
+  - label: "Banerjee, Karlan and Zinman - Six Randomized Evaluations of Microcredit (2015)"
+    url: https://economics.mit.edu/sites/default/files/publications/Six%20Randomized%20Evaluations%20of%20Microcredit.pdf
+    note: Source of the research finding. Academic; for educators, not learners.
+  - label: "Devex video - Muhammad Yunus explains the social business model (7 min 21 s)"
+    url: https://www.youtube.com/watch?v=XcCI93KIIVw
+    note: Optional. Long for a slow connection. Check the political caution in the preparation notes first.
+sourceRefs:
+  - "https://grameenbank.org.bd"
+  - "https://economics.mit.edu/sites/default/files/publications/Six%20Randomized%20Evaluations%20of%20Microcredit.pdf"
+  - "https://www.youtube.com/watch?v=XcCI93KIIVw"
+provenanceNote: >-
+  Written by Amala in November 2026 from the public sources listed, using facts checked by an Amala
+  researcher on 23 November 2026. Rewritten in plain English for A2-B1 readers. The research finding
+  is summarised in simple words. The example uses of loans (animals, materials) are illustrative.
+  Yunus's political role is noted for facilitators only and kept out of the learner profile.
+rights:
+  status: amala-own
+  basis: "Written by Amala from publicly reported facts; no third-party text reproduced. Facts are not subject to copyright."
+  note: "Re-check figures before reuse; do not paste text from the sources."

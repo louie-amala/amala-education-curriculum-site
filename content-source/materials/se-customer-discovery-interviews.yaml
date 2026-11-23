@@ -1,0 +1,190 @@
+id: se-customer-discovery-interviews
+slug: se-customer-discovery-interviews
+access: public
+type: tools-approaches
+toolsFacet: both
+title: "Customer interviews: asking questions that tell you the truth"
+summary: >-
+  Learners practise asking potential customers about what they actually do and spend, rather than
+  whether they like the idea, so the answers test the idea instead of flattering it.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Learners compare weak and strong questions together, rewrite their own, and
+      practise in pairs before going out. The paired practice is where most learners first hear how
+      leading their questions sound, so keep it.
+  - context: independent
+    how: >-
+      Learners can rewrite their questions and carry out the interviews alone, and the interviews
+      themselves are usually independent work anyway. Without the paired practice they are more likely
+      to slip back into asking "would you buy this?", so have a peer or mentor read their question list
+      before they go out.
+duration: 60-75 min facilitated, plus 2 to 3 hours independent interviewing
+grouping: Pairs within enterprise teams; works with 6-35 learners
+whatLearnersDo:
+  - Compare questions that invite polite answers with questions about what people really do.
+  - Rewrite your own interview questions so they ask about past behaviour and real spending.
+  - Practise in pairs, with one person playing a customer who is too polite to say no.
+  - Interview at least five potential customers and record what you learn, especially what surprises you.
+materialsAndPreparation:
+  - The weak and strong question examples in the learner content, written up or read aloud.
+  - Each team's biggest guesses about their customers, for example from the customers and beneficiaries profiles.
+  - A simple notes sheet for interviews - who, when, what they said, what surprised you - in learners' books.
+  - "Agree with learners who they can safely interview, and how they explain what the interview is for. The ethics of interviewing should already have been covered in research earlier in the course (see community mapping and empathy interviews)."
+facilitationNotes: |
+  People are kind. Ask "would you buy this?" and most will say yes, then never buy it. This tool
+  teaches learners to ask about what people already do, spend and struggle with, because past
+  behaviour is better evidence than opinions about an idea. The one thing to get right is the
+  rewriting: learners should leave with a question list that never mentions their idea until the end.
+  The approach draws on Rob Fitzpatrick's book The Mom Test, described here in our own words. Short of
+  time, skip the paired practice and check each team's rewritten questions yourself.
+steps:
+  - title: Compare weak and strong questions
+    duration: 15 min
+    guidance: |
+      Read out the weak questions in the learner content and ask what answer each one is likely to get.
+      Learners will usually see that they invite a polite yes. Then read the strong versions and ask
+      what is different. Draw out three rules: ask about the past, not the future; ask about their life,
+      not your idea; ask about money and time they have actually spent.
+    keyPrompts:
+      - If you asked your aunt "would you buy my soap?", what would she say?
+      - What does the strong version ask about instead?
+      - Why is "what did you do last time" better evidence than "what would you do"?
+    watchOuts:
+      - Learners think the goal is to get people to agree with them; make clear that an interview that kills a bad idea early has saved them months.
+  - title: Rewrite your own questions
+    duration: 15-20 min
+    guidance: |
+      Teams take their biggest guesses about customers and write three to five questions to test them,
+      using the three rules. Circulate and read the questions. For each one, ask: would this question
+      make sense if the person had never heard of your idea? If not, it is about the idea, not their
+      life. Teams keep one question about the idea for the very end of the interview.
+    keyPrompts:
+      - Which guess about your customer worries you most?
+      - What question would show whether this problem is real for them?
+      - How could you find out what they spend on this now?
+    watchOuts:
+      - Questions are hypothetical ("would you", "if there was"); ask for the past-tense version ("when did you last", "how did you").
+  - title: Practise with a too-polite customer
+    duration: 15-20 min
+    guidance: |
+      In pairs, one learner interviews and the other plays a customer who is friendly, agrees with
+      everything and wants to be helpful. Then they swap. Afterwards ask: did you learn anything you
+      did not already believe? Which questions got past the politeness? Teams adjust their list.
+    keyPrompts:
+      - Which question got an answer you did not expect?
+      - When did the "customer" just agree with you?
+      - What follow-up question could you have asked there?
+    watchOuts:
+      - Interviewers pitch the idea and then ask for feedback; stop the pair and ask them to start again without mentioning the idea.
+      - Learners are shy about asking about money; model one money question yourself, in a respectful tone (for example, "How much did you spend on soap last week?"), and remind them people talk about prices all the time in markets.
+  - title: Plan the interviews and how you will record them
+    duration: 10-15 min
+    guidance: |
+      Each team plans who they will interview (at least five people who could really be customers, not
+      just friends), when, and how they will record what they hear. Remind them to explain who they are
+      and why they are asking, to let people decline, and not to record names or photos without
+      permission. After the interviews, each team brings back the three things that surprised them most.
+    keyPrompts:
+      - Who are five people who could really be your customers?
+      - How will you explain what the interview is for?
+      - What will you write down, and what will you leave out to protect people?
+    watchOuts:
+      - Teams interview only friends and family who will be kind; ask for at least two people they do not know well, in safe settings.
+    adaptation: |
+      Where moving around is limited, interviews can be done by phone or with people who visit the
+      learning centre, with the same rules.
+closing: |
+  When teams return, ask for surprises before confirmations. What they heard updates the customer and
+  beneficiary profiles and often changes the price or the product. Evidence from these interviews is
+  also strong material for the pitch: "we spoke to twelve people who sell vegetables, and nine of them
+  said..." is more convincing than any claim.
+learnerContent: |
+  People are kind. If you ask "would you buy this?", most people say yes, even if they never will.
+  Good interview questions ask about **what people already do**, not what they think of your idea.
+
+  | Weak question | Stronger question |
+  | --- | --- |
+  | Would you buy a cheaper lamp? | What do you use for light at night now? What did it cost last month? |
+  | Do you think this is a good idea? | Tell me about the last time this problem happened to you. What did you do? |
+  | Would you pay 5 for this? | What have you already tried to solve this? What did you spend on it? |
+
+  Three rules:
+
+  1. Ask about the **past**, not the future.
+  2. Ask about **their life**, not your idea.
+  3. Ask about **time and money they have really spent**.
+
+  Talk about your idea only at the very end, if at all. Interview at least five people. Write down what
+  surprised you, because surprises are where you learn the most.
+
+  Always explain who you are and why you are asking. People can say no. Do not write down names or take
+  photos unless they agree.
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Learning to get honest answers from people protects learners from building something nobody wants,
+    and keeps their idea answerable to the community it is for. It is a skill they can use for any
+    future plan that depends on other people's choices.
+principlesForegrounded: [feedback-and-data, collaboration, responsible-action]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      The whole tool is about collecting evidence that can change the idea, and the closing asks for
+      surprises before confirmations.
+  - principle: collaboration
+    how: >-
+      Learners go out and listen to potential customers, so community members shape the enterprise
+      before it is built.
+  - principle: responsible-action
+    how: >-
+      The planning step covers consent, the right to decline and not recording names or photos without
+      permission.
+competencyCodes: [FSI3, FTS3, FLC1]
+competencyDevelopment:
+  - code: FSI3
+    how: >-
+      Interviewing potential customers is an early, cheap way of testing elements of an enterprise with
+      the people it is for. Interview notes and the changes they lead to are the evidence.
+  - code: FTS3
+    how: >-
+      Recording what five or more people say in a consistent notes sheet is gathering and organising
+      data to answer a specific question.
+  - code: FLC1
+    how: >-
+      Explaining the purpose, accepting refusals and protecting people's details is ethical practice in
+      primary research.
+downloads:
+  - label: Customer interview worksheet (guided)
+    file: /downloads/se-customer-discovery-interviews-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: weak versus stronger questions, the three rules, a table to turn your guesses
+      into questions about the past, one interview-notes page (print one per interview), and an
+      after-five-interviews summary of which guesses held up.
+  - label: Customer interview template (blank)
+    file: /downloads/se-customer-discovery-interviews-template.docx
+    format: Word
+    role: template
+    note: >-
+      The interview-notes page and the summary table. Print one notes page per interview.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      The testing tool for this objective. Learners rewrite their interview questions to ask about past behaviour and real spending rather than opinions, practise on a too-polite customer, and plan how they will record interviews, so the answers test the concept instead of flattering it.
+relatedSlugs: [se-customers-and-beneficiaries, community-mapping-and-empathy-interviews, prototype-testing-with-users]
+links:
+  - label: "Rob Fitzpatrick - The Mom Test (book site)"
+    url: https://www.momtestbook.com/
+    note: The book this approach draws on. Not reproduced here; useful further reading for facilitators.
+provenanceNote: >-
+  Authored November 2026. The interview rules draw on Rob Fitzpatrick's The Mom Test (2013),
+  described in Amala's own words; the example questions are Amala's.
+rights:
+  status: own-expression
+  holder: Rob Fitzpatrick (The Mom Test)
+  basis: The method is described in Amala's words; no text from the book is reproduced.

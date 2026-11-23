@@ -1,0 +1,167 @@
+id: se-guest-social-entrepreneur
+slug: se-guest-social-entrepreneur
+access: public
+type: activity
+title: "Meet a social entrepreneur: a guest conversation"
+summary: >-
+  Learners prepare questions, host a local social entrepreneur or Amala alumnus for a conversation
+  about how they started and keep going, and turn what they hear into lessons for their own idea.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The guest comes to the session, in person or by phone or video call, and learners
+      lead the questions. A live conversation lets learners ask the follow-up questions a video cannot
+      answer.
+  - context: independent
+    how: >-
+      Without a group, a learner can interview one local entrepreneur in pairs or with a mentor, using
+      the same question bank, or watch a founder talk from the video library and answer the same
+      questions. The live follow-up is lost with a video, so ask the learner to write two questions
+      they would have asked.
+duration: 75-90 min facilitated, plus preparation by the educator
+grouping: Whole group, with learners in question teams of 3-4; works with 8-35 learners
+whatLearnersDo:
+  - Prepare questions in teams, using the question bank.
+  - Host the guest - welcome them, ask questions, listen and take notes.
+  - Ask follow-up questions about money, setbacks and the people who helped.
+  - Write three lessons for your own idea, and thank the guest.
+materialsAndPreparation:
+  - "A guest: someone running a social enterprise, a small business with a social purpose, a cooperative, or a community organisation that earns some of its income. Good sources are Amala alumni (several run enterprises - see the case studies), your organisation's partners, local traders' associations and the people on the ecosystem map. A phone or video call works if they cannot come."
+  - "Brief the guest beforehand: who the learners are, that this is a conversation not a lecture, about 30-40 minutes of questions, and that learners will ask about money and setbacks. Ask them not to promise funding or jobs."
+  - The question bank in the learner content, copied or written up.
+  - "Safeguarding: the guest is never left alone with learners, does not take learners' contact details or photos without consent, and any later contact goes through the educator or partner organisation."
+  - "No guest available? Use a case study from this bank read aloud, or a talk from the video library, with the same questions."
+facilitationNotes: |
+  The course guide asks for guest talks or video case studies because learners need to meet people
+  like them who have done this. A local guest, especially an alumnus, is more powerful than any
+  international example. The one thing to get right is that learners run it: they prepare, ask and
+  follow up, and you step in only to keep it safe and on time. Push them to ask the hard questions
+  about money, setbacks and help, because those answers are the most useful.
+steps:
+  - title: Prepare questions in teams
+    duration: 20 min
+    guidance: |
+      Before the guest arrives (or in the session before), share who the guest is in a sentence. Teams
+      choose and adapt questions from the bank, at least one from each section, and agree who will ask
+      what. Model one good follow-up question, for example "What did you do when that happened?"
+    keyPrompts:
+      - What do you most want to know from someone who has done this?
+      - Which question might be hard for them to answer, and how will you ask it respectfully?
+      - Who in your team will ask each question?
+    watchOuts:
+      - Questions are all about success; make sure each team has at least one question about a setback and one about money.
+  - title: Host the conversation
+    duration: 35-45 min
+    guidance: |
+      A learner welcomes the guest and explains what the group is working on. Teams take turns to ask
+      questions; others take notes. Keep time, and give the guest space to tell stories. Leave the last
+      five minutes for the guest to ask the learners a question about their own ideas.
+    keyPrompts:
+      - Can you tell us about a time it nearly failed?
+      - How does the enterprise earn money, and is it enough?
+      - Who helped you most, and how did you find them?
+    watchOuts:
+      - The guest gives a long speech; a learner (or you) politely asks the next prepared question.
+      - Learners ask the guest for jobs or money; remind them beforehand that this is not the purpose, and follow up any real offer through the organisation.
+  - title: Turn what you heard into lessons
+    duration: 15-20 min
+    guidance: |
+      After the guest leaves, each learner writes three lessons for their own idea, and the group
+      shares the most surprising thing they heard. Ask: what did the guest do that matches what we will
+      do in this course? Add the guest to the ecosystem map and, if they agree, to the showcase
+      invitation list.
+    keyPrompts:
+      - What surprised you most?
+      - What is one thing the guest did that you could do too?
+      - Could this guest help you later, and how would you ask them?
+    watchOuts:
+      - Learners only repeat the guest's success; ask what the guest would do differently if they started again.
+closing: |
+  A learner writes a short thank-you message, checked by you. Guests who enjoyed the conversation often
+  agree to come back for the practice pitch or the showcase, so ask.
+educatorContent: |
+  What learners need from this conversation is a real, local picture of how a social enterprise
+  starts and keeps going, including the parts that went wrong. The best guests are close to the
+  learners' own situation: an Amala alumnus, a refugee-led organisation, a trader with a social
+  purpose. Brief the guest that learners will ask about money and setbacks, that honest answers help
+  most, and that they should not promise funding or jobs. Afterwards, connect what learners heard to
+  the course: the guest's problem, how they earn, who helped them, and what rules they had to follow.
+learnerContent: |
+  You are going to meet someone who runs a social enterprise or a community business. You will lead the
+  conversation.
+
+  **Question bank** - choose at least one from each part.
+
+  *Starting*
+  - What problem made you start?
+  - What was the very first small thing you did?
+
+  *Money*
+  - How does your enterprise earn money? Is it enough to keep going?
+  - Who pays, and who benefits?
+
+  *Setbacks*
+  - Tell us about a time it nearly failed. What did you do?
+  - What would you do differently if you started again?
+
+  *Help*
+  - Who helped you most? How did you find them?
+  - What rules or permits did you need, and how did you find out about them?
+
+  *Advice*
+  - What advice would you give someone starting where we are?
+
+  After the guest leaves, write three lessons for your own idea.
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Meeting someone from their own context who has built an enterprise shows learners a pathway that is
+    open to people like them, and adds a real person to their network.
+principlesForegrounded: [collaboration, connect-to-futures, builds-on-identities]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      The course guide asks for local entrepreneurs and guest speakers to share insights; learners run
+      the conversation and can invite the guest back as a mentor or showcase guest.
+  - principle: connect-to-futures
+    how: >-
+      Hearing a real route, including the setbacks, helps learners judge what starting something would
+      take for them.
+  - principle: builds-on-identities
+    how: >-
+      Choosing local and alumni guests means learners see founders whose starting points are close to
+      their own.
+competencyCodes: [APS4, ASL3, FR1]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Comparing the guest's approach with their own plans, and writing lessons, is analysing a real
+      solution.
+  - code: ASL3
+    how: >-
+      Hosting a guest and following up is practice at building a relationship that can support later
+      work.
+  - code: FR1
+    how: >-
+      Asking who helped the guest identifies the kinds of support and people an enterprise needs.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Develops learners' analysis of existing social enterprises and their business models, through a live conversation with a local social entrepreneur about starting, earning and setbacks.
+relatedSlugs:
+  - se-founder-stories-and-talks
+  - se-video-library
+  - se-mapping-the-local-ecosystem
+  - se-finding-a-mentor
+  - se-case-study-kakuma-soap
+  - se-case-study-green-hope-harvest
+provenanceNote: >-
+  Authored November 2026 to cover the course guide's "guest talks or video case studies of social
+  entrepreneurs" and the principle mapping that invites local entrepreneurs to share insights; the
+  first planner draft had only videos.
+rights:
+  status: amala-own
+  basis: Written by Amala in November 2026; no third-party expression on the page.

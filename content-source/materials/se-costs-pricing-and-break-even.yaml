@@ -1,0 +1,220 @@
+id: se-costs-pricing-and-break-even
+slug: se-costs-pricing-and-break-even
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Costs, price and break-even: does the idea pay for itself?"
+summary: >-
+  Learners list what their idea costs to run, set a price, and work out how many sales they need to
+  break even, so the concept is costed rather than hoped for.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Model the whole calculation once with an invented example on the board, then
+      enterprise teams work on their own idea while you circulate. Teams swap sheets at the end to
+      check each other's costs, which catches most of the missing ones.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. A mentor can push hard on each cost ("where will you get that, and what does it cost
+      here?"), which is where most of the value lies. The learner misses comparing with other teams,
+      so show them a worked example from another idea.
+  - context: independent
+    how: >-
+      The calculation can be done alone once the worked example has been taught, and suits
+      between-session work because learners need to find real local prices. It is weak on checking:
+      learners usually leave out costs they have not thought of, so have a peer or mentor review the
+      cost list before the numbers are used in a pitch.
+duration: 90-120 min facilitated, plus 1 to 2 hours independent price-finding
+grouping: Enterprise teams of 2-4, or individuals; works with 6-35 learners
+whatLearnersDo:
+  - Learn four words - revenue, cost, profit, price - through one worked example.
+  - List everything your idea needs, sorting costs into one-off start-up costs and costs that repeat each month.
+  - Find real local prices for your biggest costs.
+  - Set a price, work out the profit on each sale, and calculate how many sales you need each month to break even.
+  - Decide what you would change if the break-even number is unrealistic.
+materialsAndPreparation:
+  - The costing sheet in the learner content below, copied into books or onto paper (three short tables and one calculation).
+  - "The worked example in the learner content (selling bread), ready to put on the board. Swap in local prices and local currency if you can, or use your own example with the same shape. [Peace's eco briquettes](/materials/se-case-study-eco-briquettes) is a real case to practise on next."
+  - Calculators or phones, or pen-and-paper arithmetic; the numbers are kept small on purpose.
+  - Between sessions, learners need to ask sellers or check markets for real prices. Agree how they will do this safely, and do not ask them to spend money to find out.
+facilitationNotes: |
+  Many social enterprise ideas fail because nobody counted the costs. This tool makes learners do
+  that early, while changing the idea is still cheap. The one thing to get right is honesty about
+  costs: learners leave out their own time, transport, rent, breakage and waste. A break-even number
+  that looks impossible is a good result: it tells the team to change the price, the costs or the
+  model before they pitch. Keep the maths simple. If arithmetic is a barrier, work in round numbers
+  and let teams use phones. Money can be a sensitive topic where families are under financial
+  pressure, so keep examples about the enterprise, not about learners' household budgets.
+steps:
+  - title: Teach the four words through one worked example
+    duration: 15-20 min
+    guidance: |
+      Use the bread example, or your own local version, on the board. Walk through it slowly: what the
+      seller pays for flour, oil and gas (costs), what they charge for each loaf (price), how much
+      comes in when they sell 100 loaves (revenue), and what is left (profit). Ask learners to call out
+      the answers. Then ask: what has the seller forgotten? Someone will usually name their time,
+      transport or the oven.
+    keyPrompts:
+      - If the seller sells 100 loaves, how much money comes in?
+      - After paying for flour, oil and gas, what is left?
+      - What costs has this seller forgotten to count?
+    watchOuts:
+      - Learners mix up revenue and profit; keep asking "is that before or after paying the costs?" until the difference is automatic.
+      - Arithmetic slows the room down; use round numbers in the example so the idea, not the sum, is what learners remember.
+  - title: List every cost, one-off and monthly
+    duration: 20-25 min
+    guidance: |
+      Teams list everything their idea needs, using two columns: start-up costs paid once (equipment,
+      a stall, a first batch of materials) and running costs that repeat every month (materials,
+      transport, phone credit, rent, paying people, including themselves). Circulate and ask about the
+      costs that are missing. Then swap lists between teams and ask each team to add one cost the
+      other team forgot.
+    keyPrompts:
+      - What do you need to buy before you can sell anything at all?
+      - What do you have to pay for again every month?
+      - Whose time goes into this, and should it be paid?
+    watchOuts:
+      - Teams write "free" for things they plan to borrow; ask what happens when the lender wants it back, and note it as a risk even if the cost stays at zero for now.
+      - Teams leave out paying themselves; a social enterprise that only works if its founders work for nothing is not yet sustainable, so add their time even at a modest rate.
+    adaptation: |
+      Short of time: list only the five biggest costs. These usually decide whether the idea works.
+  - title: Find real prices for the biggest costs
+    duration: 10-15 min in session, plus independent time
+    guidance: |
+      Teams mark their three biggest costs and plan how to find real local prices before the next
+      session: asking a seller, checking a market, asking a family member who trades. Agree what is
+      safe and appropriate in your context. In the session, teams can estimate, but the estimate must
+      be marked as a guess until it is checked.
+    keyPrompts:
+      - Which three costs matter most to whether this idea works?
+      - Who could tell you what these really cost here?
+      - Which of your numbers are checked, and which are still guesses?
+    watchOuts:
+      - Learners use prices from the internet or another country; ask for the price where the enterprise would actually run, in local currency.
+    adaptation: |
+      Where learners cannot easily visit markets, a facilitator can bring a short list of common local
+      prices, or one learner can phone a trader on behalf of the group.
+  - title: Set a price and work out break-even
+    duration: 25-30 min
+    guidance: |
+      Teams decide a price and check it against two things: what similar things sell for locally, and
+      what their customers can afford. Then they work out the profit on one sale (price minus the cost
+      of making that one item) and divide their monthly running costs by it. That is the number of
+      sales needed each month just to break even. Ask each team to say their number out loud.
+    keyPrompts:
+      - What do people already pay for something similar near you?
+      - How much do you make on each single sale, after the cost of that item?
+      - How many sales a month is that, and how many a day?
+    watchOuts:
+      - Teams set the price by working backwards from the profit they want; ask whether a customer would really pay it, and what they would buy instead.
+      - The break-even number is very high and the team gives up; treat it as information and move straight to the next step.
+  - title: Decide what to change
+    duration: 15-20 min
+    guidance: |
+      Ask each team whether their break-even number is realistic. If it is too high, they have four
+      levers: raise the price, cut costs, sell more of something with a better margin, or find another
+      source of income (a grant, a paying partner, a second product). Teams choose one change and note
+      it. Remind them that customers who pay and people who benefit can be different groups, which
+      opens up options.
+    keyPrompts:
+      - Could you sell this many in a month? How do you know?
+      - Which one change would bring your break-even number down the most?
+      - Could someone other than the people you help pay for part of it?
+    watchOuts:
+      - Teams decide to charge the people they want to help more than those people can afford; ask whether the price still serves the social purpose, and whether a different customer could pay.
+closing: |
+  Teams keep their costing sheet. It feeds the Business Model Canvas (cost and revenue boxes), the
+  concept note and the pitch, where an audience will almost always ask "how will it make money?" A
+  costed idea with an honest break-even number is far more convincing than a big promise.
+learnerContent: |
+  **Four words**
+
+  - **Cost** - money you spend to run the enterprise.
+  - **Price** - what a customer pays for one item or service.
+  - **Revenue** - all the money that comes in from sales. Revenue = price x number sold.
+  - **Profit** - what is left after paying all the costs. Profit = revenue - costs.
+
+  **Worked example: selling bread**
+
+  One loaf costs 2 in flour, oil and gas to make. You sell it for 5. So you make 3 on each loaf.
+  Each month you also pay 300 for the oven rental and transport.
+  Break-even = 300 / 3 = 100 loaves a month. That is about 4 loaves a day. After 100 loaves, the
+  enterprise starts making a profit.
+
+  **Your costing sheet**
+
+  1. **Start-up costs** (paid once): list each item and its cost.
+  2. **Monthly running costs** (paid every month): list each item and its cost. Include your own time.
+  3. **Cost of making one item** (or giving one service).
+  4. **Your price**, and what similar things sell for near you.
+  5. **Profit on one sale** = price - cost of one item.
+  6. **Break-even** = monthly running costs / profit on one sale = sales needed each month.
+
+  If your break-even number is too high, you can raise the price, cut costs, sell something else as
+  well, or find someone else who will pay for part of it.
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Working out whether an idea can pay for itself turns a hope into a plan a learner can act on, or a
+    clear reason to change course. Learners leave able to cost any small venture they consider in
+    future, which is a practical step towards earning a living on their own terms.
+principlesForegrounded: [connect-to-futures, responsible-action, authentic-challenges]
+principleAlignment:
+  - principle: connect-to-futures
+    how: >-
+      The course guide asks that the future learners imagine be "costed rather than hoped for". This
+      tool is where that happens: the break-even number tells them what it would actually take.
+  - principle: responsible-action
+    how: >-
+      The last step checks the price against what the people the enterprise serves can afford, so a
+      financially viable idea is not allowed to quietly drop its social purpose.
+  - principle: authentic-challenges
+    how: >-
+      Learners find real local prices between sessions, so the numbers reflect the market they would
+      actually trade in.
+competencyCodes: [APS4, FR3, FTS3]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Using the break-even number to compare pricing and cost options, and justifying the change they
+      choose, is solution analysis grounded in numbers. The completed costing sheet with its stated
+      change is the evidence.
+  - code: FR3
+    how: >-
+      Deciding which costs are essential and which can be cut or borrowed is resource prioritisation
+      under a real constraint.
+  - code: FTS3
+    how: >-
+      Gathering real local prices and organising them into start-up and running costs is collecting
+      and structuring data to answer a question.
+downloads:
+  - label: Costing sheet worksheet (guided)
+    file: /downloads/se-costs-pricing-and-break-even-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: the four words (cost, price, revenue, profit) and the bread worked example,
+      then the costing sheet - start-up costs, monthly running costs (with a row for your own
+      time), the cost of one item, your price against similar ones nearby, profit on one sale
+      and break-even as fill-in sums, and what to change if break-even is too high.
+  - label: Costing sheet template (blank)
+    file: /downloads/se-costs-pricing-and-break-even-template.docx
+    format: Word
+    role: template
+    note: >-
+      The costing sheet alone - the six steps with no explanation.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Builds the revenue-generating part of this objective. Learners list one-off and monthly costs, find real local prices, set a price and work out break-even, then decide what to change, so the concept is costed rather than hoped for.
+relatedSlugs: [business-model-canvas-concept-note, concept-note-and-refinement, se-customers-and-beneficiaries, se-social-enterprise-revenue-models, se-case-study-eco-briquettes]
+provenanceNote: >-
+  Authored November 2026 to cover the Social Entrepreneurship guide's supportedTo item "explore basic
+  business concepts like revenue, cost, and profit", which had no dedicated material. Break-even is a
+  standard calculation; all wording and the worked example are Amala's.
+rights:
+  status: amala-own
+  basis: Written by Amala in November 2026; break-even analysis is a method copyright does not reach.

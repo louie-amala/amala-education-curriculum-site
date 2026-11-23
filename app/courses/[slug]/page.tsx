@@ -371,6 +371,35 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
         )}
       </section>
 
+      {/* Ready-made unit plans for this course (e.g. the Changemaker Partner plan). */}
+      {coursePlans.length > 0 && (
+        <section className="mt-8 rounded-lg border border-orange/25 bg-orange/[0.04] p-5">
+          <h2 className="font-heading text-xl font-semibold text-dark-navy">Ready-made unit plan</h2>
+          <ul className="mt-3 space-y-3">
+            {coursePlans.map((u) => {
+              const prog = getProgramme(u.programmeSlug);
+              const file = u.downloads[0];
+              return (
+                <li key={u.slug}>
+                  <Link href={`/units/${u.slug}`} className="font-medium text-navy hover:underline">
+                    {u.title}
+                  </Link>
+                  <span className="ml-2 text-sm text-ink-soft">
+                    {u.totalFacilitatedHours}h facilitated + {u.totalIndependentHours}h independent
+                    {prog ? ` · ${prog.shortName ?? prog.title}` : ""}
+                  </span>
+                  {file && (
+                    <a href={file.file} className="ml-3 text-sm font-medium text-orange hover:underline">
+                      Download ({file.format ?? "file"})
+                    </a>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+
       {/* Key concepts - professional learning for the facilitator. Curated glossary terms; the
           depth (definition, "in depth", further reading) lives on each term page. */}
       {keyConcepts.length > 0 && (

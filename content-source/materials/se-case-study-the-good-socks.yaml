@@ -1,0 +1,143 @@
+id: se-case-study-the-good-socks
+slug: se-case-study-the-good-socks
+access: public
+type: case-study
+title: "Case study: The Good Socks (a student-led one-for-one enterprise in Jordan)"
+summary: >-
+  Learners look at a student-led enterprise in Amman that donates a can of food for every pair of
+  socks sold, and debate whether one-for-one giving helps the people it is meant to help.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Read the profile, then run a short debate: half the groups argue the model helps, half look for
+      who could lose out. If learners have met the TOMS case, ask what is the same and what is
+      different when the gift is food bought in the same country.
+  - context: independent
+    how: >-
+      The profile and questions work alone. Ask the learner to write the strongest argument for the
+      model and the strongest against it. Without someone arguing back, the "who could lose out?"
+      side tends to stay thin, so check it with a mentor.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups of 3-4
+whatLearnersDo:
+  - Read or listen to a short profile of The Good Socks.
+  - Explain how one sale leads to one donation.
+  - Debate who benefits from the model and who could lose out.
+  - Suggest one question they would ask the founders before supporting the enterprise.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board or read aloud. No device is needed.
+  - "Sensitivity: food aid and hunger can be personal for learners who receive or have received it. Keep the discussion on the business model, not on who in the room receives help."
+facilitationNotes: |
+  The one thing to get right is that the debate is about the model, not about whether the students
+  are good people. One-for-one giving is easy to explain and to market, which is part of its appeal.
+  Ask the questions any funder would: who receives the food, who decides, and does a free gift harm
+  anyone selling food nearby? The source does not answer these, so the answers are not known; learners
+  should name what they would need to find out. The canned packaging is a good example of a product
+  that tells its own story.
+educatorContent: |
+  **Revenue model illustrated:** buy-one-give-one (model 8 on the revenue models page), selling a
+  product with a donation attached.
+
+  **What the source says (British Council, *Scoping for Social Enterprise Programming in Iraq,
+  Jordan, Palestine and Yemen*, 2021, list of start-ups and social enterprises in Jordan)**
+  - The Good Socks is a student-led social enterprise based in Amman.
+  - It sells socks made of 100% natural cotton.
+  - For each pair sold, it says it can feed one person: a can of food is donated to a person in need
+    in Jordan.
+  - The socks come sealed in cans, like food, to make that link clear to the buyer.
+  - Its aim is to make a quality Jordanian product while giving back to the community.
+
+  The report does not say who makes the socks, how the food is chosen or given out, through which
+  organisation, the price, or how many pairs have been sold. Whether The Good Socks still operates is
+  [to verify].
+
+  **How to run it**
+  1. Read the profile aloud. Check the words "donate", "one-for-one" and "student-led".
+  2. Ask: what happens when someone buys a pair? (A can of food is given to someone in need.)
+  3. Debate. Group A: why this is a good model (simple, people like it, food is a real need, the
+     students are learning). Group B: who could lose out or what could go wrong (local food sellers,
+     dependence, dignity of the person receiving, what happens if sales stop).
+  4. Compare with TOMS if learners know it: TOMS gave away shoes, often in other countries; here the
+     food is given in Jordan. Does that make a difference?
+  5. Close: what one question would you ask the founders before you bought or funded this?
+
+  **What to draw out**
+  - One-for-one models are easy to sell because the customer can picture the impact.
+  - The impact depends on details the customer rarely sees: who receives, who decides, what local
+    effects the gift has. Learners should ask the same questions of their own idea.
+  - Students can start real enterprises; this one is student-led.
+learnerContent: |
+  Read this short profile, then discuss the questions.
+
+  **The Good Socks, Amman, Jordan**
+
+  The Good Socks is a social enterprise run by **students** in Amman.
+
+  It sells socks made of natural cotton. For **every pair of socks sold, one can of food is given** to
+  a person in need in Jordan.
+
+  The socks are sold **inside a can**, like a can of food. This reminds the buyer that their socks
+  help to feed someone.
+
+  The students want to make a good Jordanian product and give back to their community.
+
+  (This information comes from a report about social enterprise in Jordan and nearby countries
+  published in 2021.)
+
+  **Questions to explore**
+  - What happens each time someone buys a pair of socks?
+  - Why do you think the socks are sold in a can?
+  - Who benefits from this enterprise?
+  - Could anyone lose out? Think about people who sell food nearby.
+  - The report does not say who receives the food or who decides. Why does that matter?
+  - What one question would you ask the students before you supported them?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see students running a real enterprise with a giving model, then question that model on
+    behalf of the people it is meant to help, which is the stance they need for designing their own
+    contribution to their community.
+principlesForegrounded: [responsible-action, recognise-communicate-growth]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      The debate asks who could lose out from a free gift and who decides who receives it, so learners
+      judge a giving model by its effects, not by how good it sounds.
+  - principle: recognise-communicate-growth
+    how: >-
+      The canned packaging shows how an enterprise can communicate its impact simply to a customer,
+      which learners can use when they explain their own idea at the showcase.
+competencyCodes: [APS1, FLC1]
+competencyDevelopment:
+  - code: APS1
+    how: >-
+      Arguing about who could lose out from donated food is identifying the unintended consequences of
+      a well-meant model.
+  - code: FLC1
+    how: >-
+      Asking who receives help, who decides and whether dignity is protected makes learners state the
+      ethical standards they would hold their own enterprise to.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      A student-led one-for-one model to test ethically. Learners debate who benefits and who could lose out when one sale triggers one donation, and write the question they would ask the founders before supporting it.
+relatedSlugs:
+  - se-case-study-toms-buy-one-give-one
+  - se-social-enterprise-revenue-models
+  - se-ethical-enterprise-check
+  - se-mena-social-enterprise-landscape
+  - se-customers-and-beneficiaries
+sourceRefs: [social_enterprise_scoping_report_in_jordan_yemen_iraq_and_palestine_final_0.pdf]
+provenanceNote: >-
+  Adapted in November 2026 from the entry for The Good Socks in the "List of start-ups and social
+  enterprises in Jordan" in the British Council report "Scoping for Social Enterprise Programming in
+  Iraq, Jordan, Palestine and Yemen" (2021). Rewritten in plain English; no facts added. The
+  enterprise's own website was not checked.
+rights:
+  status: own-expression
+  holder: British Council
+  basis: Facts from the report summarised in Amala's words; the report's text is not reproduced.
+  note: Do not add sales figures, prices or details of the food distribution unless checked and dated.

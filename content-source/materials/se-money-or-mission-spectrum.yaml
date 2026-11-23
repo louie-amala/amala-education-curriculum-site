@@ -1,0 +1,159 @@
+id: se-money-or-mission-spectrum
+slug: se-money-or-mission-spectrum
+access: public
+type: activity
+title: "Money-making or problem-solving? Placing enterprises, and your idea, on a line"
+summary: >-
+  Learners place real and invented enterprises on a line from profit-focused to impact-focused,
+  discuss what the pattern shows, then place their own idea and decide how to make it viable.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The disagreements about where an enterprise belongs are the point, so let pairs argue
+      before the class discussion. A line on the floor that learners stand along works well.
+  - context: one-to-one-mentoring
+    how: >-
+      Works, with fewer examples. The mentor plays the sceptic, asking whether the learner's idea can
+      really pay for itself, and whether making money would pull it away from its mission.
+  - context: independent
+    how: >-
+      A learner can place examples and their own idea on a line drawn in their notebook and answer the
+      questions in writing. They miss the argument, so ask them to show their line to one other person
+      and see where that person disagrees.
+duration: About 60 min facilitated
+grouping: Pairs or project teams, then whole group; works with 6-35 learners
+whatLearnersDo:
+  - Draw a line from "money-making" to "problem-solving".
+  - Place three to five enterprises on it and say why.
+  - Discuss the patterns and whether making money is a problem.
+  - Place your own idea on the line.
+  - Decide what would make your idea pay for itself without losing its purpose.
+materialsAndPreparation:
+  - "A long line on the board, on the floor with tape or chalk, or on paper, labelled \"Money-making (profit first)\" at one end and \"Problem-solving (impact first)\" at the other."
+  - "Examples to place: the 16 cards in [Organisation cards](/materials/se-charity-business-or-social-enterprise-cards), printed or read aloud, or enterprises learners have profiled. No device is needed."
+  - "Sticky notes or slips of paper, one per example."
+  - "Sensitivity: talk of profit can feel uncomfortable where people depend on aid or free services, and some learners will feel that charging people in hardship is wrong. Treat that view as a fair position to argue, not a mistake."
+facilitationNotes: |
+  Some people think social enterprises only do good; others think they are businesses with a cause.
+  Most sit somewhere between. The one thing to get right is that learners place their own idea
+  honestly and then think about how it will sustain itself. An idea at the far "problem-solving" end
+  with no income is a project that stops when the grant ends. One at the far "money-making" end may
+  lose its purpose. Neither end is wrong, but learners should choose where they sit on purpose. Short
+  of time: place three examples as a class, then go straight to step 4 (about 30 minutes).
+steps:
+  - title: Draw the line and explain the two ends
+    duration: 5 min
+    guidance: |
+      Draw the line. Explain that at one end are businesses that care mainly about profit, and at the
+      other are projects that care only about solving a problem and may earn no money at all. Most
+      social enterprises sit somewhere in between. Place one easy example from the cards at each end to
+      show how it works, such as the phone repair kiosk and the free food parcels.
+    keyPrompts:
+      - Where would a normal market stall go on this line?
+      - Where would a charity that gives everything away for free go?
+    watchOuts:
+      - Learners assume the problem-solving end is the "good" end; say now that the discussion will test that idea.
+  - title: Place three to five enterprises
+    duration: 15-20 min
+    guidance: |
+      In pairs or teams, learners choose three to five enterprises from the cards or from their own
+      research. For each they discuss the problem it solves, whether and how it earns money, and where
+      it belongs on the line. Then they place it, on the board, the floor or their own paper, and write
+      one reason on the note.
+    keyPrompts:
+      - What problem is it trying to solve?
+      - Does it earn money, and if so how?
+      - Where would you place it, and why there rather than further along?
+    watchOuts:
+      - Pairs place enterprises by how much they like them; ask "where does its money come from, and where does it go?" before they decide.
+  - title: Discuss the patterns
+    duration: 15 min
+    guidance: |
+      Bring the class together and look at the whole line. Ask the three discussion questions. Draw out
+      that the enterprises with the most impact are not always at the problem-solving end, because an
+      enterprise that earns can keep going and grow, while one that relies on donations can stop
+      suddenly. Draw out also that what matters is what the money is used for.
+    keyPrompts:
+      - What patterns do you notice?
+      - Are the most impactful enterprises always at the problem-solving end?
+      - Is it a problem if a social enterprise makes a lot of money?
+    watchOuts:
+      - The discussion becomes a debate about whether profit is bad in general; bring it back to specific enterprises on the line and what their money pays for.
+  - title: Place your own idea and adjust it
+    duration: 15-20 min
+    guidance: |
+      Learners place their own idea, or their early thinking, on the line and explain why. Then they
+      discuss whether they need to move it, and what would make it more viable without losing its
+      mission. Finish with the two reflection questions in writing. Point learners to the revenue models
+      page for ways social enterprises earn.
+    keyPrompts:
+      - Where would you place your idea now, and why?
+      - Do you need to move it, and in which direction?
+      - What could make it pay for itself without losing its purpose?
+    watchOuts:
+      - Learners place their idea at the problem-solving end and stop there; ask who will pay for it next year when no grant is available.
+closing: |
+  Ask each learner to keep a note of where they placed their idea and the one change they would make.
+  This feeds straight into costing the idea with the costs, price and break-even tool, and into the
+  concept note. Learners can return to the line after testing to see if their idea has moved.
+learnerContent: |
+  **Money-making or problem-solving?**
+
+  Money-making (profit first) <------------------------------> Problem-solving (impact first)
+
+  Most social enterprises sit somewhere in the middle.
+
+  **For each enterprise**
+  - What problem does it try to solve?
+  - Does it earn money? How?
+  - Where does it go on the line, and why?
+
+  **For my own idea**
+  - Where does my idea go on the line now?
+  - Do I need to move it? Which way?
+  - What would make it pay for itself without losing its purpose?
+  - What does financial sustainability look like for my idea?
+  - How will I make sure it solves a real problem, even if it also needs to make money?
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Deciding deliberately how their idea will balance income and impact helps learners design something
+    that can keep serving their community after the course, rather than a project that ends when the
+    money does.
+principlesForegrounded: [authentic-challenges, responsible-action]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Learners judge real enterprises, including ones run by Amala graduates, and then apply the same
+      test to their own idea.
+  - principle: responsible-action
+    how: >-
+      The session asks whether making money could pull an enterprise away from the people it serves,
+      and what a fair balance looks like.
+competencyCodes: [FSI2, FR2]
+competencyDevelopment:
+  - code: FSI2
+    how: >-
+      Learners refine their idea so that it can create impact and also remain viable; the placed idea and
+      the change they choose are the evidence.
+  - code: FR2
+    how: >-
+      Thinking about how money, time and materials will come in and be used is the practical side of
+      using resources responsibly for their enterprise.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Tests the revenue side of the concept. Learners place real enterprises on a money-making to problem-solving line, then place their own idea honestly and adjust how it will sustain itself.
+relatedSlugs: [social-enterprise-triple-bottom-line, se-social-enterprise-revenue-models, se-charity-business-or-social-enterprise, se-charity-business-or-social-enterprise-cards, se-costs-pricing-and-break-even, concept-note-and-refinement]
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (Part 4: Money-Making vs Problem-Solving)"
+provenanceNote: >-
+  Rewritten from the planner's Money-Making vs Problem-Solving session (Part 4, 1 hour). Examples
+  come from the organisation cards already in the bank rather than new claims about real
+  organisations.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's 2025 Social Entrepreneurship course planner and student workbook; rewritten in house style in November 2026."

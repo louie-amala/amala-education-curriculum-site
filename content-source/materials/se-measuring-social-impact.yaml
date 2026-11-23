@@ -1,0 +1,180 @@
+id: se-measuring-social-impact
+slug: se-measuring-social-impact
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Measuring impact simply: from activities to evidence"
+summary: >-
+  Enterprise teams separate what they do from the change it causes, choose two or three simple
+  measures, and collect them during testing so their pitch rests on evidence.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Model the chain with one example, then teams build their own and test their measures
+      on another team. Hearing another team ask "but how would you count that?" is what makes measures
+      practical.
+  - context: one-to-one-mentoring
+    how: >-
+      A good fit. A mentor can help a team choose realistic measures for their actual pilot and plan how
+      to collect them. Show one example from another enterprise so the learner sees the range of
+      measures possible.
+  - context: independent
+    how: >-
+      Teams can fill in the chain and choose measures alone after the example has been taught, and the
+      data collection itself is independent work. Alone, teams tend to pick measures that are easy
+      rather than meaningful, so have a mentor review the choice.
+duration: 60-75 min facilitated, plus data collection during piloting
+grouping: Enterprise teams of 2-4; works with 6-35 learners
+whatLearnersDo:
+  - Build a simple chain for your idea - what you do, what you produce, what changes for people.
+  - Tell outputs (what you did or made) apart from outcomes (what changed).
+  - Choose two or three measures you can actually collect during testing, including at least one outcome.
+  - Plan how and when you will collect them, and use the results in your pitch.
+materialsAndPreparation:
+  - The chain and worked example in the learner content, written up.
+  - Each team's theory of change, if they have made one (see the theory of change activity).
+  - A simple tally or record sheet in learners' books for collecting data during the pilot.
+facilitationNotes: |
+  Investors, funders and community members will ask "what difference does it make?" Learners usually
+  answer with outputs (we sold 50 lamps, we trained 20 people) rather than outcomes (children studied
+  an extra hour a night). This tool helps them see the difference and measure at least one outcome,
+  however small. The one thing to get right is realism: two measures collected properly are worth more
+  than ten that never happen. Run it before piloting, so measures are collected from the start. Short
+  of time, skip the chain and go straight to "one output and one outcome you will count".
+steps:
+  - title: Build the chain with one example
+    duration: 15 min
+    guidance: |
+      On the board, build the chain for the worked example: activities (what the enterprise does),
+      outputs (what it produces, which you can count), outcomes (what changes for people), and the
+      long-term impact it hopes to contribute to. Then read these statements and ask learners which
+      box each goes in: "We sell lamps at the market" (activity); "We sold 50 lamps" (output);
+      "Children study one extra hour a night" (outcome); "We trained 20 young people" (output);
+      "Three of them found paid work" (outcome); "Fewer young people without work" (long-term impact).
+      Make the point that outputs are easy to count, and outcomes are what people care about.
+    keyPrompts:
+      - Is "we sold 50 lamps" something we did, or something that changed for people?
+      - What actually changes for a family who buys a lamp?
+      - Which of these would a funder care most about?
+    watchOuts:
+      - Learners put big long-term impacts ("end poverty") in the outcomes box; ask what would change for one person within a few weeks, and put the big aim at the end of the chain.
+  - title: Build the chain for your own idea
+    duration: 15-20 min
+    guidance: |
+      Teams build the chain for their enterprise, using their theory of change if they have one. Ask
+      for at least one outcome that could change during the course, while they are piloting, not only
+      in five years. Circulate and ask "how would you know?" for each outcome.
+    keyPrompts:
+      - What will be different for your customers or beneficiaries after using what you offer?
+      - What could change in the next few weeks, while you are testing?
+      - How would you know that change had happened?
+    watchOuts:
+      - Teams only list outputs; ask what happens next for the person after they buy or use it.
+  - title: Choose two or three measures you can actually collect
+    duration: 15-20 min
+    guidance: |
+      Teams pick two or three measures: at least one output and at least one outcome. For each, they
+      write what they will count or ask, from whom, and when. Then they swap with another team, who
+      check whether each measure is realistic in the time and with the resources the team has. Measures
+      can be simple: a tally, a before-and-after question, a short quote from a customer.
+    keyPrompts:
+      - What exactly will you count, or what question will you ask?
+      - Who will you collect it from, and when?
+      - Could you really do this with the time and people you have?
+    watchOuts:
+      - Teams choose measures that need data they cannot get, such as income records or health data; ask for a simpler question a customer could answer in a minute.
+      - Teams plan to ask only people who like them; remind them that honest data includes people who did not like the product.
+  - title: Plan how the results go into the pitch
+    duration: 10 min
+    guidance: |
+      Ask each team to write the sentence they hope to say at the showcase, with blanks for the numbers:
+      "We tested with ... people. ... of them said / did ...". This shows them why the data matters, and
+      what they need to collect. Remind them that a small honest number is more convincing than a big
+      claim.
+    keyPrompts:
+      - What sentence about evidence do you want to say at the showcase?
+      - What do you need to collect to be able to say it honestly?
+      - What will you say if the results are disappointing?
+    watchOuts:
+      - Teams plan to round up or claim more than they found; agree as a group that every number in a pitch must be one they can show.
+closing: |
+  Teams collect their measures during piloting and bring the results to the pitch preparation. The
+  results, including disappointing ones, also tell the team what to change. Measuring impact more
+  fully (ASI1) is an advanced competency; at this stage, honest small measures are the goal.
+learnerContent: |
+  Impact is the **change** your enterprise makes for people or the environment. To show it, separate
+  what you **do** from what **changes**.
+
+  | Activities | Outputs | Outcomes | Long-term impact |
+  | --- | --- | --- | --- |
+  | What you do | What you make or deliver (easy to count) | What changes for people | The bigger change you hope to help |
+  | Sell solar lamps | 50 lamps sold | Children study 1 extra hour a night; families spend less on kerosene | Better school results; less smoke in homes |
+
+  Choose **two or three measures**: at least one output and at least one outcome. For each, write:
+
+  - What will you count, or what question will you ask?
+  - Who will you ask?
+  - When?
+
+  Example: "Two weeks after buying, we ask 10 families: how many hours did your children study at
+  night last week? How much did you spend on kerosene?"
+
+  Small, honest numbers are better than big claims.
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Measuring the change their idea makes lets learners show, with evidence, that they have contributed
+    something real. Evidence also gives them a stronger position when they ask others for support.
+principlesForegrounded: [recognise-communicate-growth, feedback-and-data]
+principleAlignment:
+  - principle: recognise-communicate-growth
+    how: >-
+      The course guide asks learners to "plan how to measure the impact of their idea and collect
+      feedback or data from pilot activities"; this tool is that plan, carried through to the pitch.
+  - principle: feedback-and-data
+    how: >-
+      Measures are collected during testing and the results, including disappointing ones, are used to
+      change the idea.
+competencyCodes: [FSI3, ASI1, FTS3]
+competencyDevelopment:
+  - code: FSI3
+    how: >-
+      Planning what to measure during a pilot is part of piloting properly; the measurement plan and the
+      results collected are the evidence.
+  - code: ASI1
+    how: >-
+      Choosing an outcome measure and collecting it is a first, small step towards measuring impact, an
+      advanced competency learners can build on later.
+  - code: FTS3
+    how: >-
+      Learners design a simple way to gather data and record it consistently during the pilot.
+downloads:
+  - label: Impact measures worksheet (guided)
+    file: /downloads/se-measuring-social-impact-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: the activities-outputs-outcomes-impact chain with the solar lamp example row,
+      a table to choose two or three measures, a record sheet for collecting during the pilot,
+      and what the numbers honestly show.
+  - label: Impact measures template (blank)
+    file: /downloads/se-measuring-social-impact-template.docx
+    format: Word
+    role: template
+    note: >-
+      The impact chain, the measures table and the record sheet.
+objectiveIds: [social-entrepreneurship--o3]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o3
+    how: >-
+      Supplies the evidence a convincing pitch rests on. Teams build an activities-to-outcomes chain, choose two or three measures to collect during testing, and plan in step 4 how those results go into the pitch.
+relatedSlugs: [dc-theory-of-change, dc-what-is-impact, prototype-testing-with-users, pitch-deck-and-concept-brief]
+provenanceNote: >-
+  Authored November 2026 to support the course objective "build an evidence base for the
+  effectiveness of their concept". The activities-outputs-outcomes-impact chain is a standard logic
+  model; all wording and examples are Amala's.
+rights:
+  status: amala-own
+  basis: Written by Amala in November 2026; the logic model is a method copyright does not reach.

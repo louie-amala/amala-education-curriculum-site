@@ -1,0 +1,162 @@
+id: se-video-library
+slug: se-video-library
+access: public
+type: resource
+title: "Social enterprise video library"
+summary: >-
+  Short, free videos for the Social Entrepreneurship course, grouped by what they help with: what a
+  social enterprise is, refugee entrepreneurs, tools and money, and pitching.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Watch one or two short videos together and discuss them with the questions below. Most are under
+      five minutes, so they fit at the start of a session without taking it over.
+  - context: independent
+    how: >-
+      Learners can watch on a phone between sessions. Ask for two or three sentences linking the video
+      to their own idea, so watching leads somewhere.
+facilitationNotes: |
+  Use a video to show something learners cannot see in the room: a refugee-run business in another
+  camp, a real pitch, a tool being explained by the person who made it. Keep viewing short and always
+  follow it with a question. Preview every video first: links were checked in November 2026 but can
+  break, and some are in fast English, so turn on subtitles. Where connectivity is poor, download in
+  advance where the platform allows it, or describe the video and use the case study instead.
+educatorContent: |
+  All links were checked on 23 November 2026. Lengths are approximate. Watch before you show.
+
+  **What is a social enterprise? (objective 2)**
+  - "What is social enterprise?" (Social Enterprise Mark, 2 min). Short animation: businesses with a
+    social purpose that reinvest profits. UK framing.
+  - "What is a Social Enterprise?" (Social Enterprise Scotland, 3 min). Animated definition. UK framing.
+  - Muhammad Yunus explains the social business model (Devex, 7 min). Pairs with the Grameen Bank
+    case study.
+
+  **Refugee and East African entrepreneurs (objectives 1 and 2)**
+  - "The refugee entrepreneur creating wifi from the sun" (Ashden, 3 min). Kakuma Ventures; pairs with
+    its case study.
+  - "Refugee Designer Grows Fashion Business in Kakuma, Kenya" (ILO, 4 min). From one sewing machine
+    to a growing business.
+  - "For Women in Kakuma Refugee Camp, Entrepreneurship is a Way Forward" (IFC, 1 min).
+  - "Refugees Teach Arabic Through an Online Platform" (UNHCR, 2 min). A NaTakallam tutor in Lebanon;
+    pairs with its case study.
+  - "Meet the Female Entrepreneurs Bringing Clean Energy to Africa" (Earthshot Prize, 7 min). Solar
+    Sister's women-agent model; pairs with its case study.
+  - "From waste to work: Recycling in Za'atari refugee camp" (Oxfam, 2 min). An NGO programme, not a
+    social enterprise, which makes it useful for the charity, business or social enterprise sort.
+
+  **Listening before building (objectives 1 and 2)**
+  - Ernesto Sirolli, "Want to help someone? Shut up and listen!" (TED, 17 min). Why aid projects fail
+    when nobody asks local people. Pairs with the PlayPumps case study. It jokes about aid in Zambia,
+    so frame it critically.
+  - "How To Talk To Users" (Y Combinator, 18 min). Customer interviews that ask about past behaviour,
+    not opinions. Silicon Valley examples; for educators or confident English speakers. Pairs with the
+    customer interviews tool.
+
+  **Tools and money (objective 2)**
+  - "Business Model Canvas Explained" (Strategyzer, 2 min). The official overview. Fast English.
+  - "Eric Ries - Building the Minimum Viable Product" (Entrepreneurship.org, 3 min). Test the smallest
+    version of an idea first.
+  - "How to Calculate Your Break-Even Point" (CSI Accounting, 4 min). Pairs with the costs, price and
+    break-even tool. US framing.
+
+  **Pitching (objective 3)**
+  - Yamin Ohnmar, kanthari Dream Speech (9 min). A short, personal pitch for a bakery training centre
+    for blind women.
+  - "Stick 'Em's Pitch: Hult Prize 2025 Global Finals" (Hult Prize, 8 min). A four-minute pitch and
+    judges' questions. Polished and fast; use it to show the shape, not as a standard to match.
+  - BuuPass (Magic Bus) Hult Prize 2016 winning pitch (12 min). A Kenyan bus-ticketing start-up.
+
+  Questions to use with any video:
+  - What problem is this person trying to solve, and for whom?
+  - How does it earn money, or how does it keep going?
+  - What would be different if you tried this where you live?
+  - What is one thing you could use for your own idea?
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Seeing refugee and East African founders running real enterprises shows learners people like them
+    doing what the course asks them to try. The closing question about their own idea turns each video
+    into a possible route, not just a story.
+principlesForegrounded: [builds-on-identities, connect-to-futures]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      The library leads with founders in Kakuma, Lebanon, Za'atari and across Africa, so learners see
+      enterprise in settings close to their own before they see Silicon Valley examples.
+  - principle: connect-to-futures
+    how: >-
+      Every video ends with a question about the learner's own idea and setting, so watching feeds their
+      next step.
+competencyCodes: [APS4, FSI2]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Comparing how founders in different videos earn and sustain their work is analysis of real
+      solutions that learners draw on when choosing their own model.
+  - code: FSI2
+    how: >-
+      The range of models in the videos widens what learners think is possible before they generate
+      their own ideas.
+objectiveIds: [social-entrepreneurship--o1, social-entrepreneurship--o2, social-entrepreneurship--o3]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      The videos on refugee and East African entrepreneurs and on listening before building show learners why understanding a problem and its people comes first.
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Most of the library sits here: short explainers on what a social enterprise is, refugee-run businesses, and tools and money, each to watch and then discuss while teams shape a concept.
+  - objectiveId: social-entrepreneurship--o3
+    how: >-
+      The pitching section gives learners real pitches to watch and pick apart before they write and rehearse their own.
+relatedSlugs:
+  - se-founder-stories-and-talks
+  - se-case-study-kakuma-ventures
+  - se-case-study-natakallam
+  - se-case-study-solar-sister
+  - se-case-study-playpumps
+  - se-customer-discovery-interviews
+  - se-costs-pricing-and-break-even
+links:
+  - label: "What is social enterprise? (Social Enterprise Mark, 2 min)"
+    url: https://www.youtube.com/watch?v=2Xvxs3NV8BM
+  - label: "What is a Social Enterprise? (Social Enterprise Scotland, 3 min)"
+    url: https://www.youtube.com/watch?v=Lz5XB2a3bTI
+  - label: "Muhammad Yunus explains the social business model (Devex, 7 min)"
+    url: https://www.youtube.com/watch?v=XcCI93KIIVw
+  - label: "The refugee entrepreneur creating wifi from the sun (Ashden, 3 min)"
+    url: https://www.youtube.com/watch?v=YDzjWDgBShU
+  - label: "Refugee Designer Grows Fashion Business in Kakuma, Kenya (ILO, 4 min)"
+    url: https://www.youtube.com/watch?v=p2S6g4S7PLY
+  - label: "For Women in Kakuma Refugee Camp, Entrepreneurship is a Way Forward (IFC, 1 min)"
+    url: https://www.youtube.com/watch?v=UfT22jZdsvs
+  - label: "Refugees Teach Arabic Through an Online Platform (UNHCR, 2 min)"
+    url: https://www.youtube.com/watch?v=-uV4v4w2PIA
+  - label: "Meet the Female Entrepreneurs Bringing Clean Energy to Africa (Earthshot Prize, 7 min)"
+    url: https://www.youtube.com/watch?v=K3cTgT5XP98
+  - label: "From waste to work: Recycling in Za'atari refugee camp (Oxfam, 2 min)"
+    url: https://www.youtube.com/watch?v=4rcWLy2MgDQ
+  - label: "Ernesto Sirolli - Want to help someone? Shut up and listen! (TED, 17 min)"
+    url: https://www.ted.com/talks/ernesto_sirolli_want_to_help_someone_shut_up_and_listen
+  - label: "How To Talk To Users (Y Combinator, 18 min)"
+    url: https://www.youtube.com/watch?v=z1iF1c8w5Lg
+  - label: "Business Model Canvas Explained (Strategyzer, 2 min)"
+    url: https://www.youtube.com/watch?v=QoAOzMTLP5s
+  - label: "Eric Ries - Building the Minimum Viable Product (3 min)"
+    url: https://www.youtube.com/watch?v=1FoCbbbcYT8
+  - label: "How to Calculate Your Break-Even Point (CSI Accounting, 4 min)"
+    url: https://www.youtube.com/watch?v=40y80zIVEA8
+  - label: "Yamin Ohnmar - kanthari Dream Speech (9 min)"
+    url: https://www.youtube.com/watch?v=AcdO_h6Wopc
+  - label: "Stick 'Em's Pitch: Hult Prize 2025 Global Finals (8 min)"
+    url: https://www.youtube.com/watch?v=f2KVVpZHpNE
+  - label: "BuuPass (Magic Bus) Hult Prize 2016 winning pitch (12 min)"
+    url: https://www.youtube.com/watch?v=XvJzjnpqMSk
+provenanceNote: >-
+  Compiled November 2026. Each video was checked as live and free to watch on 23 November 2026;
+  descriptions are from titles and official descriptions, so preview before use.
+rights:
+  status: linked-not-reproduced
+  holder: Each video's channel
+  basis: The page links to videos on their own platforms and describes them in Amala's words; nothing is embedded or copied.

@@ -1,0 +1,111 @@
+id: se-social-enterprise-revenue-models
+slug: se-social-enterprise-revenue-models
+access: public
+type: concept
+title: "How social enterprises earn: eight revenue models"
+summary: >-
+  The common ways a social enterprise earns money while pursuing its purpose, each with a real
+  example, so learners can choose a model for their own idea deliberately.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Introduce the models after learners have met two or three case studies, then ask groups to match
+      each case to a model and argue about the ones that use more than one. The matching works best
+      with the whole set of case cards on the table.
+  - context: independent
+    how: >-
+      A learner can read the models and match the case studies alone. Ask them to finish by writing
+      which two models could work for their own idea and why, and to check that choice with a mentor.
+facilitationNotes: |
+  Learners usually know one way to earn money: sell a product. This page widens the options. The one
+  thing to get right is the link between model and purpose: in a good social enterprise the way it
+  earns is part of how it does good (it employs the people it serves, or the people who can pay cover
+  those who cannot). Use the page after learners have read some case studies, not before, so each
+  model has a face. Most real enterprises combine two models, and so may learners.
+educatorContent: |
+  Use this concept as a reference while learners analyse case studies and shape their own concept.
+  A quick way in: put the eight model names on the wall, give each group three case studies, and ask
+  them to place each case under one or two models, with a reason. Then ask which models could work
+  for the challenge they researched.
+
+  Two cautions to raise with learners:
+  - **Buy-one-give-one** has been criticised because free goods can undercut local sellers. It is a
+    good model to debate, using the ethical enterprise check.
+  - **Grant-funded work is not a revenue model on its own.** Many organisations in the case studies
+    combine grants with earned income, which is a fair choice, but learners should be clear which part
+    of their income comes from selling something.
+learnerContent: |
+  A social enterprise has to earn money. Here are eight common ways. Many enterprises use more than
+  one.
+
+  1. **Selling a product.** Make or buy something people need and sell it at a fair price.
+     Example: Peace's eco briquettes in Kakuma (see the case study).
+  2. **Reselling at a fair price.** Buy in bulk and sell in small amounts, cheaper than other shops.
+     Example: Kocho's team buys liquid soap in bulk and sells it to neighbours.
+  3. **Fee for a service.** People pay for help, a skill or advice.
+     Example: Majd's ScholaScope charged for help with university applications.
+  4. **Employment model.** The enterprise employs the people it wants to help, so the jobs are the
+     impact. Example: a sewing business that trains and employs women who find it hard to get work.
+  5. **Cross-subsidy.** Customers who can pay more cover the cost for those who cannot.
+     Example: a clinic that charges higher fees to some patients so others can be seen free.
+  6. **Pay-as-you-go.** Customers pay in small amounts over time instead of all at once.
+     Example: solar home lights paid for by mobile money, a little each week.
+  7. **Marketplace or link to buyers.** The enterprise connects small producers with bigger markets
+     and takes a share. Example: selling refugee artisans' crafts to buyers in other countries.
+  8. **Buy-one-give-one.** For every item sold, one is given free to someone in need. (This model is
+     debated. Ask who might lose out.)
+
+  Many organisations also use **grants or donations** alongside earned income, like Marcelin's
+  Green Hope Harvest, which sits inside a community organisation.
+
+  For your idea: which one or two models fit? Who pays, and how does the way you earn help your
+  purpose?
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Knowing several ways an enterprise can earn gives learners real choices about how their own idea
+    could keep going, instead of copying the first model they see.
+principlesForegrounded: [lifeworthy-competencies, responsible-action]
+principleAlignment:
+  - principle: lifeworthy-competencies
+    how: >-
+      The models are a vocabulary learners can use to understand any organisation they work in or
+      start later, not only the one they design in this course.
+  - principle: responsible-action
+    how: >-
+      The page flags the debate around buy-one-give-one and asks learners how the way they earn serves
+      their purpose, so the choice of model is an ethical one as well as a financial one.
+competencyCodes: [APS4, FSI2]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Matching cases to models and choosing between models for their own idea is comparing solutions
+      and justifying a choice.
+  - code: FSI2
+    how: >-
+      A wider set of models gives learners more ways to make an idea sustainable when they generate and
+      refine their own concept.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Serves the revenue-generating part of this objective. Learners place case studies under eight models, then choose one for their own idea deliberately, checking that the way it earns supports its purpose.
+relatedSlugs:
+  - se-charity-business-or-social-enterprise
+  - se-costs-pricing-and-break-even
+  - se-customers-and-beneficiaries
+  - social-enterprise-triple-bottom-line
+  - business-model-canvas-concept-note
+  - se-case-study-eco-briquettes
+  - se-case-study-kakuma-soap
+  - se-case-study-scholascope
+  - se-case-study-green-hope-harvest
+provenanceNote: >-
+  Authored November 2026. The grouping of revenue models follows common social enterprise teaching
+  (for example Kim Alter's typology of social enterprise models), simplified and written in Amala's
+  words. Examples are from case studies in this bank.
+rights:
+  status: amala-own
+  basis: Written by Amala in November 2026; a typology of business models is an idea copyright does not reach.

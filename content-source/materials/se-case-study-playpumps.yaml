@@ -1,0 +1,168 @@
+id: se-case-study-playpumps
+slug: se-case-study-playpumps
+access: public
+type: case-study
+title: "Case study: PlayPumps (a clever idea that did not ask the users)"
+summary: >-
+  Learners examine a water pump powered by children playing that raised millions of dollars and then
+  failed, and work out which questions to the women who used it could have prevented this.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read part one and ask groups whether they would fund it. Then read part two. The
+      main task, writing the questions the designers should have asked, works best in small groups.
+  - context: independent
+    how: >-
+      The reading and questions work alone. Ask the learner to write five questions for the women who
+      would use the pump, then check them with a peer or mentor. The TED talk is a good optional follow-up.
+duration: 45-60 min facilitated
+grouping: Whole group for the reading, then small groups of 3-4 for writing questions
+whatLearnersDo:
+  - Read or listen to the profile of PlayPumps.
+  - Decide whether they would have funded the idea before hearing what happened.
+  - Identify why the pumps failed, and who was not asked.
+  - Write the questions the designers should have asked the women who collect water.
+  - Plan who they need to ask before building their own idea.
+materialsAndPreparation:
+  - The profile in the learner content below, printed, copied onto a board, or read aloud. No device is needed.
+  - "Optional: Ernesto Sirolli's TED talk on listening before helping (link below) for groups with a good connection. It is not needed to run the session."
+  - "Have se-customer-discovery-interviews or prototype-testing-with-users ready; this case leads straight into them."
+facilitationNotes: |
+  The main idea is that the people who would use the pump, mostly women collecting water, were not
+  asked. The design looked clever to funders but was hard work for its real users, and nobody could
+  pay for repairs. Let learners vote to fund it first: many will, and that is useful. Then read what
+  happened. The key task is writing questions the designers should have asked. The founder is reported
+  to have argued the problems were limited, so present the failure as reported, not as settled.
+educatorContent: |
+  **Revenue model illustrated:** a version of cross-subsidy through advertising: adverts painted on
+  the water tank were meant to pay for maintenance. When pumps broke, villagers still could not pay for repairs. Use it on the revenue models
+  page as a warning that a revenue plan must be tested as carefully as the product. This case supports
+  objective 1 (understanding a challenge from the people who live with it) as well as objective 2.
+
+  **How to run it**
+  1. Read part one aloud. Check the words "pump", "maintenance", "advert" and "pledge".
+  2. Vote: would you fund this? Ask a few people why.
+  3. Read part two. List the problems on the board: hard to turn, broke down, repairs too expensive,
+     women not asked, adverts did not solve the repair problem.
+  4. Ask: who should the designers have asked? What would they have learned?
+  5. Small groups write five questions for the women who collect water. Share the best ones.
+  6. Optional: show part of the Sirolli talk, which argues for listening to people before trying to help.
+  7. Close: who must learners ask before they build their own idea?
+
+  **What to draw out**
+  - A clever idea is not enough. It must work for the people who use it, every day.
+  - Funders and users may want different things. The users' view matters most.
+  - Repairs and running costs are part of the design. Ask who will pay for them.
+  - Asking first is cheaper than building, failing and removing.
+
+  **Accuracy note:** USD 16.4 million pledged at the 2006 Clinton Global Initiative, about 1,000
+  pumps installed by 2008, the end of new installations in 2009 (to focus on maintaining existing
+  pumps), the advertising panels meant to fund maintenance, and the problems (many older women not
+  consulted and finding the pumps hard to operate, especially when few children were around;
+  breakdowns; villagers unable to pay for expensive repairs) are from the Wikipedia article
+  "Roundabout PlayPump", checked by Amala on 23 November 2026. Dozens of idle pumps in Mozambique,
+  some replaced with hand pumps, are from Columbia's State of the Planet, 1 July 2010, also checked
+  on 23 November 2026. Our researcher reported that the founder argued the problems were limited; we
+  could not find this in either source [to verify], so it is not in the learner profile. Countries:
+  South Africa and Mozambique.
+learnerContent: |
+  Read part one, then vote. Then read part two.
+
+  **Part one: The idea**
+
+  In many villages in southern Africa, women and girls spend a long time pumping and carrying water.
+  The PlayPump was an idea to help. It was a **merry-go-round**: a round platform that children push
+  and ride on. As children played, the merry-go-round pumped water into a tank. Adverts painted on the
+  tank were meant to earn money to pay for repairs.
+
+  Many people loved the idea. In 2006, at a big meeting of donors in the United States, people
+  promised **USD 16.4 million** to put PlayPumps in South Africa and Mozambique. By 2008, about
+  **1,000** had been built.
+
+  Vote: would you give money to this idea? Why?
+
+  **Part two: What happened**
+
+  Reports found many problems:
+  - Many women who needed the water had **not been asked** before the pumps were put in.
+  - Many found the pump hard to turn, especially when few children were around to play.
+  - Pumps broke down. Repairs were expensive, and villagers had no way to pay for them, even though
+    the adverts were meant to help pay for repairs.
+  - In Mozambique, dozens of pumps stood unused, and some were replaced with ordinary hand pumps.
+
+  In 2009, the organisation stopped building new PlayPumps and focused on looking after the ones
+  already built. The story is now often used as a warning.
+
+  **Questions to explore**
+  - Did you vote to fund it? What made it seem like a good idea?
+  - Who was not asked? What would they have said?
+  - Write five questions the designers should have asked the women who collect water.
+  - The adverts were meant to pay for repairs. Why is it important to test how you will earn money,
+    not only the product?
+  - What would be different if someone brought PlayPumps to where you live? Who would push it?
+  - Who must you ask before you build your own idea? What will you ask them?
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    The case shows that outsiders with money can get it wrong when they do not ask the community.
+    Learners, who often know their communities from the inside, see why that knowledge matters, and
+    plan who they will ask before building their own idea.
+principlesForegrounded: [responsible-action, feedback-and-data]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      Learners see the harm of building for people without asking them - wasted money and extra work
+      for women - and commit to asking the people affected before they build.
+  - principle: feedback-and-data
+    how: >-
+      The main task is writing questions to gather feedback from users before building, and the last
+      question turns that on learners' own plan.
+competencyCodes: [FSI3, FLC1, FSI2]
+competencyDevelopment:
+  - code: FSI3
+    how: >-
+      Writing the questions the designers should have asked, and planning who to ask about their own
+      idea, prepares learners to test their enterprise with potential users. Their question list is early evidence.
+  - code: FLC1
+    how: >-
+      Learners name who was harmed when users were not consulted and what an ethical design process
+      would have done differently, which is ethical reasoning about an enterprise.
+  - code: FSI2
+    how: >-
+      The question about testing how a project will earn, not only the product, pushes learners to make
+      their own revenue plan part of the idea from the start.
+objectiveIds: [social-entrepreneurship--o1, social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      A warning about skipping this objective: an idea that raised millions failed because the women who used it were not asked. Writing the questions the designers should have asked shows why understanding comes from the people who live with a challenge.
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Asks learners whether they would have funded the idea before they hear the outcome, so they test their own judgement of a concept and carry the lesson into checking their idea with its users.
+relatedSlugs: [se-customer-discovery-interviews, prototype-testing-with-users, se-ethical-enterprise-check, se-customers-and-beneficiaries, se-social-enterprise-revenue-models, se-measuring-social-impact, se-case-study-toms-buy-one-give-one, se-case-study-hello-tractor]
+links:
+  - label: "State of the Planet, Columbia Climate School - The PlayPump: what went wrong? (1 July 2010)"
+    url: https://news.climate.columbia.edu/2010/07/01/the-playpump-what-went-wrong/
+    note: Reports idle pumps in Mozambique and argues the planned rollout was unrealistic.
+  - label: Wikipedia - Roundabout PlayPump
+    url: https://en.wikipedia.org/wiki/Roundabout_PlayPump
+    note: Source of the funding pledge, timeline, advertising plan and the problems women reported. Viewed 23 November 2026.
+  - label: "TED - Ernesto Sirolli: Want to help someone? Shut up and listen!"
+    url: https://www.ted.com/talks/ernesto_sirolli_want_to_help_someone_shut_up_and_listen
+    note: Optional talk on listening to people before trying to help them. Pairs well with this case. Not needed to run the session.
+sourceRefs:
+  - "https://news.climate.columbia.edu/2010/07/01/the-playpump-what-went-wrong/"
+  - "https://en.wikipedia.org/wiki/Roundabout_PlayPump"
+  - "https://www.ted.com/talks/ernesto_sirolli_want_to_help_someone_shut_up_and_listen"
+provenanceNote: >-
+  Written by Amala in November 2026 from the public sources listed, using facts checked by an Amala
+  researcher on 23 November 2026. Rewritten in plain English for A2-B1 readers, split into two parts
+  so learners can vote before hearing the outcome. The point that the
+  pump was hard to turn when few children were around is from the Wikipedia article. The founder's
+  reported response was left out of the learner profile because we could not find it in the sources.
+rights:
+  status: amala-own
+  basis: "Written by Amala from publicly reported facts; no third-party text reproduced. Facts are not subject to copyright."
+  note: "Re-check figures before reuse; do not paste text from the sources."
