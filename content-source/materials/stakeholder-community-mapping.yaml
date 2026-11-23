@@ -27,9 +27,9 @@ educatorContent: |
 
   Run it, like the iceberg, in two passes. Take 1 comes before deep research, from what learners already know, with unknowns marked in a distinct colour or symbol. Take 2 comes after interviews and surveys, when learners revise the map with new stakeholders and relationships they have discovered. Affinity mapping (grouping sticky notes by theme) can help organise what primary research surfaces before it goes onto the map.
 
-  Facilitation notes: sticky notes or a digital board (Miro, Canva, Google Drawings) both work; allow about an hour. Good prompts are: who is affected by this problem, who has power to influence it, who benefits from things staying the same, and where are the missing or weak connections. Close with discussion: where is the most energy in your map, where are the gaps, and who might you approach as you develop your idea? This connects directly to identifying leverage points and, later, to identifying mentors and partners.
+  Facilitation notes: use the worksheet below (the map page prints well at A3 for a group), sticky notes on a large sheet, or a digital board (Miro, Canva, Google Drawings) both work; allow about an hour. Good prompts are: who is affected by this problem, who has power to influence it, who benefits from things staying the same, and where are the missing or weak connections. Close with discussion: where is the most energy in your map, where are the gaps, and who might you approach as you develop your idea? This connects directly to identifying leverage points and, later, to identifying mentors and partners.
 learnerContent: |
-  Put your problem in the centre of a large sheet or digital board. Around it, add a node for every stakeholder connected to it: individuals, community groups, organisations, businesses, institutions, even natural systems like a river or forest.
+  Use the worksheet, a large sheet of paper or a digital board, and put your problem in the centre. Around it, add a node for every stakeholder connected to it: individuals, community groups, organisations, businesses, institutions, even natural systems like a river or forest.
 
   Draw lines between the nodes that are connected, and write on each line what the connection is (for example "provides funding", "shares volunteers", "is harmed by"). Use a different colour to mark any part you are unsure about or need to research.
 
@@ -75,6 +75,21 @@ competencyDevelopment:
       The unknowns marked in a distinct colour in Take 1 set the research agenda, and Take 2 records
       what the investigation actually found. Holding the two versions of the map side by side is the
       clearest evidence of whether the research answered the questions the learner set themselves.
+downloads:
+  - label: Stakeholder mapping worksheet (guided)
+    file: /downloads/stakeholder-community-mapping-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Four pages: a small worked example and a stakeholder list to brainstorm into, a landscape map page
+      with the problem in the centre and a key (add, connect and label, mark unknowns in another
+      colour), the four questions plus Take 2 after research, and a "who could I approach" table. Print
+      one per learner or per group; for group work, print the map page at A3 or copy it onto flipchart.
+  - label: Stakeholder map template (blank)
+    file: /downloads/stakeholder-community-mapping-template.docx
+    format: Word
+    role: template
+    note: The map page and the approach table with no scaffolding - for a learner who has mapped once and is applying it to a new problem.
 objectiveIds: [social-entrepreneurship--o1, research-project--o1, peacebuilding--o1]
 relatedSlugs: [iceberg-model, systems-thinking-iceberg-model, leverage-points, problem-tree]
 sourceRefs: ["planner-new.txt"]
