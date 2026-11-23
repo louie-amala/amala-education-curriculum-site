@@ -169,6 +169,15 @@ competencyDevelopment:
     how: >-
       Learners find out how much of their own national identity they actually carry, which is
       frequently not what they assumed.
+downloads:
+  - label: "Characteristics of a nation sheet"
+    file: /downloads/pb-characteristics-of-a-nation-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Two pages, one per learner: the seven characteristics, the similarities-and-differences table,
+      the score-yourself table (out of seven, for every nation including your own), and the discussion
+      questions. Read the sensitivity note before listing nationalities aloud.
 objectiveIds: [peacebuilding--o1]
 relatedSlugs: [pb-identity-charts, pb-identities-in-your-community, pb-choose-your-engineer, pn-stereotypes-concept-map]
 rights:

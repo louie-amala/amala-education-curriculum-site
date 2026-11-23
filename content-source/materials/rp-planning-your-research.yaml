@@ -160,6 +160,21 @@ competencyDevelopment:
     Choosing which data to gather from which sources, and deciding in advance how it will be recorded
     and kept organised by method, is direct practice in gathering and organising data; the plan's
     recording scheme is what makes systematic data collection possible.
+downloads:
+  - label: "Research plan worksheet (guided)"
+    file: /downloads/rp-planning-your-research-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Two pages: how to fill in each column, a reality check, then the landscape plan - what I still
+      need to find out, the method for each, who or what I need, when, and how I will record it - with
+      a box for the improvement my group suggests. Show Part 2 of the worked example first.
+  - label: "Research plan template (blank)"
+    file: /downloads/rp-planning-your-research-template.docx
+    format: Word
+    role: template
+    note: >-
+      The landscape plan page alone.
 objectiveIds:
 - "research-project--o2"
 relatedSlugs:
