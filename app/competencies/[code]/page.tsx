@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GlossedText } from "@/components/GlossedText";
@@ -39,12 +40,7 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
-      <nav className="text-sm text-ink-soft">
-        <Link href="/competencies" className="hover:text-navy hover:underline">
-          Competencies
-        </Link>
-        {area && <span> · {area.title}</span>}
-      </nav>
+      <Breadcrumbs items={[{ label: "Competencies", href: "/competencies" }, ...(area ? [{ label: area.title }] : [])]} />
 
       <div className="mt-3 flex flex-wrap items-center gap-3">
         <span className="font-mono text-sm font-semibold text-ink-soft">{comp.code}</span>

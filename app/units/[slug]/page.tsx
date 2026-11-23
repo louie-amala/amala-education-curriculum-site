@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Prose } from "@/components/Prose";
@@ -73,16 +74,7 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
     <div className={`font-body bg-paper text-ink`}>
       <div className="mx-auto max-w-3xl px-6 py-14 leading-relaxed">
 
-        {/* Hero */}
-        <nav className="text-sm text-[#6B7482]">
-          <Link href="/programmes" className="hover:text-navy">Programmes</Link>
-          {programme && (
-            <>
-              <span className="px-1.5 text-[#B9B3A6]">/</span>
-              <Link href={`/programmes/${programme.slug}`} className="hover:text-navy">{programme.title}</Link>
-            </>
-          )}
-        </nav>
+        <Breadcrumbs items={[{ label: "Programmes", href: "/programmes" }, ...(programme ? [{ label: programme.title, href: `/programmes/${programme.slug}` }] : [])]} />
 
         <p className={`${eyebrow} mt-8 text-orange`}>Unit plan · {u.componentTitle}</p>
         <h1 className={`font-heading mt-2 text-4xl font-bold leading-[1.1] tracking-tight text-navy`}>

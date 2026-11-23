@@ -11,3 +11,8 @@ body {
   color: var(--foreground);
   background: var(--background);
 }
+
+/* Sections reached from the sticky "On this page" bar land below it, not under it. */
+[data-toc-root] section[id] {
+  scroll-margin-top: 4rem;
+}

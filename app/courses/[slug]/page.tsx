@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Term } from "@/components/Term";
@@ -45,23 +46,16 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
-      <nav className="text-sm text-ink-soft">
-        <Link href="/courses" className="hover:text-navy hover:underline">
-          Courses
-        </Link>
-        {stream ? (
-          <span> · {stream.stream.title}</span>
-        ) : (
-          programme && (
-            <>
-              {" · "}
-              <Link href={`/programmes/${programme.slug}`} className="hover:text-navy hover:underline">
-                {programme.title}
-              </Link>
-            </>
-          )
-        )}
-      </nav>
+      <Breadcrumbs
+        items={[
+          { label: "Courses", href: "/courses" },
+          ...(stream
+            ? [{ label: stream.stream.title }]
+            : programme
+              ? [{ label: programme.title, href: `/programmes/${programme.slug}` }]
+              : []),
+        ]}
+      />
 
       <h1 className="mt-3 font-heading text-3xl font-bold text-navy">{course.title}</h1>
       <p className="mt-4 text-dark-navy">{course.purpose}</p>

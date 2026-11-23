@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Prose } from "@/components/Prose";
@@ -27,11 +28,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">
-      <nav className="text-sm text-ink-soft">
-        <Link href="/glossary" className="hover:text-navy hover:underline">
-          Glossary
-        </Link>
-      </nav>
+      <Breadcrumbs items={[{ label: "Glossary", href: "/glossary" }]} />
 
       <h1 className="mt-3 font-heading text-3xl font-bold text-navy">{term.term}</h1>
       <p className="mt-4 text-lg text-dark-navy">{term.definition}</p>

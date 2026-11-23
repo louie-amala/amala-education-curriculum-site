@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { notFound } from "next/navigation";
 import { educatorModules, getEducatorModule } from "@/lib/content";
 import { EDUCATOR_MODULE_CATEGORY } from "@/lib/ui";
@@ -45,17 +45,7 @@ export default async function EducatorModulePage({
       {/* Hero */}
       <section className="bg-navy px-6 py-14 text-white">
         <div className="mx-auto max-w-4xl">
-          <nav className="text-sm text-white/70">
-            <Link href="/educators" className="hover:text-white hover:underline">
-              Educators
-            </Link>
-            <span className="px-2">/</span>
-            <Link href="/educators/training" className="hover:text-white hover:underline">
-              Training modules
-            </Link>
-            <span className="px-2">/</span>
-            <span className="text-white/90">{m.title}</span>
-          </nav>
+          <Breadcrumbs tone="dark" items={[{ label: "Educators", href: "/educators" }, { label: "Training modules", href: "/educators/training" }]} />
           <p className={`${eyebrow} mt-4 text-aqua`}>{cat.label.replace(/ modules$/, "")}</p>
           <h1 className="mt-2 font-heading text-4xl font-bold">{m.title}</h1>
           {m.requirement && <p className="mt-2 text-sm font-medium text-aqua/90">{m.requirement}</p>}

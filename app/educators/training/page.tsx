@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { educatorModules } from "@/lib/content";
 import { EDUCATOR_MODULE_CATEGORY } from "@/lib/ui";
@@ -13,13 +14,7 @@ export default function EducatorTrainingPage() {
     <main>
       <section className="bg-navy px-6 py-14 text-white">
         <div className="mx-auto max-w-4xl">
-          <nav className="text-sm text-white/70">
-            <Link href="/educators" className="hover:text-white hover:underline">
-              Educators
-            </Link>
-            <span className="px-2">/</span>
-            <span className="text-white/90">Training modules</span>
-          </nav>
+          <Breadcrumbs tone="dark" items={[{ label: "Educators", href: "/educators" }]} />
           <h1 className="mt-3 font-heading text-4xl font-bold">Educator training modules</h1>
           <p className="mt-4 max-w-3xl text-lg text-white/85">
             The training an educator takes to be able to deliver an Amala programme. Each module is a

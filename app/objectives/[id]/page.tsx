@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GlossedText } from "@/components/GlossedText";
@@ -39,13 +40,7 @@ export default async function ObjectivePage({ params }: { params: Promise<{ id: 
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
-      <nav className="text-sm text-ink-soft">
-        <Link href="/courses" className="hover:text-navy hover:underline">Courses</Link>
-        {" · "}
-        <Link href={`/courses/${course.slug}`} className="hover:text-navy hover:underline">
-          {course.title}
-        </Link>
-      </nav>
+      <Breadcrumbs items={[{ label: "Courses", href: "/courses" }, { label: course.title, href: `/courses/${course.slug}` }]} />
 
       <p className="mt-3 text-sm font-semibold uppercase tracking-wide text-ink-soft">
         Objective {index}

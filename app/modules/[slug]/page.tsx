@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GlossedText } from "@/components/GlossedText";
@@ -57,20 +58,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
-      {/* Breadcrumb: Modules / (parent competency module for a skill module) */}
-      <nav className="text-sm text-ink-soft">
-        <Link href="/modules" className="hover:text-navy hover:underline">
-          Modules
-        </Link>
-        {parent && (
-          <>
-            <span className="px-1.5">·</span>
-            <Link href={`/modules/${parent.slug}`} className="hover:text-navy hover:underline">
-              {parent.title}
-            </Link>
-          </>
-        )}
-      </nav>
+      <Breadcrumbs items={[{ label: "Modules", href: "/modules" }, ...(parent ? [{ label: parent.title, href: `/modules/${parent.slug}` }] : [])]} />
 
       <div className="mt-3 flex flex-wrap items-center gap-2">
         <span className={`rounded px-2 py-0.5 text-xs font-medium ${s.bg} ${s.text}`}>

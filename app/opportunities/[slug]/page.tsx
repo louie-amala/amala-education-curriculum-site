@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { OpportunityMeta } from "@/components/OpportunityMeta";
@@ -39,12 +40,7 @@ export default async function OpportunityPage({ params }: { params: Promise<{ sl
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-10">
-      <nav className="text-sm text-ink-soft">
-        <Link href="/opportunities" className="hover:underline">
-          Pathway Opportunities
-        </Link>{" "}
-        · {meta.label}
-      </nav>
+      <Breadcrumbs items={[{ label: "Pathway Opportunities", href: "/opportunities" }, { label: meta.label }]} />
 
       <h1 className="mt-3 font-heading text-3xl font-bold text-navy">{o.title}</h1>
       <p className="mt-2 text-ink-soft">

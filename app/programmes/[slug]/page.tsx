@@ -11,6 +11,8 @@ import {
   programmes,
 } from "@/lib/content";
 import { tagMeta } from "@/lib/ui";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { OnThisPage } from "@/components/OnThisPage";
 
 // Indicator ids are stable slugs; their wording lives in foundations/agency.yaml and is read from
 // there rather than re-typed, so a change to the Foundations flows through.
@@ -36,8 +38,9 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
     <main>
       <section className="bg-navy px-6 py-14 text-white">
         <div className="mx-auto max-w-5xl">
+          <Breadcrumbs tone="dark" items={[{ label: "Programmes", href: "/programmes" }]} />
           {prog.shortName && (
-            <p className="font-heading text-sm uppercase tracking-widest text-aqua">
+            <p className="mt-4 font-heading text-sm uppercase tracking-widest text-aqua">
               {prog.shortName}
             </p>
           )}
@@ -46,7 +49,9 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
         </div>
       </section>
 
-      <div className="mx-auto max-w-5xl px-6 py-12">
+      <OnThisPage />
+
+      <div data-toc-root className="mx-auto max-w-5xl px-6 py-12">
         <p className="max-w-3xl text-dark-navy">{prog.summary}</p>
 
         <dl className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">

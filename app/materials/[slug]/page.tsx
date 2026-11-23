@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ActivityVisuals } from "@/components/ActivityVisual";
@@ -50,9 +51,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
-      <nav className="text-sm text-ink-soft">
-        <Link href="/materials" className="hover:text-navy hover:underline">Materials</Link>
-      </nav>
+      <Breadcrumbs items={[{ label: "Materials", href: "/materials" }]} />
 
       <span className="mt-3 flex flex-wrap items-center gap-2">
         <span className={`inline-block rounded px-2 py-0.5 text-xs font-medium ${t.bg} ${t.text}`}>
