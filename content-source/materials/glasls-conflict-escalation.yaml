@@ -134,6 +134,23 @@ competencyDevelopment:
     how: >-
       Matching an intervention to a stage is the core judgement of conflict transformation: the right
       response at the wrong stage does nothing.
+downloads:
+  - label: "Nine stages reference card"
+    file: /downloads/glasls-conflict-escalation-handout.docx
+    format: Word
+    role: explainer
+    note: >-
+      The nine stage names as a descending staircase, with a summary of the three groups of stages in
+      Amala's words and the stage-7 threshold. Glasl's own stage descriptions are not reproduced: use
+      the Swisspeace collection linked on this page alongside it.
+  - label: "Staging a conflict worksheet (guided)"
+    file: /downloads/glasls-conflict-escalation-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Two pages: stage each party with the evidence for that stage rather than the one above or below,
+      what could stop or drive the descent, the response that suits the stage, and a nine-box
+      storyboard from peaceful protest to stage 9.
 objectiveIds: [peacebuilding--o1, peacebuilding--o3]
 relatedSlugs: [pb-escalation-case-studies, galtungs-violence-triangle, needs-fears-mapping, pb-defining-conflict]
 links:

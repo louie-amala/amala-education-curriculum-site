@@ -245,6 +245,21 @@ competencyDevelopment:
     how: >-
       The advocacy and organising distinction is an ethical one about who is permitted to speak for
       whom, and learners apply it to work that is done about their own communities.
+downloads:
+  - label: "Five ways to make change handout"
+    file: /downloads/ypar-ways-to-make-change-handout.docx
+    format: Word
+    role: explainer
+    note: >-
+      The five responses on one landscape page, with the "not a ranking" statement and the two
+      questions to carry. Put it on the wall for the session.
+  - label: "Five ways to make change worksheet (guided)"
+    file: /downloads/ypar-ways-to-make-change-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      One page: work one problem through all five, then sort what the group has actually done and say
+      what would move each one a step.
 objectiveIds: [making-societal-change--o2, research-project--o4]
 relatedSlugs:
   - ypar-rescue-or-go-upstream

@@ -144,6 +144,21 @@ competencyDevelopment:
     Framing a question so that another person can and wants to answer it, opening gently before asking
     for a view, is practice in understanding the person on the other side of the conversation, not just
     the subject.
+downloads:
+  - label: "Question ladder poster"
+    file: /downloads/question-ladder-handout.docx
+    format: Word
+    role: explainer
+    note: >-
+      The five rungs, simplest at the bottom, with their question stems - one landscape page to put on
+      the wall or project.
+  - label: "Question ladder worksheet (guided)"
+    file: /downloads/question-ladder-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Two pages: write questions up the ladder with why each is worth asking, check them (no yes/no,
+      no repeats, nothing too big), and put them in order for the interview or text.
 objectiveIds:
 - research-project--o2
 relatedSlugs:
