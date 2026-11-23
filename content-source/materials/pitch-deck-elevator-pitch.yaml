@@ -97,6 +97,21 @@ competencyDevelopment:
       under a minute, is direct practice at adjusting to audience and format. How much the framing
       genuinely changes between versions, rather than just the length, is what shows the adjustment
       is real.
+downloads:
+  - label: Pitch planner worksheet (guided)
+    file: /downloads/pitch-deck-elevator-pitch-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: a five-part planner (problem, solution, evidence, vision, the ask) with a
+      column for each slide, a frame to make the ask specific, an elevator-pitch frame, a table
+      to tailor it for a mentor, a funder and a neighbour, and a practice-and-feedback log.
+  - label: Pitch planner template (blank)
+    file: /downloads/pitch-deck-elevator-pitch-template.docx
+    format: Word
+    role: template
+    note: >-
+      The five-part planner and the elevator-pitch frame.
 objectiveIds: [social-entrepreneurship--o3, peacebuilding--o3]
 relatedSlugs: [business-model-canvas-concept-note]
 sourceRefs: ["planner-new.txt", "social-entrepreneurship.yaml"]

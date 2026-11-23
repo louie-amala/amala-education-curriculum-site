@@ -139,6 +139,21 @@ competencyDevelopment:
     how: >-
       A manifesto is itself a persuasive form; writing one so its principles are sharp and declarable is
       practice at communicating a stance that could move and commit others.
+downloads:
+  - label: Storytelling manifesto worksheet (guided)
+    file: /downloads/pn-storytelling-manifesto-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Two pages: the example manifesto to analyse, a draft-and-test table (could someone hold me
+      to this?), and the final manifesto page with eight "I will" lines and a line for when it
+      was read aloud.
+  - label: Storytelling manifesto template (blank)
+    file: /downloads/pn-storytelling-manifesto-template.docx
+    format: Word
+    role: template
+    note: >-
+      The final manifesto page alone.
 objectiveIds: [powerful-narratives--o2]
 relatedSlugs: [pn-self-us-now, pn-recipe-for-a-great-story, pn-what-goes-in-the-museum]
 sourceRefs: ["Amala Course Planner - Powerful Narratives - 2025 (Week 8: Writing a manifesto)", "EVIDENCE TEMPLATE_ Storytelling Manifesto"]

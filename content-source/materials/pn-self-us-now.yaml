@@ -152,6 +152,22 @@ competencyDevelopment:
     how: >-
       Ending in a specific call to action is practice at motivating others toward meaningful action;
       how concrete and doable the ask is shows how well the learner can inspire, not just express.
+downloads:
+  - label: Self, Us, Now worksheet (guided)
+    file: /downloads/pn-self-us-now-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Three pages: three life moments and what they show, a mindmap of the groups a learner
+      belongs to, the story of now with a specific-ask frame and test, the choice of form and
+      reflection, then a landscape planner with Self, Us and Now side by side and the ask
+      beneath. Says plainly that learners can keep any story private.
+  - label: Self, Us, Now template (blank)
+    file: /downloads/pn-self-us-now-template.docx
+    format: Word
+    role: template
+    note: >-
+      The landscape Self, Us, Now planner with the ask box.
 objectiveIds: [powerful-narratives--o2, powerful-narratives--o3]
 relatedSlugs: [pn-recipe-for-a-great-story, pn-storytelling-manifesto, pn-what-goes-in-the-museum]
 sourceRefs: ["Amala Course Planner - Powerful Narratives - 2025 (Week 2: Self, Us, Now)", "Creating Powerful Narratives Learning Engagements (Self, Us, Now 1 & 2)"]

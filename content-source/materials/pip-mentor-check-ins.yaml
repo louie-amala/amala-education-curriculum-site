@@ -106,6 +106,21 @@ competencyDevelopment:
     how: >-
       The Options stage is where a learner who has hit a barrier explores alternative approaches rather
       than stalling, which is resilience in practice, coached rather than imposed.
+downloads:
+  - label: Check-in record worksheet (guided)
+    file: /downloads/pip-mentor-check-ins-worksheet.docx
+    format: Word
+    role: worksheet
+    note: >-
+      Four pages: what to prepare before each check-in and the GROW questions, then one record
+      page for each of the three check-ins (goal, reality, options, will) for mentor and learner
+      to keep and pick up next time.
+  - label: Check-in record template (blank)
+    file: /downloads/pip-mentor-check-ins-template.docx
+    format: Word
+    role: template
+    note: >-
+      One GROW record page - print one per check-in.
 objectiveIds:
   - pip--o3
   - pip--o4
