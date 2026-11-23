@@ -27,20 +27,30 @@ Extraction rule: source values preserved verbatim; problems logged in per-file `
 
 ## Password-protected content
 
-Content tagged `access: partner` (or `staff`) in `content-source/` sits behind a shared password.
-Today that is the whole Learning Bridge+ (Cox's Bazar) / NRC programme: the programme page, its
-three units, its 82 `cb-*` materials, and the 27 files under `public/downloads/` that only it
-offers.
+Two shared passwords, kept apart on purpose: each has its own cookie and its own sign-in page, so
+holding one never opens the other. Everything else on the site is public.
 
-- **Set the password** in Vercel → Project Settings → Environment Variables as `LB_NRC_PASSWORD`
-  (Production and Preview), and locally in `.env.local`. See [`.env.example`](.env.example).
-  With it unset, the section is inaccessible in production and open in local development.
-- **How it works** — `scripts/generate-protected-paths.js` turns the `access:` tags into
-  `lib/protected-paths.generated.ts`; [`middleware.ts`](middleware.ts) checks a signed cookie
-  against that list and otherwise serves `/unlock`. The generator runs as part of `npm run build`,
-  and `validateGraph()` fails the build if the generated file is stale.
-- **To protect something else**, set `access: partner` on it and run `npm run gen:protected-paths`.
-  Public listings, the search index, and course breadcrumbs already filter on `isPublic()`.
+| Gate | Password env var | Sign-in page | Covers |
+|---|---|---|---|
+| NRC (`partner`) | `LB_NRC_PASSWORD` | `/unlock` | Content tagged `access: partner` - today the whole Learning Bridge+ (Cox's Bazar) / NRC programme and the downloads only it offers |
+| Amala staff (`staff`) | `AMALA_STAFF_PASSWORD` | `/amala/sign-in` | Everything under `/amala` (the full educator training materials), content tagged `access: staff`, and every file a training module offers |
 
-It is a single shared secret, not user accounts — good for keeping partner material out of search
+Training modules are public as an overview at `/educators/training/<slug>`; the full module
+(downloads, session plans, sign-off) is at `/amala/training/<slug>`. The header's **Staff sign-in**
+button leads to the staff password.
+
+- **Set the passwords** in Vercel → Project Settings → Environment Variables (Production and
+  Preview), and locally in `.env.local`. See [`.env.example`](.env.example). With one unset, its
+  section is inaccessible in production and open in local development.
+- **How it works** - `scripts/generate-protected-paths.js` turns the `access:` tags (and the
+  training modules' resource lists) into `lib/protected-paths.generated.ts`;
+  [`middleware.ts`](middleware.ts) checks the matching gate's signed cookie and otherwise serves
+  that gate's sign-in page. The generator runs as part of `npm run build`, and `validateGraph()`
+  fails the build if the generated file is stale. A file offered by both NRC and staff content
+  fails the generator, since it cannot sit behind one password without locking the other group out.
+- **To protect something else**, set `access: partner` or `access: staff` on it and run
+  `npm run gen:protected-paths`. Public listings, the search index, and course breadcrumbs already
+  filter on `isPublic()`.
+
+They are shared secrets, not user accounts — good for keeping partner material out of search
 results and casual browsing, not a control to rely on for anything genuinely sensitive.

@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "yaml";
-import { PROTECTED_DOWNLOADS, PROTECTED_PAGES } from "./protected-paths.generated";
+import { PROTECTED_DOWNLOADS, PROTECTED_PAGES, STAFF_DOWNLOADS, STAFF_PAGES } from "./protected-paths.generated";
 import {
   AREA_TAG_IDS,
   AgencySchema,
@@ -1021,24 +1021,32 @@ export function validateGraph(): ValidationReport {
     }
   }
 
-  const expectedPages = [
-    ...courses.filter((c) => !isPublic(c)).map((c) => `/courses/${c.slug}`),
-    ...programmes.filter((p) => !isPublic(p)).map((p) => `/programmes/${p.slug}`),
-    ...units.filter((u) => !isPublic(u)).map((u) => `/units/${u.slug}`),
-    ...materials.filter((m) => !isPublic(m)).map((m) => `/materials/${m.slug}`),
-    ...modules.filter((m) => !isPublic(m)).map((m) => `/modules/${m.slug}`),
-    ...glossaryTerms.filter((t) => !isPublic(t)).map((t) => `/glossary/${t.slug}`),
-    ...educatorModules.filter((e) => !isPublic(e)).map((e) => `/educators/training/${e.slug}`),
-  ].sort();
-  const manifestPages = [...PROTECTED_PAGES].sort();
-  if (expectedPages.join("\n") !== manifestPages.join("\n")) {
-    const missing = expectedPages.filter((p) => !PROTECTED_PAGES.includes(p));
-    const extra = manifestPages.filter((p) => !expectedPages.includes(p));
-    errors.push(
-      `lib/protected-paths.generated.ts is out of date - run \`npm run gen:protected-paths\`.` +
-        (missing.length ? ` Ungated: ${missing.join(", ")}.` : "") +
-        (extra.length ? ` Gated but no longer protected: ${extra.join(", ")}.` : ""),
-    );
+  // Two gates, kept apart (lib/access.ts): each gated page must be in its own gate's manifest.
+  const pagesFor = (access: "partner" | "staff") =>
+    [
+      ...courses.filter((c) => c.access === access).map((c) => `/courses/${c.slug}`),
+      ...programmes.filter((p) => p.access === access).map((p) => `/programmes/${p.slug}`),
+      ...units.filter((u) => u.access === access).map((u) => `/units/${u.slug}`),
+      ...materials.filter((m) => m.access === access).map((m) => `/materials/${m.slug}`),
+      ...modules.filter((m) => m.access === access).map((m) => `/modules/${m.slug}`),
+      ...glossaryTerms.filter((t) => t.access === access).map((t) => `/glossary/${t.slug}`),
+      ...educatorModules.filter((e) => e.access === access).map((e) => `/educators/training/${e.slug}`),
+    ].sort();
+  for (const [access, manifest] of [
+    ["partner", PROTECTED_PAGES],
+    ["staff", STAFF_PAGES],
+  ] as const) {
+    const expected = pagesFor(access);
+    const have = [...manifest].sort();
+    if (expected.join("\n") !== have.join("\n")) {
+      const missing = expected.filter((p) => !manifest.includes(p));
+      const extra = have.filter((p) => !expected.includes(p));
+      errors.push(
+        `lib/protected-paths.generated.ts is out of date (${access} gate) - run \`npm run gen:protected-paths\`.` +
+          (missing.length ? ` Ungated: ${missing.join(", ")}.` : "") +
+          (extra.length ? ` Gated but no longer protected: ${extra.join(", ")}.` : ""),
+      );
+    }
   }
 
   // Downloads declared by protected content must be gated too, unless a public page also offers
@@ -1053,10 +1061,22 @@ export function validateGraph(): ValidationReport {
   for (const m of materials) collect(m, m.downloads);
   for (const file of protectedDownloads) {
     if (publicDownloads.has(file)) continue;
-    if (!PROTECTED_DOWNLOADS.includes(file)) {
+    if (!PROTECTED_DOWNLOADS.includes(file) && !STAFF_DOWNLOADS.includes(file)) {
       errors.push(
         `Download "${file}" is offered only by protected content but is not gated - run \`npm run gen:protected-paths\`.`,
       );
+    }
+  }
+  // Training-module resources are shown only in the staff area, so they must sit behind the
+  // staff password unless a public page offers the same file.
+  for (const em of educatorModules) {
+    for (const r of em.resources) {
+      if (publicDownloads.has(r.file)) continue;
+      if (!STAFF_DOWNLOADS.includes(r.file)) {
+        errors.push(
+          `Training module "${em.slug}" resource "${r.file}" is not behind the staff password - run \`npm run gen:protected-paths\`.`,
+        );
+      }
     }
   }
 

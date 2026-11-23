@@ -1,9 +1,12 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { COOKIE_NAME, UNLOCK_PATH, gatePassword, isProtectedPath, verifyToken } from "@/lib/access";
+import { type Gate, gateFor, gatePassword, verifyToken } from "@/lib/access";
 
-// The gate. Everything under content-source/ tagged `access: partner` (the Learning Bridge+
-// Cox's Bazar / NRC programme) is served only to a request carrying a valid unlock cookie;
-// anything else is rewritten to the unlock form.
+// The gates. Two shared passwords, kept apart (see lib/access.ts):
+// - partner: content tagged `access: partner` (the Learning Bridge+ Cox's Bazar / NRC programme);
+// - staff: the Amala staff area under /amala, content tagged `access: staff`, and the downloads
+//   only the training modules offer.
+// A request for gated content is served only with that gate's own valid unlock cookie; anything
+// else is rewritten to that gate's unlock form.
 //
 // The matcher deliberately covers ALL requests except Next's own static assets, rather than a
 // list of route prefixes: the protected set is generated from content tags, so a hand-kept
@@ -16,9 +19,10 @@ const NOINDEX = "noindex, nofollow, noarchive";
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
-  if (!isProtectedPath(pathname)) return NextResponse.next();
+  const gate = gateFor(pathname);
+  if (!gate) return NextResponse.next();
 
-  const password = gatePassword();
+  const password = gatePassword(gate);
 
   // No password configured. In development that would block local work for no benefit, so pass
   // through with a warning; in production, fail closed — an unconfigured gate must not publish.
@@ -26,23 +30,23 @@ export async function middleware(request: NextRequest) {
     if (process.env.NODE_ENV === "development") {
       const res = NextResponse.next();
       res.headers.set("X-Robots-Tag", NOINDEX);
-      res.headers.set("X-LB-NRC-Gate", "unconfigured-dev-passthrough");
+      res.headers.set("X-Amala-Gate", `${gate.id}-unconfigured-dev-passthrough`);
       return res;
     }
-    return unlock(request, "unconfigured");
+    return unlock(request, gate, "unconfigured");
   }
 
-  const valid = await verifyToken(request.cookies.get(COOKIE_NAME)?.value, password);
-  if (!valid) return unlock(request, "locked");
+  const valid = await verifyToken(gate, request.cookies.get(gate.cookie)?.value, password);
+  if (!valid) return unlock(request, gate, "locked");
 
   const res = NextResponse.next();
   res.headers.set("X-Robots-Tag", NOINDEX);
   return res;
 }
 
-function unlock(request: NextRequest, state: "locked" | "unconfigured") {
+function unlock(request: NextRequest, gate: Gate, state: "locked" | "unconfigured") {
   const url = request.nextUrl.clone();
-  url.pathname = UNLOCK_PATH;
+  url.pathname = gate.unlockPath;
   url.search = "";
   url.searchParams.set("next", request.nextUrl.pathname);
   if (state === "unconfigured") url.searchParams.set("state", "unconfigured");

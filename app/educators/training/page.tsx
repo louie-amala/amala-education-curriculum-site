@@ -3,6 +3,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { educatorModules } from "@/lib/content";
 import { EDUCATOR_MODULE_CATEGORY } from "@/lib/ui";
+import { StaffNote } from "@/components/StaffNote";
 
 export const metadata: Metadata = { title: "Educator training modules" };
 
@@ -18,14 +19,15 @@ export default function EducatorTrainingPage() {
           <h1 className="mt-3 font-heading text-4xl font-bold">Educator training modules</h1>
           <p className="mt-4 max-w-3xl text-lg text-white/85">
             The training an educator takes to be able to deliver an Amala programme. Each module is a
-            self-contained training a trainer runs with a cohort &mdash; an overview, a session-by-session
-            structure, a deliverable, and every trainer and participant resource to download. Modules are
-            held by the person and carry across programmes.
+            self-contained training an Amala trainer runs with a cohort, ending in a deliverable the
+            educator is signed off on. Modules are held by the person and carry across programmes.
           </p>
         </div>
       </section>
 
       <div className="mx-auto max-w-4xl px-6 py-12">
+        <StaffNote />
+
         {CATEGORY_ORDER.map((cat) => {
           const mods = educatorModules.filter((m) => m.category === cat);
           if (mods.length === 0) return null;
@@ -53,7 +55,7 @@ export default function EducatorTrainingPage() {
                           </span>
                         ) : (
                           <span className="rounded-full bg-teal/10 px-2.5 py-0.5 text-xs font-medium text-teal">
-                            {m.resources.length} {m.resources.length === 1 ? "resource" : "resources"}
+                            Available
                           </span>
                         )}
                       </div>
@@ -73,7 +75,7 @@ export default function EducatorTrainingPage() {
                         )}
                       </div>
                       {!inDev && (
-                        <p className="mt-4 text-sm font-semibold text-navy">Open the module &rarr;</p>
+                        <p className="mt-4 text-sm font-semibold text-navy">Read the overview &rarr;</p>
                       )}
                     </div>
                   );

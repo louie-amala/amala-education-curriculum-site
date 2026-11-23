@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { HeaderSearch } from "@/components/HeaderSearch";
+import { StaffSignIn } from "@/components/StaffSignIn";
 
 interface NavLink {
   href: string;
@@ -151,6 +152,7 @@ export function PrimaryNav() {
             </ul>
           </nav>
           <HeaderSearch />
+          <StaffSignIn />
         </div>
 
         <button
@@ -203,6 +205,9 @@ export function PrimaryNav() {
               );
             })}
           </nav>
+          <div className="mt-4 border-t border-cool-grey/20 px-3 pt-4">
+            <StaffSignIn stacked />
+          </div>
         </div>
       )}
     </>

@@ -31,9 +31,9 @@ export default function EducatorsPage() {
           The training an educator takes
         </h2>
         <p className="mt-2 max-w-3xl text-ink-soft">
-          Self-contained training modules a trainer runs with a cohort &mdash; each with a
-          session-by-session structure, a deliverable, and every resource to download. Modules are held
-          by the person and carry across programmes.
+          Self-contained training modules an Amala trainer runs with a cohort, each ending in a
+          deliverable the educator is signed off on. Modules are held by the person and carry across
+          programmes.
         </p>
         <Link href="/educators/training" className="mt-5 block">
           <div className="block rounded-xl border-l-4 border-navy border-y border-r border-cool-grey/20 bg-white p-6 shadow-sm transition hover:shadow-md">
@@ -44,7 +44,7 @@ export default function EducatorsPage() {
               </span>
             </div>
             <p className="mt-2 text-ink-soft">
-              Browse the modules, their session structure, and their trainer and participant resources.
+              What each module covers, who it is for, how long it takes and what educators produce. The full delivery materials are in the Amala staff area.
             </p>
             <p className="mt-4 text-sm font-semibold text-navy">Browse the modules &rarr;</p>
           </div>
