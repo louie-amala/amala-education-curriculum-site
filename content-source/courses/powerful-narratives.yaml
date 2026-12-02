@@ -57,6 +57,90 @@ objectives:
       - Identify how personal, cultural, and societal stories shape beliefs, values, and identities.
       - Examine how narratives can empower or marginalise, unite or divide.
       - Reflect on how their own assumptions and experiences shape the stories they tell and believe.
+    activitySequence:
+      rationale: >-
+        The sequence moves from noticing the stories learners already carry about each other, to seeing
+        that a frame shapes what we notice, to analysing real narratives, to naming how stories spread
+        stereotypes and other people, to feeling how those stories get inside us, and finally to a
+        written analysis of one narrative. Experience comes before theory so that the terms name
+        something learners have just felt in the room. Analysis of whole narratives comes before the
+        stereotype work so learners meet stories that empower as well as stories that harm. The
+        personal release and the assessed analysis come last, once learners have the tools to look at
+        their own stories and at someone else's.
+      steps:
+        - activities: [pn-two-truths-and-a-lie]
+          why: >-
+            A short, light opener. Guessing the lie makes learners say what their guess was based on,
+            which shows them in a few minutes that they already carry stories about each other. It
+            starts the fourth "supported to" line (own assumptions) from the first session.
+        - activities: [pn-dont-put-people-in-boxes]
+          why: >-
+            Builds on the opener with the whole body. Learners sort by surface labels, then re-form
+            around shared experiences, and feel how much a label misses. It gives the group a shared
+            experience to refer back to in every later step.
+        - activities: [pn-the-house-burgle-and-buy]
+          why: >-
+            Introduces framing through experience: the same text read as a burglar or a buyer gives two
+            different memories. Learners now know that the purpose we bring to a story shapes what we
+            notice, which they need before analysing real narratives.
+        - missing:
+            title: "Stories that shape us: frame, perspective and archetype in real narratives"
+            need: >-
+              An activity where learners collect and compare narratives at three levels (a family or
+              personal story, a cultural or foundational story, a news or media story), and for each
+              one name the frame, whose perspective it is told from, the archetypes it uses, and whether
+              it empowers or marginalises, unites or divides. The bank has the content (the Danger of a
+              single story, Hair Love, Body Ritual among the Nacirema and Immigration myths case studies,
+              and the Provocation response task) but nothing has learners use it to compare narratives.
+              Without it, framing is the only piece of narrative theory learners practise, the second
+              "supported to" line (personal, cultural and societal stories) has no activity, and the
+              third line is met only on the harmful side.
+          why: >-
+            The House shows that a frame matters in a made-up text. Learners now need to find frames,
+            perspectives and archetypes in real stories, including ones that empower, before narrowing
+            to how stories harm.
+        - activities: [pn-stereotypes-concept-map]
+          why: >-
+            Gives the objective its core terms (stereotype, prejudice, discrimination) and a map of how
+            jokes, proverbs, media and advertising spread them. It comes after the narrative analysis so
+            learners trace stereotypes back to the kinds of stories they have just examined.
+        - activities: [ypar-busting-stereotypes]
+          why: >-
+            Turns the concept map on the group itself. Learners write the lists of what men and women
+            are like without thinking, then examine where those words came from. It needs the terms
+            from before, and the close on stereotype threat prepares the move to how stories affect the
+            people they describe.
+        - activities: [pn-iceberg-of-othering]
+          why: >-
+            Moves from single words to a whole text. Learners map the visible language techniques of an
+            othering text above the waterline and the hidden beliefs below it. It is the most demanding
+            analysis in the sequence, so it comes once learners have the terms and have seen stereotypes
+            in their own lists.
+        - activities: [pn-status-cards]
+          why: >-
+            Shows how a story about status gets internalised. Learners are treated by a hidden card,
+            guess their own rank from that treatment, and in the debrief separate the card from the
+            self. It moves the analysis from texts to behaviour, and pairs well with the How narratives
+            get internalised case study.
+        - activities: [pn-letting-go-of-stories]
+          why: >-
+            The personal close of the internalisation strand. Having seen how stories about status get
+            inside people, learners name a story they carry about themselves, share only what they
+            choose, and let it go. It comes late because it needs trust and the analysis that came
+            before.
+        - missing:
+            title: "Narrative analysis: how one story shapes what people think and do"
+            need: >-
+              An assessed task where each learner chooses one narrative (a film, news story, advert,
+              proverb or community story) and produces a short written or visual analysis of its frame,
+              perspective and techniques, who it empowers or marginalises, and how their own experience
+              shapes how they read it. The Provocation response task and rubric could carry it, with
+              the Iceberg text and case studies as models. At present the objective has no product, so
+              there is no evidence for APS1, FUS1 or FUS2, and the analysis learners practise in the
+              group never becomes their own.
+          why: >-
+            The assessed product comes last, so learners can use everything the sequence has given them
+            on a narrative they choose themselves.
     furtherDetails:            # raw seeds → future concepts/tools/activities (NOT yet authored materials)
       concepts:
         - Narrative frameworks such as the hero's journey, framing theory, and narrative bias to understand how structure shapes impact.
@@ -78,6 +162,73 @@ objectives:
       - Create or adapt a story, performance, or media piece that aims to foster empathy, reflection, or action on an issue of importance.
       - Test and refine their narrative based on feedback and audience response.
       - Reflect on how creative choices support authenticity, credibility, and ethical responsibility in storytelling.
+    activitySequence:
+      rationale: >-
+        The sequence should move from what makes a story work, to quick practice in persuading with a
+        story, to the techniques of the craft, to making a real piece, to testing and revising it with
+        an audience, and finally to reflecting on its intent and ethics. Only the first two steps exist.
+        The bank has the tools for the rest (Self, Us, Now, the worked example, the Story peer review
+        sheet and the storytelling manifesto) but no activities that put them to work, so learners
+        currently learn what a story needs and then stop before making one. Each missing step below
+        matches a "supported to" line that nothing serves.
+      steps:
+        - activities: [pn-recipe-for-a-great-story]
+          why: >-
+            Opens the objective by building the craft vocabulary. Groups work out what makes a story
+            more than a list of events, write a recipe, and test it on Hair Love. Every later step uses
+            these ingredients.
+        - activities: [pn-what-goes-in-the-museum]
+          why: >-
+            A quick, low-stakes first go at making a story change how others think. Learners invent a
+            story for an ordinary object and pitch it, and the vote shows that the narrative, not the
+            object, changed its value. It applies the recipe before learners take on a full piece.
+        - missing:
+            title: "Craft workshop: point of view, character, pacing, tone, imagery and dialogue"
+            need: >-
+              A workshop where learners take one short scene and rewrite it several ways: from a
+              different point of view, with a fuller character, faster and slower, in a different tone,
+              with stronger imagery, with dialogue. They compare the effect of each version on a
+              listener, using Hair Love or the Self, Us, Now worked example as source scenes. Without
+              it, the second "supported to" line (develop narrative techniques) has no activity, and
+              learners go from naming story ingredients to making a full piece with no practice in
+              between.
+          why: >-
+            Learners know what a story needs and have pitched one. Before they make a full piece, they
+            need to practise the techniques that shape its effect on an audience.
+        - missing:
+            title: "Make a story for change: drafting for a real audience"
+            need: >-
+              A project activity where learners choose an issue that matters to them, an audience and a
+              form (prose, spoken word, film, podcast, image or performance), and draft or adapt a story
+              meant to build empathy or move people to act. Self, Us, Now and its worked example give a
+              ready structure for a story that ends in an ask. Without it, the third "supported to" line
+              (create or adapt a story on an issue) has no activity and there is no sustained piece to
+              provide the FSL2 and FLC3 evidence.
+          why: >-
+            This is the centre of the objective. It needs the elements and techniques from before, and
+            it produces the draft that the next step tests.
+        - missing:
+            title: "Test and refine: peer review and audience response"
+            need: >-
+              An activity where learners share their draft with peers and, where possible, a small
+              outside audience, gather specific feedback with the Story peer review sheet, note how the
+              audience actually responded, and revise. Without it, the fourth "supported to" line (test
+              and refine based on feedback) is unmet, and learners have no evidence of whether their
+              story worked on anyone.
+          why: >-
+            A draft is not finished until it has met an audience. Feedback has to come after the draft
+            exists and before the final reflection on what the story achieved.
+        - missing:
+            title: "Storyteller statement: intent, audience and responsibility"
+            need: >-
+              A closing activity where learners write a short storyteller statement explaining their
+              intent, audience and desired impact, and how their choices kept the story authentic,
+              credible and respectful of anyone whose experience it draws on. The Writing a storytelling
+              manifesto tool and the informed consent glossary entry give the frame. Without it, the
+              fifth "supported to" line has no activity and there is no evidence for FLC1.
+          why: >-
+            Reflection comes last because learners can only judge their creative and ethical choices
+            once the story has been made, tested and revised.
     furtherDetails:
       concepts:
         - Story-craft frameworks such as conflict–resolution arcs, narrative voice, and emotional resonance to strengthen impact.
@@ -100,6 +251,55 @@ objectives:
       - Collaborate with peers or community members to co-create stories that represent multiple voices.
       - Facilitate storytelling experiences that encourage reflection, empathy, or cooperation among audiences or groups.
       - Reflect on how narratives can strengthen relationships, challenge stereotypes, or foster collective meaning.
+    activitySequence:
+      rationale: >-
+        The sequence should move from hearing what others value, to listening closely to each other's
+        stories, to making a story together, to hosting a storytelling experience for others and
+        reflecting on what it changed. Only the first step exists. Each later step depends on the one
+        before: learners cannot co-create a story that represents several voices until they have
+        listened for what those voices share, and they cannot facilitate for others until they have
+        made a shared story themselves. The missing steps cover four of the five "supported to" lines.
+      steps:
+        - activities: [pn-what-goes-in-the-museum]
+          why: >-
+            A light opener. The objects come from learners' own homes, so the pitches let the group hear
+            what each person values and why. It shows, at low risk, that a story can carry one person's
+            perspective to others.
+        - missing:
+            title: "Story circle: listening for what we share"
+            need: >-
+              A structured story circle where learners tell short personal stories on a shared prompt,
+              and listeners practise active listening: they reflect back what they heard and note the
+              experiences and values the stories have in common. The Self, Us, Now tool (its story of
+              self) and the informed consent glossary entry would frame what is told and how it is kept.
+              Without it, the first two "supported to" lines (narrative empathy and dialogue, and
+              listening to uncover shared experience) have no activity.
+          why: >-
+            Learners have heard what others value through objects. They now need to listen to each
+            other's real stories, carefully and with consent, to find what they share.
+        - missing:
+            title: "Co-creating a story of us"
+            need: >-
+              An activity where small groups, ideally mixing backgrounds, build one story that brings
+              their different voices together, using the shared values found in the story circle. The
+              story of us in Self, Us, Now and the Self, Us, Now worked example give a structure, and the
+              storytelling manifesto tool sets the rules for using each other's stories. Without it, the
+              third "supported to" line (co-create stories that represent multiple voices) is unmet.
+          why: >-
+            The shared experiences from the story circle are the material. Turning them into one story
+            is the step from listening to building something together.
+        - missing:
+            title: "Hosting a storytelling experience"
+            need: >-
+              A project where learners plan and facilitate a story circle, exhibition, podcast episode
+              or performance for another group or the community, inviting the audience to reflect or
+              respond, then write or record a reflection on what the experience changed in
+              relationships or understanding. Without it, the fourth and fifth "supported to" lines
+              (facilitate storytelling experiences, and reflect on what narratives can do) are unmet,
+              and there is no evidence for the core competencies FLC2, FLC3 and ALC2.
+          why: >-
+            Facilitating for others comes last because learners need to have told, heard and built
+            stories together before they can lead other people through the same process.
     furtherDetails:
       concepts:
         - Narrative empathy and restorative storytelling practices, such as story circles, digital storytelling, or participatory theatre.

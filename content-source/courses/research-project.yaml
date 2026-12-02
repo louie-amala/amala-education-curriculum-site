@@ -84,6 +84,105 @@ objectives:
       - Distinguish what is already known about the challenge from what still needs to be investigated.
       - Narrow a broad challenge into a specific, researchable question.
       - Map the people, groups, and systems connected to the challenge.
+    activitySequence:
+      rationale: >-
+        The sequence moves from why research matters, to what learners already care about and know,
+        to a shared definition of the challenge, to background knowledge, to a first map of who and
+        what is involved, and only then to a problem statement and a researchable question. Learners
+        need to see why finding out beats assuming before they will treat the challenge as something
+        to investigate. Their own concerns and knowledge come before outside input, so the challenge
+        starts as theirs. The question comes last because a question written before learners know the
+        challenge and the people around it is usually too broad or answered already. Many of the
+        linked activities are written for a mental health and wellbeing challenge; for any other
+        shared challenge, the generic steps they stand in for are flagged as missing.
+      steps:
+        - activities: [dc-importance-of-research]
+          why: >-
+            Opens the objective. Learners weigh the cost of acting on assumptions against finding out,
+            which is the reason for everything that follows. Without it, framing a question feels like
+            a hurdle rather than the first move of solving a problem well.
+        - activities: [dc-introduction-to-design-thinking, dc-design-thinking-mindsets]
+          why: >-
+            Optional, for cohorts running the project inside a design challenge. Mapping the five stages
+            onto the challenge shows that understanding and defining the problem come before any
+            solution, and the mindsets activity commits each group to how it will work. Run both
+            together, introduction first. Skip them where the course is research only, as nothing later
+            depends on them.
+        - activities: [ypar-web-of-concerns]
+          why: >-
+            Each learner names something they want changed and the string shows how their concerns
+            connect. It surfaces what matters to learners before the shared challenge is put in front
+            of them, so they can see where their own concerns sit inside it.
+        - activities: [ypar-four-corners]
+          why: >-
+            With concerns on the table, learners take and explain positions on statements about the
+            shared challenge. The written pattern shows where the room agrees and where it divides,
+            which is the first sign of what is genuinely open to investigation.
+        - activities: [ypar-who-is-my-community]
+          why: >-
+            Before defining the challenge, learners ask whose community it is and who gets to say it
+            has a problem. This guards against framing a challenge about other people without them, and
+            prepares the care the community mapping needs later.
+        - activities: [dc-intro-mental-health]
+          why: >-
+            For a mental health and wellbeing challenge, this builds the shared "is and is not" meaning
+            and the discussion of why it matters, which meets the first two "supported to" lines. It
+            only works for that challenge.
+        - missing:
+            title: "Meet our challenge: a shared working definition"
+            need: >-
+              A generic activity where the cohort meets its shared challenge through a picture, story or
+              short input, says what it is and is not, and agrees a working definition they write up
+              and keep. The Cox's Bazar edition has this ("Meet our challenge") but the general course
+              does not; only the mental health version exists. Without it, a cohort on any other
+              challenge has no step that meets the first "supported to" line, and learners start
+              researching with different ideas of what the challenge is.
+          why: >-
+            A shared definition has to exist before background reading or mapping, or each group ends
+            up investigating a slightly different problem.
+        - activities: [dc-science-of-mental-health, dc-global-concerns-mental-health, dc-indigenous-ways-of-knowing, dc-faith-and-mental-health]
+          why: >-
+            Background knowledge for a mental health and wellbeing challenge. The science and global
+            concerns activities give the core picture (global concerns also practises judging a source);
+            the indigenous ways of knowing and faith activities widen it beyond a single clinical view
+            and prepare respectful research with people of faith. Run the first two, then one or both
+            of the others as time allows. For another challenge, use them as a model for a short input
+            round on that topic.
+        - missing:
+            title: "What we already know, and what we need to find out"
+            need: >-
+              A cohort audit where learners pool what they know about the challenge, sort each claim into
+              "we know this", "we only think this" and "we need to find out", and keep the wall as the
+              starting list for research. The Cox's Bazar edition has it ("What we already know") and the
+              worked example shows the move, but the general course has no activity for it. Without it
+              the third "supported to" line is unmet, and learners have no list of open questions to
+              narrow from when they choose a research question.
+          why: >-
+            Comes once learners have pooled their own knowledge and the background input, so the wall
+            separates real knowledge from assumption. It hands the open questions to the mapping and to
+            the question work that follow.
+        - activities: [ypar-who-decides-here]
+          why: >-
+            Learners practise mapping in a place they already know: listing the decisions made there,
+            who really makes them, and the routes to influence. This prepares them to map a system they
+            do not yet know, and can point the focus at a specific decision or institution.
+        - activities: [community-mapping-and-empathy-interviews]
+          why: >-
+            The first fieldwork. The empathy walk and ecosystem map show who the challenge touches and
+            what is not yet known, which meets the fifth "supported to" line and gives the problem
+            statement real evidence to work from. Use the Stakeholder and community mapping tool for the
+            map.
+        - activities: [dc-defining-the-problem]
+          why: >-
+            Learners turn what they have heard and mapped into a focused problem statement, and use the
+            5 whys (or the Problem tree) to reach contributing causes. A clear problem is what a
+            research question can then be cut from.
+        - activities: [rp-choosing-a-research-question]
+          why: >-
+            The output of the objective comes last. Learners question-storm from the problem statement
+            and the open questions on the audit wall, sort from broad to researchable, and stress-test
+            one question against their time, access and evidence. The chosen question is the evidence
+            for FSI1 here and the starting point for planning in objective 2.
     furtherDetails:
       concepts:
         - Case studies of "wicked problems" to introduce complexity and why challenges rarely have a single cause.
@@ -113,6 +212,89 @@ objectives:
       - Design simple research instruments, such as interview questions or a short survey.
       - Apply basic research ethics - informed consent, privacy, safety, and respect for participants.
       - Gather and record data systematically from primary and secondary sources.
+    activitySequence:
+      rationale: >-
+        The sequence moves from knowing the research methods, to agreeing how to treat the people
+        being researched, to a first round of listening in the community, to a plan, and then splits
+        into the two strands of research: secondary sources first, then primary instruments and the
+        fieldwork that uses them. Methods come first because learners cannot plan with methods they do
+        not know. Ethics comes before any contact with people, so that consent and safety shape the
+        plan rather than being added after it. Secondary research runs before the primary instruments
+        are finalised, because what others have already found often answers part of the question and
+        sharpens what learners still need to ask. The sequence ends with gathering and recording,
+        which is the evidence of the objective.
+      steps:
+        - missing:
+            title: "Ways to find out: research methods and the data they give"
+            need: >-
+              A short input and sorting activity where learners meet the main methods (interviews,
+              surveys, observation, document research), sort example findings into primary or secondary
+              and into words (qualitative) or numbers (quantitative), and say what each method is good
+              and poor at. The bank has the pieces (the first step of Evidence log and source
+              evaluation separates primary from secondary, and the worked example "A research project
+              from start to finish" shows methods in use), and the Cox's Bazar edition has "Two ways to
+              find out", but no general activity covers the methods together or qualitative and
+              quantitative data before analysis in objective 3. Without it the first "supported to"
+              line is only half met, and learners reach the planning step choosing between methods they
+              have never been shown.
+          why: >-
+            Learners need a menu of methods, and a sense of what kind of data each gives, before they
+            can choose methods for their own question.
+        - activities: [ypar-principles-and-practices]
+          why: >-
+            The group writes its own principles for working with a community and tests them against
+            dilemmas where good intentions run out. Starting from the group's own values makes the
+            formal ethics rules that follow feel like theirs rather than imposed.
+        - activities: [dc-being-an-ethical-researcher]
+          why: >-
+            Turns the group's principles into a concrete checklist of consent, privacy and safety rules,
+            tested against a sensitive challenge. It must come before any planning or fieldwork, because
+            the checklist decides who learners can safely ask and how.
+        - activities: [community-mapping-and-empathy-interviews]
+          why: >-
+            The first primary research, done under the ethics just agreed. If the empathy walk already
+            ran in objective 1, review its map and notes here instead of repeating it. The open
+            listening shows what the plan still needs to find out and who could tell them.
+        - activities: [rp-planning-your-research]
+          why: >-
+            Learners list what they still need to find out, match a method to each, and decide who they
+            need, when, and how they will record it. It needs the research question from objective 1,
+            the methods and the ethics checklist; every step after it carries out part of this plan.
+        - activities: [dc-secondary-research-methods]
+          why: >-
+            Starts the secondary strand: where to look, how to judge a source and a desk research plan.
+            It comes first of the two strands because existing sources often answer part of the
+            question before learners go out.
+        - activities: [evidence-log-and-source-evaluation]
+          why: >-
+            Sets up the evidence log, with the CRAAP test and honest referencing, that learners keep for
+            the rest of the course. It follows the desk research plan so there are sources to log, and
+            it must exist before the volume of sources grows.
+        - activities: [dc-context-mental-health]
+          why: >-
+            For a mental health and wellbeing challenge, a first full round of desk research into the
+            learners' own context, logged and judged. For another challenge, run the same shape with
+            sources on that topic.
+        - activities: [dc-designing-survey-questions, dc-expert-interview-preparation]
+          why: >-
+            The primary instruments. Run the ones the plan calls for: survey questions if the plan has a
+            survey, expert interview preparation if it has an expert. Both include testing questions
+            on a real reader or partner. They come after the desk research so the questions ask what
+            sources could not answer.
+        - missing:
+            title: "Go and gather: running and recording the fieldwork"
+            need: >-
+              An activity where learners rehearse a full interview or survey with the consent script,
+              then carry out their planned primary research between sessions and record each response
+              systematically in a simple data sheet against the sub-question it answers. The bank has
+              the consent script and checklist (Research ethics input) and the instruments from the two
+              previous activities, and the Cox's Bazar edition has "Practise being an interviewer" and
+              "Go and gather", but the general course has no step where the designed survey or interview
+              is actually run and recorded. Without it the fifth "supported to" line is unmet for
+              primary data, and objective 3 has no organised data to analyse.
+          why: >-
+            The instruments and the plan are only useful once they are used. This is where the
+            objective's evidence of conducting research is produced.
     furtherDetails:
       concepts:
         - Primary vs secondary research; qualitative vs quantitative data.
@@ -144,6 +326,60 @@ objectives:
       - Identify patterns, trends, and contributing factors in the evidence.
       - Distinguish evidence-based claims from assumption or opinion.
       - Move from raw findings to a small number of clear, actionable insights.
+    activitySequence:
+      rationale: >-
+        The sequence moves from checking what the evidence is worth, to organising it, to finding the
+        patterns in it, to testing interpretations against the evidence and against learners' own
+        habits of blame, and finally to a small set of evidenced insight statements. Sources are judged
+        first so that weak evidence does not shape the patterns. Data is counted and themed before
+        anyone writes an insight, because an insight written before the themes is usually an opinion
+        the learner already held. The checks on assumption come between themes and insights, so the
+        insights that come out the other side are ones the evidence supports.
+      steps:
+        - activities: [evidence-log-and-source-evaluation]
+          why: >-
+            Learners go back through their log and judge each source for authority, accuracy and
+            purpose before relying on it, which meets the first "supported to" line. Weak sources are
+            marked now so they do not carry weight in the themes.
+        - activities: [dc-analysing-research-data]
+          why: >-
+            Gives learners the methods: counting and simple charts for survey data, theming for
+            interview answers, and pulling the two together. It needs the gathered data from objective
+            2 and gives the next step the skills to sort the whole cohort's evidence.
+        - activities: [challenge-research-report-and-presentation]
+          part: "Steps 1 and 2: lay out the evidence and cluster it"
+          why: >-
+            The cohort lays out everything it has gathered and clusters the notes into named themes,
+            which meets the second and third "supported to" lines. This applies the analysis methods to
+            the full body of evidence rather than to one group's data.
+        - activities: [dc-creating-personas]
+          why: >-
+            Learners build a persona of the people affected from the themes, then pressure-test every
+            line against the evidence and flag anything unsupported as a guess. It is the most direct
+            practice of telling evidence from assumption, the fourth "supported to" line.
+        - activities: [ypar-changemaker-or-changestopper]
+          why: >-
+            A check on interpretation: learners notice whether they reach first for blaming the person
+            or for the institution. Run before insights are drafted so the contributing factors they
+            name include the systems around people, not just people's choices. The case study "The
+            people in the river" can extend the discussion.
+        - activities: [dc-share-inspiring-stories]
+          why: >-
+            Draws out the hopeful findings: what is already working and who is already acting. These
+            belong in the insights alongside the problems, and an insight that knows what works is more
+            actionable.
+        - activities: [dc-creating-insight-statements]
+          why: >-
+            Learners learn to tell an insight from an observation and turn their themes into evidenced
+            draft statements, then choose the strongest. It needs everything before it, because an
+            insight is only as good as the themes and checks behind it.
+        - activities: [challenge-research-report-and-presentation]
+          part: "Steps 3 and 4: final insight statements and the systems map"
+          why: >-
+            The cohort writes its final insight statements, each pointing at the notes behind it with
+            the number of sources, and updates the systems map and iceberg so the contributing factors
+            are visible. These statements are the evidence of the objective and the content for
+            objective 4.
     furtherDetails:
       concepts:
         - Criteria for evaluating sources (authority, accuracy, purpose, currency).
@@ -176,6 +412,77 @@ objectives:
       - Tailor how they communicate for a specific audience, including peers and community members.
       - Present their insights and respond to questions.
       - Reflect on their research process and identify what they would do differently next time.
+    activitySequence:
+      rationale: >-
+        The sequence moves from the skill of explaining to someone who does not share your picture, to
+        deciding who needs to hear the findings, to a first, lighter round of sharing, to the assessed
+        product, to rehearsing delivery, to the final presentation, and ends with reflection. Audience
+        comes before format because the format should suit the people who will act on the findings. A
+        first round of sharing comes before the final product so that real questions can improve it.
+        Rehearsal sits between the product and the presentation, and reflection comes last because it
+        looks back on the whole investigation.
+      steps:
+        - activities: [ypar-trust-walk]
+          why: >-
+            A short opener that shows how quickly vague explanations fail when the listener cannot see
+            what you see. The debrief lists the kinds of explaining that worked, which learners carry
+            into everything they produce for an audience.
+        - activities: [ypar-seeking-allies]
+          why: >-
+            Learners work out who their project needs and what each person is needed for. This names
+            the audience for the findings, which the third "supported to" line asks them to tailor for,
+            and the Five ways to make change tool helps them see what each audience could do.
+        - activities: [ypar-first-meeting-with-a-decision-maker]
+          why: >-
+            The group holds a real introductory meeting with the decision-maker named in the allies
+            list, before it has findings to present. It can run earlier in the course if a visitor is
+            easier to book then. When findings arrive, the person already knows the group.
+        - activities: [challenge-research-report-and-presentation]
+          part: "Steps 5 and 6: first round of sharing"
+          why: >-
+            Learners choose a format that suits their audience and their tools, build a first report or
+            presentation, share it with peers or community members and collect the questions. The
+            questions show what the final product must answer more clearly.
+        - activities: [rp-writing-a-research-report, rp-making-a-research-poster]
+          why: >-
+            The assessed product. Choose one route per learner or group: the written report, or the
+            poster or infographic as the visual and lower-literacy route. Both structure findings into
+            an evidence-based account and check every claim against the evidence log, which meets the
+            second "supported to" line.
+        - activities: [dc-delivering-effective-presentations]
+          why: >-
+            Learners plan the structure, visuals and rehearsal for presenting their product to a
+            specific audience. It comes after the product exists, so they rehearse the real thing.
+        - activities: [ypar-speaking-to-powerful-people]
+          why: >-
+            Where the audience includes someone with power, learners turn their insights into a real ask
+            and rehearse against the four ways powerful people deflect. It prepares them to respond to
+            hard questions, not just to present.
+        - missing:
+            title: "Sharing our findings: the research showcase"
+            need: >-
+              A structured event where learners present their final report, poster or presentation to
+              the audience they chose (peers, families, community members, a decision-maker), take
+              questions, and record what was asked and agreed. The Cox's Bazar edition has this ("Share
+              our findings, and look back"); in the general course the only sharing is the lighter
+              first round inside Challenge research report and presentation. Without it, the final
+              product is never put in front of its audience, and the fourth "supported to" line is met
+              only by the draft.
+          why: >-
+            The point of the objective is that the insights reach people who can act on them. The final
+            presentation and the answers to questions are the strongest evidence of FSI1 and FLC3.
+        - missing:
+            title: "Looking back: how I have grown as a researcher"
+            need: >-
+              A structured reflection where each learner looks back over the whole investigation (the
+              question, the plan, the fieldwork, the insights, the showcase), names what went well and
+              what they would do differently, and marks how they have grown as a researcher. The Cox's
+              Bazar edition has a reflection page ("How I have grown as a researcher") but no general
+              activity exists. Without it the fifth "supported to" line has no activity and there is no
+              evidence for FSL1.
+          why: >-
+            Reflection comes last because it needs the whole research cycle, including how the audience
+            responded, to look back on.
     furtherDetails:
       concepts:
         - Structuring an evidence-based account for a non-expert audience.

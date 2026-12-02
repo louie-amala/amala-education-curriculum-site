@@ -54,6 +54,56 @@ objectives:
       - Identify and produce key English sounds - short vowels (a, o, u) and common consonants (s, t, l, m, n; hard "k" sounds; plosives).
       - Read simple words (CVC and high-frequency words) and short phrases.
       - Understand and use high-frequency vocabulary related to personal identity (name, age, country, city, language).
+    activitySequence:
+      rationale: >-
+        The sequence moves from hearing English, to seeing how its letters look and are written, to
+        the words learners need to talk about themselves, to the harder sounds, and then to regular
+        recycling so nothing is met once and lost. Sounds come before words because learners read the
+        identity words by blending sounds they already know. Listening comes early because learners
+        should understand a word before they are asked to say or write it. The game banks come last in
+        the list but are not a final lesson: they start in week 1 and return all unit.
+      steps:
+        - activities: [efi-mv-alphabet-and-first-sounds]
+          why: >-
+            The starting point. Learners meet the alphabet by ear, learn the short vowels a, o and u
+            and five consonants, read their first CVC words and start the Phonics Table that every
+            later activity adds to.
+        - activities: [efi-mv-listening-hello-and-names]
+          why: >-
+            Learners hear greetings, names, numbers and countries and respond by pointing and doing,
+            before anyone asks them to produce the words. It links sound to meaning, so the identity
+            words that follow are already familiar by ear.
+        - missing:
+            title: "Capital and small letters: writing my name"
+            need: >-
+              An activity where learners match each capital letter to its small letter, practise
+              forming both, and learn the few places English uses capitals at this level (names, the
+              word I, countries and cities, the start of a sentence). They would write their own name,
+              country and city correctly, using the Phonics Table (build your own) and the My Voice key
+              vocabulary and sentence frames. The alphabet activity teaches letters by ear only, so the
+              first "supported to" line (recognise and use uppercase and lowercase letters) has no
+              activity, and learners are asked to write names and places in the next objective and in
+              the artifact without having been shown how.
+          why: >-
+            Learners have heard the letters and read a few words. Before they write identity words,
+            they need to know what the letters look like in both forms and how to write them.
+        - activities: [efi-mv-words-about-me]
+          why: >-
+            Learners now learn the identity words (name, age, country, city, language) and the
+            high-frequency verbs, match them to pictures and to their own lives, and read short phrases
+            about themselves. It needs the sounds and letters from before, and gives the next objective
+            the words learners will use to introduce themselves.
+        - activities: [efi-mv-plosive-sounds]
+          why: >-
+            Adds the six plosive sounds once learners are reading and saying their first words. Minimal
+            pairs work best when learners already have real words to compare, and the voiced and
+            voiceless pairs sharpen both their spelling and how clearly they are understood.
+        - activities: [efi-mv-phonics-games-and-dictation, efi-mv-vocabulary-recycling-games]
+          why: >-
+            Two banks of short games, one for sounds and spelling and one for identity vocabulary. Run
+            both, in short bursts, from week 1 onwards and whenever the class needs a lift. Dictation
+            also shows whether learners can write what they hear, which is the clearest check that this
+            objective is secure before the project.
     furtherDetails:
       concepts:
         - "Phonics focus: the alphabet, vowels vs consonants, short vowels, common consonants, and plosives (voiceless /p/ /t/ /k/, voiced /b/ /d/ /g/)."
@@ -70,6 +120,56 @@ objectives:
       - Use simple sentence structures to introduce themselves (e.g. "I am…", "I live…", "I like…").
       - Ask and answer simple questions about personal information with support.
       - Write short, simple sentences using models and scaffolds.
+    activitySequence:
+      rationale: >-
+        The sequence moves from understanding introductions, to the grammar that builds them, to
+        saying them, to saying them fluently, to reading and writing them, and finally to using them
+        with real people in new situations. Listening comes first because learners should recognise the
+        questions before they have to ask them. Grammar comes before speaking so that learners have a
+        reliable pattern (Subject + be + complement) to hang their first sentences on. Reading comes
+        before writing because the model text is what the writing copies and adapts. The role-play and
+        survey come last because they ask learners to combine everything without a script.
+      steps:
+        - activities: [efi-mv-listening-hello-and-names]
+          why: >-
+            Learners first understand greetings, names, numbers and countries when they hear them, and
+            respond by doing and choosing. It gives them the questions and answers by ear before they
+            are asked to produce them.
+        - activities: [efi-mv-to-be-and-pronouns]
+          why: >-
+            Gives learners "to be" and the subject pronouns, and has them build true sentences about
+            themselves. Every later activity in this objective uses this pattern, so it comes before
+            any extended speaking or writing.
+        - activities: [efi-mv-introduce-yourself]
+          why: >-
+            The core spoken practice. Learners answer and then ask the basic identity questions in
+            pairs, then with many classmates in "find someone who". It needs the sentence pattern from
+            before and gives learners an introduction they can now practise for speed.
+        - activities: [efi-mv-fluency-introductions]
+          why: >-
+            Once learners can introduce themselves, the 4/3/2 rounds and quick-fire questions make it
+            automatic rather than effortful. Run it here and repeat it across the unit, as the teaching
+            sequence suggests.
+        - activities: [efi-mv-reading-all-about-me]
+          why: >-
+            Moves learners from single words to connected sentences. They read a short self-introduction
+            for its key details, then treat it as a pattern, which is exactly what the writing activity
+            needs next.
+        - activities: [efi-mv-writing-about-myself]
+          why: >-
+            The written half of the objective. Using the model text and sentence frames, learners move
+            from words to phrases to a few true sentences about themselves. These sentences are the raw
+            material for the identity artifact.
+        - activities: [efi-mv-role-play-meeting-people]
+          why: >-
+            Puts the introduction to work in realistic first meetings, such as meeting a neighbour.
+            Learners adapt a model dialogue and swap roles, so they ask as well as answer. It comes late
+            because it asks them to change the language to fit a new situation.
+        - activities: [efi-mv-class-survey]
+          why: >-
+            The closing task combines speaking, listening and writing in a real information gap:
+            learners ask classmates questions, record the answers and report back. It shows the
+            objective is met in all four skills before learners move to the project.
     furtherDetails:
       concepts:
         - "Grammar focus: the verb \"to be\", subject pronouns, and basic sentence structure (Subject + be + complement)."
@@ -94,6 +194,47 @@ objectives:
       - Connect letters and sounds to meaningful words from their own life.
       - Design a visual or creative artifact that represents who they are.
       - Present basic personal information to peers or a wider audience with growing confidence.
+    activitySequence:
+      rationale: >-
+        The project is the whole objective, so the sequence follows its sittings: plan, make, prepare
+        and share. One step is missing before it. The project asks learners to show their identity and
+        strengths, but nothing in the unit gives them the English for strengths or time to think about
+        what represents them. With that step in place, the order runs from deciding what to show, to
+        making it, to rehearsing it, to sharing it with a real audience and checking what they can now
+        do.
+      steps:
+        - missing:
+            title: "What I am good at: choosing what represents me"
+            need: >-
+              A short activity where learners learn the frames "I am good at…", "I can…" and "I love…",
+              talk in pairs about their strengths, interests and the things that matter to them, and
+              sort them into what they want to show and what they want to keep for themselves. It could
+              use the My Voice key vocabulary and sentence frames and the Model "about me" texts. No
+              activity in the unit teaches strengths language, yet the course says learners express
+              "what they are good at" and the FUS1 evidence asks them to represent their strengths.
+              Without it, the planning prompt in the project is the only moment of reflection, and
+              learners plan with likes and facts alone.
+          why: >-
+            Learners need to know what they want to say about themselves, and have the words for it,
+            before they plan an artifact that says it.
+        - activities: [efi-mv-project-my-name-my-voice]
+          part: "Sitting 1: understand the project and plan"
+          why: >-
+            Learners see an example artifact, then plan which words, pictures and sentences to include,
+            drawing on their writing from the previous objective. They decide what to share and what to
+            keep private.
+        - activities: [efi-mv-project-my-name-my-voice]
+          part: "Sitting 2: make the artifact"
+          why: >-
+            Learners make the artifact, using the Phonics Table for spelling and the sentence frames for
+            their sentences. This is where letters and sounds are connected to meaningful words from
+            their own life, the first "supported to" line.
+        - activities: [efi-mv-project-my-name-my-voice]
+          part: "Sitting 3: prepare and share"
+          why: >-
+            Learners rehearse in pairs, then present at the My Name, My Voice sharing. The artifact and
+            presentation are the evidence for FUS1 and FLC3, and the closing "I can now…" checklist
+            lets learners name their growth across the unit.
     furtherDetails:
       concepts:
         - Authentic project - My Voice, My Name - a personal identity artifact with written and visual components.

@@ -63,7 +63,9 @@ steps:
       Each learner, or team, chooses a personal or community project they can lead or contribute to
       during the course. It can be part of a project in another course. Ask them to test it with two
       questions: can I make real progress in the time I have, and does it matter to someone besides
-      me?
+      me? If learners have already run
+      [Choosing your project](/materials/el-choosing-your-project), skip this step and use the project
+      statement they wrote there.
     keyPrompts:
       - What could you make real progress on in the next few weeks?
       - Who, besides you, would care if this worked?
@@ -175,7 +177,7 @@ objectiveRoles:
     how: >-
       The core planning tool for the objective. Learners identify a project and plan actions that align
       with their moral principles; the dated plan is evidence for FSL2.
-relatedSlugs: [el-weekly-leadership-reflection, el-community-engagement-spectrum, stakeholder-community-mapping, dc-theory-of-change, el-leading-without-authority, el-case-fazle-hasan-abed, el-case-valentino-achak-deng]
+relatedSlugs: [el-weekly-leadership-reflection, el-community-engagement-spectrum, stakeholder-community-mapping, dc-theory-of-change, el-leading-without-authority, el-case-fazle-hasan-abed, el-case-valentino-achak-deng, el-choosing-your-project, el-writing-your-ethical-action-plan]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (Part 9 'Strategic Action Planning for Ethical Leaders', sections 1, 3 and 4)"
   - "Amala GSD Student Workbook - Ethical Leadership (2025) (Part 9 'Create Your Ethical Action Plan')"

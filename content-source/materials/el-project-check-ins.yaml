@@ -1,0 +1,245 @@
+id: el-project-check-ins
+slug: el-project-check-ins
+access: public
+type: activity
+title: "Project check-ins: am I acting on my principles?"
+summary: >-
+  A short recurring session, every week or two while projects run, where learners share one real
+  moment, get peer feedback, hear what the people they lead said, and adjust their plan.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in the same trios each time so learners get to know each other's projects. Run it
+      at the start or end of a regular session. The whole room only comes together for the opening
+      focus and a short close.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well, and fits naturally into regular mentor meetings. The mentor takes the trio's
+      place: asks the clarifying question, names a strength and raises a concern. What is lost is
+      hearing how other learners' projects are going, so share an anonymous example from another
+      learner if you have one.
+  - context: independent
+    how: >-
+      Learners can run check-ins together without an educator, using the focus cards and the record in
+      the learner content, as long as each trio agrees the privacy rule first. A learner completely
+      alone can only do the reflection and the plan change; the peer feedback is lost, so ask them to
+      talk the moment through with one trusted person instead.
+duration: "35-50 min facilitated each time, every 1 or 2 weeks while projects run (4 to 6 check-ins in a course); plus 15-20 min independent time before each to write a reflection entry and ask one person for feedback. Add 10 min to the first check-in to set up trios."
+grouping: Stable trios, with a short whole-group opening and close
+whatLearnersDo:
+  - Before each check-in, write a weekly leadership reflection entry and ask one person you lead for feedback.
+  - Share one real moment from your project with your trio.
+  - Give and receive feedback using the ladder of feedback.
+  - Compare what the people you lead said with how you saw it.
+  - Change one thing in your plan, and record the check-in.
+materialsAndPreparation:
+  - "Learners' [weekly leadership reflection](/materials/el-weekly-leadership-reflection) logs, with at least one entry since the last check-in."
+  - "Learners' dated plans from [Writing your ethical action plan](/materials/el-writing-your-ethical-action-plan), which they will change during the check-in."
+  - "[The ladder of feedback](/materials/el-ladder-of-feedback): the four rungs on the board or on a card for each trio."
+  - "The four focus cards and the check-in record in the learner content. Use the cards in order, A to D, then start again; write the current card on the board."
+  - "The feedback questions in the learner content, which learners use to ask the people they lead. Read them through at the end of the session before each check-in."
+  - "Sensitivity: moments from a project can involve conflict in a family or group, a person who was hurt or left out, or a learner's own mistake. Agree a privacy rule with each trio at the first check-in: describe people by their role (\"a parent\", \"one of the girls\"), never by name, and what is said in the trio stays there. Learners always choose which moment to share, and can share a smaller one. Asking for feedback must never put pressure on a child, an elder or anyone with less power than the learner; they can always say no. If a moment shows someone at risk, follow your safeguarding policy."
+facilitationNotes: >-
+  The one thing to get right is that check-ins are about one real, specific moment, not a progress
+  report. "My project is going well" teaches nobody anything; "I chose the book myself because the
+  girls were late, and two of them stopped talking" gives the trio something to work with. Keep the
+  structure the same every time so learners need no explaining after the first round, and change only
+  the focus card. A stalled or failed project is not a reason to skip a check-in: the moment it
+  stalled is the most useful one to share. The check-in record is what learners will draw on in the
+  [final reflection](/materials/el-final-reflection), so check that every learner has filled in a row
+  before they leave. At the last check-in, give 10 minutes for learners to reread all their rows and
+  mark the two that show their principles most clearly. Short of time: skip the feedback from the
+  people they lead for that round and keep the moment, one rung of feedback each and the plan change
+  (about 25 minutes).
+steps:
+  - title: Open with this round's focus card
+    duration: 3-5 min
+    guidance: |
+      Name the focus card for this round and read its question aloud: A, doing with or doing for?
+      B, who is not in the room? C, what did the people I lead tell me? D, am I on track? Each learner
+      finds the entry in their weekly reflection log that best answers it. At the first check-in only,
+      form trios, agree the privacy rule and explain that the structure will stay the same each time.
+    keyPrompts:
+      - Which moment from the last week or two best answers this card's question?
+    watchOuts:
+      - A learner has written no entry; give them three minutes to write one now from memory, and ask them to write the next one before the next check-in.
+  - title: Share one real moment
+    duration: 10-12 min
+    guidance: |
+      In trios, each learner has three minutes to tell one moment from their project: what happened,
+      what they did, which principle they acted on or did not, and what happened next. Listeners only
+      listen. One learner keeps time, and the role rotates each check-in. Read Imran's moment in the
+      learner content at the first check-in as an example of the right size.
+    keyPrompts:
+      - What exactly did you do or say?
+      - Which of your principles was at stake in that moment?
+    watchOuts:
+      - The moment becomes a report on the whole project; stop them gently and ask for one moment, with who was there and what happened.
+      - A learner names someone or shares something private about another person; remind the trio of the privacy rule and ask them to describe the person by role.
+  - title: Climb the ladder of feedback
+    duration: 10-15 min
+    guidance: |
+      After each moment, the two listeners use [The ladder of feedback](/materials/el-ladder-of-feedback):
+      one asks a clarifying question, one says what they value, then either raises a concern or a
+      suggestion. Swap who does which rung for each learner. The speaker only listens and notes the
+      most useful thing said.
+    keyPrompts:
+      - What is one question that would help you understand what happened?
+      - What did the speaker do that fits their principles?
+      - What might they try differently next time?
+    watchOuts:
+      - Feedback becomes advice about the whole project; bring listeners back to the one moment they heard.
+      - A listener judges the person rather than the action ("you were selfish"); stop them and ask them to name the action and its effect instead.
+  - title: Add what the people you lead said
+    duration: 5-8 min
+    guidance: |
+      Each learner tells the trio, in a sentence or two, what the person they asked said when they used
+      one of the feedback questions. They compare it with how they saw it themselves. On focus card C
+      give this step more time and let learners compare answers across the trio. If someone could not
+      ask anyone, they say who they will ask next time.
+    keyPrompts:
+      - Did their answer surprise you?
+      - Where does their view differ from yours, and whose is closer to what happened?
+    watchOuts:
+      - Every answer reported is praise; ask whether the person they asked might find it hard to criticise them, and whom they could ask next time who would be more honest.
+  - title: Change your plan and record it
+    duration: 5-10 min
+    guidance: |
+      Each learner decides one change to their ethical action plan based on what they heard, writes it
+      on the plan with today's date, and fills in one row of the check-in record. Bring the room
+      together and take one or two changes as examples. Before learners leave, read the feedback
+      questions so they choose one to ask before the next check-in.
+    keyPrompts:
+      - What will you do differently in the next week or two?
+      - Which feedback question will you ask, and whom will you ask?
+    watchOuts:
+      - Learners write "nothing to change"; ask what they would do if the same moment happened again tomorrow, and record that.
+      - Changes are vague ("be more inclusive"); ask for an action with a person and a day.
+closing: >-
+  Say that each row in the check-in record is evidence of a leader watching their own practice and
+  changing it, which is what the final reflection will ask for. Remind learners of the next check-in
+  date and its focus card, and that they need one reflection entry and one piece of feedback from the
+  people they lead before then.
+learnerContent: |
+  **Before each check-in**
+  1. Write at least one entry in your weekly leadership reflection log.
+  2. Ask one person you lead one of the feedback questions below. They can always say no.
+
+  **Feedback questions to ask the people you lead** (choose one each time)
+  - What is one thing I did that helped you?
+  - What is one thing I could do differently?
+  - Did you feel you had a say in what we decided? Why or why not?
+  - Is there anyone who should be part of this who is not?
+  - Is there anything about how I lead that you would not want me to change?
+
+  **The four focus cards** (one each check-in, in order, then start again)
+
+  | Card | Question |
+  |---|---|
+  | A. Doing with or doing for? | When did I decide something for people that I could have decided with them? |
+  | B. Who is not in the room? | Who is missing from my project, and why? Who feels respected and included, and who might not? |
+  | C. What did the people I lead tell me? | What did their feedback show that I did not see myself? |
+  | D. Am I on track? | Which actions in my plan have I done? Which have I not, and why? |
+
+  **In your trio**
+  - Each person tells one moment in 3 minutes: what happened, what I did, which principle was at
+    stake, what happened next.
+  - The listeners use the ladder of feedback: clarify, value, concern, suggest.
+  - Describe people by their role, never by name. What is said in the trio stays in the trio.
+
+  **An example moment: Imran's football sessions**
+
+  "On Saturday I was choosing teams for the younger boys. I picked my cousin's friends first because
+  I knew they were good. A new boy was picked last and left before the end. My principle is 'everyone
+  plays and everyone matters', and I did not act on it. Next time I will let the boys count off into
+  teams."
+
+  **My check-in record**
+
+  | | |
+  |---|---|
+  | Check-in 1: date and focus card | |
+  | The moment I shared, and the principle at stake | |
+  | The most useful feedback from my trio | |
+  | What the person I lead said | |
+  | What I changed in my plan | |
+
+  | | |
+  |---|---|
+  | Check-in 2: date and focus card | |
+  | The moment I shared, and the principle at stake | |
+  | The most useful feedback from my trio | |
+  | What the person I lead said | |
+  | What I changed in my plan | |
+
+  | | |
+  |---|---|
+  | Check-in 3: date and focus card | |
+  | The moment I shared, and the principle at stake | |
+  | The most useful feedback from my trio | |
+  | What the person I lead said | |
+  | What I changed in my plan | |
+
+  | | |
+  |---|---|
+  | Check-in 4: date and focus card | |
+  | The moment I shared, and the principle at stake | |
+  | The most useful feedback from my trio | |
+  | What the person I lead said | |
+  | What I changed in my plan | |
+
+  Copy the table for more check-ins. At the end of your project, reread every record and mark the two
+  moments that show most clearly how acting on your principles changed what happened. Use them in
+  your final reflection.
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Learners watch how their own choices shape their project while it is still running and decide
+    what to change, so they steer both their growth as leaders and what the project does for the
+    people in it.
+principlesForegrounded: [feedback-and-data, safe-spaces]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      Each check-in combines the learner's own log, the trio's feedback and the views of the people
+      they lead, and ends with a dated change to the plan, so evidence is used to change practice.
+  - principle: safe-spaces
+    how: >-
+      Stable trios, a privacy rule that names people only by role, and a free choice of which moment to
+      share make it safe to talk about real mistakes in front of peers.
+competencyCodes: [FLC1, FLC2, FSL2]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      Learners name the principle at stake in a real project moment and what they will do differently;
+      across several check-ins the record shows whether they act on their principles consistently.
+  - code: FLC2
+    how: >-
+      Focus card B and the feedback questions ask who feels respected and included and who is missing,
+      using the views of the people the learner leads.
+  - code: FSL2
+    how: >-
+      Focus card D and the dated plan changes track which milestones learners have met and how they
+      adjust when they fall behind.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Carries the long stretch while learners carry out their projects: they apply actions that align
+      with their principles, monitor how acting on them affects what happens, and build the check-in
+      record the final reflection draws on.
+relatedSlugs: [el-weekly-leadership-reflection, el-ladder-of-feedback, el-writing-your-ethical-action-plan, el-ethical-action-plan, el-final-reflection, el-leaders-and-mistakes, el-community-engagement-spectrum]
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (objective 2 activity ideas: learners gather feedback from peers or community members on their leadership approach; reflection logs as a final product)"
+  - "Written by Amala, December 2026, to fill a gap in the Ethical Leadership activity sequence"
+provenanceNote: >-
+  The planner asks learners to gather feedback on their leadership and keep reflection logs while
+  they carry out a project, but has no session that structures that stretch. Written by Amala in
+  December 2026. The focus cards, feedback questions and check-in record are Amala's; the example of
+  Imran is invented. The routine uses the existing weekly leadership reflection and ladder of
+  feedback rather than repeating them.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026, building on Amala's own 2025 planner and existing bank materials. The example is invented."

@@ -70,6 +70,52 @@ objectives:
       - Identify possible project ideas and evaluate which are most meaningful and realistic.
       - Define a clear and purposeful focus for their PIP.
       - Articulate why this focus is important and what they hope to achieve or learn through it.
+    activitySequence:
+      rationale: >-
+        The sequence opens the field wide and then narrows it to one focus. Learners first meet the PIP
+        and its freedoms, then look inward at their own strengths and hopes, then outward at what needs
+        changing around them, then weigh the ideas they have gathered, and finally fix one focus in a
+        written plan. Self comes before community because a focus learners do not care about will not
+        carry them through a long project. The weighing step comes before the plan because a plan
+        should record a choice, not stand in for making one.
+      steps:
+        - activities: [pip-introduction-to-students]
+          why: >-
+            Opens the objective and the PIP. Learners hear what is free and what is required, see the
+            shapes a PIP can take, and start a first mind map, so the reflection that follows has a
+            purpose.
+        - activities: [pip-strengths-and-growth-reflection]
+          why: >-
+            Looks inward first. Learners map what they know, can do and value, and where they want to
+            grow, which gives them a first set of ideas tied to their own purpose.
+        - activities: [ypar-community-superhero]
+          why: >-
+            Turns outward in a light, visual way. Designing a hero for their community surfaces what
+            learners think needs changing there and what it would take, before they are asked to list
+            challenges directly.
+        - activities: [pip-challenges-brainstorm]
+          why: >-
+            Widens the outward look to personal, community and global challenges, and has learners pick
+            the ones they care about and could realistically act on. It follows the superhero because
+            the hero's tool belt often names the challenges learners then write down.
+        - missing:
+            title: "Weighing your ideas: meaningful, realistic and responsible"
+            need: >-
+              An activity where learners put their ideas from the strengths reflection and the challenges
+              brainstorm side by side and test each one: does it matter to me, can I do it in the time,
+              who and what could help me, and is it safe and appropriate in my context? The Examples of
+              student PIP journeys give models of well-sized projects, and a peer or mentor discussion
+              helps learners choose. At present learners go straight from lists of ideas to writing a
+              plan, so the third "supported to" line (evaluate which ideas are most meaningful and
+              realistic) is only touched on, and the FR1 and FLC1 evidence (identifying resources,
+              checking the focus is responsible) has no activity.
+          why: >-
+            Learners need to choose between ideas on purpose before they write one down as their plan.
+        - activities: [pip-planning-template]
+          why: >-
+            Fixes the chosen focus in writing: what the project is about, why it matters to the learner
+            and what they hope to achieve. The mentor feedback loop tests whether the focus is the right
+            size, and the plan becomes the first PIP submission.
     furtherDetails:
       concepts: []
       activities:
@@ -116,6 +162,46 @@ objectives:
       - Select one or more approaches to take forward.
       - Plan specific steps, timelines, and resources required for implementation.
       - Identify potential challenges and ways to address them.
+    activitySequence:
+      rationale: >-
+        The sequence moves from many possible approaches, to one chosen approach, to a plan detailed
+        enough to act on. Learners arrive from their investigation with a clearer picture of their focus
+        but often with only one idea of what to do about it. They need to generate and compare options
+        first, then record the chosen one in their PIP plan and test it with a mentor, then break it
+        into steps, timings, resources and risks. Only one activity is linked here, so most of this
+        objective is currently unsupported.
+      steps:
+        - missing:
+            title: "Ways forward: generating and weighing approaches"
+            need: >-
+              An activity where learners use what they found in their investigation to generate several
+              possible approaches, then compare them for feasibility and likely impact (for example on a
+              simple effort and impact grid) and choose one or more to take forward. The Examples of
+              student PIP journeys show how different approaches can serve the same kind of focus, and
+              the options stage of the mentor check-ins (Running PIP mentor check-ins with the GROW model)
+              can follow it up one to one. Nothing in the bank has learners generate or compare options,
+              so the first three "supported to" lines are not met and the FSI2 and FPS1 evidence has no
+              source.
+          why: >-
+            Learners cannot select an approach on purpose until they have more than one to choose from.
+        - activities: [pip-planning-template]
+          part: "Revisit: update the plan with the chosen approach"
+          why: >-
+            Learners return to the plan they wrote in objective 1 and update its current understanding,
+            intended outcome and next steps in light of their investigation and chosen approach. The
+            mentor's written feedback tests whether the outcome is now realistic.
+        - missing:
+            title: "From plan to action: steps, timeline, resources and risks"
+            need: >-
+              An activity where learners break their plan into dated steps, list the people, materials and
+              money each step needs, and name what could go wrong (including risks to other people) and
+              what they would do about it, before peer or mentor feedback. The PIP plan's six fields stop
+              at "next steps", so the fourth and fifth "supported to" lines (plan steps, timelines and
+              resources; identify challenges) have no activity, and the FR2 and FLC1 evidence (using
+              resources well, designing the approach safely) has no source.
+          why: >-
+            A plan with an outcome but no steps, resources or risks is not yet something a learner can
+            act on in objective 4.
     furtherDetails:
       concepts: []
       activities:
@@ -161,6 +247,41 @@ objectives:
       - Evaluate how effectively their approach met their aims or contributed to their learning or community.
       - Identify strengths, challenges, and areas for future growth.
       - Communicate their journey and insights clearly and authentically through their presentation, reflection, and artefact.
+    activitySequence:
+      rationale: >-
+        The sequence moves from evaluating the project to communicating it. Learners write their
+        reflection first, because judging honestly what worked and what they learned tells them which
+        story is worth telling. The artefact comes next, chosen to show the action and its results.
+        The presentation draws on both, so it is prepared last. The sequence then needs a final step
+        where learners actually present to a real audience and talk about their growth, which no
+        activity yet covers.
+      steps:
+        - activities: [pip-preparing-your-reflection]
+          why: >-
+            Learners look back over the whole project and judge, with evidence, how well their approach
+            worked and what they would do differently. This evaluation is the base for everything they
+            then communicate.
+        - activities: [pip-preparing-your-artefact]
+          why: >-
+            With the reflection done, learners know what the project achieved, so they can choose the one
+            piece of work that best shows it and prepare it to stand on its own.
+        - activities: [pip-preparing-your-presentation]
+          why: >-
+            Comes last because the presentation tells the story that the reflection and artefact have
+            made clear. Learners shape it to the time and rehearse it with feedback.
+        - missing:
+            title: "Presentation day: presenting to a real audience and naming next steps"
+            need: >-
+              The event itself, and the conversation after it. Learners present to an authentic audience,
+              are responded to using the PIP presentation assessment rubric, and then meet a mentor or peer
+              group to celebrate, name their strengths and areas for future growth, and say how the PIP
+              feeds their next step in education, work or community life. At present the sequence stops
+              at rehearsal, so the communication is never delivered within an activity, the third
+              "supported to" line (areas for future growth) has no clear home, and the ASL4 evidence
+              (using the PIP to advance pathways) has no source.
+          why: >-
+            Communicating to others is the point of the objective, and the review afterwards turns the
+            finished project into a next step.
     furtherDetails:
       concepts: []
       activities:

@@ -46,6 +46,94 @@ objectives:
       - Analyse contextual opportunities and constraints.
       - Revisit and refine their pathway choices over time.
       - Apply to pathway opportunities.
+    activitySequence:
+      rationale: >-
+        The sequence moves from the learner, to the range of pathways, to real opportunities, to
+        applying, and then back round again. Learners start with what matters to them, what they want
+        and what their circumstances are, because without that they cannot tell a realistic opportunity
+        from an ambitious one. Only then do they widen their view of what a pathway can be, narrow to a
+        focus, and build a way to find real openings. Prioritising comes before applying so effort goes
+        to a balanced few. Applying moves from a plan, to a practice run, to a real application, and a
+        regular check-in closes the loop so choices are revisited over time, not made once.
+      steps:
+        - activities: [pathways-finding-your-purpose]
+          why: >-
+            Opens with the deepest question: what matters to the learner and what they want to
+            contribute. It comes first because ambitions and opportunities only make sense measured
+            against it, and the Ikigai prompts give learners a language for it they reuse later.
+        - activities: [pathways-outlining-ambitions]
+          why: >-
+            Turns a sense of purpose into short-term and long-term ambitions written in the Pathways
+            Journal. Comparing with peers also surfaces the first opportunities, which later steps sort
+            and test.
+        - activities: [pathways-understanding-the-challenge]
+          why: >-
+            Learners map their strengths, constraints, obligations and context against the ambitions
+            they have just written. This is what lets them judge later which opportunities are
+            realistic and which are a stretch, and it comes before the search so the search is shaped
+            by their real circumstances.
+        - activities: [pathways-types-of-pathways]
+          why: >-
+            Widens what learners count as a pathway beyond the few routes they already know. It comes
+            after the self-mapping so learners can hold each category up against their own ambitions
+            and constraints, rather than browsing at random.
+        - missing:
+            title: "Pathway journeys: hearing how people here got where they are"
+            need: >-
+              An activity where learners hear or gather the real pathway stories of people in their own
+              context, through a guest speaker, an alumni panel or short interviews with community
+              members, and note the routes, setbacks, constraints and supports in each. The bank has a
+              guest conversation format in Meet a social entrepreneur and alumni stories in the When
+              plans change case study, but nothing on pathways journeys. Without it, learners know the
+              categories but not how they play out locally, and the "analyse contextual opportunities
+              and constraints" line rests on their own circumstances alone.
+          why: >-
+            Categories are abstract. Real journeys from people in the same context show which routes are
+            open in practice, what got in the way, and that pathways rarely run straight, before
+            learners narrow to a focus of their own.
+        - activities: [pathways-exploring-a-career-focus]
+          why: >-
+            With a wide view and real examples behind them, learners connect their interests and
+            strengths to real roles and find out what one involves day to day. The focus is a
+            direction to explore, and it gives the search that follows a target.
+        - activities: [pathways-strategy-for-identifying-opportunities]
+          why: >-
+            Learners build a repeatable search routine, using tools such as the Pathways Opportunity
+            Database, and put it straight to work by logging real opportunities. It needs the focus
+            from the step before, and it produces the long list that the next step sorts.
+        - activities: [pathways-prioritising-pathway-opportunities]
+          why: >-
+            Turns the long list into a shortlist sorted into realistic, ambitious and wildcard. This is
+            where the balance the objective asks for is made deliberate, and the recorded next steps
+            are the start of taking action.
+        - activities: [pathways-applying-for-opportunities]
+          why: >-
+            Learners research how applications work and build a checklist for applying well, then turn
+            it into a dated application plan for their shortlist. It comes before any application so
+            learners know what applying well involves before they try it.
+        - activities: [pathways-applying-practice-run]
+          why: >-
+            A full practice application to one of the Example opportunities, with feedback and a
+            conversation about rejection, so the first application that matters is not the first
+            attempt. It works best once learners have drafted their CV and statements in objective 3.
+        - activities: [pathways-applying-student-choice]
+          why: >-
+            The objective put into practice: learners choose a real opportunity from their shortlist,
+            meet its actual requirements, get peer feedback, and submit it or set a dated plan. This
+            is the main evidence for the objective.
+        - missing:
+            title: "Pathway check-in: revisit and refine your plan"
+            need: >-
+              A short, repeatable check-in, run each term or after an application result, where
+              learners reread their purpose, ambitions, circumstances and shortlist in the Pathways
+              Journal, note what has changed (a result, a new opportunity, a closed door), update their
+              shortlist and plan, and talk it through with a peer or mentor. Nothing in the bank does
+              this, so the "revisit and refine their pathway choices over time" line is unmet, and
+              there is no planned moment for the adaptable thinking (FPS1) the objective looks for.
+          why: >-
+            The course is spread across the whole programme and circumstances change. Coming after a
+            real application, this step lets learners act on what happened, and it can be repeated as
+            often as the programme allows.
     furtherDetails:            # raw seeds → future concepts/tools/activities (NOT yet authored materials)
       concepts: []
       activities:
@@ -70,6 +158,50 @@ objectives:
       - Compare these requirements with their current skillset to identify gaps.
       - Set realistic and ambitious goals for developing pathway-specific skills.
       - Engage in targeted practice and learning to build those skills over time.
+    activitySequence:
+      rationale: >-
+        The sequence moves from finding out what a pathway requires, to seeing the gap between that and
+        where the learner is now, to planning how to close it, to doing the practice over time.
+        Research comes first because a learner cannot see a gap until they know the target. The two
+        existing activities cover research and gap-spotting well, but nothing yet turns the gap into
+        goals or supports the practice that follows, so the sequence ends with two missing steps.
+      steps:
+        - activities: [pathways-requirements-for-accessing-pathways]
+          why: >-
+            Opens the objective. Learners research one opportunity's qualifications, documents,
+            deadlines, language level and cost, then map them against where they are now. The gap
+            becomes a concrete checklist, which every later step works from.
+        - activities: [pathways-applying-for-opportunities]
+          why: >-
+            Widens the research across different kinds of opportunity, so learners see that the
+            documents, skills and steps expected vary by pathway. It follows the single deep example so
+            learners have a method to compare against.
+        - missing:
+            title: "Skill development plan: goals and milestones for closing your gaps"
+            need: >-
+              An activity where learners take the gaps from their requirements map, choose the two or
+              three that matter most, and write realistic and ambitious goals with milestones, the
+              resources they will use and who will support them, in the Pathways Journal. The bank has
+              the parts in Agency in Learning (What makes a good learning goal, Setting your learning
+              goals, Making an action plan) but nothing applies them to pathway skills. Without it, the
+              "set realistic and ambitious goals for developing pathway-specific skills" line is unmet
+              and learners are left with a list of gaps and no plan.
+          why: >-
+            A gap list only helps if it becomes a plan. This step needs the gaps from the two steps
+            before, and gives the practice that follows a clear target.
+        - missing:
+            title: "Skills log: targeted practice and progress check-ins"
+            need: >-
+              A running activity where learners do the practice their plan names (a short course, a
+              project, tutorials, practice tasks), record it in a skills log, get feedback from a
+              mentor or peer, and review progress against their milestones at set points. Agency in
+              Learning has Keeping a learning journal, Seeking and using feedback and Finding help and
+              resources to learn, which could be adapted. Without it, the "engage in targeted practice
+              and learning over time" line is unmet, and there is no evidence of the continuous
+              learning (FSL3) and use of feedback (ASL1) the objective looks for.
+          why: >-
+            The objective is about working purposefully over time, not one session. This step comes
+            last because it runs from the plan onwards for as long as the course lasts.
     furtherDetails:
       concepts: []
       activities:
@@ -94,6 +226,78 @@ objectives:
       - Use appropriate referencing to acknowledge others' ideas.
       - Summarise and synthesise information from academic and non-academic texts.
       - Apply feedback to improve their work and communication.
+    activitySequence:
+      rationale: >-
+        The sequence runs two strands, written then spoken, each building from the simplest piece to
+        the most demanding. The written strand starts with the CV because every other document draws
+        on it, adds references, then moves to the personal statement and the cover letter, which ask
+        learners to argue for themselves. An academic task follows, because working with other people's
+        ideas is a different written skill from presenting your own. The spoken strand prepares the
+        three parts of an interview one at a time, then puts them together in a mock interview. Every
+        activity includes a feedback round, so applying feedback runs through the whole sequence.
+      steps:
+        - activities: [pathways-producing-a-cv]
+          why: >-
+            The foundation document. Learners draft a CV that presents their strengths and experience
+            and revise it after feedback, and it becomes the raw material for every later document and
+            interview answer.
+        - activities: [pathways-identifying-your-references]
+          why: >-
+            Short and practical, and it sits naturally beside the CV, which often names referees.
+            Learners choose three people who can vouch for them and plan a polite ask, early enough for
+            referees to be ready when applications are due.
+        - activities: [pathways-producing-a-personal-statement]
+          why: >-
+            Moves from listing experience to telling a story: learners link their motivation to one
+            specific opportunity. It comes after the CV because the statement draws on the experience
+            the CV has already gathered.
+        - activities: [pathways-producing-cover-letters]
+          why: >-
+            The most demanding of the documents: learners match their strengths to what one real
+            opportunity asks for and build a tight argument. It follows the personal statement so
+            learners can compress and tailor a story they have already written.
+        - missing:
+            title: "A short academic task: summarise, synthesise and reference sources"
+            need: >-
+              An activity where learners get a short brief with explicit criteria, read two or three
+              texts on a pathway-related topic (for example a university programme page, a news
+              article and a short report), summarise each, write a short piece that brings them
+              together, and reference them correctly using the Referencing your sources tool, then
+              revise after feedback. Nothing in this course does this, so three "supported to" lines
+              are unmet: completing tasks to a high standard from instructions, using referencing, and
+              summarising and synthesising texts. Learners heading to further education would meet
+              these demands with no practice.
+          why: >-
+            The documents so far are about the learner. This step turns to working with other people's
+            ideas, which further education and many jobs expect, and it closes the written strand
+            before the spoken one begins.
+        - activities: [pathways-interview-tell-me-about-yourself]
+          why: >-
+            Opens the spoken strand with the usual first question. The past-present-future answer
+            draws directly on the CV and personal statement, so it comes after them.
+        - activities: [pathways-interview-star-method]
+          why: >-
+            Moves from one prepared opener to a method for answering any question about experience.
+            It needs the stories learners have already surfaced in their documents and opener.
+        - activities: [pathways-interview-questions-for-them]
+          why: >-
+            Covers the end of the interview, and reframes it as a two-way conversation. It comes last
+            of the three because it asks learners to judge the opportunity, which is easier once they
+            feel ready to answer for themselves.
+        - missing:
+            title: "Mock interview: putting the whole interview together"
+            need: >-
+              An activity where each learner takes part in a full mock interview for a real or example
+              opportunity (using the Example opportunities and the question lists in Interview
+              examples), with a peer, mentor or visitor as interviewer, answering the opener, two or
+              three STAR questions and closing with their own questions, then getting structured
+              feedback and setting one thing to improve. Each interview activity practises one part on
+              its own, so learners never answer under realistic pressure, and the verbal half of the
+              first "supported to" line has no assessable performance.
+          why: >-
+            Parts practised separately do not make an interview. This step joins them, shows learners
+            how they perform under pressure, and gives evidence of verbal communication and of applying
+            feedback.
     furtherDetails:
       concepts: []
       activities:
@@ -116,6 +320,55 @@ objectives:
       - Explore strategies for accessing and making effective use of resources.
       - Develop and sustain networks that provide guidance, feedback, and opportunities.
       - Make positive contributions to their networks in order to strengthen relationships.
+    activitySequence:
+      rationale: >-
+        The sequence moves from mapping where help and opportunity come from, to the people who already
+        know the learner, to reaching new people, to using what those contacts offer, to giving back.
+        Mapping comes first because learners cannot use a network they have not noticed. People who
+        already know the learner come before strangers because asking them is less exposed and teaches
+        how to ask well. The two missing steps sit at the end, where the existing activities stop at a
+        plan for outreach and do not reach a real conversation or a lasting relationship.
+      steps:
+        - activities: [pathways-strategy-for-identifying-opportunities]
+          why: >-
+            Learners map where opportunities actually come from, including people they know,
+            organisations, community notice boards and the Pathways Opportunity Database. This is the
+            first inventory of the formal and informal resources the objective asks them to value and
+            use.
+        - activities: [pathways-identifying-your-references]
+          why: >-
+            Narrows the map to three people who know the learner well enough to vouch for them, and
+            teaches how to ask and what to give a referee. It is the safest first use of a network,
+            before learners approach people they do not know.
+        - activities: [pathways-networking-and-personal-pitch]
+          why: >-
+            Extends the network to new people. Learners write and test a short pitch and plan one real,
+            respectful piece of outreach. It needs the map from the first step to know who to reach.
+        - missing:
+            title: "Learning from a contact: a mentor or alumni conversation"
+            need: >-
+              An activity where learners carry out the outreach they planned, hold a short conversation
+              with a mentor, alumnus or community member about their pathway, prepare questions
+              beforehand, and record what advice they will act on and what resource or introduction
+              came from it. The bank has the parts in other courses (Finding a mentor and the Meet a
+              social entrepreneur guest format) but nothing for pathways. Without it, the outreach stays
+              a plan, and the "explore strategies for accessing and making effective use of resources"
+              line and the use of feedback from contacts (ASL1) are unmet.
+          why: >-
+            A pitch and an outreach plan are only useful if they lead to a real conversation. This step
+            follows the pitch directly and turns a contact into advice and resources the learner uses.
+        - missing:
+            title: "Giving back: sustaining and contributing to your network"
+            need: >-
+              An activity where learners plan and make one contribution to their network (sharing an
+              opportunity by adding it to the Pathways Opportunity Database, peer support, thanking and
+              updating a contact, volunteering), set a simple routine for keeping in touch, and later
+              reflect on how they used and contributed to their resources and networks. Nothing in the
+              bank does this, so the "develop and sustain networks" and "make positive contributions to
+              their networks" lines are unmet, and there is no evidence for ALC2.
+          why: >-
+            Networks last when they work both ways. This comes last because learners need a network
+            they have used before they can sustain it and give back to it.
     furtherDetails:
       concepts: []
       activities:
@@ -140,6 +393,50 @@ objectives:
       - Refine and present their work using formats appropriate for pathway providers.
       - Tailor portfolio content to different audiences and opportunities.
       - Reflect on the value of each piece of evidence in relation to their goals.
+    activitySequence:
+      rationale: >-
+        The sequence moves from producing evidence, to gathering it over time, to curating it into a
+        portfolio, to presenting a version of it to a real audience. The CV comes first because it is
+        the core document most portfolios hold. Gathering comes before curating because learners can
+        only choose strong evidence from a pool they have kept. The portfolio activity covers selection,
+        building, tailoring and feedback well, but nothing yet keeps evidence across the programme or has
+        learners present the portfolio to someone who matters, so the sequence has a missing step on
+        each side of it.
+      steps:
+        - activities: [pathways-producing-a-cv]
+          why: >-
+            Produces the first core document. The reviewed CV, saved in the Pathways Journal, is ready
+            to go into the portfolio and to be adapted for a particular provider.
+        - missing:
+            title: "Keeping your evidence: a running evidence log"
+            need: >-
+              An activity, started early in the programme and revisited, where learners collect and log
+              possible evidence as they go (project work and products from other courses, certificates,
+              the personal statement and cover letter from objective 3, photos of practical or
+              community work), with a line on what each shows, in the Pathways Journal. Nothing in the
+              bank does this. Without it, the portfolio activity's selection step has learners recall
+              evidence from memory in 15 to 20 minutes, strong work gets lost, and the growth over time
+              that FSL3 looks for is hard to show.
+          why: >-
+            Curation is choosing from a pool. This step builds the pool across the programme so that
+            when learners reach the portfolio there is real evidence to choose from.
+        - activities: [pathways-producing-a-portfolio]
+          why: >-
+            The objective's main activity. Learners select evidence and say why each piece belongs,
+            build the portfolio, tailor its format to different audiences and revise it after feedback.
+            It needs the CV and the evidence log from before.
+        - missing:
+            title: "Presenting your portfolio to a pathway audience"
+            need: >-
+              An activity where each learner tailors their portfolio to one real opportunity from their
+              shortlist and presents it to a mentor, alumnus or visiting provider, explaining why each
+              piece is there and how it fits their goals, then revises it from the feedback, and
+              revisits it after a real application result. The portfolio activity tailors in principle
+              and reviews in pairs, but the objective asks learners to present, and nothing has them do
+              it for a real audience or respond to rejection and reapply, which AR3 looks for.
+          why: >-
+            A portfolio is for someone. Presenting it to a real audience tests the tailoring and the
+            reasons for each piece, and gives the strongest evidence for the objective.
     furtherDetails:
       concepts: []
       activities:

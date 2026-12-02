@@ -61,6 +61,67 @@ objectives:
       - Explore the usefulness of understanding social and cognitive psychology in building more constructive relationships with people who have differing beliefs and/or backgrounds.
       - Identify and apply shared values and strategies that support trust and cooperation across difference.
       - Reflect on how personal assumptions or social factors can influence communication and connection.
+    activitySequence:
+      rationale: >-
+        The sequence moves from noticing the assumptions learners already carry, to understanding why
+        people form them, to listening across a real difference, to disagreeing well, to showing what
+        works. Assumptions come first because they are what gets in the way of every later step, and
+        seeing them in their own words makes the explanations that follow land. Listening comes before
+        disagreement because learners need to understand someone before they can disagree with them
+        respectfully. Only two activities exist, so three missing steps fill the holes between them.
+      steps:
+        - activities: [ypar-busting-stereotypes]
+          why: >-
+            Learners list what men and women are like without thinking, then examine what those lists
+            do to real people, closing on stereotype threat. It opens the objective because it shows
+            learners their own assumptions at work, which is the reflection the last "supported to"
+            line asks for.
+        - missing:
+            title: "Why we sort people: the brain and the psychology of us and them"
+            need: >-
+              An activity where learners meet a few key ideas from social neuroscience (mirror neurons
+              and empathy, oxytocin and trust, the reward of cooperation) and from social and cognitive
+              psychology (in-group and out-group bias, attribution, the contact hypothesis), test each
+              against their own stereotype lists and experience, and say how it could help them build
+              better relationships. The bank has glossary entries for Bias, Othering, Social identity,
+              Prejudice and Empathy, and the Stereotype threat concept, but no activity that uses
+              them. Without it, the two "explore the usefulness of" lines are unmet.
+          why: >-
+            Having just seen their own assumptions, learners are ready to ask why people form them. The
+            ideas also give them a reason to practise listening and contact in the steps that follow.
+        - activities: [ypar-what-were-you-like-at-fifteen]
+          why: >-
+            Learners practise listening and perspective-taking across a real difference, age: ten
+            minutes each way, reporting their partner's story rather than their own, and ending with a
+            list of common ground. It comes after the input so learners can see contact and empathy at
+            work, and the common-ground list is a first go at shared values.
+        - missing:
+            title: "Disagreeing well: nonviolent communication role-plays"
+            need: >-
+              A role-play activity where learners take a disagreement between people of different
+              beliefs or backgrounds and practise it using nonviolent communication (observation,
+              feeling, need, request), swapping roles and getting feedback. The Non-violent
+              communication glossary entry gives the model, and the Apple arguments positions could
+              supply low-stakes disagreements to warm up on. Without it, the "communicate respectfully
+              and clearly, especially during disagreement" line is unmet, and learners only ever listen
+              in agreement.
+          why: >-
+            Listening is easier when nobody disagrees. This step tests the listening from the step
+            before when there is real tension, which is where relationships across difference are won
+            or lost.
+        - missing:
+            title: "What works: a guide or skit on constructive dialogue"
+            need: >-
+              An activity where learners analyse a real example of cooperation or dialogue between
+              people or groups with differing beliefs, pull out the shared values and strategies that
+              built trust, and turn them into a short guide, infographic or skit that shows effective
+              listening and constructive dialogue. Nothing in the bank does this, so the "identify and
+              apply shared values and strategies that support trust and cooperation" line is unmet and
+              the objective has no product to assess for FLC2, FLC3 and FUS2.
+          why: >-
+            The product comes last, so learners can draw on everything before it: their own
+            assumptions, the ideas behind them, listening and disagreeing well. It is the evidence for
+            the objective.
     furtherDetails:
       concepts:
         - Social neuroscience concepts such as mirror neurons and empathy, oxytocin and trust, and the brain's reward response to cooperation, to understand how connection is built.

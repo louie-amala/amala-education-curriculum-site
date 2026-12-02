@@ -80,6 +80,69 @@ objectives:
       - Reflect on past learning experiences - what has helped them learn and what has held them back.
       - Recognise the conditions, habits, and strategies that support their own learning.
       - Articulate what they want to grow in and why it matters to them.
+    activitySequence:
+      rationale: >-
+        The sequence moves from how learners think about ability, to how they learn, to what they are
+        good at and want to grow in, to what matters to them and the life they are working with, and
+        ends by pulling it all into one learner profile. Growth mindset comes first because an honest
+        look at weaknesses only feels safe once learners believe abilities can grow. The learning
+        habits and strengths come before purpose because learners need to know where they are now
+        before asking where they want to go. The circumstances come last before the profile so that
+        what learners want is checked against what their life allows, and the goals in objective 2
+        start from a picture that is both honest and hopeful.
+      steps:
+        - activities: [ail-growth-mindset]
+          why: >-
+            Sets the frame for everything after it: ability grows with effort, strategy and help. It
+            comes first so that naming struggles and areas to grow in the next activities reads as
+            "not yet" rather than "cannot".
+        - activities: [ail-how-you-learn-best]
+          why: >-
+            Learners look back at a past success and a past struggle and name the conditions, people
+            and habits that help or hinder them. It builds on the growth activity's memory of
+            improving at something hard, and the conditions it names are carried into the goals and
+            plans set later.
+        - activities: [ail-strengths-and-areas-to-grow]
+          why: >-
+            Turns self-knowledge into a choice: learners map their strengths and areas to grow, add
+            what peers notice, and pick where to build and where to grow. It follows the learning
+            habits activity so that areas to grow can include habits, not only subjects.
+        - activities: [dc-design-thinking-mindsets, dc-design-thinking-self-assessment]
+          why: >-
+            A second, more concrete lens on habits: learners compare five design thinking mindsets
+            with their own past projects, then rate how often they use each and set one small step.
+            Run the two together, the reading before the self-assessment. They suit cohorts also
+            doing the Research Project design challenge; elsewhere they can be skipped without
+            breaking the sequence.
+        - activities: [pathways-finding-your-purpose]
+          why: >-
+            Moves from how learners learn to why: using the Ikigai prompts, they explore what matters
+            to them and what they want to contribute. This is the "why it matters" half of the last
+            "supported to" line, and it needs the strengths work first so purpose rests on what
+            learners already know about themselves.
+        - activities: [pathways-exploring-a-career-focus]
+          why: >-
+            Gives purpose a direction by matching interests and strengths to real roles. It follows
+            purpose because a field only makes sense to explore once learners know what they care
+            about, and it gives goals in objective 2 something concrete to point towards.
+        - activities: [pathways-understanding-the-challenge]
+          why: >-
+            Learners map their constraints, obligations and context, and name how each will shape
+            what they pursue. It comes after purpose and career focus so hopes are set first and then
+            made realistic, rather than cut down before they are voiced.
+        - missing:
+            title: "Your learner profile: pulling it together"
+            need: >-
+              An activity where each learner gathers what the earlier activities produced (their
+              conditions for learning, strengths and areas to grow, purpose, career focus and
+              circumstances) into one learner profile, drawn, spoken or written, and ends with a
+              statement of what they want to grow in and why. A mentor or peer checks it with them. At
+              present the pieces sit in two different journals and nothing joins them, so the learner
+              profile named as this objective's evidence never exists as one artefact, and the last
+              "supported to" line is only met in fragments.
+          why: >-
+            Learners need one clear picture of themselves to carry into goal setting. Without it,
+            objective 2 starts from scattered notes rather than a considered starting point.
     furtherDetails:
       concepts:
         - Self-awareness as the starting point for self-directed learning.
@@ -107,6 +170,40 @@ objectives:
       - Write goals that are specific, realistic, and achievable within the course.
       - Connect their goals to what matters to them and to the future they are building.
       - Break a larger goal into smaller, trackable milestones.
+    activitySequence:
+      rationale: >-
+        The sequence moves from broad ambitions, to the tests that make a goal clear, to writing goals
+        with milestones, to using that skill on a real choice between opportunities. Ambitions come
+        first because a goal has to grow out of something the learner actually wants, and the
+        profile from objective 1 feeds straight into them. The tests come before drafting so learners
+        can judge their own goals rather than wait for the facilitator to judge them. Prioritising
+        opportunities comes last because it applies goal setting to a real decision once the skill is
+        in place.
+      steps:
+        - activities: [pathways-outlining-ambitions]
+          why: >-
+            Learners set out short-term and long-term ambitions and compare them with peers. It opens
+            the objective by turning what they learned about themselves into broad hopes, and the
+            split between short and long term is what lets them pick a goal reachable within the
+            course while keeping the bigger dream in view.
+        - activities: [ail-what-makes-a-good-goal]
+          why: >-
+            Learners learn four tests of a good goal (specific, achievable, meaningful, time-bound) and
+            practise on the Example goals to judge, with answers and a worked rewrite. They need this
+            judgement before they write their own goals, so they can tell a vague wish from a clear
+            goal and fix a weak one.
+        - activities: [ail-setting-your-goals]
+          why: >-
+            The main activity: learners draft one or two goals that matter to them, break each into
+            two or three milestones and sharpen them with a partner. It comes after the tests so the
+            drafts are judged as they are written, and the goals and milestones in the journal are
+            this objective's evidence.
+        - activities: [pathways-prioritising-pathway-opportunities]
+          why: >-
+            Applies goal setting to a real decision: learners sort opportunities into realistic,
+            ambitious and wildcard and choose a balanced few with next steps. It comes last because it
+            needs both the goal-setting skill and a list of opportunities, which learners build in the
+            Pathways course; where they have no such list yet, it can wait until they do.
     furtherDetails:
       concepts:
         - What makes a goal clear and achievable (e.g. specific, time-bound, within reach).
@@ -134,6 +231,45 @@ objectives:
       - Identify resources, people, and learning experiences that support the goal.
       - Manage their time and priorities to make consistent progress.
       - Take deliberate action between sessions, not only during them.
+    activitySequence:
+      rationale: >-
+        The sequence moves from a plan on paper, to the help the plan needs, to a week the plan can
+        fit into, and then into a regular routine of acting and checking. The plan comes first because
+        learners cannot find help or time for steps they have not named. Help comes next because the
+        plan says what each step needs, and the people and resources map answers that. Time comes after
+        both so the first step is fitted into a real week. A recurring check-in is needed last, because
+        each activity ends with a commitment and the objective is about keeping those commitments
+        between sessions.
+      steps:
+        - activities: [ail-making-an-action-plan]
+          why: >-
+            Learners turn one goal from objective 2 into ordered steps with a by-when and what each
+            step needs, then commit to the first. It opens the objective because the plan is what the
+            next two activities resource and schedule.
+        - activities: [ail-finding-help-and-resources]
+          why: >-
+            Learners map the people, tools and learning experiences that could move the goal forward,
+            sort them by what is really within reach, and practise one ask. It follows the plan
+            because the "what each step needs" column tells them what help to look for.
+        - activities: [ail-managing-time-and-priorities]
+          why: >-
+            Learners map an honest week, protect one small slot for their goal, match the next step to
+            it and plan for a hard week. It comes after the plan and the help map so the step being
+            scheduled is concrete and resourced, and it makes the plan fit real responsibilities
+            without costing their wellbeing.
+        - missing:
+            title: "Step check-in: what I did, what got in the way, what next"
+            need: >-
+              A short routine run at the start of each session (in pairs or with a mentor) where
+              learners report the step they committed to, say honestly whether they took it and what
+              helped or got in the way, and set the next step in their protected slot. It could use the
+              action plan, the help map and the week plan from the three activities above. At present
+              every activity ends with a commitment but nothing follows it up, so the last "supported
+              to" line (deliberate action between sessions) and the "consistent steps taken" evidence
+              have no activity of their own.
+          why: >-
+            A plan only becomes deliberate action when someone asks about it next time. This routine
+            turns three one-off activities into the habit the objective is about.
     furtherDetails:
       concepts:
         - Planning backwards from a goal to the next concrete step.
@@ -163,6 +299,47 @@ objectives:
       - Seek out and make use of feedback from peers, mentors, and educators.
       - Adapt their goals or plans when circumstances or evidence change.
       - Reflect on what they have learned and how they have grown, and recognise their progress.
+    activitySequence:
+      rationale: >-
+        The sequence moves from setting up a way to track progress, to getting feedback on it, to
+        changing course when the evidence says so, to looking back on the whole journey. The journal
+        comes first because tracking has to start early and run all course, not be recalled at the
+        end. Feedback comes next because learners need someone else's view as well as their own
+        record. Adjusting the plan follows because it uses both the record and the feedback. The
+        reflection comes last because it needs all of that as its evidence.
+      steps:
+        - activities: [ail-keeping-a-learning-journal]
+          why: >-
+            Learners choose a journal format, anchor it to their goals, write a first entry and agree
+            a light routine. Although it serves this objective, run it early in the course, straight
+            after goals are set, so the journal holds weeks of progress by the time the later steps
+            need it.
+        - activities: [ail-seeking-and-using-feedback]
+          why: >-
+            Learners write a specific feedback request about real work, receive it without
+            defending, sort it into keep, park and discard, and choose one action. It follows the
+            journal because learners need some progress and work to ask about, and what they keep
+            becomes evidence for the next step.
+        - missing:
+            title: "Keep, change or drop: adjusting your goals and plan"
+            need: >-
+              A mid-course activity where learners read their journal against their milestones, add
+              the feedback they kept, and decide for each goal whether to keep it, change the goal or
+              plan, or drop it and set another, with a reason drawn from the evidence. It could use the
+              journal, the action plan from objective 3 and the four tests from What makes a good
+              learning goal. At present no activity has learners change a goal or plan, so the third
+              "supported to" line (adapt when circumstances or evidence change) is unmet, and there is
+              no evidence for Adaptable thinking (FPS1).
+          why: >-
+            Tracking and feedback only matter if they change what learners do. This step comes between
+            them and the final reflection so learners have tried an adjusted plan before they judge
+            their growth.
+        - activities: [ail-reflecting-on-your-growth]
+          why: >-
+            The closing activity: learners gather their goals, journal and work, judge how far they
+            have come against the original goals, and name what they have learned about themselves.
+            The next goal or habit they choose loops back to objective 2, which is the full arc of
+            FSL2.
     furtherDetails:
       concepts:
         - Using progress and feedback as data to adjust a plan.

@@ -639,6 +639,35 @@ export function validateGraph(): ValidationReport {
 
   for (const course of courses) {
     course.objectives.forEach((obj, i) => {
+      const seq = obj.activitySequence;
+      if (seq) {
+        const oid = `${course.id}--o${i + 1}`;
+        const linked = new Set(
+          materials
+            .filter((m) => m.type === "activity" && !m.edition && m.objectiveIds.includes(oid))
+            .map((m) => m.slug),
+        );
+        const placed = new Set<string>();
+        seq.steps.forEach((s, si) => {
+          if (s.activities.length === 0 && !s.missing)
+            errors.push(`Objective "${oid}" sequence step ${si + 1} names no activity and is not marked missing.`);
+          if (s.activities.length > 0 && s.missing)
+            errors.push(`Objective "${oid}" sequence step ${si + 1} names activities and is also marked missing.`);
+          for (const a of s.activities) {
+            if (!linked.has(a))
+              errors.push(`Objective "${oid}" sequence names "${a}", which is not an activity linked to this objective.`);
+            placed.add(a);
+          }
+        });
+        for (const o of seq.outside) {
+          if (!linked.has(o.activity))
+            errors.push(`Objective "${oid}" sequence lists "${o.activity}" as outside, but it is not linked to this objective.`);
+          placed.add(o.activity);
+        }
+        for (const a of linked)
+          if (!placed.has(a))
+            warnings.push(`Objective "${oid}" links activity "${a}" but its activitySequence does not place it (shown as "not yet placed").`);
+      }
       const coreCount = obj.competencyEvidence.filter((e) => e.core).length;
       if (coreCount > 3) {
         errors.push(`Course "${course.id}" objective ${i + 1} marks ${coreCount} competencies core; at most 3.`);

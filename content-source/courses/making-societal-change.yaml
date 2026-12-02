@@ -44,6 +44,83 @@ objectives:
       - Analyse who benefits and who is disadvantaged within existing structures or policies.
       - Recognise the roles of power, privilege, and inequality in maintaining or challenging the status quo.
       - Reflect on their own position and relationship to these systems.
+    activitySequence:
+      rationale: >-
+        The sequence moves from an invented society, to who wins and loses inside a system, to the
+        power and rights in learners' own lives, to one institution they belong to, to the habit of
+        tracing problems to institutions, and then outwards to how change has actually happened and to
+        research on a real policy. It starts in an invented world because structures are easier to see
+        when learners build them themselves, and safer to criticise before they are their own. Their own
+        lives come next, moving from the wide map of power to one close institution. Examples of change
+        and real research come last because learners need to see how structures work before they can
+        study how they were changed or investigate one properly.
+      steps:
+        - activities: [ypar-island-paradise]
+          why: >-
+            Opens the objective. Groups invent a society, decide who gets food, safety and a say, then
+            meet the neighbours. Learners see that systems are made by people and that they interact
+            across borders, and the debrief brings this back to the systems in their own lives.
+        - missing:
+            title: "Who wins, who loses: running and debriefing a trading simulation"
+            need: >-
+              An activity that runs one of the published simulations already in the bank (StarPower,
+              The Trading Game or Trading Trainers) and debriefs it in a set order: what the rules
+              were, who they favoured, how the winners used their power, and where the same pattern
+              shows up in learners' own economy, schools or health care. The bank has the pointers but
+              no activity that sets up the debrief and ties it to this objective. Without it, the
+              fourth "supported to" line (who benefits and who is disadvantaged) has no activity, and
+              learners go from inventing a fair society to their own lives without ever seeing an
+              unequal one from the inside.
+          why: >-
+            After building a society they chose, learners need to feel what it is like to be on the
+            losing side of rules they did not choose. That experience is what the power mapping next
+            draws on.
+        - activities: [ypar-rights-and-power]
+          why: >-
+            Learners map who holds power over their lives from household to national level, find the
+            rights that limit each power, then lose rights one at a time. It follows the simulation so
+            learners already have the language of rules and advantage, and the private writing at the
+            end starts their reflection on their own position.
+        - activities: [ypar-who-decides-here]
+          why: >-
+            Narrows from the whole map to one institution learners belong to: they list its decisions,
+            sort each to whoever really makes it, and find the routes to influence. It comes after the
+            wide map so learners can place this institution within the larger system, and it ends on
+            routes to influence, which the next activity builds on.
+        - activities: [ypar-changemaker-or-changestopper]
+          why: >-
+            Learners perform two readings of the same situation, one blaming the person and one tracing
+            it to an institution, using the Changemaker scenarios. It comes after the mapping because
+            learners need to know the institutions around them before they can trace a problem to one,
+            and it ends by testing remedies, which opens the question of how change actually happens.
+        - missing:
+            title: "How change happened: case studies of movements and reforms"
+            need: >-
+              An activity where groups each study one real example of societal change (a movement, a
+              reform or an international agreement, ideally including one from their own region), work
+              out who drove it (institutions, civil society or collective action), what it changed and
+              who it left out, and compare across groups. It could open with The people in the river
+              and use the Five ways to make change frame to sort what each example did. The bank has no
+              change case studies linked here, so the third "supported to" line (investigate examples
+              of societal change) is unmet, and learners reach objective 2 having seen problems but no
+              examples of change.
+          why: >-
+            Learners have just tested remedies in the changemaker activity. Real examples show them
+            which kinds of action have actually shifted a system, which is the bridge to designing
+            strategies in objective 2.
+        - missing:
+            title: "Investigating a system or policy in your community"
+            need: >-
+              A short research activity where learners choose one system or policy that affects their
+              community, gather secondary sources and a few primary ones (interviews or observations),
+              and present who it serves, who it disadvantages and how it connects to national or global
+              decisions. It could reuse the power map from Rights and power and the decision map from
+              Who decides here as the starting point. At present no activity has learners research a
+              real system, so the core evidence for FSI1 (primary and secondary research into systems
+              or policies) cannot be produced in this objective.
+          why: >-
+            The research comes last because it applies everything before it to one real case, and it
+            produces the evidence for FPS3 and FSI1 that the objective names.
     furtherDetails:            # raw seeds → future concepts/tools/activities (NOT yet authored materials)
       concepts: []             # no named theories/frameworks in this column
       activities:
@@ -68,6 +145,56 @@ objectives:
       - Reflect on the effectiveness and inclusivity of each strategy.
       - Adapt and refine their approach based on feedback, feasibility, and ethical considerations.
       - Evaluate the potential short- and long-term implications of their strategies.
+    activitySequence:
+      rationale: >-
+        The sequence moves from many possible strategies, to checking that the group's own way of
+        working is genuinely shared, to testing one strategy small and safely, to reviewing it and
+        thinking ahead. Generating strategies comes first because there is nothing to test or refine
+        until there are options. The participation check comes before testing so the strategy that
+        goes out is one the young people in the group actually own. The review comes last because it
+        needs evidence from the test. Only one activity exists for this objective, so most of the
+        sequence is missing.
+      steps:
+        - missing:
+            title: "Five ways to make change: generating strategies for our issue"
+            need: >-
+              An activity where groups take the issue they researched in objective 1 and generate
+              strategies across the Five ways to make change (services, self-help, education, advocacy
+              and organising), informed by two or three real campaigns that worked or failed, then
+              shortlist one to test. It could open with The people in the river. At present nothing has
+              learners generate strategies or research examples of advocacy, so the first two
+              "supported to" lines are unmet and there is no evidence for FSI2.
+          why: >-
+            Opens the objective. Learners need several options, and examples of what has worked
+            elsewhere, before they choose one to test.
+        - activities: [ypar-ladder-of-participation]
+          why: >-
+            The group places itself on the ladder of youth participation, chooses the rung it is
+            aiming for, and writes a plan with names on it. It comes after the strategy is chosen and
+            before it is tested, so the group checks that young people really share decisions about it.
+            This serves the inclusivity part of the fourth "supported to" line.
+        - missing:
+            title: "Pilot it small: testing a strategy safely and gathering evidence"
+            need: >-
+              An activity where groups plan a small, safe test of their shortlisted strategy, run an
+              ethics and safety check before it goes out (who could be harmed, who must agree), decide
+              what evidence of impact and feedback they will collect, and then run it between sessions.
+              At present nothing has learners test a strategy, so the third "supported to" line is
+              unmet and there is no evidence for FSI3 or FLC1.
+          why: >-
+            A strategy is only an idea until it meets real people. This comes after the participation
+            check so the pilot is run by the whole group, not a few.
+        - missing:
+            title: "What worked, what next: refining a strategy and its consequences"
+            need: >-
+              An activity where groups review the evidence and feedback from their pilot, judge how
+              effective and inclusive the strategy was, name possible harms and short- and long-term
+              effects, and decide how to change it. A journal or log of changes made would carry it
+              forward. At present no activity covers the last three "supported to" lines (reflect,
+              adapt, evaluate implications), so there is no evidence for ASL1, FPS1 or APS1.
+          why: >-
+            Closes the objective. Refining needs evidence from the pilot, and thinking about
+            consequences is most honest once learners have seen some of them.
     furtherDetails:
       concepts: []
       activities:
@@ -94,6 +221,65 @@ objectives:
       - Recognise and value different perspectives, expertise, and lived experiences.
       - Reflect on how collaboration, solidarity, and participation strengthen impact.
       - Communicate outcomes and learning to broader audiences in ethical and empowering ways.
+    activitySequence:
+      rationale: >-
+        The sequence moves from finding who is already working on the issue, to deciding who the group
+        needs on its side, to learning to work as a coalition, to asking people with power for support,
+        and finally to telling the story of what was done together. Mapping existing efforts comes first
+        so the group joins or builds on what exists rather than starting alone. Allies come before the
+        coalition practice because learners need to know who they are working with. Speaking to
+        powerful people comes once the coalition is formed, because an ask carries more weight with
+        others behind it. Sharing outcomes comes last because there must be something to share.
+      steps:
+        - missing:
+            title: "Who is already doing this? Mapping existing efforts"
+            need: >-
+              An activity where learners find the people, groups and organisations already working on
+              their issue, note what each does using the Five ways to make change, and decide where the
+              group could contribute to an existing effort rather than start a new one. At present the
+              allies activity lists who the project needs, but nothing has learners look for work
+              already under way, so the first "supported to" line is not met and the choice in the third
+              line (join existing action or co-create) cannot be made well.
+          why: >-
+            Opens the objective. Learners need to know what already exists before deciding who to
+            ally with or what to build.
+        - activities: [ypar-seeking-allies]
+          why: >-
+            A fast lobbying game shows what actually convinces people, then learners build the list of
+            who their project needs and what each is needed for. It follows the mapping so the list
+            includes groups already active, and its five columns (especially "why should they care")
+            set up the asks made later.
+        - missing:
+            title: "Working as a coalition: pooling or protecting your own"
+            need: >-
+              An activity where learners run one of the published coalition simulations in the bank
+              (Hurricane or World Climate) and debrief it for when groups pooled resources, when they
+              protected their own, whose expertise and experience was heard, and what that did to the
+              outcome, then agree how their own coalition will make decisions and include everyone. At
+              present nothing covers working well together as a group, so the second, fourth and fifth
+              "supported to" lines (inclusive communication, valuing perspectives, reflecting on how
+              solidarity strengthens impact) have no activity, and there is no evidence for FLC2 or
+              ALC2.
+          why: >-
+            Once learners know who their allies are, they need practice in working with them as
+            equals before they act together or speak for the group.
+        - activities: [ypar-speaking-to-powerful-people]
+          why: >-
+            Learners prepare a real ask on the six-question sheet and rehearse it against the four ways
+            powerful people deflect, using the practice scenarios if they have no real meeting yet. It
+            comes after the coalition work so learners decide together who leads and what to settle
+            for, and the ask is made on behalf of a group, not one person.
+        - missing:
+            title: "Telling the story of what we did together"
+            need: >-
+              An activity where learners, after taking part in or co-creating collective action between
+              sessions, reflect on what the collaboration made possible and present outcomes and
+              learning to a wider audience, with an ethics check on whose story is told, with whose
+              consent, and how communities are portrayed. At present nothing covers the last "supported
+              to" line (communicate outcomes ethically) or a reflection on the collaboration itself.
+          why: >-
+            Closes the objective. Sharing comes last because it needs real action to report, and an
+            ethical, empowering account is the final evidence of influential communication (FLC3).
     furtherDetails:
       concepts: []
       activities:

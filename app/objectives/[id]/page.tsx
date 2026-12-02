@@ -11,6 +11,7 @@ import {
   getObjectiveById,
   splitObjectiveEvidence,
 } from "@/lib/content";
+import type { ActivitySequenceStep, FacilitationMaterial } from "@/lib/schema";
 import { areaStyle } from "@/lib/ui";
 
 export function generateStaticParams() {
@@ -33,8 +34,16 @@ export default async function ObjectivePage({ params }: { params: Promise<{ id: 
   const { core, other } = splitObjectiveEvidence(objective.competencyEvidence, anchorCode);
   const materials = getMaterialsForObjective(id);
   const byType = (t: string) => materials.filter((m) => m.type === t);
+  const sequence = objective.activitySequence;
+  const activityBySlug = new Map(byType("activity").map((m) => [m.slug, m]));
+  const placedSlugs = new Set([
+    ...(sequence?.steps.flatMap((s) => s.activities) ?? []),
+    ...(sequence?.outside.map((o) => o.activity) ?? []),
+  ]);
+  const unplaced = sequence ? byType("activity").filter((m) => !placedSlugs.has(m.slug)) : [];
+  const missingCount = sequence?.steps.filter((s) => s.missing).length ?? 0;
   const groups: { type: string; label: string }[] = [
-    { type: "activity", label: "Activities" },
+    ...(sequence ? [] : [{ type: "activity", label: "Activities" }]),
     { type: "tools-approaches", label: "Tools and approaches" },
     { type: "concept", label: "Concepts and theories" },
     { type: "case-study", label: "Case studies" },
@@ -115,6 +124,52 @@ export default async function ObjectivePage({ params }: { params: Promise<{ id: 
           </p>
         ) : (
           <div className="mt-4 space-y-6">
+            {sequence && (
+              <div>
+                <h3 className="text-sm font-semibold text-dark-navy">
+                  Activities, in sequence
+                  {missingCount > 0 && (
+                    <span className="ml-2 rounded bg-terracotta/10 px-1.5 py-0.5 text-[11px] font-medium text-terracotta">
+                      {missingCount} missing
+                    </span>
+                  )}
+                </h3>
+                <p className="mt-1 text-sm text-dark-navy/90">{sequence.rationale}</p>
+                <ol className="mt-4 space-y-4">
+                  {sequence.steps.map((step, si) => (
+                    <SequenceStep key={si} n={si + 1} step={step} activityBySlug={activityBySlug} />
+                  ))}
+                </ol>
+                {sequence.outside.length > 0 && (
+                  <div className="mt-5">
+                    <h4 className="text-sm font-semibold text-dark-navy">Linked, but outside this sequence</h4>
+                    <ul className="mt-2 space-y-3">
+                      {sequence.outside.map((o) => {
+                        const m = activityBySlug.get(o.activity);
+                        return m ? (
+                          <li key={o.activity}>
+                            <MaterialCard material={m} />
+                            <p className="mt-1 pl-1 text-sm text-ink-soft">{o.why}</p>
+                          </li>
+                        ) : null;
+                      })}
+                    </ul>
+                  </div>
+                )}
+                {unplaced.length > 0 && (
+                  <div className="mt-5">
+                    <h4 className="text-sm font-semibold text-dark-navy">Not yet placed in the sequence</h4>
+                    <ul className="mt-2 grid gap-3 sm:grid-cols-2">
+                      {unplaced.map((m) => (
+                        <li key={m.slug}>
+                          <MaterialCard material={m} />
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            )}
             {groups.map((g) => {
               const items = byType(g.type);
               if (items.length === 0) return null;
@@ -136,6 +191,52 @@ export default async function ObjectivePage({ params }: { params: Promise<{ id: 
       </section>
 
     </main>
+  );
+}
+
+function SequenceStep({
+  n,
+  step,
+  activityBySlug,
+}: {
+  n: number;
+  step: ActivitySequenceStep;
+  activityBySlug: Map<string, FacilitationMaterial>;
+}) {
+  const items = step.activities.map((a) => activityBySlug.get(a)).filter((m) => m !== undefined);
+  return (
+    <li className="flex gap-3">
+      <span
+        aria-hidden
+        className={`mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm font-semibold ${
+          step.missing ? "border-2 border-dashed border-terracotta text-terracotta" : "bg-navy text-white"
+        }`}
+      >
+        {n}
+      </span>
+      <div className="min-w-0 flex-1">
+        {step.missing ? (
+          <div className="rounded-lg border-2 border-dashed border-terracotta/50 bg-terracotta/5 p-4">
+            <p className="text-xs font-semibold uppercase tracking-wide text-terracotta">Missing activity</p>
+            <h4 className="mt-1 font-heading font-semibold text-dark-navy">{step.missing.title}</h4>
+            <p className="mt-1 text-sm text-dark-navy/90">{step.missing.need}</p>
+          </div>
+        ) : (
+          <>
+            {step.part && <p className="mb-1 text-xs font-semibold text-navy">{step.part}</p>}
+            <div className={items.length > 1 ? "grid gap-3 sm:grid-cols-2" : ""}>
+              {items.map((m) => (
+                <MaterialCard key={m.slug} material={m} />
+              ))}
+            </div>
+          </>
+        )}
+        <p className="mt-2 text-sm text-ink-soft">
+          <span className="font-semibold text-dark-navy">Why here: </span>
+          {step.why}
+        </p>
+      </div>
+    </li>
   );
 }
 

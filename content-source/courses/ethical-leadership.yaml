@@ -63,6 +63,59 @@ objectives:
       - Reflect on personal experiences and values that shape their sense of right and wrong.
       - Draft, test, and refine their own set of moral principles through discussion and feedback.
       - Apply their moral principles to real scenarios.
+    activitySequence:
+      rationale: >-
+        The sequence moves from what learners already value, to what other people have built their
+        principles on, to writing their own, to testing them where they are hardest to keep, to
+        defending them and showing they guided real action. Values come first because a principle is a
+        value turned into a rule for action, so learners need to know their values before they can
+        write one. Testing comes after drafting because there is nothing to test until a draft exists.
+        The revision and defence come late so the draft has met real pressure first.
+      steps:
+        - activities: [el-values-elimination]
+          why: >-
+            Gives every learner the raw material: three values they will not give up. It also shows,
+            in the scenario, that values decide what people actually do, which is the case for writing
+            principles at all.
+        - activities: [el-principles-in-other-lives]
+          why: >-
+            Learners need to see what a principle looks like in someone's life, and that thoughtful
+            people across traditions disagree, before they write their own.
+        - activities: [ypar-principles-and-practices]
+          why: >-
+            Learners write principles together first, as a group, and find in the gallery walk and the
+            dilemmas that a principle which sounds good can still fail in use. Doing this as a group
+            makes the individual draft that follows less exposed.
+        - activities: [el-personal-leadership-philosophy]
+          part: "Sitting 1: draft and first test"
+          why: >-
+            Each learner turns their three values into three to five principles of their own, tests
+            them against one dilemma card and gets peer feedback. This dated first draft is what
+            everything after it tests.
+        - activities: [el-dilemma-rounds]
+          why: >-
+            A draft tested once is not yet tested. Several varied scenarios show learners which
+            principles hold, which clash, and which are too vague to act on.
+        - activities: [el-moral-courage]
+          why: >-
+            Tests the principles at their hardest point: when acting on them costs something. It comes
+            after the scenarios because learners first need to know what their principles ask of them
+            before facing what keeping them would cost.
+        - activities: [el-leaders-and-mistakes]
+          why: >-
+            Shows what happens when a leader does not keep a principle under pressure, and how to repair
+            trust. It follows moral courage so learners meet failure as the realistic other side of
+            courage, and learn that a principle broken can be owned rather than hidden.
+        - activities: [el-personal-leadership-philosophy]
+          part: "Sitting 2: revise and defend"
+          why: >-
+            Learners revise their draft in light of everything that tested it, bringing the dated record
+            sheet from the dilemma rounds, then defend it in a practice leadership interview. The two
+            dated drafts show how their principles changed.
+        - activities: [el-final-reflection]
+          why: >-
+            The assessed product comes last: learners show how their principles guided real action, and
+            reflect on it, which is the evidence for FLC1 and FSL1.
     furtherDetails:
       concepts: []
       activities:
@@ -84,6 +137,60 @@ objectives:
       - Plan actions for the project that align with their personal moral principles.
       - Apply actions that align with their personal moral principles while carrying out the project.
       - Monitor and reflect on how acting in alignment with personal moral principles influences project outcomes.
+    activitySequence:
+      rationale: >-
+        The sequence follows the life of a project: find it, plan it, prepare to lead it with others,
+        run it while watching how principles shape it, and then look back. Learners first need to see
+        that they can lead without a title, or they will not choose a project at all. The plan comes
+        before the leadership skills because learners need to know what they are leading before they
+        can decide how to share decisions and build trust in it. Running and monitoring the project is
+        the long middle, and the mistakes activity sits there because that is when things go wrong.
+        The final reflection closes the objective once there are real outcomes to reflect on.
+      steps:
+        - activities: [el-leading-without-authority]
+          why: >-
+            Opens the objective. Stories of people who led with no formal position show learners that
+            they do not need a role to start a project, and the try-it task gives them a first small
+            taste of leading before they commit to something bigger.
+        - activities: [el-choosing-your-project]
+          why: >-
+            Learners need a chosen project before they can map how it will create change or plan how to
+            run it fairly.
+        - activities: [dc-theory-of-change]
+          why: >-
+            Gives the chosen project a goal and a logic: the chain from what the learner will do to the
+            change they want. It comes before the ethical plan because a plan needs a goal to serve.
+        - activities: [el-writing-your-ethical-action-plan]
+          why: >-
+            This is where the principles from objective 1 meet the project. Without it, learners plan
+            what to do but never check whether how they will do it is fair.
+        - activities: [ypar-ladder-of-participation]
+          why: >-
+            Once the plan exists, learners judge how far the people in their project really share
+            decisions, and plan to move one rung up. It turns the plan from something done for others
+            into something done with them.
+        - activities: [el-functions-of-leadership]
+          why: >-
+            Builds the skills to lead the group work the plan now calls for, especially facilitating
+            inclusive decisions. It follows the ladder because learners now know what kind of shared
+            decision-making they are aiming for.
+        - activities: [el-cultivating-trust]
+          why: >-
+            The last preparation before the project runs. Learners plan the trust deposits their
+            project depends on, so the people they lead feel respected and included from the start.
+        - activities: [el-project-check-ins]
+          why: >-
+            Doing the project is most of this objective. Learners need a regular point to notice how
+            their principles are shaping what happens, while there is still time to change course.
+        - activities: [el-leaders-and-mistakes]
+          why: >-
+            Runs during the project, ideally when learners have met their first setback. It gives them
+            a way to own a mistake and repair trust, which is part of monitoring how their choices
+            affect the outcome.
+        - activities: [el-final-reflection]
+          why: >-
+            Closes the objective. Learners reflect on how acting in line with their principles shaped
+            the outcomes of their project, drawing on the record built up in the check-ins.
     furtherDetails:
       concepts: []
       activities:
@@ -105,6 +212,67 @@ objectives:
       - Develop strategies to model, encourage, and support ethical behaviour in others.
       - Practise influential communication to motivate peers towards ethical action.
       - Reflect on successes and challenges in influencing others' behaviour.
+    activitySequence:
+      rationale: >-
+        The sequence moves from why people do or do not act ethically, to understanding the people
+        learners want to influence, to the ways of influencing them, to practising and then using that
+        influence for real, and finally to reflecting on what worked. Understanding comes first because
+        a strategy to change behaviour only works if it answers what is actually holding people back.
+        Trust and influence without authority come before coaching and delegation, because learners
+        must earn a hearing before they can equip others. Practice in persuasive communication comes
+        just before the real attempt, and reflection comes last because it needs a real attempt to look
+        back on.
+      steps:
+        - activities: [el-moral-courage]
+          why: >-
+            Opens the objective by naming the barriers that stop a person acting ethically, such as fear,
+            risk and loyalty. Learners start with barriers they have felt themselves, which makes them
+            easier to recognise in others. In objective 1 it tested their own principles; here the focus
+            is what the barriers mean for the people they lead.
+        - activities: [el-bystander-or-upstander]
+          why: >-
+            Moves from the individual to the group. The bystander effect shows a social force that stops
+            good people acting, and the five safe ways to step in are the first strategies learners can
+            teach to others.
+        - activities: [el-why-good-people-go-along]
+          why: >-
+            Learners need a wider picture of what drives behaviour before they plan how to change it, or
+            every strategy they design will answer the same one or two causes.
+        - activities: [el-empathy-and-perspective-taking]
+          why: >-
+            Turns the analysis towards real people. Learners practise seeing a situation from each
+            person's position, which they need before trying to influence anyone, since influence that
+            ignores how people feel is pressure, not leadership.
+        - activities: [el-leading-without-authority]
+          why: >-
+            Shows how people change others' behaviour with no power over them, through the four pillars
+            of influence. This is the position learners will be in with their peers, and the try-it task
+            gives a first real attempt.
+        - activities: [el-cultivating-trust]
+          why: >-
+            Influence rests on trust. Having seen how influence works, learners plan the actions that
+            earn the trust it depends on.
+        - activities: [el-functions-of-leadership]
+          why: >-
+            Gives learners concrete ways to equip others, through coaching and facilitating, rather than
+            telling them what to do. It needs trust first, because people only accept coaching from
+            someone they trust.
+        - activities: [el-delegating-and-building-leaders]
+          why: >-
+            Takes equipping others one step further: handing over real responsibility so others can lead
+            without the learner. It follows coaching because delegation only works once the skills have
+            been passed on.
+        - activities: [ypar-speaking-to-powerful-people]
+          why: >-
+            Practises influential communication: preparing a clear ask and holding to it under pushback.
+            It comes just before the real attempt so the rehearsal is fresh.
+        - activities: [el-influencing-peers-workshop-or-campaign]
+          why: >-
+            This is where everything learned is used for real, with the peers the objective is about.
+        - activities: [el-reflecting-on-influence]
+          why: >-
+            Reflection closes the objective once there is a real attempt to learn from, and shows the
+            learner what to do differently next time.
     furtherDetails:
       concepts: []
       activities:

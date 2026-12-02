@@ -91,6 +91,144 @@ objectives:
       - Listen to and consider multiple perspectives, especially those of people directly affected by violence.
       - Identify local actions and interactions that are contributing towards violence.
       - Reflect on how their own perspectives and experiences influence their understanding of violence.
+    activitySequence:
+      rationale: >-
+        The sequence moves from what peace and conflict mean, to the kinds of violence, to the causes
+        learners first feel in games and then name, to the tools that analyse causes, to an analysis of
+        a violence in their own community, and finally to a shared picture built from everyone's
+        analyses. Definitions come first because every later activity depends on separating conflict
+        from violence. Causes are met through experience before theory, identity first and then
+        resources and structures, so the tools arrive as answers to questions learners already have.
+        The independent analysis comes late because it needs every tool. The collective picture comes
+        last because the objective is about contributing to shared understanding, not only producing
+        a report.
+      steps:
+        - activities: [pb-peace-spiral]
+          why: >-
+            A short, personal opener. Learners describe what peace would look like from themselves out
+            to the world, and see that the levels depend on each other. Later analysis leans on that
+            connection between the personal and the systemic.
+        - activities: [pb-defining-conflict]
+          why: >-
+            Learners build a definition of conflict, from a disagreement of their own, that has no
+            violence in it. Everything after this depends on treating conflict as normal and violence
+            as one way it can go, so it has to come before any talk of causes.
+        - activities: [pb-categorising-violence]
+          why: >-
+            With conflict and violence separated, learners sort their own examples of violence and
+            compare their categories with Galtung's direct, structural and cultural forms. This gives
+            them the vocabulary the rest of the objective uses, and shows that much violence is not
+            direct.
+        - activities: [pb-apple-arguments]
+          why: >-
+            The first way of sorting causes: is this conflict about resources or about values? The two
+            blocks that follow take each side in turn, values and identity first, then resources and
+            structures.
+        - activities: [pb-colour-groups]
+          why: >-
+            Opens the identity block with experience before theory. Being the one left out, in
+            silence, gives learners a felt sense of how difference becomes exclusion, which the next
+            activities then explain.
+        - activities: [pb-identity-charts]
+          why: >-
+            Builds the idea of identity from the self outwards, then shows through the bear's story
+            what it costs when others overwrite how someone sees themselves. Learners need this
+            concept before they examine the assumptions people make about each other.
+        - activities: [pb-identity-bags, pb-choose-your-engineer]
+          why: >-
+            Run both, in either order. Identity bags shows learners building someone's identity from
+            fragments and assumptions. Choose your engineer shows the same assumptions turning into
+            stereotype, prejudice and discrimination in a decision. Together they move identity from
+            something people have to something people do to each other.
+        - activities: [pb-characteristics-of-a-nation]
+          why: >-
+            Lifts identity to the scale of the nation, where many violent conflicts sit. Scoring
+            themselves against every nation's list shows how badly fixed group categories fit real
+            people, including themselves.
+        - activities: [pb-identities-in-your-community]
+          why: >-
+            Closes the identity block by turning it on the learners' own community. The circle map,
+            with a reason on each line of potential conflict, is their first analysis of a real
+            context and feeds the independent analysis later.
+        - activities: [pb-sharing-the-earths-resources]
+          why: >-
+            Opens the resources and structures block. Food handed out in the proportions of global
+            wealth makes unequal distribution physical before it is named.
+        - activities: [pb-wealth-allocation-game, pb-tower-of-arzenia]
+          why: >-
+            Choose one, or run both if time allows. Both are rigged games that move from unequal
+            shares to unequal rules: the wealth game shows early advantage turning into exclusion
+            from decisions, and Arzenia shows rules applied unequally. Either gives learners lived
+            experience of structural causes of violence to analyse.
+        - activities: [pb-rights-tree]
+          why: >-
+            Gathers the structural block into a model. The roots of the tree are the conditions
+            people need, so a cause of violence can be read as a condition that is missing. It also
+            links causes to positive peace, which objective 2 builds on.
+        - activities: [pb-what-do-we-need-to-know]
+          why: >-
+            The hinge from experiencing causes to analysing them. Learners list what they would need
+            to know about a violence and how they would find out, and find they cannot answer half of
+            it. That felt need is what makes the tools that follow useful rather than worksheets.
+        - missing:
+            title: "Meeting the analysis tools, one at a time"
+            need: >-
+              A run of short sessions where learners learn and practise each analysis tool on a case
+              of violence: the Needs-fears mapping tool, the Problem tree and Conflict systems
+              mapping, with the Systems thinking and the iceberg model concept behind them. The
+              Example bank: cases of violence has suitable cases, and The land of Harmonia and Brown
+              eyes, blue eyes give longer ones. Nothing in the bank teaches these tools, yet One
+              conflict, four tools starts by asking learners to recall them and the independent
+              analysis asks them to use all of them. Without this step learners are expected to use
+              tools they have never met, and the first "supported to" line (explore causes in case
+              studies and literature) has no activity of its own.
+          why: >-
+            Learners have the questions from the previous step. Each tool should be met as an answer
+            to some of those questions, on a case outside their own community, before they combine
+            the tools.
+        - missing:
+            title: "How conflicts escalate: meeting Glasl's nine stages"
+            need: >-
+              A short input and sorting activity that introduces Glasl's nine stages of conflict
+              escalation, using the tool material, and has learners order behaviours into stages and
+              tell neighbouring stages apart. Staging five conflicts begins by checking the group can
+              already separate adjacent stages, but no activity teaches them. Without it the staging
+              exercise becomes guesswork.
+          why: >-
+            Escalation adds time to the analysis: how a conflict became violent, not only why. It
+            needs to be taught before learners apply it.
+        - activities: [pb-escalation-case-studies]
+          why: >-
+            Learners apply the escalation model to five conflicts at five scales and justify each
+            placement by the behaviour that changed. It practises evidence-based analysis on cases
+            before the tools are combined.
+        - activities: [pb-consolidating-analysis-tools]
+          why: >-
+            Groups analyse one conflict with different tools and compare what each revealed and hid.
+            It consolidates the tools, and its final step, a plan for a violence in the learner's own
+            community, leads straight into the independent analysis.
+        - activities: [pb-analysing-violence-in-your-community]
+          why: >-
+            The independent assessment piece. Learners choose a violence in their own community, use
+            every tool on it, interview people affected where it is safe, and produce a report others
+            can question. It is the main evidence for FSI1 and FPS3, and the interviews meet the
+            "supported to" line about listening to people directly affected.
+        - missing:
+            title: "Building the collective picture: a world café on our analyses"
+            need: >-
+              A structured sharing session, such as a world café or a shared systems map, where
+              learners bring their reports together, compare the causes they found, draw out
+              patterns and disagreements, and build one picture of violence in their context. It
+              would close with each learner writing or recording how their own identity and
+              experience shaped what they noticed and missed, returning to their identity chart.
+              At present the analysis ends with individual reports and a round of questions. Without
+              this step the objective's core aim, contributing to collective understanding, is never
+              practised, and the "share and compare findings" and "reflect on how their own
+              perspectives influence their understanding" lines have no activity. It is also where
+              FLC3 and FSL1 evidence would be produced.
+          why: >-
+            The objective is met when individual analyses add up to something shared. This can only
+            happen once every learner has a finished analysis to contribute.
     furtherDetails:            # raw seeds → future concepts/tools/activities (NOT yet authored materials)
       concepts:
         - Beliefs around human nature and whether violence is inevitable
@@ -127,6 +265,127 @@ objectives:
       - Gather feedback and evidence on whether the idea(s) could contribute to reducing violence.
       - Refine and adapt their ideas in response to evidence, feedback, and ethical reflection.
       - Document the process of iteration and what was learned through testing.
+    activitySequence:
+      rationale: >-
+        The sequence starts from the causes learners have already established, then builds a
+        repertoire of what a response to conflict can change, then the ethical tests any response must
+        pass, and only then moves into the design cycle: framing the problem, generating ideas,
+        checking them with the people affected, and testing and refining them. The repertoire comes
+        before ideation because learners who have only seen conflicts managed will only suggest ways
+        of managing them. Ethics comes before ideation too, so ideas are shaped by it rather than
+        checked against it at the end. Many of the simulations here also serve objective 3: run each
+        once and debrief it for both.
+      steps:
+        - activities: [pb-analysing-violence-in-your-community]
+          why: >-
+            Carried over from objective 1. The causes established in each learner's report are what
+            any idea has to answer to, and its do-no-harm planning is the first practice in weighing
+            ethical implications.
+        - activities: [pb-apple-arguments, pb-battle-for-orange]
+          why: >-
+            Run both, apple arguments first. Apple arguments has the room look for a solution that
+            meets both needs, and shows that value conflicts need different responses from resource
+            conflicts. The battle for the orange then shows the cost of never asking the other side
+            why, and has learners generate the win-win afterwards. Together they establish the first
+            kind of idea: options that meet hidden needs.
+        - activities: [pb-the-mm-game, pb-chair-simulation]
+          why: >-
+            Run both; each takes under half an hour. The arm-wrestle game shows that a better outcome
+            was always available under a different framing, and the chair game shows that changing
+            the conditions can dissolve a conflict without anyone resolving it. This is the
+            distinction between managing a conflict and transforming it, which every later idea is
+            judged by.
+        - activities: [pb-power-imbalances]
+          why: >-
+            Names the kinds of power at work in a conflict. Learners need to see power before the
+            next step, where it decides what a proposal can achieve.
+        - activities: [pb-paper-factory-simulation, pb-sharing-the-earths-resources]
+          why: >-
+            Run the paper factory. Sharing the Earth's resources will usually have run under
+            objective 1, so return to its recommendations and weighted vote rather than rerunning it.
+            Both show that whether a proposal succeeds depends on who holds power, which any idea has
+            to reckon with.
+        - activities: [pb-emotions-in-conflict]
+          why: >-
+            Adds emotion to what an idea has to address. The table of consequences shows how
+            humiliation and anger feed escalation, and the closing question asks how a peacebuilder
+            could transform negative emotions.
+        - activities: [pb-planet-of-aliens]
+          why: >-
+            The first complete test of an idea, in a simulation. The shelter is built twice, the
+            second time with peacebuilders and a transformative platform added, and comparing the
+            runs shows what the intervention changed. It models the test-and-compare logic learners
+            will use on their own ideas.
+        - activities: [pb-rights-tree]
+          why: >-
+            Gives learners a standard to judge ideas against: the rights and conditions that make up
+            positive peace. It closes the repertoire by naming what a good idea would build, not only
+            what it would stop.
+        - activities: [pb-looking-at-inner-conflicts]
+          why: >-
+            Moves to the scale learners control. Placing their own inner conflicts on a second axis,
+            good or bad for society, puts personal choices against an ethical test for the first time.
+        - activities: [pb-transforming-inner-conflicts]
+          why: >-
+            A rehearsal of the whole develop cycle at personal scale. Learners derive the features of
+            a more peaceful response and use them to plan action on a live inner conflict, before
+            they do the same for a community.
+        - activities: [pb-profile-of-a-peacebuilder]
+          why: >-
+            Opens the ethics block. Learners write their own definition of a peacebuilder from
+            examples and non-examples, and that definition becomes a test any later idea can be held
+            to.
+        - activities: [pb-dilemmas-in-peacebuilding]
+          why: >-
+            Learners judge four approaches where the peaceful option is also compromised, find the
+            group does not agree, and name their own line. This is practice in weighing ethical
+            implications before they have ideas of their own to weigh.
+        - activities: [pb-jah-and-kay]
+          why: >-
+            The ethics block ends on the risk closest to learners' own ideas: helping without being
+            asked. Kay's well-meant intervention, and the long debrief, give learners the question to
+            put to every idea that follows: who asked for this?
+        - activities: [dc-introduction-to-design-thinking]
+          why: >-
+            With causes, a repertoire and ethical tests in place, learners meet the design cycle and
+            map it onto their own context. It frames what follows as develop, test and refine, with
+            iteration expected rather than a sign of failure.
+        - activities: [dc-how-might-we-questions]
+          why: >-
+            Turns the causes from the analysis into open questions that do not hide a single answer.
+            This gives the group a problem statement wide enough to generate several ideas.
+        - activities: [pb-transformative-platform]
+          why: >-
+            A structured first idea for a conflict learners know: the conditions under which the
+            parties could actually talk. It applies what planet of aliens modelled, and gives every
+            learner at least one worked idea before open ideation.
+        - activities: [idea-generation-and-prioritisation]
+          why: >-
+            Widens to many ideas, with the transformative platform plan as one candidate, then
+            prioritises. The safe-to-fail check in step 4 is where ethical implications are first
+            applied to the learners' own ideas.
+        - missing:
+            title: "Taking the shortlist to the people it affects"
+            need: >-
+              An activity where learners take their shortlisted ideas to people directly affected by
+              the violence and, where it is safe, to people contributing to it, through short
+              interviews, focus groups or story circles. They would ask what each idea might do for
+              them, what could go wrong and who could be harmed, then record how the answers change
+              the ideas and the ethical risks. The Stakeholder and community mapping tool and the
+              Needs-fears mapping tool support it, and Community mapping and empathy interviews could
+              be adapted. Nothing in the bank does this. Without it the second "supported to" line
+              (seek out perspectives and use them to shape ideas) is unmet, the third (evaluate
+              benefits, risks and ethical implications of each idea) rests on a single safe-to-fail
+              check, and the first contact with affected people is the test itself.
+          why: >-
+            Ideas should meet the people they are for before they are tested, so that what is
+            tested is already shaped by them. It also lets learners weigh risks with the people who
+            would carry them.
+        - activities: [prototype-testing-with-users]
+          why: >-
+            The test and refine stage. Learners shrink an idea to a testable piece, test it with real
+            people, keep a testing log and decide what to change. The log is the documented iteration
+            the objective asks for, and the main evidence for FSI3 and ASL1.
     furtherDetails:
       concepts:
         - Ethical frameworks for decision making
@@ -163,6 +422,140 @@ objectives:
       - Respond constructively to feedback, refining ideas to strengthen trust and relevance.
       - Demonstrate ethical communication by being transparent about intentions, limitations, and possible impacts.
       - Reflect on the quality of their interactions and relationships during the process.
+    activitySequence:
+      rationale: >-
+        The sequence builds trust inside the group first, then shows learners how communication
+        shapes conflict, then takes them out to the people their ideas affect, and ends with a public
+        pitch. The group comes first because learners cannot practise building trust with strangers
+        until they have built it with each other, and the group's agreements set the standard for
+        later dialogue. The communication block comes next so learners understand what breaks trust
+        before they try to build it outside. Engaging stakeholders comes late because it needs a
+        developed idea from objective 2. The pitch is last because it should present an idea already
+        shaped by dialogue. Several simulations also serve objective 2: run each once and debrief it
+        for both.
+      steps:
+        - activities: [pb-one-minute-name-story, pb-the-winding-road]
+          why: >-
+            Openers for the first sessions. Run both if time allows, name story first because it asks
+            less of learners. Each learner chooses what to share, so the group meets the histories in
+            the room before any conflict work.
+        - activities: [pb-the-plant-game]
+          why: >-
+            A short physical game that shows a group can only hold its members up when it holds
+            difference. It gives the reason for the agreements that follow.
+        - activities: [pb-class-agreements]
+          why: >-
+            The group writes its own agreements as observable actions and acts them out. These rules
+            are the base for trust across the course and the standard learners later bring to
+            dialogue with others.
+        - activities: [ypar-tallest-tower, ypar-team-trail]
+          why: >-
+            Choose one, or run both. Each puts the group under pressure, then asks how decisions got
+            made, whose ideas went unheard or how mistakes were treated, and adds what they learn to
+            the agreements. They test the agreements on real behaviour.
+        - activities: [ypar-agreeing-how-we-decide]
+          why: >-
+            Once learners have seen how their group actually decides, they choose how it will decide
+            from now on and write it down. This is the first evidence of ALC2, facilitating
+            collaborative decision making.
+        - activities: [pb-peace-spiral]
+          why: >-
+            The first small act of communicating across difference: explaining your own picture of
+            peace to people who drew a different one. It moves from trust within the group to
+            communication about the course's subject.
+        - activities: [pb-battle-for-orange, pb-the-mm-game]
+          why: >-
+            Run both. The orange shows what is lost when nobody asks the other side why, and the
+            arm-wrestle game shows what cooperation makes possible. Together they make the case that
+            asking and listening change outcomes.
+        - activities: [pb-power-imbalances]
+          why: >-
+            Every learner is asked how it felt from the weaker position. Understanding the other
+            side's experience of power is a precondition for communicating with them respectfully.
+        - activities: [pb-emotions-in-conflict]
+          why: >-
+            Turns to the self: how one's own anger lands on others and what it produces. Learners need
+            this awareness before they practise choosing words that de-escalate.
+        - activities: [pb-looking-at-inner-conflicts]
+          why: >-
+            Links personal decisions to their effect on others. The anonymous cards let the group
+            discuss honest cases safely, which is itself practice in the agreements.
+        - activities: [pb-escalation-case-studies]
+          why: >-
+            Shows communication breaking down stage by stage, and asks what would have stopped each
+            conflict. It gives learners a map of where words can still rebuild understanding.
+        - activities: [pb-finish-the-story]
+          why: >-
+            Having seen where intervention is still possible, learners analyse a real de-escalation in
+            words, compare it with their own endings and work out how the choice of words built
+            understanding instead of a fight.
+        - activities: [pb-paper-factory-simulation]
+          why: >-
+            Shows how setting and status distort communication, and its four-pass debrief gives
+            practice in reflecting together on a negotiation, the habit the last "supported to" line
+            asks for.
+        - activities: [pb-jah-and-kay]
+          why: >-
+            Shows one party acting on another without asking. It sets up the stakeholder steps that
+            follow: trust and support depend on asking first.
+        - activities: [pb-planet-of-aliens]
+          why: >-
+            Practice at working across cultural difference in role, first without help and then with
+            peacebuilders who explain and adapt. It is the nearest the bank comes to AUS2 practice
+            before real engagement.
+        - activities: [pb-profile-of-a-peacebuilder]
+          why: >-
+            Closes the communication block with an imperfect peacebuilder, so learners see the role
+            as built through working with others and learning from mistakes. It prepares them to go
+            out and make mistakes in public.
+        - activities: [community-mapping-and-empathy-interviews]
+          why: >-
+            Learners identify the stakeholders around their idea and listen to them in their own
+            words, checking their assumptions. This meets the first "supported to" line and is the
+            groundwork for presenting ideas to these people later.
+        - activities: [pb-transformative-platform]
+          why: >-
+            Learners map every stakeholder's perspective on a conflict they know and design the
+            conditions under which those parties could talk. It turns the interviews into a plan for
+            how dialogue about the idea could happen.
+        - missing:
+            title: "Presenting and hosting: role-playing different audiences"
+            need: >-
+              A role-play where learners present their idea to classmates playing different
+              audiences (elders, officials, young people, someone harmed by the violence, someone
+              contributing to it), adapt how they explain it for each, and practise hosting the
+              questions and objections that follow: inviting concerns, staying calm, and being open
+              about what the idea cannot do. It could use the Pitch deck and elevator pitch tool and
+              Respect and humiliation: what Gandhi did. The bank has no non-violent communication
+              material, which the course guide names, and no activity where learners practise
+              presenting or facilitating. Without it the second and third "supported to" lines
+              (adapt communication for audiences; facilitate dialogue) are unpractised before the
+              real thing.
+          why: >-
+            Learners should rehearse presenting and hosting in a safe room before they do it with
+            real stakeholders, where mistakes cost trust.
+        - missing:
+            title: "Community dialogue on our idea"
+            need: >-
+              A real or, where safety requires, simulated dialogue session in which learners host
+              stakeholders, explain their idea with its intentions, limits and possible harms,
+              invite questions and alternatives, and record how they will change the idea in
+              response. It would end with a structured reflection on how the interactions went and
+              what they did to the relationships. The transformative platform plan gives the
+              conditions for the session, and Lederach's three tracks of peacebuilding leadership
+              can help learners decide whom to invite. Nothing in the bank has learners engage
+              stakeholders with their idea. Without it the lines on facilitating dialogue,
+              responding to feedback, ethical transparency and reflecting on relationships have no
+              activity, and the final pitch presents an idea no stakeholder has shaped. This is
+              where the core FLC2 and ALC2 evidence would come from.
+          why: >-
+            The objective is about building trust and support with real people. The idea needs to be
+            refined in dialogue with them before it is pitched.
+        - activities: [final-showcase-pitch]
+          why: >-
+            The public test. Learners present their refined idea to a curated audience, take
+            questions, follow up the connections made and reflect on what they learned, which is the
+            evidence for FLC3.
     furtherDetails:
       concepts:
         - Rosenberg's Non-Violent Communication approach

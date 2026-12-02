@@ -152,8 +152,30 @@ export const CompetencyEvidenceSchema = z.object({
   core: z.boolean().optional(),
 });
 
+// The order in which the objective's activities are run, and why. Each step names the activity
+// (or activities, when they are interchangeable or run together) and says why it comes at this
+// point. A step that would be needed for the sequence to hold but has no activity yet is a
+// `missing` step: it names the activity that should exist, so a gap in the bank reads as a gap in
+// the learning, not an absence nobody noticed. Every activity linked to the objective must appear
+// in the steps (or in `outside`, with a reason). Validated in validateGraph().
+export const ActivitySequenceStepSchema = z.object({
+  activities: z.array(z.string()).default([]),
+  // When one activity runs in more than one sitting, each sitting is its own step with a `part`.
+  part: z.string().nullable().optional(),
+  why: z.string(),
+  missing: z.object({ title: z.string(), need: z.string() }).nullable().optional(),
+});
+export const ActivitySequenceSchema = z.object({
+  rationale: z.string(),
+  steps: z.array(ActivitySequenceStepSchema).min(1),
+  // Activities linked to the objective that do not belong in its sequence (e.g. they really serve
+  // another objective), each with the reason. Kept rare: these usually mean the link is wrong.
+  outside: z.array(z.object({ activity: z.string(), why: z.string() })).default([]),
+});
+
 export const ObjectiveSchema = z.object({
   statement: z.string(),
+  activitySequence: ActivitySequenceSchema.optional(),
   supportedTo: z.array(z.string()).default([]),
   // For competency-anchored courses: how THIS objective develops and demonstrates the anchor
   // competency. Optional so non-anchored (GSD) objectives are unaffected.
@@ -914,6 +936,8 @@ export const FacilitationMaterialSchema = z.object({
   rights: RightsSchema.optional(),
 });
 
+export type ActivitySequenceStep = z.infer<typeof ActivitySequenceStepSchema>;
+export type ActivitySequence = z.infer<typeof ActivitySequenceSchema>;
 export type FacilitationContext = z.infer<typeof FacilitationContextSchema>;
 export type MaterialType = z.infer<typeof MaterialTypeSchema>;
 export type LearnerTeaching = z.infer<typeof LearnerTeachingSchema>;
