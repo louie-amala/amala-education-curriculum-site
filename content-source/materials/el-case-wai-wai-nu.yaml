@@ -1,0 +1,126 @@
+id: el-case-wai-wai-nu
+slug: el-case-wai-wai-nu
+access: public
+type: case-study
+title: "Case study: Wai Wai Nu, from prison to building peace (Rohingya, Myanmar)"
+summary: >-
+  How a Rohingya woman, imprisoned with her family at 18, finished her law degree after her
+  release and founded networks for peace across groups and for legal help for women.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of Wai Wai Nu."
+  - "Discuss how she chose to work for peace for people of every group, not only her own."
+  - "Consider how a campaign about friendship can change how people see each other."
+  - "Plan one way to build friendship across a divide in your own community."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Sensitivity: for Rohingya learners in Cox's Bazar, Malaysia and elsewhere, this story is close. It mentions her family's imprisonment and does not describe the violence of 2017. Keep the discussion on what she built. Follow the house rules for Cox's Bazar materials: no politically loaded statements, and do not ask learners where they or their families are from. Check with your partner organisation before using it in the camps."
+facilitationNotes: >-
+  The ethical move to draw out is breadth: after an injustice to her own family and community, she
+  chose to work for peace and legal help for everyone, of any gender, ethnicity and religion. The
+  #MyFriend campaign is the most usable part for learners - showing friendships across groups to
+  change how people see each other. Keep politics out of the discussion; this is a story about
+  what one young woman built.
+educatorContent: |
+  ## Where it fits
+
+  Use with [Bystander or upstander](/materials/el-bystander-or-upstander),
+  [Leading without authority](/materials/el-leading-without-authority) or
+  [Ethics across traditions](/materials/el-ethics-across-traditions). It is closest to Rohingya
+  learners and to young women anywhere.
+
+  ## The facts this story rests on
+
+  Checked against public sources in December 2026: Wai Wai Nu, born in 1987 in Buthidaung, Rakhine
+  State, is Rohingya; in 2005, aged 18 and in her second year of law school, she was imprisoned with
+  her parents and almost all her siblings; after her release she completed her law degree; she
+  founded Women's Peace Network, which works for peace for people of any gender, ethnicity and
+  religion, and Justice for Women, a network of women lawyers giving legal aid; she ran the #MyFriend
+  campaign showing friendships between people of different backgrounds; she received the N-Peace
+  Award in 2014 and was named one of Time magazine's Next Generation Leaders in 2017.
+learnerContent: |
+  **Wai Wai Nu, from prison to building peace**
+
+  Wai Wai Nu is Rohingya. She was born in 1987 in Buthidaung and grew up partly in Yangon. She wanted
+  to be a lawyer and started studying law at 16.
+
+  When she was 18, in her second year of university, she was sent to prison together with her parents
+  and almost all her brothers and sisters.
+
+  When she was released, she went back and finished her law degree. Then she started two
+  organisations. One, Women's Peace Network, works for peace for everyone, of any gender, ethnic group
+  or religion. The other, Justice for Women, is a network of women lawyers who give free legal help to
+  women who need it.
+
+  She also started an online campaign called #MyFriend. People shared photos with friends from a
+  different background, to show that people from different groups can be close. The campaign was a
+  success.
+
+  **Talk about it**
+  1. After what happened to her family, why do you think Wai Wai Nu chose to work for peace for everyone?
+  2. Why might women need their own network of lawyers?
+  3. How could a campaign about friendship change how people see each other?
+  4. What is one way you could build friendship across a divide in your own community?
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Learners see a young Rohingya woman continue her education after prison and build organisations,
+    and plan one action across a divide in their own community.
+principlesForegrounded: [builds-on-identities, safe-spaces]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      A Rohingya woman leader gives Rohingya learners a model from their own community, which the set
+      otherwise lacked.
+  - principle: safe-spaces
+    how: >-
+      The material leaves out descriptions of violence and follows the Cox's Bazar house rules on
+      politically loaded statements.
+competencyCodes: [FLC2, AR3]
+competencyDevelopment:
+  - code: FLC2
+    how: >-
+      Working for peace for every group, and the #MyFriend campaign, are examples of building
+      connection and belonging across division.
+  - code: AR3
+    how: >-
+      She completed her degree and built organisations after years in prison; learners discuss what
+      makes that possible.
+objectiveIds: [ethical-leadership--o1, ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o1
+    how: >-
+      Shows a leader whose principles reached beyond her own group after injustice to it.
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      The #MyFriend campaign is a real example of influencing how others see and treat each other.
+relatedSlugs: [el-bystander-or-upstander, el-leading-without-authority, el-ethics-across-traditions, el-examples-by-context]
+links:
+  - label: "Wai Wai Nu (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Wai_Wai_Nu
+    note: "Background for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public sources on Wai Wai Nu, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Ethical Leadership course's local
+  examples: a Rohingya leader. Written to follow MATERIALS_STANDARD §8.2 on politically loaded
+  wording.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."

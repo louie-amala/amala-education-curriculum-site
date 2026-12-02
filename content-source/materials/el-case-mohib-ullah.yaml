@@ -1,0 +1,125 @@
+id: el-case-mohib-ullah
+slug: el-case-mohib-ullah
+access: public
+type: case-study
+title: "Case study: Mohib Ullah and building a community of leaders in the camps (Rohingya, Cox's Bazar)"
+summary: >-
+  How a Rohingya teacher who arrived in Cox's Bazar in 2017 helped found a refugee-led
+  organisation in Kutupalong camp, sent volunteers door to door, and spoke for his community at
+  the UN.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of Mohib Ullah."
+  - "Discuss how he built a group of leaders around him rather than leading alone."
+  - "Consider the risks of visible leadership, and how leaders and communities can stay safe."
+  - "Reflect on what you want to carry forward from leaders in your own community."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Check first: Mohib Ullah was shot and killed in the camp in 2021. For Rohingya learners in Cox's Bazar this is recent, close and may be frightening, and the circumstances remain sensitive. Do not use this case in the camps without your partner organisation's agreement. Never discuss who was responsible. The learner page says only that he was killed. Follow the house rules for Cox's Bazar materials."
+facilitationNotes: >-
+  If you use this case, the point to protect is how he led: he gathered other community leaders,
+  organised volunteers, and tried to build a community of leaders who could carry on without him.
+  The last question is about what learners want to carry forward, which keeps the session on his
+  legacy rather than his death. Visible leadership carried real risk for him; say that honestly,
+  and remind learners that there are safe ways to lead.
+educatorContent: |
+  ## Where it fits
+
+  Use with [Delegating and building leaders](/materials/el-delegating-and-building-leaders) or
+  [Leading without authority](/materials/el-leading-without-authority), and only after reading the
+  check-first note. It is the only case in the set about a refugee-led organisation inside the camps
+  where Amala works.
+
+  ## The facts this story rests on
+
+  Checked against public sources in December 2026: Mohib Ullah (1971-2021) worked as a teacher and
+  humanitarian worker in Maungdaw, Rakhine State; he fled with his family in August 2017; in Cox's
+  Bazar he and other community leaders founded the Arakan Rohingya Society for Peace and Human Rights
+  in Kutupalong camp, to document what had happened, to build a community of leaders in the camp, and
+  to prepare for a safe, voluntary return; its volunteers went door to door through the camp;
+  refugees called him "Peace Father"; in 2019 he addressed the UN Human Rights Council in Geneva; he
+  received death threats and was shot and killed in his camp office on 29 September 2021; thousands
+  attended his funeral prayer.
+learnerContent: |
+  **Mohib Ullah and building a community of leaders**
+
+  Mohib Ullah was a teacher in Maungdaw. In 2017 he and his family fled, like hundreds of thousands
+  of other Rohingya, and arrived in the camps in Cox's Bazar.
+
+  He did not try to lead alone. He met with other community leaders and together they started an
+  organisation in Kutupalong camp, run by refugees themselves. Its volunteers walked from shelter to
+  shelter, listening to families and writing down what they had lived through. He said the
+  organisation worked for three things: justice, peace and unity, and returning home safely. He
+  wanted to build a community of leaders in the camp who could speak for themselves.
+
+  People in the camps called him "Peace Father". In 2019 he travelled to Geneva and spoke for his
+  community at the United Nations.
+
+  Leading so visibly was dangerous. In 2021 Mohib Ullah was killed in the camp. Thousands of people
+  came to pray at his funeral.
+
+  **Talk about it**
+  1. Why do you think he chose to build a group of leaders rather than lead alone?
+  2. Why did the volunteers go from shelter to shelter? What did that show families?
+  3. Visible leaders can face danger. What are safe ways to lead and speak for your community?
+  4. What do you want to carry forward from the leaders in your own community?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see a refugee-led organisation built inside the camps by people like them, and reflect
+    on what they want to carry forward.
+principlesForegrounded: [builds-on-identities, safe-spaces]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      A Rohingya teacher who led from inside the Cox's Bazar camps gives learners there a leader from
+      their own community.
+  - principle: safe-spaces
+    how: >-
+      The material requires partner agreement before use in the camps, keeps the circumstances of his
+      death out of the discussion, and stresses safe ways to lead.
+competencyCodes: [ALC1, FLC3]
+competencyDevelopment:
+  - code: ALC1
+    how: >-
+      He set out to build a community of leaders in the camp, which learners connect to empowering
+      others.
+  - code: FLC3
+    how: >-
+      Speaking for his community at the UN and to families in the camp shows influential communication
+      on others' behalf.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Shows a leader who tried to equip others to lead and speak for themselves.
+relatedSlugs: [el-delegating-and-building-leaders, el-leading-without-authority, el-moral-courage, el-examples-by-context]
+links:
+  - label: "Mohib Ullah (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Mohib_Ullah
+    note: "Background for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public sources on Mohib Ullah, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Ethical Leadership course's local
+  examples: a Rohingya leader from the Cox's Bazar camps. It carries a check-first note because of
+  the recent and sensitive circumstances of his death.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."

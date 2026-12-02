@@ -1,0 +1,126 @@
+id: el-case-mosul-eye
+slug: el-case-mosul-eye
+access: public
+type: case-study
+title: "Case study: Omar Mohammed and Mosul Eye, telling the truth carefully (Iraq)"
+summary: >-
+  How a young historian in Mosul recorded what happened in his city under armed occupation,
+  checked every fact before sharing it, and used what he knew to try to protect civilians.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of Omar Mohammed and Mosul Eye."
+  - "Discuss why he checked facts so carefully before sharing them."
+  - "Consider the ethics of sharing information that can help or harm people."
+  - "Apply his care with facts to how your group handles rumours."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Sensitivity: Iraqi and Syrian learners may have lived under the same occupation. The learner page does not describe the violence; do not add detail. This is not a model for learners to copy: secret reporting under armed rule put his life in danger. The lesson to draw is care with the truth, which anyone can practise safely."
+facilitationNotes: >-
+  The ethical lesson that transfers is his method, not his risk. He treated information as
+  something that could save or end lives, so he gathered, sorted and checked it before sharing,
+  and used it once to warn that a building was full of civilians. Bring it home to the rumours and
+  forwarded messages learners see every day: what would it mean for a leader to check before they
+  share?
+educatorContent: |
+  ## Where it fits
+
+  Use with [Making an ethical decision](/materials/el-ethical-decision-making) (consequences lens),
+  [Moral courage](/materials/el-moral-courage) or alongside the group chat card in the
+  [dilemma cards](/materials/el-dilemma-cards). It is closest to Iraqi learners in Amman and Kuala
+  Lumpur.
+
+  ## The facts this story rests on
+
+  Checked against public sources in December 2026: Mosul Eye is a blog kept by historian Omar Mohammed,
+  a Mosul University graduate, who wrote anonymously for more than two years during ISIL's occupation
+  of Mosul; experts judged it one of the few reliable sources on life in the city, praising its
+  approach of gathering, categorising and verifying information; during the battle for the city he
+  urgently warned coalition forces that an apartment block still held civilians and should not be
+  targeted; he received death threats; the city was retaken in July 2017 and he revealed his identity
+  that December.
+learnerContent: |
+  **Omar Mohammed and Mosul Eye**
+
+  Omar Mohammed studied history at the university in Mosul, Iraq. In 2014 an armed group took over his
+  city. People were cut off from the world, and false stories spread fast.
+
+  Omar decided that someone had to keep an honest record. For more than two years he wrote a blog
+  called Mosul Eye, without giving his name, because it would have cost him his life. He wrote about
+  what happened to the city, its people and its history. He was careful: he gathered information
+  from many people, sorted it, and checked it before he shared it. Journalists and researchers around
+  the world came to trust it as one of the few reliable sources.
+
+  During the battle to retake the city, he heard that an apartment block was about to be bombed
+  because people believed fighters were inside. He knew families were living there, and he sent an
+  urgent warning to the forces outside not to target it.
+
+  After the city was retaken in 2017, he finally told the world his name.
+
+  **Talk about it**
+  1. Why did Omar check every fact before sharing it?
+  2. How could a false story, shared quickly, harm people?
+  3. His warning about the apartment block was information used to protect people. Can you think of
+     information that protects, and information that harms?
+  4. In your group chats and community, what would it look like for a leader to check before they share?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see that careful, honest information can protect a community, and plan how to handle
+    rumours responsibly in their own.
+principlesForegrounded: [responsible-action, safe-spaces]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      The case centres on the consequences of sharing information, and on checking it before acting on
+      it.
+  - principle: safe-spaces
+    how: >-
+      The material keeps out descriptions of violence and tells educators plainly not to present
+      secret reporting as a model to copy.
+competencyCodes: [FPS2, FLC1]
+competencyDevelopment:
+  - code: FPS2
+    how: >-
+      Omar's method - gather, sort, check - is source evaluation applied where it mattered most, and
+      learners apply it to rumours.
+  - code: FLC1
+    how: >-
+      Learners consider the principle of truthfulness, and when sharing information is right or wrong.
+objectiveIds: [ethical-leadership--o1, ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o1
+    how: >-
+      Tests learners' principles about truth and harm against a real case where information could save
+      or cost lives.
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Leads learners to plan how they could influence their groups to check before sharing.
+relatedSlugs: [el-ethical-decision-making, el-moral-courage, el-dilemma-cards, el-examples-by-context]
+links:
+  - label: "Mosul Eye (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Mosul_Eye
+    note: "Background for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public sources on Mosul Eye and Omar Mohammed, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Ethical Leadership course's local
+  examples: Iraq.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."

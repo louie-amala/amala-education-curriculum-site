@@ -1,0 +1,122 @@
+id: el-case-haben-girma
+slug: el-case-haben-girma
+access: public
+type: case-study
+title: "Case study: Haben Girma and asking for access (Eritrean family, disability rights)"
+summary: >-
+  How the daughter of an Eritrean refugee, deafblind from childhood, argued for the access she
+  needed - from a college canteen to the internet - and became a lawyer for disability rights.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of Haben Girma."
+  - "Discuss how she asked for what she needed, and changed things for others too."
+  - "Consider who is left out of groups and activities in your own community."
+  - "Plan one change that would include someone who is often left out."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Note: Girma was born in the United States to an Eritrean mother who had fled as a refugee; the story says so plainly rather than presenting her as an Eritrean leader. It is the only case in the set about disability, which matters for every group."
+facilitationNotes: >-
+  Use this case to bring disability into the course, which the planners never did. The point to
+  protect is that Girma's advocacy started small and personal - the food menus in her college
+  canteen - and that winning access for herself opened it for others. Ask learners who is left out
+  in their own groups; the answer is often someone with a disability nobody planned for.
+educatorContent: |
+  ## Where it fits
+
+  Use with [From doing for to doing with](/materials/el-community-engagement-spectrum),
+  [Empathy and perspective-taking](/materials/el-empathy-and-perspective-taking) or
+  [Bystander or upstander](/materials/el-bystander-or-upstander). It speaks to Eritrean learners
+  through her family's story, and to every group on inclusion.
+
+  ## The facts this story rests on
+
+  Checked against public sources in December 2026: Girma was born in California in 1988; her mother
+  was born in Asmara and fled to Sudan as a refugee in 1983; she lost most of her sight and hearing in
+  early childhood; her older brother, also deafblind, did not have access in Eritrea to the Braille
+  technology she had; at college she successfully argued for access to the canteen's information;
+  she became the first deafblind graduate of Harvard Law School in 2013; as a lawyer she worked on a
+  case establishing that a US disability law covered online services, and she has campaigned for
+  captions and accessible technology.
+learnerContent: |
+  **Haben Girma and asking for access**
+
+  Haben Girma's mother grew up in Asmara, in Eritrea. During the war in 1983 she fled to Sudan as a
+  refugee, and later moved to the United States, where Haben was born.
+
+  Haben lost most of her sight and hearing when she was a small child. She is deafblind. In the
+  United States she had a Braille device and support at school. Her older brother, who is also
+  deafblind, had grown up in Eritrea without that technology. Haben saw how much depended on whether
+  the world made room for people like them.
+
+  At college, she could not read the canteen menus, so she often did not know what she was eating.
+  She asked the college to make the menus accessible, and when it did not, she argued until it did.
+  That small win changed things for other students too. She went on to become the first deafblind
+  graduate of Harvard Law School, and worked as a lawyer winning access for blind people to books and
+  websites. She still campaigns for a world designed so that nobody is left out.
+
+  **Talk about it**
+  1. How did Haben's brother's life show her what was at stake?
+  2. Why did a small thing like a canteen menu matter so much?
+  3. When one person wins access, who else benefits?
+  4. Who is left out of groups and activities in your community? What is one change that would
+     include them?
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners see someone claim the access she needed and open doors for others, and plan one change
+    that would include someone who is left out.
+principlesForegrounded: [safe-spaces, builds-on-identities]
+principleAlignment:
+  - principle: safe-spaces
+    how: >-
+      The case asks learners to notice who their groups leave out, and to make room for them.
+  - principle: builds-on-identities
+    how: >-
+      The daughter of an Eritrean refugee, with a brother who grew up in Eritrea, connects inclusion
+      to a family story many learners will recognise.
+competencyCodes: [FLC2, FLC3]
+competencyDevelopment:
+  - code: FLC2
+    how: >-
+      Learners plan a change that would include someone often left out, which is fostering belonging.
+  - code: FLC3
+    how: >-
+      Girma's persistent, reasoned requests show influential communication used for a fair cause.
+objectiveIds: [ethical-leadership--o2, ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Shows how including everyone, including people with disabilities, is part of carrying out a
+      project ethically.
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Shows one person's advocacy changing how institutions treat others.
+relatedSlugs: [el-community-engagement-spectrum, el-empathy-and-perspective-taking, el-bystander-or-upstander, el-examples-by-context]
+links:
+  - label: "Haben Girma (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Haben_Girma
+    note: "Background for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public sources on Haben Girma, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Ethical Leadership course's local
+  examples: Eritrea, and disability inclusion, which the source planners did not address.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."

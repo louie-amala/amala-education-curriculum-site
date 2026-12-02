@@ -237,8 +237,12 @@ Abdi, Barankitse, Cynthia Maung, Sakena Yacoobi, Edhi, Fazle Hasan Abed, Muzoon 
 checked against public sources; `el-local-dilemma-cards` (invented, set in Kakuma, Nairobi, Amman,
 KL, Cox's Bazar x2, Mae Sot, Afghanistan); `el-examples-by-context` (per-context guide with
 likely origin countries and handle-with-care notes); and five local traditions added to
-`el-ethics-across-traditions`. Gap still open: no real case from South Sudan, Sudan, DR Congo,
-Ethiopia, Eritrea, Iraq, Yemen or Palestine, and none led by a Rohingya person. The local cards have
+`el-ethics-across-traditions`. Third pass added ten more cases closing every origin-country gap:
+Valentino Achak Deng (South Sudan/Kakuma), Sudan's Emergency Response Rooms (+ nafir tradition),
+Floribert Bwana Chui (DRC), Bogaletch Gebre (Ethiopia), Haben Girma (Eritrean family), Mosul Eye
+(Iraq), Muna Luqman (Yemen, short - thin sourcing), Hanan Al Hroub (Palestine), Wai Wai Nu and
+Mohib Ullah (Rohingya; Mohib Ullah carries a partner-agreement-before-camp-use note and never names
+who killed him). Still thin: Eritrea (US-born daughter of a refugee), Yemen, and Chin/Karenni/Shan. The local cards have
 not yet been checked by educators in each setting.
 
 **Not extracted (available if wanted):** emotional intelligence (needs its unshared slideshow),

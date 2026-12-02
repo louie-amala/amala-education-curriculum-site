@@ -1,0 +1,124 @@
+id: el-case-bogaletch-gebre
+slug: el-case-bogaletch-gebre
+access: public
+type: case-study
+title: "Case study: Bogaletch Gebre, who built a bridge before asking for change (Ethiopia)"
+summary: >-
+  How an Ethiopian scientist earned her community's trust by first fixing a problem they named - a
+  bridge to the school and market - and only then opened village conversations about practices
+  that harmed girls.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of Bogaletch Gebre."
+  - "Discuss why she started with the bridge, not with the change she most wanted."
+  - "Consider how she changed deep traditions through conversation rather than condemnation."
+  - "Plan how you would earn trust before asking your community to change."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Sensitivity: the practices Gebre worked against include female genital cutting and forced marriage by abduction. These may be practised in learners' own communities, including Ethiopian, Eritrean, Somali and Sudanese ones, and some learners may have experienced them. The learner page names them briefly and focuses on how she worked. Read your group before using it, never ask about learners' own experience, and follow your safeguarding policy if a learner discloses a risk."
+facilitationNotes: >-
+  The lesson that travels is the order she did things in. She learned that people would not listen
+  to an outsider who arrived with a message, so she first solved a problem the community itself
+  named. Then the change came through village conversations, led by the community, not by shaming.
+  That is trust before influence, and it applies to any change a learner wants to lead.
+educatorContent: |
+  ## Where it fits
+
+  Use with [Cultivating trust](/materials/el-cultivating-trust),
+  [Leading without authority](/materials/el-leading-without-authority) or
+  [From doing for to doing with](/materials/el-community-engagement-spectrum). It is closest to
+  Ethiopian and Eritrean learners, and to anyone hoping to change a long-held practice.
+
+  ## The facts this story rests on
+
+  Checked against public sources in December 2026: Gebre (died 2019) was forbidden formal schooling by
+  her father and went secretly to a mission school; she studied microbiology and later earned a PhD in
+  epidemiology in the United States; returning to Ethiopia in the 1990s, she found people would not
+  hear her on a taboo subject until she had credibility, so she first helped the community build a
+  bridge that let children reach school and traders reach market; with her sister Fikirte she then
+  founded KMG Ethiopia (Kembatta Women Standing Together), which held community conversations village
+  by village and has been credited with large falls in female genital cutting and bride abduction in
+  Kembatta.
+learnerContent: |
+  **Bogaletch Gebre, who built a bridge first**
+
+  Bogaletch Gebre grew up in Kembatta, in southern Ethiopia. Her father would not let her go to
+  school, so she went secretly. She became a scientist, studied abroad, and came home in the 1990s
+  wanting to help girls and women.
+
+  At first, when she spoke about difficult subjects, people did not listen. She was someone who had
+  left and come back with ideas. So she changed her approach. She asked people what problems they
+  wanted solved. They told her they needed a bridge: children could not get to school, and traders
+  could not get to market. She helped them build it.
+
+  Once the bridge was built, people trusted her. With her sister, she started an organisation that
+  held conversations in village after village about practices that harmed girls, including cutting
+  and forced marriage by abduction. Communities talked, argued and decided for themselves. Over the
+  years, these practices fell sharply in the area.
+
+  **Talk about it**
+  1. Why do you think people did not listen at first?
+  2. Why did building the bridge make a difference to what came next?
+  3. How is leading a conversation different from telling people they are wrong?
+  4. Think of a change you would like in your community. What problem could you help solve first, to
+     earn people's trust?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see a community change deep practices through its own conversations, and plan how to
+    earn trust before leading change in theirs.
+principlesForegrounded: [collaboration, safe-spaces]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      The change came through community conversations, with the community deciding, which learners see
+      as the model for their own projects.
+  - principle: safe-spaces
+    how: >-
+      The material names a hard subject briefly, focuses on method, and tells educators never to ask
+      learners about their own experience.
+competencyCodes: [ALC4, FLC3]
+competencyDevelopment:
+  - code: ALC4
+    how: >-
+      Gebre inspired whole villages to change; learners analyse how trust and dialogue did what
+      lectures could not.
+  - code: FLC3
+    how: >-
+      Starting with what people want, then opening a conversation, is influential communication
+      learners can use.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      A real example of positively influencing others' behaviour, showing how trust and dialogue
+      change what people do.
+relatedSlugs: [el-cultivating-trust, el-leading-without-authority, el-community-engagement-spectrum, el-examples-by-context]
+links:
+  - label: "Bogaletch Gebre (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Bogaletch_Gebre
+    note: "Background for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public sources on Bogaletch Gebre and KMG Ethiopia, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Ethical Leadership course's local
+  examples: Ethiopia.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."

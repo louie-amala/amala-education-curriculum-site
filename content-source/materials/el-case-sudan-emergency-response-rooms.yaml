@@ -1,0 +1,128 @@
+id: el-case-sudan-emergency-response-rooms
+slug: el-case-sudan-emergency-response-rooms
+access: public
+type: case-study
+title: "Case study: Sudan's Emergency Response Rooms and the tradition of nafir (Sudan)"
+summary: >-
+  How neighbourhood volunteers across Sudan organised in phone chat groups to run kitchens, water
+  and evacuations during the war, drawing on nafir, an old tradition of mobilising to help each
+  other.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of the Emergency Response Rooms."
+  - "Discuss how leadership works in a network with no single leader."
+  - "Connect the rooms to the tradition of nafir and to traditions in your own community."
+  - "Consider what ethical rules a volunteer network needs to stay fair and safe."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Sensitivity: Sudanese learners in Amman, Nairobi, Kakuma or elsewhere may have lost people in this war, which is still going on. The story stays on what volunteers did. Keep the discussion away from the two sides of the war, and let learners step out without explaining."
+facilitationNotes: >-
+  This is the only case in the set about collective leadership. There is no single hero: thousands
+  of ordinary people organised through neighbourhood chat groups. Use it to show that ethical
+  leadership can be shared, and that a network needs agreed principles - serving everyone, honest
+  use of money, protecting volunteers - to keep it fair. Keep politics out: the rooms are
+  respected for feeding people, not for taking sides.
+educatorContent: |
+  ## Where it fits
+
+  Use with [Delegating and building leaders](/materials/el-delegating-and-building-leaders),
+  [Four functions of leadership](/materials/el-functions-of-leadership) or
+  [Ethics across traditions](/materials/el-ethics-across-traditions). It is closest to Sudanese
+  learners, and to any group that organises mutual help.
+
+  ## The facts this story rests on
+
+  Checked against public sources in December 2026: the Emergency Response Rooms are community-led
+  groups that formed after the war between the Sudanese Armed Forces and the Rapid Support Forces
+  began in April 2023; "rooms" refers to the WhatsApp groups volunteers use to coordinate; they run
+  community kitchens (takaya), keep water and hospitals supplied, and have evacuated people from
+  fighting; by December 2024 they had helped more than 11.5 million people; most are not legally
+  registered and are funded by communities, diaspora and donors; volunteers have been arrested,
+  attacked and killed; the rooms draw on nafir, a Sudanese tradition of calling a community to
+  mobilise for mutual help; they were nominated for the 2025 Nobel Peace Prize and received the 2025
+  Right Livelihood Award.
+learnerContent: |
+  **Sudan's Emergency Response Rooms**
+
+  When war broke out in Sudan in April 2023, many aid organisations could not reach the people who
+  needed them. So neighbours organised themselves.
+
+  In district after district, volunteers set up groups on their phones, which they called "rooms".
+  Through these Emergency Response Rooms they cooked in community kitchens, called takaya, kept water
+  running, brought fuel and medicine to the hospitals that were still open, and helped families leave
+  areas where there was fighting. By the end of 2024 they had helped more than 11 million people.
+  Volunteers have been arrested and some have been killed for this work.
+
+  The rooms grew from an old Sudanese tradition called nafir: a call for everyone to come together
+  and help, "one for all, all for one". There is no single leader. Each room decides for itself, and
+  the rooms share what they learn. In 2025 they received some of the world's best-known awards for
+  peace and human rights.
+
+  **Talk about it**
+  1. How can a network lead without a single leader?
+  2. What rules do you think a room needs, so that help is fair and money is used honestly?
+  3. How did nafir help people organise so fast? Does your community have a tradition like it?
+  4. If your community needed to organise help quickly, how would you start, and how would you make
+     sure nobody was left out?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see ordinary neighbours keep millions of people alive by organising together, and plan
+    how their own community could organise help.
+principlesForegrounded: [collaboration, builds-on-identities]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      The case is about shared leadership: many rooms, each deciding for itself, cooperating across a
+      country.
+  - principle: builds-on-identities
+    how: >-
+      The rooms grew from nafir, a Sudanese tradition, and learners are asked about similar traditions
+      in their own communities.
+competencyCodes: [ALC2, FLC2]
+competencyDevelopment:
+  - code: ALC2
+    how: >-
+      Learners consider how a network makes fair decisions without a single leader, which is
+      collaborative decision-making at scale.
+  - code: FLC2
+    how: >-
+      Community kitchens open to all are a strong example of building connection and belonging in a
+      crisis.
+objectiveIds: [ethical-leadership--o2, ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      A real example of community projects advanced through shared, ethical practice.
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Shows how a tradition and an example spread until millions of people were acting together.
+relatedSlugs: [el-delegating-and-building-leaders, el-functions-of-leadership, el-ethics-across-traditions, el-examples-by-context]
+links:
+  - label: "Emergency Response Rooms (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Emergency_Response_Rooms
+    note: "Background for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public sources on Sudan's Emergency Response Rooms, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Ethical Leadership course's local
+  examples: Sudan.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."
