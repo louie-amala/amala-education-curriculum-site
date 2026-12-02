@@ -1,0 +1,177 @@
+id: el-ladder-of-feedback
+slug: el-ladder-of-feedback
+access: public
+type: tools-approaches
+toolsFacet: facilitation
+title: "The ladder of feedback: clarify, value, concern, suggest"
+summary: >-
+  A four-rung routine for giving feedback that starts with understanding and strengths before
+  concerns and suggestions, practised first on a quick drawing and then on real work.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Pairs practise on a drawing, then use the ladder on real work, such as a plan, a
+      philosophy or a facilitation practice.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well, and a mentor can model it on the learner's work before asking the learner to
+      use it on the mentor's. Mentors who use the ladder themselves show learners it is how adults
+      give feedback too.
+  - context: independent
+    how: >-
+      Learners can use the ladder to review their own work, asking the four questions of it. It is
+      weaker without another person, because the clarifying questions are meant to come from someone
+      who does not already know the answer.
+duration: 45-60 min facilitated the first time; 5-15 min each time it is used after that
+grouping: Pairs
+whatLearnersDo:
+  - Remember feedback that helped you, and what made it helpful.
+  - Learn the four rungs of the ladder.
+  - Practise the ladder on a quick drawing, then swap roles.
+  - Compare it with the feedback sandwich.
+  - Use the ladder on real work.
+materialsAndPreparation:
+  - "The four rungs and sentence starters in the learner content, on the board."
+  - "Paper and pens for a quick drawing."
+  - "Some real work to give feedback on, for the last step: a plan, a draft or a practice session."
+educatorContent: |
+  The ladder of feedback was developed by David Perkins at Harvard Project Zero. It was first used
+  for feedback between teachers, but it works for any feedback on an idea, a piece of work or a
+  performance. Its strength is the order: the giver first makes sure they understand, then names what
+  is strong, before any concern is raised. That order makes feedback easier to hear and more likely to
+  be used.
+
+  ## The four rungs
+
+  1. **Clarify.** Ask questions to make sure you understand. Avoid questions that are criticism in
+     disguise ("Why did you not...?").
+  2. **Value.** Say specifically what is strong. Not "good, but...": a real strength, named.
+  3. **State concerns.** Share puzzles and concerns, carefully: "I wonder if...", "It seems to me...".
+     Focus on the work, never the person.
+  4. **Suggest.** Offer ideas for improving it. This rung is often combined with the third.
+
+  ## The feedback sandwich, and why we prefer the ladder
+
+  Learners may know the feedback sandwich: praise, then criticism, then more praise. It is simple, and
+  better than criticism alone. Its weakness is that people learn to wait for the "but", and the praise
+  starts to feel like padding. The ladder starts with a question, which tells the person you want to
+  understand before you judge, and it keeps the concern specific. Either is better than no structure;
+  let learners try both and decide.
+facilitationNotes: >-
+  The one thing to get right is the first rung. Most people skip the clarifying question and go
+  straight to their opinion, which is how feedback misses the point. Make learners ask at least one
+  real question before saying anything else. The drawing practice keeps the stakes low the first time;
+  after that, use the ladder every time learners give each other feedback in the course, so it
+  becomes a habit. Short of time: skip the sandwich comparison (about 30 minutes).
+steps:
+  - title: Remember helpful feedback
+    duration: 10 min
+    guidance: |
+      Ask learners to think of a time they received feedback that helped them and made them want to do
+      better. What was it, and how was it given? Take a few answers and list on the board what made it
+      helpful: specific, kind, honest, about the work.
+    keyPrompts:
+      - What made that feedback helpful rather than hurtful?
+    watchOuts:
+      - Learners remember only harsh feedback; ask what would have made it useful, and add that to the list.
+  - title: Learn the four rungs
+    duration: 10 min
+    guidance: |
+      Introduce the ladder, rung by rung, with the sentence starters. Point out how it matches the
+      list on the board. Stress the first rung: a question before an opinion.
+    keyPrompts:
+      - Why might it help to ask a question before giving an opinion?
+    watchOuts:
+      - Learners think "value" means general praise; model a specific one ("the way you showed the cat's tail moving makes it look alive").
+  - title: Practise on a drawing
+    duration: 15 min
+    guidance: |
+      In pairs, one learner draws a cat (or a favourite place) in two minutes. The partner gives
+      feedback on the drawing using all four rungs, in order. Then they swap. Listen in and stop any
+      pair who skips a rung.
+    keyPrompts:
+      - What was your clarifying question?
+      - How did it feel to receive feedback this way?
+    watchOuts:
+      - Learners laugh at their own drawing and refuse feedback; say that the drawing does not matter, it is practice for the ladder.
+  - title: Compare with the feedback sandwich, then use it for real
+    duration: 10-20 min
+    guidance: |
+      Briefly explain the feedback sandwich and ask which learners prefer and why. Then ask pairs to
+      use the ladder on a real piece of work from the course. Close by asking how they could ask for
+      useful feedback from the people they lead.
+    keyPrompts:
+      - Which model do you prefer, and why?
+      - How could you ask the people you lead for honest feedback on your leadership?
+    watchOuts:
+      - Feedback on real work becomes vague to avoid upsetting a friend; ask each giver to state one specific concern.
+learnerContent: |
+  **The ladder of feedback**
+
+  | Rung | What you do | Sentence starters |
+  |---|---|---|
+  | 1. Clarify | Ask questions to understand. | "What did you mean by...?" "Can you tell me more about...?" |
+  | 2. Value | Say what is strong, specifically. | "I like the way you..." "This part works because..." |
+  | 3. Concerns | Share puzzles and worries, about the work, not the person. | "I wonder if..." "It seems to me..." |
+  | 4. Suggest | Offer ideas to improve it. | "What if you tried...?" "You could..." |
+
+  **Remember:** ask a real question before you give an opinion.
+
+  **The feedback sandwich:** something positive, then a suggestion, then something positive again.
+  Which do you prefer, and why?
+
+  **As a leader:** how will you get honest feedback from the people you lead?
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Learners can give feedback that helps others improve without hurting them, and ask for feedback
+    that helps them grow as leaders.
+principlesForegrounded: [feedback-and-data, safe-spaces]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      The ladder becomes the routine for every piece of peer feedback in the course, on plans,
+      philosophies and practice sessions.
+  - principle: safe-spaces
+    how: >-
+      Starting with a question and a strength, and keeping concerns about the work, makes feedback safe
+      to give and to hear.
+competencyCodes: [ASL1, FLC3, ALC1]
+competencyDevelopment:
+  - code: ASL1
+    how: >-
+      Learners practise giving and receiving structured feedback, and plan how to ask for it on their
+      own leadership.
+  - code: FLC3
+    how: >-
+      Raising a concern so that it is heard and acted on is a demanding form of influential
+      communication.
+  - code: ALC1
+    how: >-
+      Feedback that names strengths and suggests a next step helps others grow in confidence and skill.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Gives learners a way to support others' growth and encourage better practice without damaging
+      relationships; used throughout the course for peer feedback.
+relatedSlugs: [el-functions-of-leadership, el-personal-leadership-philosophy, mentor-feedback-that-moves-forward, cf-think-pair-share]
+links:
+  - label: "Ladder of Feedback (Harvard Project Zero)"
+    url: https://pz.harvard.edu/resources/ladder-of-feedback
+    note: "Project Zero's own page for the routine. Checked live on 2 December 2026."
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (5.2 'Giving and receiving feedback')"
+  - "Amala Course Planner - Ethical (Community) Leadership, 2019 (Week 8 'Giving and receiving feedback')"
+  - "Amala GSD Student Workbook - Ethical Leadership (2025) (5.2)"
+provenanceNote: >-
+  Rewritten from both planners' feedback session. The ladder of feedback is David Perkins's (Harvard
+  Project Zero); the rung descriptions here are paraphrased in Amala's words. The feedback sandwich
+  is a common workplace model with no single author. The cat drawing practice is the planner's own.
+  The planner's Generate-Sort-Connect-Elaborate opening is replaced by a shorter discussion.
+rights:
+  status: own-expression
+  holder: "David Perkins, Harvard Project Zero (Ladder of Feedback)"
+  basis: "The routine is credited to Project Zero; all descriptions, sentence starters and steps are Amala's words."

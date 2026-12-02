@@ -1,0 +1,213 @@
+id: el-values-elimination
+slug: el-values-elimination
+access: public
+type: activity
+title: "Values elimination: finding the three you will not give up"
+summary: >-
+  Learners choose ten values from a list, give them up in rounds until three remain, then test those
+  three against a shared-work scenario to see how values drive a decision.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The elimination is private; the sharing happens in pairs, so nobody has to defend
+      their values to the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well, and often goes deeper: the mentor can ask why a value went in an early round and
+      what it cost to let it go. Use the scenario as a conversation, not a test.
+  - context: independent
+    how: >-
+      A learner can do the whole elimination alone from the learner content. What is lost is hearing
+      that someone else kept a value you threw away, so ask them to compare their three with one
+      other person afterwards.
+duration: 60-75 min facilitated
+grouping: Individuals, then pairs, then whole group
+whatLearnersDo:
+  - Choose ten values that matter most to you from a list.
+  - Give up three, then two, then two more, until three remain.
+  - Notice how it felt to let values go, and why the last three survived.
+  - Share your three with a partner and explain them.
+  - Decide what you would do in a shared-work scenario, and name the value that decided it.
+materialsAndPreparation:
+  - "The values list in the learner content, written on the board or read aloud. Add any value your learners name that is missing."
+  - "Ten small pieces of paper per learner, so they can crumple each value they give up. Without paper, learners write all ten in a notebook and cross them out."
+  - "Optional: [Leadership dilemma cards](/materials/el-dilemma-cards) if you want a second scenario."
+  - "Sensitivity: values often come from family, faith and experiences of loss. Learners share their three in pairs only, and may keep their reasons to themselves."
+facilitationNotes: >-
+  The one thing to get right is the loss. Giving up a value you care about should feel uncomfortable,
+  and that discomfort is what tells learners which values actually drive them, as opposed to the ones
+  they admire. Do not let learners keep "all of them". The scenario then shows that values are not a
+  list on a wall: they decide what people do when there is a cost. Learners keep their three; they
+  come back in [Your personal leadership philosophy](/materials/el-personal-leadership-philosophy).
+  Short of time: skip the pair sharing and go straight from the elimination to the scenario (about 40
+  minutes).
+steps:
+  - title: Choose ten values
+    duration: 10 min
+    guidance: |
+      Read or show the values list and explain each word in a sentence where the language is new.
+      Ask learners to choose the ten that matter most to them and write each on its own piece of
+      paper. Keep it private. Invite learners to add a value that is missing from the list if it
+      matters more to them than anything there.
+    keyPrompts:
+      - Which values on this list do you live by, not just admire?
+      - Is there a value that matters to you that is not on this list?
+    watchOuts:
+      - Learners pick the values they think a leader should have, not their own; say clearly that there is no correct ten and nobody will see the list.
+      - Learners stall on unfamiliar words; give one everyday example for each value as you read it.
+    adaptation: >-
+      No paper: learners write the ten in a column and cross out instead of crumpling.
+  - title: Give values up in three rounds
+    duration: 10-15 min
+    guidance: |
+      Tell learners to throw away three values: crumple the paper. Wait until everyone has done it.
+      Then two more from the seven left. Then two more from the five left. Keep the pace steady and do
+      not explain why; the pressure is part of it. When three remain, ask learners to write quietly
+      for two minutes on the three questions in the learner content.
+    keyPrompts:
+      - Which value was hardest to throw away?
+      - How did the feeling change from the first round to the last?
+    watchOuts:
+      - A learner refuses to give a value up; acknowledge that it matters, and ask which one they would protect if they could only protect one.
+      - Some learners find this upsetting when a value is tied to someone they have lost; let them stop at five and keep those.
+  - title: Share your three in pairs
+    duration: 10-15 min
+    guidance: |
+      In pairs, each learner says their three values and why they kept them. Partners listen and ask
+      one question each; they do not judge or compare. Then bring the room together and ask a few
+      volunteers which value was hardest to lose, not which they kept.
+    keyPrompts:
+      - Why are these three the most important to you?
+      - Where do you think these values came from?
+    watchOuts:
+      - Pairs turn it into a debate about whose values are better; remind them the job is to understand their partner, not to agree.
+  - title: Test your values on a scenario
+    duration: 15-20 min
+    guidance: |
+      Read the clean-up scenario in the learner content. Learners decide alone what they would do and
+      which of their three values guided them, then compare in their pairs. Take a few answers in the
+      whole group and notice that people with different values chose different actions, and that the
+      same value can lead two people to different actions.
+    keyPrompts:
+      - What would you do, and which of your values decided it?
+      - Did anyone use the same value and still choose differently?
+    watchOuts:
+      - Learners give the answer they think you want ("I would talk to them kindly"); ask what they would do if talking did not work.
+      - The discussion becomes about the person who is messing around; bring it back to the leader's choice.
+  - title: Ask where values come from
+    duration: 10 min
+    guidance: |
+      Close with the debrief questions. Draw out that values come from family, faith, culture and
+      experience; that not everyone shares the same values; and that a leader has to work with people
+      whose values differ from their own. Ask learners to keep their three somewhere safe for later in
+      the course.
+    keyPrompts:
+      - Do your values influence your decisions, even when you do not notice?
+      - Does everyone in a group share the same values? What does that mean for a leader?
+    watchOuts:
+      - Learners conclude that one set of values is right; ask what would happen to a group led by someone who thought only their values counted.
+closing: >-
+  Say what the activity found: values are what you protect when it costs you something, and people
+  protect different things. An ethical leader knows their own values and expects others to hold
+  different ones. Ask learners to keep their three values for their personal leadership philosophy.
+learnerContent: |
+  **Values list.** Choose the ten that matter most to you. You can add one that is missing.
+
+  - Honesty - being truthful with yourself and others.
+  - Respect - treating everyone with dignity.
+  - Responsibility - keeping your commitments and owning your actions.
+  - Kindness - caring about others and showing it.
+  - Integrity - doing what is right when nobody is watching.
+  - Courage - standing up for what you believe, even when it is hard.
+  - Fairness - treating people justly and equally.
+  - Gratitude - noticing and thanking what you have.
+  - Growth - always learning and improving.
+  - Freedom - being able to choose your own path.
+  - Family - looking after the people closest to you.
+  - Faith - living by your beliefs.
+  - Loyalty - standing by the people who rely on you.
+  - Community - being part of something bigger than yourself.
+  - Generosity - sharing what you have.
+  - Patience - staying calm and waiting when you need to.
+  - Peace - avoiding harm and settling things without violence.
+  - Hard work - giving your full effort.
+  - Humility - not thinking you are better than others.
+  - Hope - believing things can get better.
+  - Justice - making sure wrongs are put right.
+  - Wisdom - thinking carefully before you act.
+  - Independence - relying on yourself.
+  - Tradition - keeping the customs of your people.
+  - Excellence - doing things as well as you can.
+
+  **Now give them up.** Throw away three. Then two more. Then two more. Three are left.
+
+  **Think about it**
+  - How did it feel to give up values?
+  - How did the feeling change as you went on?
+  - Why are your last three the most important to you?
+
+  **My three values**
+
+  | Value | Why I kept it |
+  |---|---|
+  | 1. | |
+  | 2. | |
+  | 3. | |
+
+  **The clean-up.** Your community (your family, neighbours, a team) has agreed to clean a shared
+  space together tomorrow. When everyone arrives, you see that one person is not cleaning. They are
+  playing around and making more mess. What do you do?
+
+  - What would I do?
+  - Which of my values guided me?
+  - Would someone with different values choose differently?
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction]
+  how: >-
+    Naming the three values they will not give up gives learners a basis for their own decisions that
+    is theirs, not borrowed from someone else's idea of a good leader.
+principlesForegrounded: [builds-on-identities, safe-spaces]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      Learners start from the values their families, faiths and experiences have given them, and the
+      list invites them to add values the list missed.
+  - principle: safe-spaces
+    how: >-
+      The elimination is private and the sharing is in pairs, so learners choose how much of themselves
+      to show.
+competencyCodes: [FUS1, FSL1, FLC1]
+competencyDevelopment:
+  - code: FUS1
+    how: >-
+      Giving values up under pressure shows learners which ones actually drive their behaviour, which
+      is self-awareness they can act on.
+  - code: FSL1
+    how: >-
+      The written reflection on how it felt, and why three survived, is a short piece of evidence of
+      self-reflection.
+  - code: FLC1
+    how: >-
+      The scenario asks learners to connect a value to an action, the first step towards acting on
+      personal moral principles.
+objectiveIds: [ethical-leadership--o1]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o1
+    how: >-
+      Opens the objective. Learners find the three values they will build their moral principles on,
+      and see in the scenario that values decide what people actually do.
+relatedSlugs: [el-personal-leadership-philosophy, el-ethics-across-traditions, el-ethical-decision-making, el-dilemma-cards]
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (1.1 'Values elimination', 'Values scenario')"
+  - "Amala Course Planner - Ethical (Community) Leadership, 2019 (Week 1, 'Understanding own values')"
+  - "Amala GSD Student Workbook - Ethical Leadership (2025) (1.1 'Values Elimination Exercise', 'Values in Action Scenario')"
+provenanceNote: >-
+  Rewritten from the values elimination and values scenario in both planners and the 2025 workbook.
+  The planner linked an external values list; the workbook printed ten values. The 25-value list here
+  extends the workbook's ten and was written by Amala. Values-elimination exercises are a common
+  workshop format with no single traceable author.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's own Ethical Leadership planners and workbook, rewritten in house style in December 2026. The values list is Amala's."

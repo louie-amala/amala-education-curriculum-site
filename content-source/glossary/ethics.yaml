@@ -1,0 +1,40 @@
+id: ethics
+slug: ethics
+access: public
+term: Ethics
+category: content
+matchPhrases:
+- ethics
+definition: >-
+  Thinking about what is right and wrong, good and bad, and how we ought to act and treat other
+  people.
+explainer: |
+  Ethics asks how we should live and act. In everyday use it overlaps with morals: the principles
+  that guide what a person or a community believes is right. Ethics is also the name for careful
+  thinking about those principles, including when they conflict.
+
+  For a leader, ethics is practical. Leaders make choices that affect other people, often between
+  options that each protect something good - an [ethical dilemma](/glossary/ethical-dilemma). Every
+  tradition has ways of answering these questions, and the major philosophical approaches can be
+  used as lenses: the consequences of an action, the duties and rights involved, the character it
+  shows, the care it gives to relationships, and how fairly it treats people.
+
+  Ethics is not the same as law. Something can be legal and still wrong, or right and still against
+  the rules; learners usually have examples of both.
+furtherReading:
+- title: "Introduction to ethics"
+  url: http://www.bbc.co.uk/ethics/introduction/intro_1.shtml
+  source: BBC
+  note: A short, plain introduction, used in the Ethical Leadership course.
+- title: "A Framework for Ethical Decision Making"
+  url: https://www.scu.edu/ethics/ethics-resources/a-framework-for-ethical-decision-making/
+  source: Markkula Center for Applied Ethics, Santa Clara University
+  note: The ethical lenses, explained for practical decisions.
+examples:
+- Deciding whether to tell a group that a friend has borrowed its money without asking
+nonExamples:
+- Choosing between two equally good dates for a meeting
+useInContext: >-
+  Learners test their own leadership decisions against five ethical lenses and their personal moral
+  principles.
+relatedTermIds: [ethical-dilemma, moral-courage]

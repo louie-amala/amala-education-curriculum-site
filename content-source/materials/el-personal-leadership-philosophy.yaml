@@ -1,0 +1,200 @@
+id: el-personal-leadership-philosophy
+slug: el-personal-leadership-philosophy
+access: public
+type: activity
+title: "Your personal leadership philosophy: draft it, test it, defend it"
+summary: >-
+  Learners draft a short statement of the moral principles they lead by, test it against a dilemma
+  and peer feedback, then revise and defend it in a practice leadership interview at course end.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in two sittings: the first draft early in the course, and the revision and interview
+      near the end. Peer feedback and the paired interview need a group.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The mentor gives the feedback and plays the interviewer. Ask for specific stories
+      behind each principle; mentors can push harder than peers.
+  - context: independent
+    how: >-
+      Drafting and revising work alone. The test against a dilemma and the interview are weaker
+      without another person, so ask the learner to record themselves answering three interview
+      questions and listen back for where their answer did not match their principles.
+duration: "Sitting 1: 75-90 min. Sitting 2: 75-90 min. Facilitated time across the course."
+grouping: Individuals, then pairs
+whatLearnersDo:
+  - Read what a leadership philosophy is and look at a short example.
+  - Draft three to five principles you lead by, each with a reason and an example.
+  - Test your principles against a dilemma and get feedback from a partner.
+  - Near the end of the course, revise your philosophy using what you have learned.
+  - Defend it in a practice leadership interview.
+materialsAndPreparation:
+  - "Learners' three values from [Values elimination](/materials/el-values-elimination), if they have done it."
+  - "The example philosophy and the drafting frame in the learner content."
+  - "[Leadership dilemma cards](/materials/el-dilemma-cards), one per pair, for the test."
+  - "The interview questions in the learner content, for the second sitting."
+  - "[The ladder of feedback](/materials/el-ladder-of-feedback), or another way of giving feedback that starts with questions and strengths."
+facilitationNotes: >-
+  The one thing to get right is that every principle is tested, not just written. A list of fine
+  words ("I will be honest and fair") is easy; a principle that has survived a hard case is worth
+  something. Insist on an example for each principle, and keep the first draft so learners can see
+  how it changed. The philosophy can be a strong piece of evidence for the course objective on moral
+  principles: date both drafts. Short of time: in the first sitting, skip the dilemma test and use
+  peer feedback only; in the second, cut the interview to four questions each.
+steps:
+  - title: Explain what a leadership philosophy is
+    duration: 10-15 min
+    guidance: |
+      A personal leadership philosophy is the set of beliefs and principles you use to decide how to
+      act and how to treat people. Read the example in the learner content aloud. Point out that each
+      principle has a reason and a real example, and that it is short. Explain that learners will
+      write a first draft now and revise it near the end of the course.
+    keyPrompts:
+      - What do you notice about how the example is written?
+      - Which line in the example would be hardest to live by? Why?
+    watchOuts:
+      - Learners think it must sound impressive; say that plain, honest sentences are better and nobody will grade the language.
+  - title: Draft three to five principles
+    duration: 25-30 min
+    guidance: |
+      Learners use the drafting frame. They start from their three values and turn each into a
+      principle: what they will do, why, and a time they did it or saw someone do it. They can add a
+      principle from [Ethics across traditions](/materials/el-ethics-across-traditions) or from a
+      leader they admire. Circulate and ask for examples wherever a principle is abstract.
+    keyPrompts:
+      - What would someone see you doing if you lived this principle?
+      - When did you last act on this? When did you not?
+    watchOuts:
+      - Principles are single words ("Respect"); ask them to write a full sentence starting with "I will" or "I believe".
+      - A learner has no example; let them use someone they have watched, and say they will look for their own example this week.
+    adaptation: >-
+      Learners who prefer not to write can draw their principles, or record them as a short voice note.
+  - title: Test against a dilemma
+    duration: 15-20 min
+    guidance: |
+      Give each pair a [dilemma card](/materials/el-dilemma-cards). Each learner says what their
+      principles tell them to do in that situation. Partners point out where two principles pull in
+      different directions, or where a principle does not help at all. Learners note what they would
+      change.
+    keyPrompts:
+      - Which of your principles helped you decide? Which did not help?
+      - Did two of your principles disagree? Which one wins, and why?
+    watchOuts:
+      - Learners decide first and then pick a principle to justify it; ask them to read their principles aloud before deciding.
+  - title: Give and use peer feedback
+    duration: 15-20 min
+    guidance: |
+      Partners swap drafts and give feedback using the [ladder of feedback](/materials/el-ladder-of-feedback):
+      a clarifying question, something they value, a concern, a suggestion. Learners then make one or
+      two changes and date their draft. Collect or photograph the drafts if you are gathering evidence.
+    keyPrompts:
+      - What did your partner's question make you realise?
+      - What will you change, and why?
+    watchOuts:
+      - Feedback is all praise; ask each partner to name one principle that would be hard to live by and say why.
+  - title: Revise and defend it (near the end of the course)
+    duration: 75-90 min
+    guidance: |
+      In a later session, learners reread their first draft and revise it based on what they have
+      learned and done since. Then, in pairs, they take turns being interviewed for a leadership role
+      for about 15 minutes each, using the questions in the learner content. The interviewee must
+      refer to their principles and give real examples. Close by asking how it felt to explain their
+      philosophy aloud.
+    keyPrompts:
+      - What changed between your first draft and now? What caused the change?
+      - Which interview question was hardest to answer honestly?
+    watchOuts:
+      - Learners change nothing; ask which experience in the course tested one of their principles, and what it taught them.
+      - Interviewers read questions without listening; ask them to follow up each answer with "Can you give me an example?"
+closing: >-
+  Remind learners that a philosophy is not finished: leaders revise it every time experience tests it.
+  Ask each learner to keep both dated drafts, and to note one principle they will watch most closely
+  in the next month.
+learnerContent: |
+  **A personal leadership philosophy** is the set of beliefs and principles you use to decide how to
+  act and how to treat people. It is short, honest and yours.
+
+  **An example**
+
+  "I believe a leader's job is to help a group do what it could not do alone.
+  - I will listen before I decide, because the people closest to a problem usually understand it
+    best. In our study group, I asked everyone what was hardest before we planned the timetable.
+  - I will tell the truth about mistakes, including mine, because people only trust a leader who is
+    honest when it costs them something.
+  - I will make sure the quietest person has a turn to speak, because good ideas are lost when only
+    the confident talk.
+  The principle I find hardest is the second one."
+
+  **My first draft** (date: ............)
+
+  | I will... / I believe... | Because... | A time I did this or saw it done |
+  |---|---|---|
+  | | | |
+  | | | |
+  | | | |
+
+  The principle I find hardest is:
+
+  **Interview questions** (for the end of the course)
+  - What are the most important things a leader does?
+  - Tell me about your approach as a leader.
+  - How do you know when you have led well?
+  - Give me an example of your leadership.
+  - If you were my leader, what would I see you doing and saying?
+  - If someone disagreed with a decision you made, what would you do?
+  - What is ethical leadership to you?
+  - What is the hardest part of leadership?
+
+  **My revised philosophy** (date: ............). What changed, and why?
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, control-of-future-pathways]
+  how: >-
+    Learners leave with a tested statement of how they will lead, which they can act on now and use
+    in interviews and applications for roles and opportunities later.
+principlesForegrounded: [recognise-communicate-growth, connect-to-futures]
+principleAlignment:
+  - principle: recognise-communicate-growth
+    how: >-
+      Two dated drafts show how a learner's principles changed over the course, and the interview asks
+      them to explain that change aloud.
+  - principle: connect-to-futures
+    how: >-
+      The practice leadership interview rehearses explaining one's leadership to someone deciding
+      whether to give a learner a role.
+competencyCodes: [FLC1, FSL1, FLC3]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      Learners define moral principles, test them against a dilemma and refine them, which the
+      course objective names as the route to ethical action.
+  - code: FSL1
+    how: >-
+      Comparing the first and revised drafts, and saying what caused the change, is evidence of
+      self-reflection.
+  - code: FLC3
+    how: >-
+      Defending a philosophy in an interview, with examples, is practice in communicating clearly and
+      persuasively about how one leads.
+objectiveIds: [ethical-leadership--o1]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o1
+    how: >-
+      Carries the objective from start to finish. Learners draft, test and refine their own moral
+      principles, and the dated drafts can be submitted as evidence for FLC1 and FSL1.
+relatedSlugs: [el-values-elimination, el-ethics-across-traditions, el-ladder-of-feedback, el-dilemma-cards, el-final-reflection]
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (1.4 manifesto; Part 10 'Sharing personal leadership philosophy and key learning')"
+  - "Amala Course Planner - Ethical (Community) Leadership, 2019 (Week 1 'Creating an ethical leadership model'; Week 2 'Statement of personal leadership philosophy'; Week 10)"
+  - "Amala GSD Student Workbook - Ethical Leadership (2025) (1.4 'Reflection Exercise'; Part 10 'Personal Leadership Philosophy')"
+provenanceNote: >-
+  Combines four related tasks spread across the planners: the 1.4 values manifesto, the 2019
+  ethical leadership model and personal leadership philosophy (400-600 words, Week 2), and the Week
+  10 revision and interview practice. The 2025 planner refers back to a "week 2" philosophy it no
+  longer sets, so this material restores the first draft. The definition paraphrases one the planners
+  quote from Quartz. The interview questions are the planner's own, lightly edited; the example
+  philosophy is Amala's.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's own Ethical Leadership planners and workbook, rewritten in December 2026. The example philosophy is Amala's."

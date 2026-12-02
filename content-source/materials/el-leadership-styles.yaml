@@ -1,0 +1,170 @@
+id: el-leadership-styles
+slug: el-leadership-styles
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Six leadership styles, and when each one helps or harms"
+summary: >-
+  Learners describe leaders they know, learn six leadership styles and the difference between hard and
+  soft power, then choose a style for each of several dilemmas and justify it.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Pairs work through dilemmas and the room compares which style each pair chose and
+      why.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Ask the learner which style they use most, and which they avoid, then try a dilemma
+      using the style they avoid.
+  - context: independent
+    how: >-
+      The styles table and dilemmas work alone, and the leadership style diary in the learner content
+      is designed for independent time.
+duration: 75-90 min facilitated, plus an optional week-long diary
+grouping: Individuals, pairs, whole group
+whatLearnersDo:
+  - Describe two leaders you know and their styles.
+  - Learn six leadership styles, and the difference between hard and soft power.
+  - Discuss when each style helps, and when it does harm.
+  - Choose a style for each of several dilemmas and explain why.
+  - Optionally, keep a diary of leadership styles you see for a week.
+materialsAndPreparation:
+  - "The six styles table in the learner content, on the board or printed."
+  - "[Leadership dilemma cards](/materials/el-dilemma-cards), two or three per pair."
+facilitationNotes: >-
+  The one thing to get right is that no style is best in every situation. Good leaders move between
+  styles depending on the group and the moment. Most learners will have seen a lot of commanding
+  leadership; it has a place in a real emergency, but used all the time it silences people and kills
+  ideas. The ethical question is not only which style works but which treats people fairly and builds
+  their capacity. Short of time: skip the opening and use one dilemma per pair (about 50 minutes).
+steps:
+  - title: Describe two leaders
+    duration: 15 min
+    guidance: |
+      Ask learners to think of two different leaders they have worked with or know of, and describe
+      how each led: how they made decisions, gave direction and motivated people. In pairs, they share
+      and decide which was more effective and why. Take a few examples in the whole group.
+    keyPrompts:
+      - How did each leader make decisions?
+      - Which one did people work harder for? Why?
+    watchOuts:
+      - Learners name a politician and the discussion becomes political; ask them to describe the behaviour, not the person's politics.
+  - title: Introduce the six styles and two kinds of power
+    duration: 20 min
+    guidance: |
+      Go through the six styles in the learner content, giving an everyday example of each and asking
+      learners to match their two leaders to a style. Then introduce hard and soft power: getting
+      people to act through rewards and punishments, or through attraction, example and shared goals.
+      Ask which styles rely mostly on each.
+    keyPrompts:
+      - Which style did your two leaders mostly use?
+      - Which styles use hard power, and which use soft power?
+    watchOuts:
+      - Learners see the commanding style as simply bad; ask when it would be the right choice, such as in a fire.
+      - Learners think one leader has one style; say that most leaders use several, often without noticing.
+  - title: Discuss when styles help or harm
+    duration: 15 min
+    guidance: |
+      In small groups, learners discuss the questions in the learner content: when each style works
+      well, when it does harm, and what it does to fairness and motivation. Then bring the room
+      together and draw out that the best leaders choose deliberately.
+    keyPrompts:
+      - When would the democratic style be a bad choice?
+      - Which style makes people feel most included? Least?
+    watchOuts:
+      - Groups list strengths only; ask each group to name one situation where its favourite style would fail.
+  - title: Choose a style for each dilemma
+    duration: 20-25 min
+    guidance: |
+      Give each pair two or three [dilemma cards](/materials/el-dilemma-cards). For each, pairs decide
+      what they would do, which style they would use and why. A pair may choose to combine styles.
+      Compare as a whole group, asking for reasons, not only the style.
+    keyPrompts:
+      - Which style would you use here, and why that one?
+      - Would a different style lead to a more ethical outcome?
+    watchOuts:
+      - Pairs pick a style without a reason; insist on a sentence explaining why it fits this situation and these people.
+closing: >-
+  Say what the activity found: every leader can and should use a mix of styles depending on the
+  situation. Ethical leaders choose a style deliberately, prefer soft power when they can, and ask
+  whether the style they choose treats people fairly and helps them grow.
+learnerContent: |
+  **Six leadership styles**
+
+  | Style | The leader says | Works well when... | Can harm when... |
+  |---|---|---|---|
+  | Commanding | "Do what I tell you." | There is an emergency or crisis. | Used all the time: people stop thinking and lose heart. |
+  | Visionary | "Come with me." | People need a clear direction and a reason. | The team knows more than the leader. |
+  | Affiliative | "People come first." | A group is hurt or divided and needs healing. | Poor work is never challenged. |
+  | Democratic | "What do you think?" | The leader needs ideas and wants commitment. | A decision is urgent, or people lack the information. |
+  | Pacesetting | "Do as I do, now." | A skilled, motivated team needs to move fast. | People feel pushed and burn out. |
+  | Coaching | "Try this." | People want to grow and learn. | People do not want to change, or the leader lacks the skill. |
+
+  **Hard and soft power**
+  - **Hard power:** getting people to act through rewards or punishments.
+  - **Soft power:** getting people to act because they share your goals, trust you or want to follow your example.
+
+  **Talk about it**
+  - When is each style effective, and when is it not?
+  - What does each style do to motivation, fairness and inclusion?
+  - Which style do you use most? Which do you avoid?
+
+  **Independent task: a leadership style diary.** For one week, notice a leader in action each day
+  (yourself or someone else, formal or informal). Write down the style you saw and the situation. At
+  the end of the week: which styles got the best results? Which made people feel included or
+  motivated? Were any styles misused?
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Knowing a range of styles lets learners choose how to lead deliberately, rather than copying the
+    leaders around them, and lead their communities in ways that include people.
+principlesForegrounded: [lifeworthy-competencies, responsible-action]
+principleAlignment:
+  - principle: lifeworthy-competencies
+    how: >-
+      Choosing a style to fit the situation is a skill learners will use in every group they lead.
+  - principle: responsible-action
+    how: >-
+      The table asks when each style harms people, and the dilemmas ask which style gives the more
+      ethical outcome, not only which works.
+competencyCodes: [ALC4, FLC3, FPS1]
+competencyDevelopment:
+  - code: ALC4
+    how: >-
+      Learners compare what each style does to people's motivation, and choose how to inspire a group
+      in each dilemma.
+  - code: FLC3
+    how: >-
+      The contrast between hard and soft power is a lesson in how influence works, and the choice of
+      style is a choice about how to communicate.
+  - code: FPS1
+    how: >-
+      Moving between styles as situations change is adaptable thinking about leadership.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Develops the objective. Learners choose how to influence a group's behaviour in each dilemma and
+      compare which styles encourage ethical action.
+relatedSlugs: [el-dilemma-cards, el-functions-of-leadership, el-leading-without-authority, ypar-forms-of-decision-making]
+links:
+  - label: "Leadership That Gets Results (Daniel Goleman, Harvard Business Review, 2000)"
+    url: https://hbr.org/2000/03/leadership-that-gets-results
+    note: "The article the six styles come from; may sit behind a paywall. Checked live on 2 December 2026."
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (7.2 'Leadership styles, hard vs. soft power'; independent Task 3 'Leadership Style Diary'; Part 10 role plays)"
+  - "Amala Course Planner - Ethical (Community) Leadership, 2019 (Week 7 'Leadership styles, hard v soft power')"
+  - "Amala GSD Student Workbook - Ethical Leadership (2025) (7.2)"
+provenanceNote: >-
+  Rewritten from both planners' leadership styles session and the Part 10 role plays. The six styles
+  are Daniel Goleman's (HBR, 2000), with Goleman's 'coercive' and 'authoritative' renamed commanding
+  and visionary, the names later used for them, because 'authoritative' confused learners. The
+  planner's facilitator notes on each style closely follow Goleman's article and are deliberately not
+  carried over; the table here is Amala's. Hard and soft power is Joseph Nye's distinction.
+rights:
+  status: own-expression
+  holder: "Daniel Goleman (six leadership styles); Joseph Nye (hard and soft power)"
+  basis: "The style names and the power distinction are credited; the table, examples and questions are Amala's words."
+  note: "Do not paste the planner's facilitator notes on the six styles back in: they track Goleman's HBR text too closely."

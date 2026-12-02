@@ -1,0 +1,189 @@
+id: el-ethical-action-plan
+slug: el-ethical-action-plan
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "An ethical action plan: planning what you will do, and how you will do it fairly"
+summary: >-
+  Learners plan a personal or community project in six parts - issue, goal, people, actions, risks
+  and ethical checks - and test the plan against three common dilemmas before peer feedback.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Learners plan their own projects, or teams plan a shared one, and the dilemma
+      discussion and peer feedback happen in the group.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well: a mentor can help a learner make a project small enough to finish and ask the
+      ethical check questions about their real situation. Revisit the plan at each meeting.
+  - context: independent
+    how: >-
+      The template works alone. A learner planning alone tends to skip the people who will be affected,
+      so ask them to show the plan to one of those people before starting.
+duration: "90-120 min facilitated; the plan is then revisited through the project"
+grouping: Individuals or project teams, then pairs for feedback
+whatLearnersDo:
+  - Discuss what happens when we act without a plan, and plan without acting.
+  - Choose a personal or community project you can lead or contribute to.
+  - Complete the six parts of the ethical action plan.
+  - Decide what you would do in three dilemmas that often come up in projects.
+  - Get warm and cool feedback on your plan, and revise it.
+materialsAndPreparation:
+  - "The ethical action plan template in the learner content, printed or copied into notebooks."
+  - "Optional, for the 'people' part: [Stakeholder and community mapping](/materials/stakeholder-community-mapping)."
+  - "Optional, for the goal and actions: [Theory of change](/materials/dc-theory-of-change), if learners have met it."
+  - "Learners need a project idea. If they have none, start with [Leading without authority](/materials/el-leading-without-authority) or a small change in their class, family or group."
+facilitationNotes: >-
+  The one thing to get right is that the ethics are in the plan, not added at the end. Every part of
+  the template asks how as well as what: who is consulted, who might be harmed, what the learner will
+  not do even if it would be faster. Keep projects small enough to make real progress during the
+  course; a small project carried out well is better evidence than a large one that stays on paper.
+  Short of time: skip the dilemma discussion and use the ethical check column instead (about 60
+  minutes).
+steps:
+  - title: Ask why plan at all
+    duration: 10-15 min
+    guidance: |
+      Ask the two opening questions and take a few answers. Draw out that acting without a plan wastes
+      effort and can harm people by accident, and planning without acting changes nothing. Explain
+      that an ethical action plan asks two things of every step: what will we do, and how will we do
+      it in a way that matches our principles?
+    keyPrompts:
+      - What happens when we act without a plan?
+      - What happens when we plan without acting?
+    watchOuts:
+      - Learners think planning means a long document; show the one-page template and say it can be filled in with a few words per box.
+  - title: Choose a project
+    duration: 15 min
+    guidance: |
+      Each learner, or team, chooses a personal or community project they can lead or contribute to
+      during the course. It can be part of a project in another course. Ask them to test it with two
+      questions: can I make real progress in the time I have, and does it matter to someone besides
+      me?
+    keyPrompts:
+      - What could you make real progress on in the next few weeks?
+      - Who, besides you, would care if this worked?
+    watchOuts:
+      - Projects are too large ("end unemployment"); ask what one part of it they could change in a month.
+  - title: Fill in the six parts
+    duration: 30-40 min
+    guidance: |
+      Learners complete the template. For the people part, ask them to list those affected, those with
+      influence and those already acting. For risks, ask what could go wrong for people, not only for
+      the plan. The ethical check column is required for every action. Circulate and push for
+      specific actions with names and dates.
+    keyPrompts:
+      - Who will be affected by this, and have they had a say?
+      - Is there an action that would be faster but less fair? Will you do it?
+      - How will you know it is working?
+    watchOuts:
+      - The ethical check column says "fair" every time; ask for whom it is fair and how they would know.
+      - Learners leave out the people affected from the planning itself; ask when those people will be asked what they think.
+  - title: Test the plan against three dilemmas
+    duration: 15-20 min
+    guidance: |
+      Read the three dilemmas in the learner content. In small groups, learners decide what they would
+      do and which principle guides them, then check whether any of the three could happen in their own
+      project. If so, they add it to their risks and decide now what they will do.
+    keyPrompts:
+      - What would you do, and which principle decides it?
+      - Could this happen in your project? What will you do if it does?
+    watchOuts:
+      - Groups say they would always choose inclusion over speed; ask what they would do if being slow meant losing the opportunity completely.
+  - title: Give warm and cool feedback
+    duration: 15-20 min
+    guidance: |
+      In pairs, learners present their plans in two minutes. The partner gives warm feedback (what is
+      strong) and then cool feedback (questions and suggestions). Learners revise one part of their
+      plan and date it. Explain that they will come back to the plan through the course, using the
+      [weekly leadership reflection](/materials/el-weekly-leadership-reflection).
+    keyPrompts:
+      - What is the strongest part of your partner's plan?
+      - What question would the people affected by this plan ask?
+    watchOuts:
+      - Cool feedback is skipped to be polite; ask each partner to give at least one question the planner could not answer.
+learnerContent: |
+  **What happens when we act without a plan? What happens when we plan without acting?**
+
+  **My ethical action plan** (date: ............)
+
+  | Part | My plan | Ethical check |
+  |---|---|---|
+  | 1. The issue: what is the problem, and why does it matter? | | Whose view of the problem is this? |
+  | 2. The goal: what will be different if this works? | | Who wants this change? Who might not? |
+  | 3. The people: who is affected, who has influence, who is already acting? | | Have the people affected had a say? |
+  | 4. Actions and timeline: what will I do, with whom, by when? | | Is each action fair, honest and safe? |
+  | 5. Risks: what could go wrong, for the plan and for people? | | Could anyone be harmed or left out? |
+  | 6. Success: how will I know it is working? | | Will the people affected agree it worked? |
+
+  **How does this plan match my principles?**
+
+  **Three dilemmas that often come up in projects**
+
+  1. **Money with strings.** Someone offers to fund your project, but you have heard they treat
+     their workers badly. Without the money, the project is much smaller.
+  2. **Leaving people out.** Including everyone affected would mean meetings in two languages and at
+     times that suit working parents. It would double the time it takes.
+  3. **Speed or inclusion.** An opportunity closes on Friday. You could plan it with your friends
+     now, or ask the wider community and probably miss it.
+
+  For each: what would you do, and which principle guides you? Could it happen in your project?
+
+  **Feedback**
+  - Warm (what is strong):
+  - Cool (questions and suggestions):
+  - What I changed:
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Learners turn a concern into a plan they will carry out, and practise building fairness and
+    consultation into the plan, so their community action is both effective and responsible.
+principlesForegrounded: [authentic-challenges, responsible-action, feedback-and-data]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Learners plan a real project in their own lives or communities, which they then carry out.
+  - principle: responsible-action
+    how: >-
+      Every action carries an ethical check, and the risks part asks what could go wrong for people,
+      not just for the plan.
+  - principle: feedback-and-data
+    how: >-
+      Peer feedback refines the plan before it starts, and the success part says how learners will
+      know whether it is working.
+competencyCodes: [FSL2, FLC1, ALC2]
+competencyDevelopment:
+  - code: FSL2
+    how: >-
+      Learners set a goal with actions, people and dates, and the plan is revisited through the
+      project.
+  - code: FLC1
+    how: >-
+      The ethical check column and the dilemmas make learners decide in advance how their principles
+      will shape the way they act.
+  - code: ALC2
+    how: >-
+      The people part asks who has had a say, which pushes learners towards inclusive decisions about
+      their project.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      The core planning tool for the objective. Learners identify a project and plan actions that align
+      with their moral principles; the dated plan is evidence for FSL2.
+relatedSlugs: [el-weekly-leadership-reflection, el-community-engagement-spectrum, stakeholder-community-mapping, dc-theory-of-change, el-leading-without-authority]
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (Part 9 'Strategic Action Planning for Ethical Leaders', sections 1, 3 and 4)"
+  - "Amala GSD Student Workbook - Ethical Leadership (2025) (Part 9 'Create Your Ethical Action Plan')"
+  - "Amala Course Planner - Ethical (Community) Leadership, 2019 (Week 6 'Strategic and Action Planning')"
+provenanceNote: >-
+  Rewritten from the 2025 planner and workbook's ethical action plan, whose sections (issue, goal,
+  stakeholders, actions and timeline, risks, reflection) become the template here; the ethical check
+  column and "success" row were added by Amala. The three dilemmas are the planner's own examples
+  (questionable funding, excluding voices, speed over inclusion), written out as scenarios. The
+  planner's twelve external articles and videos on strategic planning are not carried over.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's own 2025 planner and workbook, rewritten in December 2026."

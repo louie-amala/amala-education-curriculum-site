@@ -1,0 +1,179 @@
+id: el-leading-without-authority
+slug: el-leading-without-authority
+access: public
+type: activity
+title: "Leading without authority: how people lead when nobody gave them the title"
+summary: >-
+  Learners collect stories of people who led change with no formal position, find the patterns in
+  why it worked, then try one idea in their own life and report back.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The patterns come from many stories, so the more examples the room produces, the
+      better. The follow-up report at the next session needs the group too.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well for the planning and follow-up; a mentor can help the learner pick a small, real
+      place to try it. The pattern-finding is thinner with one person's stories, so add the four
+      pillars earlier.
+  - context: independent
+    how: >-
+      A learner can collect two or three stories by asking people they know, then compare them with
+      the four pillars. The try-it task works well alone.
+duration: "60 min facilitated, plus about 1 hour independent time to try an idea and write it up"
+grouping: Individuals, then pairs, then whole group
+whatLearnersDo:
+  - Think of a time you, or someone you know, led a positive change without a formal title.
+  - List why it worked, and listen for what other people's stories have in common.
+  - Compare the group's reasons with four pillars of influence.
+  - Reflect on what excites and worries you about leading without authority.
+  - Try one idea in your own life before the next session, and report back.
+materialsAndPreparation:
+  - "A board or large paper to collect the reasons."
+  - "The four pillars in the learner content, to share after learners have found their own patterns."
+  - "Optional: the article the planner used, linked below; it needs a connection and is in English at a fairly high level."
+facilitationNotes: >-
+  The one thing to get right is that leadership does not wait for a position. Many Amala learners have
+  little formal authority, and some have been told they are too young or the wrong gender to lead.
+  Their own stories are the evidence that influence works, so collect them before you share any
+  model. The four pillars should confirm what the room has already found. Short of time: skip the
+  compass points reflection and set it as independent work (about 40 minutes).
+steps:
+  - title: Collect stories of leading without a title
+    duration: 10 min
+    guidance: |
+      Ask learners to think of a time they created a positive change without a formal title, or a time
+      they saw someone else do it: a neighbour who organised a clean-up, a student who changed a class
+      habit. Each learner writes a list of the reasons it worked.
+    keyPrompts:
+      - Who have you seen make something better without being in charge?
+      - Why did people follow them?
+    watchOuts:
+      - Learners say they have never led anything; ask about times they persuaded friends, organised family, or started something small, and count those.
+  - title: Find the patterns in pairs
+    duration: 10-15 min
+    guidance: |
+      In pairs, learners share their stories and listen for what the reasons have in common. Then
+      bring the room together and collect the most common or powerful reasons on the board. Group
+      similar reasons as they come in.
+    keyPrompts:
+      - What reasons came up in both of your stories?
+      - Which reason do you think matters most?
+    watchOuts:
+      - Reasons stay vague ("they were nice"); ask what the person actually did that made people trust or follow them.
+  - title: Compare with four pillars of influence
+    duration: 10-15 min
+    guidance: |
+      Share the four pillars in the learner content: build trust, create alignment, build momentum,
+      inspire belief. Ask learners to match the reasons on the board to the pillars. Draw out that the
+      writer behind this model puts humility and putting others first underneath all four. Ask what
+      the room found that the pillars miss.
+    keyPrompts:
+      - Which of our reasons fit each pillar?
+      - Did we find anything the four pillars leave out?
+    watchOuts:
+      - Learners treat the model as the answer; ask which of their own reasons they would add as a fifth pillar.
+  - title: Reflect with compass points
+    duration: 10-15 min
+    guidance: |
+      Learners complete the compass points in the learner content on their own: what excites them,
+      what worries them, what they need to know and what their stance is. If there is time, ask a
+      few to share their worries; these tell you where they need support.
+    keyPrompts:
+      - What worries you most about leading without a title?
+    watchOuts:
+      - Worries are about real risks, such as being punished for speaking up; take them seriously and point to [Moral courage](/materials/el-moral-courage) for safe ways to act.
+  - title: Set the try-it task
+    duration: 5 min
+    guidance: |
+      Explain the independent task: before the next session, apply one idea from leading without
+      authority to their own life, however small, and write or record a short report using the
+      questions in the learner content. Open the next session by hearing a few reports.
+    keyPrompts:
+      - What is one small place you could try this this week?
+    watchOuts:
+      - Plans are too big to try in a week; ask what the very first conversation would be.
+closing: >-
+  Say what the stories showed: people lead through trust, shared purpose and example, not only
+  through titles. Every learner already has some influence, and the try-it task is a chance to use it
+  on purpose.
+learnerContent: |
+  **Four pillars of influence**
+
+  When you have no authority, people follow you because of who you are and what you do.
+  Underneath everything sit humility and putting others first.
+
+  1. **Build trust.** Keep your promises. Be honest. Care about people.
+  2. **Create alignment.** Find the goal you share with others, and talk about it.
+  3. **Build momentum.** Start small, get early successes, and let people see progress.
+  4. **Inspire belief.** Show people that change is possible, and that they can be part of it.
+
+  **Compass points: leading without authority**
+  - E (excited): What excites you about leading without authority?
+  - W (worried): What worries you about it?
+  - N (need to know): What else do you need to know?
+  - S (stance): What do you think now? What will you do next?
+
+  **Try it this week.** Use one idea from leading without authority in your own life. Then write or
+  record a short report:
+  - Which idea did you try?
+  - What happened? Tell the story.
+  - What went well? What was hard?
+  - How will you use this idea in future?
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners discover, from their own stories, that they can lead change now without waiting for a
+    position, and then try it in their community.
+principlesForegrounded: [builds-on-identities, connect-to-futures]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      The model comes after learners' own stories of informal leadership, so their experience is the
+      evidence and the theory confirms it.
+  - principle: connect-to-futures
+    how: >-
+      Learners locate the places they already hold influence - family, class, team - and treat that as
+      where their leadership starts, as the course mapping asks.
+competencyCodes: [FLC3, ALC4, FSL1]
+competencyDevelopment:
+  - code: FLC3
+    how: >-
+      Learners analyse how influence works without authority and then use it on purpose in the try-it
+      task.
+  - code: ALC4
+    how: >-
+      Inspiring belief and creating shared purpose are the pillars learners practise when they try to
+      bring others along.
+  - code: FSL1
+    how: >-
+      The written report asks what went well, what was hard and what they will change.
+objectiveIds: [ethical-leadership--o2, ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Helps learners find the personal or community project they can lead, by showing they do not need
+      a formal role to start.
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Introduces influence without authority, which is how learners will encourage ethical behaviour
+      in peers they have no power over.
+relatedSlugs: [el-cultivating-trust, el-moral-courage, el-leadership-styles, el-ethical-action-plan]
+links:
+  - label: "How to Lead When You Have No Authority (Medium, The Startup)"
+    url: https://medium.com/swlh/how-to-lead-when-you-have-no-authority-9f22206356d4
+    note: "The article the 2025 planner drew the four pillars from. It blocked automated checking on 2 December 2026 [to verify], and may sit behind Medium's paywall."
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (1.4 'Leading without authority'; independent work)"
+  - "Amala Course Planner - Ethical (Community) Leadership, 2019 (Week 1 'Leading without authority'; Week 2 'Practicing leadership without authority')"
+  - "Amala GSD Student Workbook - Ethical Leadership (2025) (1.4 'Leading Without Authority')"
+provenanceNote: >-
+  Rewritten from both planners. The four pillars are named in the planner from a Medium article; the
+  explanations here are Amala's. The compass points reflection is a Harvard Project Zero thinking
+  routine, used here in Amala's words. The try-it report comes from the 2019 online exercise.
+rights:
+  status: own-expression
+  holder: "Four pillars of influence: the author of 'How to Lead When You Have No Authority' (Medium). Compass Points: Harvard Project Zero."
+  basis: "The pillar names and the thinking routine are credited; every explanation and question on the page is Amala's, rewritten from Amala's own planners in December 2026."

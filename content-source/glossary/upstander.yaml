@@ -1,0 +1,27 @@
+id: upstander
+slug: upstander
+access: public
+term: Upstander
+category: content
+matchPhrases:
+- upstander
+- upstanders
+definition: >-
+  Someone who sees something wrong happening and steps in to help, rather than standing by.
+explainer: |
+  An upstander is the opposite of a bystander. Stepping in can take many forms: distracting,
+  asking someone with more power to help, keeping a record, checking on the person afterwards, or
+  speaking up directly. Direct confrontation is only one option, and often not the safest or the most
+  helpful.
+
+  Upstanders are easier to create than heroes. Because the
+  [bystander effect](/glossary/bystander-effect) comes mainly from the situation, a leader who sets
+  up their group so that stepping in is expected, and shows people how, can turn many bystanders into
+  upstanders.
+examples:
+- A meeting leader quietly says "let's not do that here" after a joke about someone's accent, then checks the person is all right
+nonExamples:
+- Laughing along with a joke so as not to stand out
+useInContext: >-
+  Learners choose one of five safe ways to step in for each of six situations.
+relatedTermIds: [bystander-effect, moral-courage]

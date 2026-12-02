@@ -1,0 +1,178 @@
+id: el-empathy-and-perspective-taking
+slug: el-empathy-and-perspective-taking
+access: public
+type: activity
+title: "Empathy and perspective-taking: walking in their shoes before you decide"
+summary: >-
+  Learners retell each other's stories in the first person, feel the difference between being ignored
+  and being heard, then look at a leadership dilemma from every stakeholder's position before deciding.
+facilitationContext: [group, one-to-one-mentoring]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The perspective swap and the listening rounds need pairs; the stakeholder round
+      needs groups of three to five.
+  - context: one-to-one-mentoring
+    how: >-
+      Works for the perspective swap and the listening practice, with mentor and learner as the pair.
+      For the stakeholder round, the learner takes each perspective in turn while the mentor asks how
+      the dilemma looks from there.
+duration: 90-120 min facilitated, plus an optional week of listening practice
+grouping: Pairs, then small groups, then whole group
+whatLearnersDo:
+  - Write about a time you felt misunderstood.
+  - Tell your story to a partner, who retells it as if it happened to them.
+  - Feel the difference between being ignored and being truly listened to.
+  - Learn five habits of listening to understand.
+  - Look at a leadership dilemma from each person's position, then decide.
+materialsAndPreparation:
+  - "[Leadership dilemma cards](/materials/el-dilemma-cards): one card per group. Cards 3, 4 and 7 work best, because they affect several groups differently."
+  - "The listening habits and the stakeholder table in the learner content."
+  - "Sensitivity: learners choose what story to share in the first step. Suggest everyday examples (a misunderstanding with a friend, a teacher who did not listen), and make clear nobody has to share anything painful."
+facilitationNotes: >-
+  The one thing to get right is the move from feeling to deciding. Empathy is not feeling sorry for
+  someone; for a leader, it means understanding how a decision will land for each person before
+  making it. The first two steps build that understanding through experience, and the last puts it to
+  work on a real dilemma. Do not stop at the warm feeling of being heard. Short of time: skip the
+  listening rounds and go from the perspective swap straight to the dilemma (about 60 minutes).
+steps:
+  - title: Swap perspectives
+    duration: 20-25 min
+    guidance: |
+      Learners write briefly about a time they felt misunderstood: how it felt, and what they wished the
+      other person had done. In pairs, each shares their story, and the partner retells it using "I",
+      as if it happened to them, without adding advice or judgement. Swap.
+    keyPrompts:
+      - How did it feel to hear your story told by someone else?
+      - What was hard about telling someone else's story as your own?
+    watchOuts:
+      - Retellings drift into advice ("I should have just ignored them"); stop and ask the partner to tell only what happened and how it felt.
+  - title: Define empathy
+    duration: 10-15 min
+    guidance: |
+      Ask learners to write their own definition of empathy from what they just did, then compare it
+      with the definition in the learner content. Draw out the difference between empathy
+      (understanding how it feels for them) and sympathy (feeling sorry for them). Ask why empathy
+      matters for an ethical leader, and collect as many reasons as possible.
+    keyPrompts:
+      - What is the difference between empathy and feeling sorry for someone?
+      - Why does a leader need empathy to make fair decisions?
+    watchOuts:
+      - Learners think empathy means agreeing; say a leader can understand a view fully and still decide against it.
+  - title: Feel the difference listening makes
+    duration: 20-25 min
+    guidance: |
+      In pairs, one learner tells a simple story (how their day went) while the listener deliberately
+      does not listen: looks away, interrupts, changes the subject. Swap roles; this time the listener
+      makes the speaker feel heard. Discuss how each felt, collect what the good listeners did, and
+      compare with the five habits in the learner content.
+    keyPrompts:
+      - How did it feel to be ignored? To be truly heard?
+      - What did the good listener actually do?
+    watchOuts:
+      - The bad-listening round becomes unkind; keep it short (one minute) and laugh it off before swapping.
+  - title: Walk in each stakeholder's shoes
+    duration: 30-40 min
+    guidance: |
+      Give each group a [dilemma card](/materials/el-dilemma-cards). Each learner takes the position of
+      a different person on the card's "affected" line. Using the listening habits, the group hears
+      how the dilemma looks from each position and fills in the stakeholder table. Only then does the
+      group decide, as the leader, what to do.
+    keyPrompts:
+      - How does this look from your person's position? What do they need?
+      - Did hearing every position change what you would decide?
+    watchOuts:
+      - Learners play their stakeholder as a cartoon; ask what a real person in that position would be worried about.
+      - The group skips to deciding; insist every position is heard before anyone suggests a decision.
+  - title: Debrief and set listening practice
+    duration: 10-15 min
+    guidance: |
+      Ask how switching perspectives affected the group's decision, and what that says about empathy
+      in leadership. Close by setting the optional listening practice: one conversation a day for a
+      week where learners use the five habits, with short notes after each.
+    keyPrompts:
+      - Can a leader be empathetic without being a good listener? Why or why not?
+    watchOuts:
+      - Learners agree empathy matters but cannot say what changed; ask which stakeholder's view changed their decision and how.
+closing: >-
+  Say what the activity found: empathy for a leader is practical. It means listening to understand,
+  seeing a decision from each affected person's position, and letting that shape the choice. A leader
+  who skips this makes decisions that look fair from where they stand and land very differently for
+  others.
+learnerContent: |
+  **Empathy** is understanding, and being sensitive to, the feelings, thoughts and experiences of
+  another person, as if from the inside. It is different from sympathy, which is feeling sorry for
+  someone.
+
+  **Five habits of listening to understand**
+  1. Give your full attention. Put away distractions.
+  2. Listen to understand, not to reply. Do not interrupt.
+  3. Summarise what you heard: "So you are saying..."
+  4. Ask open questions: "Can you tell me more about that?"
+  5. Notice and name feelings, without judging: "That sounds really frustrating."
+
+  **Walking in their shoes**
+
+  | Person affected | How the dilemma looks to them | What they need |
+  |---|---|---|
+  | | | |
+  | | | |
+  | | | |
+
+  **Our decision as the leader, and how the positions changed it:**
+
+  **Listening practice (one week).** Each day, choose one conversation and use the five habits. Then
+  note: who was it with, which habits did you use, how did the other person respond, and what was
+  hard? At the end of the week: what have you learned about your usual listening habits?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners practise understanding how decisions land for different people in their community, so the
+    decisions they make as leaders serve the people affected.
+principlesForegrounded: [safe-spaces, responsible-action]
+principleAlignment:
+  - principle: safe-spaces
+    how: >-
+      Learners choose their own story, and the listening rounds show them what it takes to make
+      someone feel heard.
+  - principle: responsible-action
+    how: >-
+      The stakeholder round makes hearing every affected person a step that comes before any decision.
+competencyCodes: [FUS2, FLC2, ALC3]
+competencyDevelopment:
+  - code: FUS2
+    how: >-
+      Retelling another's story and taking each stakeholder's position build insight into what others
+      feel, think and need.
+  - code: FLC2
+    how: >-
+      The listening habits are how a leader makes people feel respected and included, which learners
+      practise in pairs and for a week afterwards.
+  - code: ALC3
+    how: >-
+      Hearing every position before deciding is the groundwork for transforming a conflict rather than
+      imposing an answer.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Develops the objective. Learners build insight into what influences others' behaviour and how a
+      decision lands for them, which the course names as evidence for FUS2.
+relatedSlugs: [el-dilemma-cards, el-ethical-decision-making, community-mapping-and-empathy-interviews, cf-listen-to-support-a-partner, conflict-resolution-or-transformation]
+links:
+  - label: "Use active listening to coach others (Center for Creative Leadership)"
+    url: https://www.ccl.org/articles/leading-effectively-articles/coaching-others-use-active-listening-skills/
+    note: "The reading the planner and workbook use for active listening. It blocked automated checking on 2 December 2026 [to verify]."
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (3.1 'Understanding empathy'; 3.2 'Empathic Listening'; independent Task 2)"
+  - "Amala GSD Student Workbook - Ethical Leadership (2025) (Part 3, Sections 1-3)"
+  - "Amala Course Planner - Ethical (Community) Leadership, 2019 (Week 4 'Empathy'; Week 8 'The power of listening')"
+provenanceNote: >-
+  Combines the 2025 planner's two empathy sessions and its week of listening practice. The planner's
+  "walking in their shoes" step and its listening role play both ask the educator to prepare case
+  studies; the dilemma cards now supply them. The definition of empathy paraphrases the Merriam-Webster
+  definition the planner quotes. The five listening habits summarise the planner's own list.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's own planners and workbook, rewritten in December 2026."

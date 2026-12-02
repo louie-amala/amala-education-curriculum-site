@@ -1,0 +1,29 @@
+id: ethical-dilemma
+slug: ethical-dilemma
+access: public
+term: Ethical dilemma
+category: content
+matchPhrases:
+- ethical dilemma
+- ethical dilemmas
+- moral dilemma
+definition: >-
+  A choice between two or more options that each protect something good, where choosing one means
+  giving up the other.
+explainer: |
+  A dilemma is different from a temptation. In a temptation, a person knows what is right and is
+  tempted not to do it. In a dilemma, every option has a real moral reason behind it: honesty against
+  loyalty, fairness against care for a friend, speed against including everyone.
+
+  Leaders meet dilemmas constantly. There is often no option without a cost, so what makes a
+  decision ethical is partly how it was reached: whether the leader looked at it from the positions
+  of the people affected, tested it against more than one way of thinking about right and wrong,
+  and can explain it honestly to those who lose most from it.
+examples:
+- A shop owner offers to fund a team's kit if his nephew is made captain
+nonExamples:
+- Being tempted to copy a friend's homework when you know it is wrong
+useInContext: >-
+  Learners take dilemma cards through a six-step process and compare their decisions with other
+  groups.
+relatedTermIds: [ethics, moral-courage]

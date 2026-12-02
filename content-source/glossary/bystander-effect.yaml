@@ -1,0 +1,32 @@
+id: bystander-effect
+slug: bystander-effect
+access: public
+term: Bystander effect
+category: content
+matchPhrases:
+- bystander effect
+definition: >-
+  The finding that people are less likely to help someone when other people are present, because
+  each assumes someone else will act.
+explainer: |
+  Social psychologists John Darley and Bibb Latané showed in experiments in 1968 that the more people
+  who witness an emergency, the less likely any one of them is to help. Three things drive it: each
+  person feels less responsible when others are there; people look to others to judge how serious
+  something is, and if nobody moves it seems fine; and people fear looking foolish.
+
+  The finding matters for ethical leadership because it shows that good people often fail to act
+  because of the situation, not their character. Situations can be changed. A leader can name a
+  problem out loud, give a specific person a specific task, agree group norms, and thank those who
+  step in, all of which make an [upstander](/glossary/upstander) more likely.
+furtherReading:
+- title: "Bystander effect"
+  url: https://en.wikipedia.org/wiki/Bystander_effect
+  source: Wikipedia
+  note: The research history, including later studies that complicate the original finding.
+examples:
+- Fifty people read a group chat where one member is being mocked, and nobody replies
+nonExamples:
+- One person sees a neighbour fall and helps them up
+useInContext: >-
+  Learners explore why groups stay silent and plan how to make stepping in easier for others.
+relatedTermIds: [upstander, moral-courage]

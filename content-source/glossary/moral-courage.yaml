@@ -1,0 +1,26 @@
+id: moral-courage
+slug: moral-courage
+access: public
+term: Moral courage
+category: content
+matchPhrases:
+- moral courage
+definition: >-
+  Acting on what you believe is right even when you feel fear, uncertainty or a cost.
+explainer: |
+  Moral courage is usually small and local: saying "that is not fair" in a meeting, refusing to
+  record a false payment, checking on someone who was mocked. It is different from recklessness,
+  which ignores risk, including risk to other people.
+
+  In contexts where speaking out can bring serious harm, moral courage often means finding the safest
+  effective way to act: speaking privately first, finding allies, or asking someone with more power
+  to act. These are not lesser forms of courage. A leader who stays silent to stay safe should never
+  be judged for it.
+examples:
+- A treasurer refuses an elder's request to record a payment that was never made, and asks for all members to check the accounts
+nonExamples:
+- Confronting an armed group alone to prove a point
+useInContext: >-
+  Learners plan a safe way to act on one of their principles in a situation they might face as
+  leaders.
+relatedTermIds: [upstander, ethics, ethical-dilemma]

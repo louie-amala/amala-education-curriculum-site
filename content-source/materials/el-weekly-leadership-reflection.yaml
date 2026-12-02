@@ -1,0 +1,145 @@
+id: el-weekly-leadership-reflection
+slug: el-weekly-leadership-reflection
+access: public
+type: tools-approaches
+toolsFacet: facilitation
+title: "The weekly leadership reflection: did I lead ethically this week?"
+summary: >-
+  A short weekly routine in which learners record one real example of leading, judge how ethical it
+  was, and decide what to do differently, building a log of evidence across the course.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: independent
+deliveryAdaptations:
+  - context: independent
+    how: >-
+      As designed: learners write the entry in their own time each week, in a notebook or as a voice
+      note. It is the backbone of the course's independent hours.
+  - context: group
+    how: >-
+      Open one session a week with five minutes for learners to write the entry, then two volunteers
+      share an example. Keep sharing voluntary.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well. The mentor reads or hears the latest entries at each meeting and asks one
+      follow-up question about the "differently next time" line.
+duration: "10-15 min each week, usually independent time; 5 min in session if run in class"
+grouping: Individuals
+whatLearnersDo:
+  - Each week, choose one moment when you led people, a group or a project.
+  - Describe what you did, and which principle you acted on or did not.
+  - Judge how well it matched your principles.
+  - Decide what you would do differently next time, and why.
+  - At the end of the course, reread your log and find your strongest examples.
+materialsAndPreparation:
+  - "A notebook or a few pages set aside for the log. Learners who write little can record a voice note instead."
+  - "The four prompts in the learner content, on the board the first time."
+  - "Learners' personal leadership principles, from [Your personal leadership philosophy](/materials/el-personal-leadership-philosophy), if they have them."
+facilitationNotes: >-
+  The one thing to get right is concrete examples. "I was a good leader this week" is worthless as
+  evidence; "I asked the two quiet members of my team what they thought before we chose" is useful.
+  Ask for a specific moment every time. The log is the raw material for the
+  [final reflection](/materials/el-final-reflection), so learners who keep it every week will have
+  real evidence to draw on. Short of time: learners write only the first and last prompts.
+steps:
+  - title: Introduce the log
+    duration: 10 min
+    guidance: |
+      In the first week, explain that learners will keep a short log of their leadership every week.
+      Read the four prompts. Show one good entry and one weak entry from the learner content and ask
+      which is more useful and why. Say that a week where they did something less ethical makes a
+      very good entry, as long as they say what they learned.
+    keyPrompts:
+      - What makes the first example more useful than the second?
+      - Where in your life will you have a chance to lead this week?
+    watchOuts:
+      - Learners think they only lead in formal roles; remind them that organising friends, helping a sibling or speaking up in a group all count.
+  - title: Write an entry each week
+    duration: 10-15 min each week
+    guidance: |
+      Each week, learners write an entry using the four prompts. If you run it in class, give five
+      minutes of quiet writing at the start of a session. Read a sample of entries every few weeks and
+      respond with one question, not a grade.
+    keyPrompts:
+      - What exactly did you do or say?
+      - If you did something you are not proud of, what would you do differently, and why?
+    watchOuts:
+      - Entries become general ("I was kind to everyone"); ask for one moment, with who was there and what happened.
+      - Learners only write about successes; say that honest entries about mistakes are the most valuable evidence of reflection.
+    adaptation: >-
+      Low literacy or no notebook: a 1-minute voice note per week, or a mentor writes down what the learner says.
+  - title: Reread and select at the end
+    duration: 20-30 min
+    guidance: |
+      Near the end of the course, learners reread their whole log and mark their two or three
+      strongest examples: one where they acted well on a principle, and one where they would act
+      differently. They use these in their final reflection.
+    keyPrompts:
+      - What patterns do you see across the weeks?
+      - Which entry shows the most growth?
+    watchOuts:
+      - Learners have missed many weeks; let them write a few entries from memory, dated honestly as written later.
+learnerContent: |
+  **Every week, answer four questions about one moment**
+
+  1. When did I lead people, a group or a project this week? What exactly did I do?
+  2. Which of my principles did I act on, or not act on?
+  3. How well did it match my principles? (Very well / partly / not well)
+  4. What would I do differently next time, and why?
+
+  **A useful entry:** "On Tuesday our team chose a date for the clean-up. Two people never speak, so
+  before we voted I asked each of them what day worked. One could not come on Saturday, so we chose
+  Sunday. Principle: everyone gets a say. Matched very well. Next time I will ask before the meeting,
+  so they do not feel put on the spot."
+
+  **A weak entry:** "I was a good leader this week. I was fair to everyone."
+
+  **My log**
+
+  | Week | What I did | Principle | How well? | Next time |
+  |---|---|---|---|---|
+  | 1 | | | | |
+  | 2 | | | | |
+  | 3 | | | | |
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Looking each week at how they actually led, and choosing what to change, puts learners in charge
+    of their own growth as leaders in their communities.
+principlesForegrounded: [recognise-communicate-growth, feedback-and-data]
+principleAlignment:
+  - principle: recognise-communicate-growth
+    how: >-
+      The log is a dated record of real leadership across the course, which learners draw on to show
+      their growth in the final reflection.
+  - principle: feedback-and-data
+    how: >-
+      Each entry is evidence a learner uses to adjust how they lead next week, and an educator can use
+      to see where learners need support.
+competencyCodes: [FSL1, FLC1]
+competencyDevelopment:
+  - code: FSL1
+    how: >-
+      Learners judge each week how their actions matched their principles and decide what to change,
+      which is self-reflection as a habit.
+  - code: FLC1
+    how: >-
+      The log collects real examples of acting, or not acting, on moral principles, which is the
+      evidence FLC1 asks for.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      The monitoring routine for the objective. Learners reflect each week on how acting in line with
+      their principles is influencing their project, and the log becomes evidence.
+relatedSlugs: [el-final-reflection, el-ethical-action-plan, el-personal-leadership-philosophy, ail-keeping-a-learning-journal]
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (Learning Design note: 'imagine a weekly reflection... to what extent have you led people, an organisation, or a project ethically this week?')"
+  - "Amala Course Planner - Ethical (Community) Leadership, 2019 ('Individual & action reflection', every week)"
+provenanceNote: >-
+  The 2025 planner suggests this weekly reflection in a single note at the top of the learning design
+  but never builds it in; the 2019 planner had a weekly reflective journal tied to personal and
+  community goals. This tool turns the note into a routine. The prompts adapt the planner's own
+  question; the examples and log are Amala's.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's own planners, written up in December 2026."

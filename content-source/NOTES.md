@@ -190,6 +190,56 @@ clearly-labelled illustrative case study written to do the same job.
 Not yet processed from the same YPAR Hub section: Introductions, Youth & Adult Power Sharing,
 Building Community Support, and YPAR Basics.
 
+### Ethical Leadership - PROCESSED (2026-12)
+
+Sources: the 2019 "Ethical (Community) Leadership" planner (blended, 10 weeks), the 2025 GSD Course
+Planner, and the 2025 Student Workbook (learner-facing mirror of the 2025 planner, plus the final
+reflection guidance). Extracted into 18 `el-*` materials plus one input resource (`el-dilemma-cards`),
+five glossary terms (`ethics`, `ethical-dilemma`, `moral-courage`, `bystander-effect`, `upstander`)
+and a `keyConcepts` list on the course. Six existing materials were wired to the course objectives
+instead of duplicated: `dc-theory-of-change`, `stakeholder-community-mapping`,
+`ypar-forms-of-decision-making`, `ypar-ladder-of-participation` (o2); `conflict-resolution-or-transformation`,
+`ypar-speaking-to-powerful-people` (o3).
+
+**PII.** The 2019 planner lists the hackathon team with personal email addresses and names the
+course leader. None of it is reproduced; do not add it.
+
+**Critical findings that shaped the extraction.**
+- **Objective coverage was uneven.** The 2025 challenge and its one significant product (the final
+  reflection) evidence only FLC1 and FSL1. Objective 2 (advance a project) had no project thread, and
+  objective 3 (influence others' ethical behaviour) had almost nothing on the "psychological and social
+  factors" it names. Fixes: `el-ethical-action-plan` + `el-weekly-leadership-reflection` give o2 a
+  plan-act-monitor spine (the weekly reflection was a single unbuilt note in the 2025 planner), and
+  `el-bystander-or-upstander` restores the 2019 session the 2025 version dropped.
+- **Different cultures were missing.** Objective 1 asks for moral principles "from different cultures,
+  philosophies and leaders"; both planners use only Western philosophy and business writing.
+  `el-ethics-across-traditions` fills this.
+- **Inputs not supplied (MATERIALS_STANDARD §5).** "Present a case study", "give each group a dilemma",
+  and role-play scenarios held in an unshared Google Doc. Supplied via `el-dilemma-cards` and invented
+  cases inside the materials.
+- **Safety.** The planner's moral courage definition ("despite... personal risk") and advocacy session
+  ("speaking truth to power") are unsafe as written for protection contexts; `el-moral-courage` and
+  `el-bystander-or-upstander` teach safe ways to act. Personal mistake reflections are kept private.
+- **Rights.** The 2025 facilitator notes on Goleman's six styles closely track the HBR article and are
+  not carried over. The "5 Relational Faces of Trust" worksheet (source unidentified) is replaced by
+  Tschannen-Moran's five facets in our words. The Seven Norms of Collaboration toolkit, the self-care
+  wheel image and the IAP2 graphic are not reproduced.
+- **Delivery.** Both planners assume Zoom (breakout rooms, chat, raise-hand) and dozens of external
+  articles; every material now runs with no device. The 2025 planner's "week 2" leadership philosophy
+  no longer existed in its own sequence; `el-personal-leadership-philosophy` restores it.
+- **Source issues, logged not fixed:** the 2025 planner's Course Context and "Other potential
+  products" sections are blank; its section numbering jumps (4.3 contains "4.4.1"); the workbook
+  repeats several prompt blocks verbatim; the rubric uses the retired Theorist/Practitioner/Reflective
+  Practitioner levels.
+
+**Not extracted (available if wanted):** emotional intelligence (needs its unshared slideshow),
+communication skills (rests on one HBS article), the Pyramid planning model (AtKisson, free to use;
+worth its own linked-not-reproduced page), systems iceberg (bank already has `iceberg-model`),
+circles of concern (only `se-circle-of-influence`, which is SE-specific), self-care, habits, support
+networks, personal knowledge management, and the 2019-only sessions (life maps, existing/desired state
+maps, needs assessment, Maslow, vision and mission, asset maps, diffusion of innovations, concept
+mapping, failure, fear and stress).
+
 ## Rights: 29 materials still need a human decision
 
 A `rights` block records whether a material may be published (docs/MATERIALS_STANDARD.md §12). On

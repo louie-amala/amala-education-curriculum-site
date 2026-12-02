@@ -1,0 +1,233 @@
+id: el-ethical-decision-making
+slug: el-ethical-decision-making
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Making an ethical decision: six steps and five lenses"
+summary: >-
+  A six-step process for working through an ethical dilemma, with five lenses - consequences, duties,
+  character, care and fairness - that learners use to test each option before choosing.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Small groups take one dilemma through the six steps; the whole-group comparison
+      shows that different lenses point to different choices.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well with a dilemma the learner is facing now. The mentor's job is to ask the lens
+      questions, not to suggest the answer.
+  - context: independent
+    how: >-
+      The steps and lens questions work alone from the learner content. A learner alone tends to use
+      only the lens that already agrees with them, so ask them to write one paragraph from the lens
+      that most disagrees with their choice.
+duration: 90-120 min facilitated
+grouping: Pairs or small groups, then whole group
+whatLearnersDo:
+  - Share a time you had to choose between two options that both had good reasons.
+  - Learn five lenses for looking at an ethical choice.
+  - Take one dilemma through the six steps, using the lenses to test each option.
+  - Compare your decision with other groups who used the same dilemma.
+  - Apply the process to a dilemma from your own life.
+materialsAndPreparation:
+  - "The six steps and five lenses from the learner content, on the board or printed."
+  - "[Leadership dilemma cards](/materials/el-dilemma-cards): one card per group. Cards 2, 3 and 5 work best for a first try."
+  - "Read the lenses yourself before the session until you can explain each with an example. The Markkula Center summary linked below helps."
+  - "Sensitivity: learners choose their own dilemma in the last step. Make clear they can use a made-up or past situation and do not have to share what they actually did."
+educatorContent: |
+  An ethical dilemma is a choice between options that each protect something good, where you cannot
+  have both. That is different from a temptation, where you know what is right and are tempted not
+  to do it. Leaders face dilemmas all the time, and the purpose of this tool is not to find the one
+  correct answer. It is to make a decision you can explain, having looked at it from more than one
+  side.
+
+  ## The five lenses
+
+  People and traditions have thought about right and wrong in different ways. Five of the most
+  useful, each asking one question:
+
+  - **Consequences.** Which option does the most good and the least harm, for everyone affected?
+    (Philosophers call this utilitarian thinking.)
+  - **Duties and rules.** Which option keeps my promises, respects people's rights and follows the
+    rules I believe in, whatever the outcome? (Deontological thinking.)
+  - **Character.** Which option would a good person, the person I want to be, choose? (Virtue ethics.)
+  - **Care.** Which option protects relationships and looks after the people who depend on me,
+    especially the most vulnerable? (Ethics of care.)
+  - **Fairness.** Which option treats people equally, or gives more to those who have least? (Ethics
+    of justice.)
+
+  No lens is always right. A choice that every lens supports is easy; a real dilemma is one where the
+  lenses disagree. When that happens, the leader has to decide which matters most here, and say so.
+  Learners' own traditions also have ways of answering these questions; see
+  [Ethics across traditions](/materials/el-ethics-across-traditions).
+
+  ## The six steps
+
+  1. Recognise the ethical issue. What makes this hard? Which good things are in conflict?
+  2. Identify the people involved and how each sees it.
+  3. Consider your values and list the options (there are nearly always more than two).
+  4. Test each option with the lenses: who is helped, who is harmed?
+  5. Make the choice you can best explain.
+  6. Afterwards, reflect on what happened and what you would change.
+facilitationNotes: >-
+  The one thing to get right is that the lenses are tools for seeing, not a scoring machine. Learners
+  will want to count how many lenses support each option; stop that, because a single lens can
+  outweigh four in a particular case. The skill is explaining why. Keep the theory light: one sentence
+  and one example per lens. Short of time: drop the dilemma brainstorm in the first step and go
+  straight to the lenses with one card (about 60 minutes).
+steps:
+  - title: Share a hard choice
+    duration: 15-20 min
+    guidance: |
+      Ask learners to think of a time they had to choose between two options that both had good
+      reasons, or to imagine one. In pairs they describe it briefly and say what made it hard. Take a
+      few in the whole group and write the good things that were in conflict on the board: honesty,
+      loyalty, fairness, safety. Introduce the word dilemma: a choice between two goods.
+    keyPrompts:
+      - What made it hard to choose?
+      - Which two good things were pulling against each other?
+    watchOuts:
+      - Learners share temptations ("I knew I should study but I went out"); explain the difference and ask for a choice where both options had a good reason.
+      - Learners share something painful; thank them and move on without probing, and remind the group they can use a made-up example.
+  - title: Introduce the five lenses
+    duration: 20 min
+    guidance: |
+      Explain each lens in a sentence and give an example using one of the choices from the board.
+      Show how the same choice looks different through two lenses. Make clear that there is no one
+      correct lens, and that thinkers have argued about them for thousands of years. Ask which lens
+      learners naturally use.
+    keyPrompts:
+      - Which lens do you use most without thinking about it?
+      - Can you think of a choice where two lenses would point different ways?
+    watchOuts:
+      - Learners get stuck on the long names; use the one-word names (consequences, duties, character, care, fairness) and drop the rest.
+      - Learners treat the lenses as Western ideas only; say that every tradition asks these questions and invite examples from their own.
+  - title: Take a dilemma through the six steps
+    duration: 30-40 min
+    guidance: |
+      Give each group a [dilemma card](/materials/el-dilemma-cards). Groups work through the six steps,
+      filling in the table in the learner content: each option, what each lens says about it, and a
+      final choice with a reason. Circulate and ask probing questions; push groups to find more than
+      two options and to say who pays a cost for their choice.
+    keyPrompts:
+      - Is there an option nobody has thought of yet?
+      - Who pays the cost of your choice? Are you comfortable with that?
+      - Which lens decided it for you, and why that one?
+    watchOuts:
+      - Groups choose quickly and fill the table afterwards to justify it; ask them to start with the lenses and choose last.
+      - Groups count lenses like votes; ask whether one strong reason could outweigh several weaker ones.
+    adaptation: >-
+      Large group or no printing: read one card aloud for everyone and give each group one lens to argue from.
+  - title: Compare decisions
+    duration: 15-20 min
+    guidance: |
+      Groups that had the same card compare their decisions. Where they differ, ask each to explain
+      which lens they gave most weight to. Draw out that two careful groups can reach different
+      decisions, and that what makes a decision ethical is partly how it was reached and whether the
+      leader can explain it honestly to the people affected.
+    keyPrompts:
+      - Why did you reach different decisions from the same facts?
+      - Could you explain your decision to the person who loses most from it?
+    watchOuts:
+      - The group decides one answer was right and the other wrong; ask what each group protected, and whether both were worth protecting.
+  - title: Apply it to your own dilemma
+    duration: 15-20 min
+    guidance: |
+      Each learner chooses a dilemma they have faced or might face, and works through the six steps
+      in writing. Close with the reflection questions. This written piece can become the Personal
+      ethical dilemma reflection set as independent work.
+    keyPrompts:
+      - How did using the lenses change the way you thought about the choice?
+      - What would you do differently next time?
+    watchOuts:
+      - Learners choose a dilemma that would expose someone else; remind them to change names and details, or to use an invented situation.
+learnerContent: |
+  **An ethical dilemma** is a choice between options that each protect something good. You cannot
+  have both.
+
+  **Five lenses: five questions to ask about each option**
+
+  | Lens | The question |
+  |---|---|
+  | Consequences | Which option does the most good and the least harm, for everyone affected? |
+  | Duties and rules | Which option keeps my promises, respects people's rights and follows the rules I believe in? |
+  | Character | Which option would the person I want to be choose? |
+  | Care | Which option protects relationships and looks after the people who depend on me? |
+  | Fairness | Which option treats people equally, or helps those who have least? |
+
+  **Six steps**
+
+  1. What is the ethical issue? Which good things are in conflict?
+  2. Who is involved, and how does each person see it?
+  3. What are my values? What are all my options?
+  4. What does each lens say about each option?
+  5. What will I choose, and why?
+  6. Afterwards: what happened, and what would I change?
+
+  **My dilemma**
+
+  | Option | What the lenses say | Who is helped? Who pays a cost? |
+  |---|---|---|
+  | 1. | | |
+  | 2. | | |
+  | 3. | | |
+
+  **My choice and my reason:**
+
+  **Independent task: personal ethical dilemma reflection (300-500 words).** Describe a dilemma you
+  have faced or might face. Say which good things were in conflict. Choose one lens and apply it.
+  Then say what the consequences of your decision would be, and what a different lens would have said.
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    A clear way to think through hard choices lets learners decide for themselves, and explain their
+    decision to the people it affects, rather than following whoever speaks loudest.
+principlesForegrounded: [authentic-challenges, responsible-action]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Learners finish by working through a dilemma from their own life, not only the cards.
+  - principle: responsible-action
+    how: >-
+      Every option is tested for who pays a cost, so learners practise owning the harm a decision does
+      as well as the good.
+competencyCodes: [FLC1, APS2, FUS2]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      Learners make a decision and name the moral principle that settled it, then test it in their
+      own life, which is the practice of ethical action.
+  - code: APS2
+    how: >-
+      Weighing each option against five lenses and the people affected is structured decision-making
+      that learners can show in the completed table.
+  - code: FUS2
+    how: >-
+      Step 2 asks how each person involved sees the situation before any option is chosen.
+objectiveIds: [ethical-leadership--o1]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o1
+    how: >-
+      Develops the objective. Learners apply their moral principles to real scenarios through a
+      repeatable process, and the personal dilemma reflection is a strong piece of evidence for FLC1.
+relatedSlugs: [el-dilemma-cards, el-ethics-across-traditions, el-moral-courage, el-values-elimination, el-leaders-and-mistakes]
+links:
+  - label: "A Framework for Ethical Decision Making (Markkula Center for Applied Ethics, Santa Clara University)"
+    url: https://www.scu.edu/ethics/ethics-resources/a-framework-for-ethical-decision-making/
+    note: "The educator reading the 2025 planner recommends for the lenses. Checked live on 2 December 2026."
+  - label: "Introduction to ethics (BBC)"
+    url: http://www.bbc.co.uk/ethics/introduction/intro_1.shtml
+    note: "A short, plain introduction learners can read with the Connect-Extend-Challenge routine. An archived page, still live on 2 December 2026."
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (2.1 'Ethical Decision-Making Frameworks'; Task 1 'Personal Ethical Dilemma Reflection')"
+  - "Amala GSD Student Workbook - Ethical Leadership (2025) (Part 2, Sections 1 and 3)"
+provenanceNote: >-
+  The 2025 planner introduces five normative theories (utilitarianism, deontology, virtue, care,
+  justice); the 2025 workbook instead gives a six-step decision process. They do different jobs, so
+  this tool combines them: the steps for the process, the lenses for step 4. The normative theories
+  are centuries-old public ideas; the summaries, questions and table are Amala's.
+rights:
+  status: amala-own
+  basis: "Descends from Amala's own 2025 planner and workbook, combined and rewritten in December 2026. The ethical theories summarised are public ideas, described in Amala's words."

@@ -1,0 +1,193 @@
+id: el-community-engagement-spectrum
+slug: el-community-engagement-spectrum
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "From doing for to doing with: five levels of community engagement"
+summary: >-
+  Learners place three short cases on a five-level spectrum from informing a community to handing it
+  the decision, then choose the level their own project should reach and why.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Groups analyse one case each and the whole room compares where they placed it on
+      the spectrum.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well applied to the learner's own project: the mentor asks which level they are at now
+      and what it would take to move one level up.
+  - context: independent
+    how: >-
+      The spectrum and cases work alone. A learner alone may place their own project higher than the
+      community would, so ask them to check with one person affected by it.
+duration: 75-90 min facilitated
+grouping: Small groups, then whole group, then individuals
+whatLearnersDo:
+  - Discuss what community engagement means and how it differs from informing people.
+  - Learn the five levels, from inform to empower.
+  - Analyse a short case and decide which level it reached and what was missing.
+  - Decide which level your own project should reach, and what that will take.
+  - Reflect on moving from doing things for people to doing them with people.
+materialsAndPreparation:
+  - "The five levels and three cases in the learner content, printed or read aloud."
+  - "Learners' project plans, from [An ethical action plan](/materials/el-ethical-action-plan), if they have them."
+  - "Optional: [Stakeholder and community mapping](/materials/stakeholder-community-mapping), if learners need to list the people affected first."
+facilitationNotes: >-
+  The one thing to get right is that a higher level is not always better, but the level must be
+  honest. Telling people a decision has been made and calling it consultation is the failure this
+  tool exposes. Sometimes informing is right, as in an emergency; what is unethical is pretending to
+  share power you are not sharing. Push learners to say what level their project actually reaches,
+  not the level they would like. Short of time: use one case with the whole room, then go straight to
+  learners' own projects (about 50 minutes).
+steps:
+  - title: Open with what engagement means
+    duration: 10-15 min
+    guidance: |
+      In small groups, learners discuss the three opening questions in the learner content. Take a few
+      examples of engagement that went well and badly. Listen for the difference between telling
+      people about a plan and letting them shape it.
+    keyPrompts:
+      - What is the difference between informing a community and engaging it?
+      - Have you seen a project that failed because nobody asked the people it was for?
+    watchOuts:
+      - Examples criticise a named local organisation; keep the focus on what happened, not who.
+  - title: Introduce the five levels
+    duration: 10 min
+    guidance: |
+      Explain the five levels, using the table. Each step to the right gives the community more power
+      over the decision. Make the point that each level is a promise: at "consult", the promise is
+      that you will listen and explain how their views affected the decision. Breaking that promise is
+      what damages trust.
+    keyPrompts:
+      - At which level does the community start to share the decision?
+      - When might informing be the right level?
+    watchOuts:
+      - Learners assume "empower" is always the answer; ask about a decision where the community would not want it, or could not safely take it.
+  - title: Analyse a case
+    duration: 20-25 min
+    guidance: |
+      Give each group one case. Groups decide which level the project reached, what ethical
+      considerations were present or missing, and what could have been done differently. Then compare
+      as a whole group, asking how power affected each case.
+    keyPrompts:
+      - Which level did this project reach? Which level did it claim?
+      - Who had power in this case, and who did not?
+    watchOuts:
+      - Groups blame the community in Case 1 for not using the water point; ask what the community knew that the organisers did not.
+  - title: Place your own project
+    duration: 15-20 min
+    guidance: |
+      Learners mark where their own project sits on the spectrum now and where it should be, and write
+      what they will do to get there: who they will ask, how, and how they will report back. If they
+      have an action plan, they add this to the people and actions parts.
+    keyPrompts:
+      - Where is your project on the spectrum now? Be honest.
+      - What would it take to move one level to the right?
+    watchOuts:
+      - Learners put their project at "collaborate" without any evidence; ask who they have actually asked so far.
+  - title: Reflect on doing with, not for
+    duration: 10 min
+    guidance: |
+      Close with the two reflection questions, written or in pairs. Draw out that leading with
+      humility means accepting that the people affected often know things the leader does not.
+    keyPrompts:
+      - How can your leadership shift from solving for people to building with them?
+    watchOuts:
+      - The reflection stays abstract; ask for one thing they will do differently in their project this week.
+learnerContent: |
+  **Talk about it**
+  - What does "community engagement" mean to you?
+  - How is it different from just telling a community what will happen?
+  - Have you seen engagement that went well, or badly?
+
+  **Five levels of community engagement**
+
+  | Level | What it means | The promise to the community |
+  |---|---|---|
+  | Inform | You tell people what is happening. | "We will keep you informed." |
+  | Consult | You ask for views before you decide. | "We will listen, and tell you how your views affected the decision." |
+  | Involve | People work with you through the process. | "Your concerns will shape the options." |
+  | Collaborate | You make the decision together. | "We will decide with you." |
+  | Empower | The community makes the decision. | "We will do what you decide." |
+
+  **Case 1. The water point.** An organisation built a new water point in a settlement. It chose the
+  place by looking at a map. The women who collect water were not asked. The water point was beside a
+  path where young men gathered, and women felt unsafe there. A year later it was hardly used.
+
+  **Case 2. The homework club.** A group of young people wanted to reduce school drop-out in their
+  area. Before planning anything, they met parents, teachers and the local committee, and asked
+  students who had left school why. Together they started an evening homework club, run by older
+  students, at the times families chose. The committee lent a room.
+
+  **Case 3. The women's project.** An organisation announced a project to "empower women" in a
+  village. Every decision about it, including what skills the women would learn, was made by a male
+  committee. The women were invited to the opening ceremony.
+
+  **For your case**
+  - Which level did the project reach? Which level did it claim?
+  - What was present, or missing, ethically?
+  - What could have been done differently?
+
+  **My project**
+  - Where is it on the spectrum now?
+  - Where should it be? Why?
+  - What will I do to get there?
+
+  **Reflect:** What might it look like to lead with humility and partnership? How can you move from
+  solving problems for people to building solutions with them?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners plan to share decisions with the people their project affects, so their contribution to
+    the community strengthens others' voices rather than replacing them.
+principlesForegrounded: [collaboration, responsible-action]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      Learners decide how far the community will shape their project, and plan the conversations that
+      will make that happen.
+  - principle: responsible-action
+    how: >-
+      The promise column makes learners accountable for the level they claim: if they consult, they
+      must report back how views changed the decision.
+competencyCodes: [ALC2, FLC2, FUS2]
+competencyDevelopment:
+  - code: ALC2
+    how: >-
+      Choosing the right level of engagement and planning how to reach it is the design of a
+      collaborative decision-making process.
+  - code: FLC2
+    how: >-
+      Case 1 and Case 3 show how being left out of decisions destroys belonging, and learners plan to
+      avoid that in their own project.
+  - code: FUS2
+    how: >-
+      Learners consider what each group affected knows and needs, as in Case 1 where the women knew
+      something the planners did not.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Develops the objective. Learners decide how inclusively they will make decisions in their
+      project, which the course names as evidence for ALC2 and FLC2.
+relatedSlugs: [el-ethical-action-plan, stakeholder-community-mapping, ypar-ladder-of-participation, ypar-forms-of-decision-making]
+links:
+  - label: "IAP2 Spectrum of Public Participation (IAP2 International)"
+    url: https://cdn.ymaws.com/www.iap2.org/resource/resmgr/pillars/spectrum_8.5x11_print.pdf
+    note: "The original spectrum the five levels come from. The link the planner uses; it blocked automated checking on 2 December 2026 [to verify]."
+sourceRefs:
+  - "Amala GSD Course Planner - Ethical Leadership - 2025 (Part 9 'Understanding Community Engagement', 'Case Study Analysis', 'Final Reflection: Shifting from Doing For to Doing With')"
+  - "Amala GSD Student Workbook - Ethical Leadership (2025) (Part 9)"
+provenanceNote: >-
+  Rewritten from the 2025 planner's community engagement session. The five levels are those of the
+  IAP2 Spectrum of Public Participation; the descriptions and promises here are paraphrased in
+  Amala's words, not reproduced. The planner names three kinds of case (a project without community
+  buy-in, a youth-led drop-out initiative, an NGO that excluded women) without supplying them; the
+  three cases were written by Amala in December 2026.
+rights:
+  status: own-expression
+  holder: "IAP2 International Federation (Spectrum of Public Participation)"
+  basis: "The five level names come from the IAP2 Spectrum, which is credited; all descriptions, promises and cases are Amala's words."
+  note: "Do not paste the IAP2 spectrum graphic or its exact wording onto this page."
