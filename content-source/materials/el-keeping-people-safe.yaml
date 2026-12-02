@@ -1,0 +1,165 @@
+id: el-keeping-people-safe
+slug: el-keeping-people-safe
+access: public
+type: tools-approaches
+toolsFacet: facilitation
+title: "Keeping people safe in our project: a one-page safeguarding check"
+summary: >-
+  A one-page check a youth project completes before it starts - risks, consent, never alone with a
+  child, a code of conduct, a named focal person, and what to do if someone tells you they are being harmed.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Teams complete the check for their own project and the facilitator reviews it before
+      the project starts.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. A mentor should review every project check that involves children or vulnerable
+      adults, whatever the delivery mode.
+  - context: independent
+    how: >-
+      A learner can complete the check alone, but an educator or the organisation's safeguarding focal
+      person must review it before any activity with children or vulnerable adults begins.
+duration: 45-60 min facilitated
+grouping: Whole group, then project teams
+whatLearnersDo:
+  - "Think about who could be harmed by your project, and how."
+  - "Learn the six parts of a safeguarding check."
+  - "Complete the check for your project."
+  - "Practise what to do if someone tells you they are being harmed."
+materialsAndPreparation:
+  - "The one-page check in the learner content, printed or copied."
+  - "Your organisation's safeguarding policy, the name of its safeguarding focal person, and how to reach them. You need these before the session. See [Know your safeguarding policy before you mentor](/materials/mentor-know-your-safeguarding-policy)."
+  - "For educators: [Respond well when a mentee discloses](/materials/mentor-respond-to-disclosure) and [Notice, record and refer a concern](/materials/mentor-notice-and-respond)."
+  - "Sensitivity: talking about abuse and exploitation can bring up learners' own experiences. Keep the session on project procedures, not stories of harm. Tell learners who they can speak to privately afterwards, and follow your policy if anyone discloses."
+facilitationNotes: >-
+  The one thing to get right is that this check supports the organisation's safeguarding policy and
+  never replaces it. Youth-led projects often work with children and with people in vulnerable
+  situations, and well-meaning young leaders can put them at risk without knowing it. The check covers
+  the minimum steps UNICEF sets for youth-led projects: a risk check, consent, a code of conduct and a
+  named focal person. One rule deserves emphasis in humanitarian settings: never exchange help, goods
+  or opportunities for favours of any kind. Short of time: complete the check in teams and set the
+  disclosure practice as a separate short session (about 30 minutes).
+steps:
+  - title: Ask who could be harmed
+    duration: 10 min
+    guidance: |
+      Ask teams to think about everyone their project will touch, especially children, people with
+      disabilities, and anyone who depends on the project for help. Who could be harmed, and how? Draw
+      out risks learners might not think of: being alone with a child, photos shared without consent,
+      travel after dark, a volunteer asking for something in return for help.
+    keyPrompts:
+      - Who in your project has the least power to say no?
+      - What could go wrong that you have not planned for?
+    watchOuts:
+      - "Teams say their project is too small to need this; ask whether any child or vulnerable adult will take part."
+  - title: Learn the six parts
+    duration: 10 min
+    guidance: |
+      Go through the six parts of the check. Spend time on the rule never to exchange help for favours,
+      and on the focal person: name the real person and how to reach them, and write it on the board.
+    keyPrompts:
+      - Why should no adult be alone with a child in the project?
+      - Who is our safeguarding focal person, and how do we reach them?
+    watchOuts:
+      - "Learners do not know who the focal person is; stop and find out before the project goes ahead."
+  - title: Complete the check for your project
+    duration: 15-20 min
+    guidance: |
+      Teams fill in the one-page check for their project. Review each one before the project starts, and
+      do not let a project with children go ahead until the check is complete and approved.
+    keyPrompts:
+      - What is your biggest risk, and what will you do about it?
+      - How will you get consent from parents or carers?
+    watchOuts:
+      - "Risk answers are vague ('be careful'); ask for one specific action for each risk."
+  - title: Practise what to do if someone tells you
+    duration: 10-15 min
+    guidance: |
+      Go through the four steps for when someone tells you they are being harmed: listen and believe
+      them, do not promise to keep it secret, do not investigate or confront anyone, and tell the focal
+      person the same day. In pairs, learners practise what they would say, using the sentence frames.
+      Keep it to the words, not to stories.
+    keyPrompts:
+      - Why should you not promise to keep it secret?
+      - What would you say first?
+    watchOuts:
+      - "Learners want to confront the person responsible; explain that this can put the person who told them in greater danger."
+learnerContent: |
+  **Keeping people safe in our project**
+
+  Complete this before your project starts. An educator or your organisation's safeguarding focal
+  person must check it if children or vulnerable adults are involved.
+
+  | Part | Our answer |
+  |---|---|
+  | 1. Risks: who could be harmed, how, and what we will do about it | |
+  | 2. Consent: how we ask permission (from parents or carers for under-18s), including for photos | |
+  | 3. Never alone: how we make sure no adult is alone with a child | |
+  | 4. Code of conduct: the rules every volunteer agrees to | |
+  | 5. Focal person: who we tell about a concern, and how to reach them | |
+  | 6. No favours: how we make sure nobody is asked for anything in return for help | |
+
+  **Our code of conduct includes**
+  - We treat everyone with respect.
+  - No adult is alone with a child.
+  - We never ask for or accept anything in return for help, goods or a place.
+  - We take and share photos only with permission.
+  - We report any concern to our focal person the same day.
+
+  **If someone tells you they are being harmed**
+  1. Listen, and believe them.
+  2. Do not promise to keep it secret. Say who you will tell.
+  3. Do not investigate or confront anyone.
+  4. Tell your focal person the same day.
+
+  **What you could say:** "Thank you for telling me. You did the right thing. I need to tell someone who
+  can help, and I will tell you what happens next."
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners make sure the people their project serves are protected, so their contribution to the
+    community does not put anyone at risk.
+principlesForegrounded: [safe-spaces, responsible-action]
+principleAlignment:
+  - principle: safe-spaces
+    how: >-
+      The check builds protection into every project before it starts, and the session stays on
+      procedures rather than stories of harm.
+  - principle: responsible-action
+    how: >-
+      Learners take responsibility for the safety of everyone their project touches, and know where
+      serious concerns must go.
+competencyCodes: [FLC1, APS1]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      The code of conduct turns the duty to protect others into specific actions every volunteer
+      commits to.
+  - code: APS1
+    how: >-
+      The risk check asks learners to anticipate harms their project could cause without meaning to,
+      and plan for them.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      A required step before learners carry out any project involving children or vulnerable adults,
+      so the project is advanced in line with ethical practice.
+relatedSlugs: [el-feedback-and-complaints, el-divide-or-connect, el-ethical-action-plan, mentor-know-your-safeguarding-policy, mentor-respond-to-disclosure]
+links:
+  - label: "Safeguarding in the Youth-led Action Initiative (UNICEF)"
+    url: https://www.unicef.org/youthledaction/safeguarding-youth-led-action-initiative
+    note: "UNICEF's minimum safeguarding steps for youth-led projects, with sample code of conduct. Checked live on 2 December 2026."
+sourceRefs:
+  - "UNICEF Youth-led Action Initiative safeguarding guidance; Keeping Children Safe standards; IASC and InterAction PSEA basics"
+  - "Research synthesis for the Ethical Leadership course, December 2026 (docs/ethical-leadership-further-materials.md)"
+provenanceNote: >-
+  Written by Amala in December 2026, following the minimum steps UNICEF sets for youth-led projects and
+  standard protection from sexual exploitation and abuse (PSEA) practice. All wording is Amala's. It
+  supports, and does not replace, a delivering organisation's own safeguarding policy.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. Sources are credited; no third-party text is reproduced."

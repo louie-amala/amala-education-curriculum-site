@@ -1,0 +1,133 @@
+id: el-family-favour-cards
+slug: el-family-favour-cards
+access: public
+type: resource
+title: "Family favour cards: eight right-versus-right dilemmas about family and fairness"
+summary: >-
+  Eight short dilemmas in which a family member asks a young leader for a favour that would be unfair to
+  others, each tagged with the tension it involves, such as truth against loyalty.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Give one card to each small group, or read one aloud to the room. Each card takes
+      under a minute to read.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Ask the learner which card is closest to their life, and talk it through gently;
+      family pressure is personal.
+  - context: independent
+    how: >-
+      A learner can work through a card alone and write a response that is fair to others and still
+      honours the family member.
+educatorContent: |
+  Surveys of young people (in Kenya, and across Asia-Pacific by Transparency International) found that
+  integrity drops most when the request comes from family. These cards put that pressure at the
+  centre. They work with [Reasons and responses](/materials/el-reasons-and-responses),
+  [The staircase](/materials/el-the-staircase), [The excuse detector](/materials/el-excuse-detector)
+  and [Making an ethical decision](/materials/el-ethical-decision-making).
+
+  ## Right versus right
+
+  Rushworth Kidder separated two kinds of hard choice. A **temptation** is right against wrong: you know
+  what is right and are tempted not to do it. A **dilemma** is right against right: both sides protect
+  something good. Family favours are often both: loyalty to family is a real value, and so is fairness
+  to everyone else. Kidder found four tensions that come up again and again:
+
+  - **Truth or loyalty** - being honest, or standing by people close to you.
+  - **One person or the community** - helping someone you love, or being fair to everyone.
+  - **Now or later** - what helps today, or what is best in the long run.
+  - **Justice or mercy** - applying the rule, or making an exception out of kindness.
+
+  Ask learners first: is this a temptation or a true dilemma? Then: which tension is it? Then: what
+  response is fair to others and still honours the family member? The best answers usually find a third
+  way, such as helping the relative fairly rather than unfairly.
+
+  Every card is invented. Read them before the session and leave out any that is too close to a
+  situation your group is living through.
+learnerContent: |
+  **For each card:** Is this a temptation or a true dilemma? Which tension is it? What would you say to
+  your relative, so you are fair to others and still respect them?
+
+  **Card 1. The job** (one person or the community)
+  Your uncle runs a small shop that is hiring one assistant. You help him choose. He wants your cousin,
+  who is often late. A neighbour who badly needs the work is clearly the better person for the job.
+
+  **Card 2. The list** (truth or loyalty)
+  You help keep the list of families for a food distribution. Your aunt asks you to add her friend's
+  family, who do not qualify.
+
+  **Card 3. The queue** (justice or mercy)
+  You volunteer at a clinic. Your brother arrives with a mild cough and asks you to let him see the
+  nurse ahead of people who have waited for hours.
+
+  **Card 4. The questions** (truth or loyalty)
+  You help a teacher prepare the end-of-year test, and you have seen the questions. Your younger sister
+  begs you to tell her what is on it.
+
+  **Card 5. The loan** (one person or the community)
+  You keep the money for your savings group. Your mother asks to borrow from the group's box for a
+  family emergency, without telling the other members.
+
+  **Card 6. The vote** (truth or loyalty)
+  Your family has decided which candidate everyone will support in the youth committee election. You
+  think another candidate is much better. Your father expects you to vote with the family.
+
+  **Card 7. The shelter** (justice or mercy)
+  A relative asks you to say they live in your family's shelter, so they can receive extra help they
+  are not entitled to. They are struggling.
+
+  **Card 8. The friend** (now or later)
+  Your sister asks you to give her friend a place on a training course you are organising, so the
+  friend will help your family later. Others applied first.
+
+  **Sentence frames**
+  - "I want to help you, and I also have to be fair to everyone. What I can do is ..."
+  - "If people found out, it would hurt our family's name. Let's ..."
+  - "I cannot do that, but I can help you ... the fair way."
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Learners rehearse holding to fairness under the strongest pressure, family, while finding ways to
+    keep family relationships intact.
+principlesForegrounded: [builds-on-identities, authentic-challenges]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      The cards treat loyalty to family as a real value, not an obstacle, and ask learners to honour it
+      while being fair.
+  - principle: authentic-challenges
+    how: >-
+      The favours are the kind young people handling lists, money and places actually get asked for.
+competencyCodes: [FLC1, FUS2]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      Learners decide how to act on fairness when it conflicts with loyalty, and name the principle that
+      decides it.
+  - code: FUS2
+    how: >-
+      Each card asks learners to understand the relative's need as well as the people who would be
+      treated unfairly.
+objectiveIds: [ethical-leadership--o1]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o1
+    how: >-
+      Supplies scenarios for testing moral principles at their hardest point, where they conflict with
+      loyalty to family.
+relatedSlugs: [el-reasons-and-responses, el-the-staircase, el-excuse-detector, el-ethical-decision-making, el-dilemma-cards]
+links:
+  - label: "How Good People Make Tough Choices, chapter 1 (Rushworth Kidder)"
+    url: https://ils.ku.edu/sites/ils/files/files/Kidder_2009_How%20Good%20People%20Make%20Tough%20Choices.pdf
+    note: "Kidder's four right-versus-right paradigms, for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Kidder (1995/2009), How Good People Make Tough Choices: right-versus-right paradigms"
+  - "Transparency International Youth Integrity Survey, Asia Pacific (2014); Aga Khan University East Africa Youth Survey, Kenya (2016)"
+provenanceNote: >-
+  Written by Amala in December 2026. The four tensions are Rushworth Kidder's right-versus-right
+  paradigms, described in Amala's words; the cards are invented by Amala.
+rights:
+  status: own-expression
+  holder: "Rushworth M. Kidder (right-versus-right paradigms)"
+  basis: "The four paradigms are credited to Kidder and described in Amala's words; the cards are Amala's."

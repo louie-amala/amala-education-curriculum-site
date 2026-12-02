@@ -1,0 +1,160 @@
+id: el-divide-or-connect
+slug: el-divide-or-connect
+access: public
+type: tools-approaches
+toolsFacet: analytical
+title: "Does my project divide or connect? Checking a project against the tensions around it"
+summary: >-
+  Learners list what pulls their community apart and what holds it together, check each detail of
+  their project - who is hired, where, who benefits, who decides - against both, and change details that divide.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Project teams work on their own project; the class list of what divides and connects
+      is shared, so teams learn from each other's community knowledge.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well, and can be safer than a group discussion where tensions are sharp. The mentor asks
+      the detail questions one by one.
+  - context: independent
+    how: >-
+      A learner can complete the table alone. They may miss how the project looks to other groups, so
+      ask them to show it to one person from a different group before deciding.
+duration: 60-75 min facilitated
+grouping: Whole group, then project teams
+whatLearnersDo:
+  - "List what divides people in your community, and what connects them."
+  - "Write down the details of your project: who is hired, where it happens, who benefits, who decides, what you say about it."
+  - "Check each detail: does it feed a divider, or strengthen a connector?"
+  - "Find another option for any detail that divides."
+materialsAndPreparation:
+  - "Two large sheets labelled 'divides us' and 'connects us', or two columns on the board."
+  - "The project detail table in the learner content."
+  - "Learners' project plans, from [An ethical action plan](/materials/el-ethical-action-plan), if they have them."
+  - "Sensitivity: listing what divides a community can surface clan, ethnic, religious or host-refugee tensions that are live in the room. Describe dividers as issues ('competition for water', 'old disputes between groups'), never by naming groups in negative terms. In a mixed or tense group, run the first step in project teams rather than the whole room, or one-to-one."
+facilitationNotes: >-
+  The one thing to get right is that a project becomes part of the community the moment it starts,
+  and its small details carry messages. Who you hire, where you meet, who benefits and who decides can
+  quietly favour one group and deepen a divide, even when the project's goal is good. This tool comes
+  from the Do No Harm framework developed by CDA Collaborative Learning for humanitarian and development
+  work. The good news it carries is that there is always another option for a detail. Short of time:
+  give learners a short list of common dividers and connectors instead of building one (about 45
+  minutes).
+steps:
+  - title: List what divides and what connects
+    duration: 15 min
+    guidance: |
+      Ask what pulls people in the community apart, and what brings them together. Dividers might be
+      competition for jobs or water, rumours, old disputes, unequal help. Connectors might be markets,
+      football, shared worship, schools, weddings, shared problems. Write them on the two sheets as
+      issues and places, not as groups of people.
+    keyPrompts:
+      - What do people compete over here?
+      - Where do people from different groups meet and get along?
+    watchOuts:
+      - "A learner names a group as the problem ('they cause trouble'); rephrase it as the issue underneath, such as competition for jobs."
+  - title: Write down your project's details
+    duration: 10-15 min
+    guidance: |
+      Project teams fill in the detail column of the table: who is hired or volunteers, where it happens,
+      who benefits, who decides, where the money or goods come from, and what they say about the
+      project. Push for specifics.
+    keyPrompts:
+      - Who exactly will be involved, and how were they chosen?
+      - Where will it happen, and who finds it easy to get there?
+    watchOuts:
+      - "Details stay vague ('the community benefits'); ask which households, streets or blocks."
+  - title: Check each detail against the lists
+    duration: 15-20 min
+    guidance: |
+      For each detail, teams ask whether it could feed a divider or strengthen a connector, using the
+      class lists. For example: hiring all volunteers from one area may look like favouritism; meeting
+      at the market may bring groups together.
+    keyPrompts:
+      - Could this detail make one group feel favoured or left out?
+      - Could it bring people together who do not usually meet?
+    watchOuts:
+      - "Teams find no problems; ask how the project would look to someone from a different group."
+  - title: Change what divides
+    duration: 15 min
+    guidance: |
+      For each detail that might divide, teams write another option, and for each connector, a way to
+      strengthen it. Ask them to add the changes to their action plan. Close by noting that this check
+      is worth repeating whenever the project changes.
+    keyPrompts:
+      - What other option is there for this detail?
+      - How could your project strengthen a connector?
+    watchOuts:
+      - "Teams decide to drop the project; remind them the aim is to change details, and there is almost always another option."
+learnerContent: |
+  **Divide or connect?**
+
+  Every project becomes part of its community. Its small details can pull people apart or bring them
+  together, even when the goal is good.
+
+  - **Dividers:** things that pull people apart, such as competing for jobs or water, rumours, old disputes.
+  - **Connectors:** things that bring people together, such as markets, schools, sport, shared problems.
+
+  **Check your project**
+
+  | Project detail | What we plan | Could it divide? | Could it connect? | Another option |
+  |---|---|---|---|---|
+  | Who is hired or volunteers | | | | |
+  | Where it happens | | | | |
+  | Who benefits | | | | |
+  | Who decides | | | | |
+  | Where money or goods come from | | | | |
+  | What we say about it | | | | |
+
+  **One change we will make:**
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners make sure their contribution to the community brings people together rather than deepening
+    divisions they did not intend.
+principlesForegrounded: [responsible-action, safe-spaces]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      Learners check their project for unintended harm before it happens, and change the details that
+      could cause it.
+  - principle: safe-spaces
+    how: >-
+      Dividers are described as issues, not groups, and the material offers team or one-to-one routes
+      where tensions are sharp.
+competencyCodes: [APS1, FLC2, FPS3]
+competencyDevelopment:
+  - code: APS1
+    how: >-
+      Checking each project detail for how it could deepen a division is direct practice in addressing
+      unintended consequences.
+  - code: FLC2
+    how: >-
+      Strengthening connectors builds belonging across groups in the community the project serves.
+  - code: FPS3
+    how: >-
+      Listing dividers and connectors is analysis of the factors that shape relationships in a
+      community.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Helps learners carry out their project in line with their principles by checking it for harm to
+      relationships between groups.
+relatedSlugs: [el-ethical-action-plan, el-community-engagement-spectrum, el-empathy-and-perspective-taking, el-keeping-people-safe, stakeholder-community-mapping]
+links:
+  - label: "Do No Harm: A Brief Introduction (CDA Collaborative Learning)"
+    url: https://www.cdacollaborative.org/wp-content/uploads/2018/01/Do-No-Harm-A-Brief-Introduction-from-CDA.pdf
+    note: "The framework this tool adapts. Checked live on 2 December 2026."
+sourceRefs:
+  - "CDA Collaborative Learning, Do No Harm framework (Mary B. Anderson and colleagues)"
+  - "Research synthesis for the Ethical Leadership course, December 2026 (docs/ethical-leadership-further-materials.md)"
+provenanceNote: >-
+  Written by Amala in December 2026. Adapts the dividers-and-connectors analysis of the Do No Harm
+  framework (CDA Collaborative Learning) for youth-led projects; all wording and the table are Amala's.
+rights:
+  status: own-expression
+  holder: "CDA Collaborative Learning (Do No Harm framework)"
+  basis: "The framework is credited and linked; every word on the page is Amala's. CDA's manuals state no licence, so none of their text is reproduced."

@@ -1,0 +1,188 @@
+id: el-the-staircase
+slug: el-the-staircase
+access: public
+type: activity
+title: "The staircase: how small favours become corruption, and where you will stop"
+summary: >-
+  Learners follow a volunteer down five small steps from a favour to fraud, find where it went wrong,
+  replace soft words with plain ones, and each set a bright line they will not cross.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Learners stand on a staircase drawn on the floor, or mark a drawn staircase, so the
+      whole room can see where people would have stopped, and how different those places are.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well, especially for a learner who handles money or supplies. Spend longer on the bright
+      line, and ask where they have already been offered a first step.
+  - context: independent
+    how: >-
+      A learner can read the story, mark the staircase and write their bright line alone. Ask them to
+      share the bright line with one person they trust, which makes it easier to keep.
+duration: 60-75 min facilitated
+grouping: Whole group, then pairs, then individuals
+whatLearnersDo:
+  - "Hear a story in five steps, each a little worse than the one before."
+  - "Mark where it started to go wrong, and where you would have stopped."
+  - "Discuss why each step felt small at the time."
+  - "Replace soft words for wrongdoing with plain ones."
+  - "Write your own bright line: a rule you will not break, whatever the pressure."
+materialsAndPreparation:
+  - "Best run after [Why good people go along](/materials/el-why-good-people-go-along), which introduces the five forces behind unethical behaviour; this activity goes deeper into one of them."
+  - "A staircase of five steps, drawn on the floor with chalk or tape, or on the board. Number the steps 1 to 5."
+  - "The story and the soft words list in the learner content."
+  - "Optional: [The excuse detector](/materials/el-excuse-detector), whose excuses appear at each step, and [Family favour cards](/materials/el-family-favour-cards)."
+  - "Sensitivity: the story is invented and set in an unnamed place. In settings where aid has been diverted, learners may know real cases, and reporting them can be dangerous. Do not ask anyone to name real people or organisations. If a learner raises a real case, acknowledge it and point to safe routes, such as an organisation's confidential complaints line."
+facilitationNotes: >-
+  The one thing to get right is that nobody in the story decides to become corrupt. Each step looks
+  small next to the one before it, an excuse is always ready, and nobody uses the plain word. Research
+  on the 'slippery slope' (Welsh and colleagues, 2015) found that people who are led into wrongdoing
+  gradually go further than people offered the same wrong all at once. Surveys of young people in
+  Kenya and Asia-Pacific show the same pattern: most say corruption is wrong but expect to need it.
+  So the protection is a line drawn in advance. Short of time: skip the soft words step (about 45
+  minutes).
+steps:
+  - title: Walk down the staircase
+    duration: 15 min
+    guidance: |
+      Read the story one step at a time. After each step, ask a few learners to stand on (or point to)
+      the step, and ask whether this is wrong yet. Do not say what you think. Let the room disagree.
+    keyPrompts:
+      - Is this wrong yet? Why or why not?
+      - What does Sam tell himself at this step?
+    watchOuts:
+      - "Learners judge Sam harshly from the start; ask whether they have ever done step 1 themselves, such as using something that belonged to everyone."
+  - title: Find where it went wrong
+    duration: 10-15 min
+    guidance: |
+      Ask each learner to stand on, or mark, the step where it first went wrong, and then the step
+      where they would have stopped. Notice that people choose different steps. Ask a few to explain.
+      Draw out that the hardest step to refuse is usually the second one, because the first has already
+      been accepted.
+    keyPrompts:
+      - Where did it first go wrong?
+      - Where would you have stopped? Are you sure?
+    watchOuts:
+      - "Everyone says step 1 to look good; ask what they would really do if the whole team took a drink."
+  - title: Ask why each step felt small
+    duration: 10 min
+    guidance: |
+      Discuss why Sam did not stop. Draw out three reasons: each step looked small next to the last;
+      he always had an excuse ready (link to the excuse detector if learners have done it); and nobody,
+      including Sam, used the plain word for what he was doing.
+    keyPrompts:
+      - Why did each step feel small to Sam?
+      - Who could have stopped him, and when?
+    watchOuts:
+      - "The discussion becomes about catching Sam; bring it back to how someone could stop themselves earlier."
+  - title: Say it plainly
+    duration: 10 min
+    guidance: |
+      Go through the soft words list. Learners say the plain word for each, and add soft words from
+      their own languages. Point out that the soft word is what lets a step feel acceptable, and that a
+      leader who says the plain word out loud, calmly, often stops a slide.
+    keyPrompts:
+      - What do people in your community call a bribe, to make it sound acceptable?
+      - What happens when someone says the plain word?
+    watchOuts:
+      - "Learners use the plain word to accuse each other jokingly; keep it to the words, not the people in the room."
+  - title: Draw your bright line
+    duration: 10-15 min
+    guidance: |
+      Each learner writes one bright line: a short rule they will not break, whatever the pressure, for
+      something they handle or decide - money, supplies, lists, grades, information. Ask them to make
+      it specific enough that they would know at once if they were crossing it. Volunteers can share.
+    keyPrompts:
+      - What is the first step someone might offer you?
+      - What is your bright line, in one sentence?
+    watchOuts:
+      - "Bright lines are vague ('I will be honest'); ask what exactly they will refuse to do."
+closing: >-
+  Say what the staircase showed: corruption rarely starts big. It starts with a small step, an excuse
+  and a soft word, and each step makes the next one easier. A bright line decided in advance, and the
+  plain word said out loud, are what stop the slide, for you and for the people you lead.
+learnerContent: |
+  **The staircase**
+
+  Sam is a youth volunteer who helps hand out supplies in his community.
+
+  1. **Step 1.** After a long hot day, the team takes a cold drink each from the supplies. "We earned it."
+  2. **Step 2.** Sam gives his best friend an extra bag of rice. "He has a big family. Nobody will notice."
+  3. **Step 3.** Sam lets his cousin collect supplies first, ahead of the queue. "Family comes first."
+  4. **Step 4.** A family has moved away, but Sam keeps their name on the list and collects their share. "It would only go to waste."
+  5. **Step 5.** Sam sells the extra supplies at the market. "Everyone does it, and the pay is so low."
+
+  - Where did it first go wrong?
+  - Where would you have stopped?
+  - Why did each step feel small to Sam?
+
+  **Say it plainly**
+
+  | Soft words | Plain word |
+  |---|---|
+  | Tea money, a small thank you | A bribe |
+  | Borrowing from the fund | Taking money without permission |
+  | Helping my people first | Favouritism |
+  | Keeping a name on the list | Fraud |
+  | A little extra for the team | Taking what belongs to everyone |
+
+  Soft words in my language:
+
+  **My bright line**
+
+  A rule I will not break, whatever the pressure:
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Learners set their own rule in advance for the money, supplies and decisions they handle, so they
+    can protect themselves and their communities from the slow slide into corruption.
+principlesForegrounded: [responsible-action, authentic-challenges]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      The bright line commits learners in advance to a specific rule for the things they are
+      responsible for.
+  - principle: authentic-challenges
+    how: >-
+      The story uses the kinds of pressure young people handling supplies and money actually meet, and
+      learners add soft words from their own languages.
+competencyCodes: [FLC1, APS1, FUS1]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      Writing a specific bright line turns a moral principle into a rule learners can act on under
+      pressure.
+  - code: APS1
+    how: >-
+      Learners trace how each small step leads to larger harms that were not intended at the start.
+  - code: FUS1
+    how: >-
+      Asking where they would really have stopped, and which first step they might be offered, builds
+      honest self-awareness.
+objectiveIds: [ethical-leadership--o1, ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o1
+    how: >-
+      Learners turn a moral principle into a bright-line rule and test it against a realistic slide.
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Explores a social and psychological factor behind unethical behaviour - gradual escalation and
+      soft language - and how a leader can interrupt it.
+relatedSlugs: [el-why-good-people-go-along, el-excuse-detector, el-family-favour-cards, el-money-in-the-open, el-case-floribert-bwana-chui, el-reasons-and-responses]
+links:
+  - label: "Youth Integrity Survey, Asia Pacific (Transparency International, 2014)"
+    url: https://files.transparencycdn.org/images/2014_AsiaPactificYouth_EN.pdf
+    note: "Survey evidence on how young people see integrity and corruption. Checked live on 2 December 2026."
+sourceRefs:
+  - "Welsh, Ordóñez, Snyder and Christian (2015), Journal of Applied Psychology 100(1): the slippery slope"
+  - "Tenbrunsel and Messick (2004): ethical fading and euphemism"
+  - "Research synthesis for the Ethical Leadership course, December 2026 (docs/ethical-leadership-further-materials.md)"
+provenanceNote: >-
+  Written by Amala in December 2026. Draws on research on gradual escalation (the 'slippery slope') and
+  ethical fading through euphemism, and on youth integrity surveys. The story and lists are invented
+  by Amala.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The research is cited; no third-party expression is reproduced."

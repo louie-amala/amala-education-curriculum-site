@@ -1,0 +1,177 @@
+id: el-feedback-and-complaints
+slug: el-feedback-and-complaints
+access: public
+type: tools-approaches
+toolsFacet: facilitation
+title: "Feedback and complaints for your project: making it safe for people to tell you"
+summary: >-
+  Learners design a simple way for the people their project serves to raise concerns - more than one way
+  to speak, kept safe, answered on time, and reported back - and practise responding to a complaint.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Teams design for their own project, and the complaint role play needs at least three
+      people.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The mentor plays the person complaining, and the learner practises the four response
+      steps.
+  - context: independent
+    how: >-
+      A learner can design the feedback routes alone. Ask them to test the design by asking one person
+      the project serves whether they would actually use it.
+duration: 60-75 min facilitated
+grouping: Whole group, then project teams, then threes
+whatLearnersDo:
+  - "Think about who would tell you if your project was causing harm, and whether they could."
+  - "Learn four parts of a good feedback and complaints system."
+  - "Design one for your project, including ways for people who cannot read to speak."
+  - "Practise responding well to a complaint."
+materialsAndPreparation:
+  - "The four parts, the design table and the response steps in the learner content."
+  - "Three short complaints for the role play, in the learner content."
+  - "Your organisation's safeguarding focal person and referral route, so learners know where serious concerns go. See [Keeping people safe in our project](/materials/el-keeping-people-safe)."
+  - "Sensitivity: a youth project must never investigate a complaint about abuse, exploitation or harm to a child. Those go straight to the organisation's safeguarding focal person. Say this plainly in step 2."
+facilitationNotes: >-
+  The one thing to get right is that a complaint is a gift: it is information the project cannot get
+  any other way. People with the least power are the least likely to complain, so a project that hears
+  no complaints is usually not hearing, rather than doing well. The Core Humanitarian Standard, the
+  shared standard for humanitarian organisations, commits that people affected by a crisis "can safely
+  report concerns and complaints and get them addressed". This tool scales that commitment down to a
+  youth project. Short of time: skip the role play (about 40 minutes).
+steps:
+  - title: Ask who would tell you
+    duration: 10 min
+    guidance: |
+      Ask: if your project were hurting someone or leaving someone out, who would tell you? How? Would
+      they feel safe? Draw out that people often stay silent because they fear losing help, upsetting
+      a leader, or not being believed, and that the people with least power are the least likely to
+      speak.
+    keyPrompts:
+      - Who would find it hardest to complain about your project? Why?
+      - Have you ever wanted to complain about something and not done it?
+    watchOuts:
+      - "Learners say 'they can just tell us'; ask whether a younger child, or someone who cannot read, could."
+  - title: Learn the four parts
+    duration: 15 min
+    guidance: |
+      Go through the four parts in the learner content: more than one way to speak, safe and private,
+      an answer on time, and telling everyone what changed. Then say plainly: some concerns are too
+      serious for the project to handle. Any concern about abuse, exploitation or harm to a child goes
+      straight to the organisation's safeguarding focal person, and the project does not investigate it.
+    keyPrompts:
+      - Why does it matter to offer more than one way to speak?
+      - Which concerns must go straight to the safeguarding focal person?
+    watchOuts:
+      - "Learners want to investigate serious concerns themselves; explain that this can put people in danger and spoil the evidence."
+  - title: Design your project's system
+    duration: 15-20 min
+    guidance: |
+      Teams fill in the design table for their project: the ways people can speak (in person to a named
+      person, a box, picture cards, a trusted elder), how they will keep it private, who answers and by
+      when, and how they will tell everyone what changed. Ask them to name who would find it hardest to
+      speak and check the design works for that person.
+    keyPrompts:
+      - Can someone who cannot read use this?
+      - Who will answer, and how quickly?
+    watchOuts:
+      - "The only route is the project leader; ask what happens if the complaint is about the leader."
+  - title: Practise responding to a complaint
+    duration: 15-20 min
+    guidance: |
+      In threes, one learner makes one of the complaints in the learner content, one responds using the
+      four response steps, and one observes. Rotate. The observer notes whether the responder listened
+      without defending, thanked the person, said what would happen next, and kept their promise.
+    keyPrompts:
+      - Did the person complaining feel heard?
+      - What did the responder promise, and can they keep it?
+    watchOuts:
+      - "Responders argue or explain why the complaint is wrong; ask them to listen fully first, and only then say what will happen."
+learnerContent: |
+  **A complaint is a gift.** It tells you something you could not find out any other way.
+
+  **Four parts of a good feedback and complaints system**
+
+  1. **More than one way to speak.** In person, a box, picture cards, a trusted elder or teacher. Not
+     everyone can read, and not everyone will speak to the leader.
+  2. **Safe and private.** Nobody loses help or gets in trouble for complaining. Names are kept private.
+  3. **An answer on time.** Say who will answer and by when, and keep the promise.
+  4. **Tell everyone what changed.** When people see that complaints change things, they keep speaking.
+
+  **Serious concerns go straight to the safeguarding focal person.** If anyone raises abuse,
+  exploitation or harm to a child, do not investigate. Tell your organisation's safeguarding focal
+  person the same day.
+
+  **Design for your project**
+
+  | Part | Our plan |
+  |---|---|
+  | Ways people can speak | |
+  | How we keep it safe and private | |
+  | Who answers, and by when | |
+  | How we tell everyone what changed | |
+  | Our safeguarding focal person | |
+
+  **Responding to a complaint: four steps**
+  1. Listen without defending.
+  2. Thank the person for telling you.
+  3. Say what will happen next, and when.
+  4. Do it, and tell them.
+
+  **Practice complaints**
+  - "The football sessions are always at a time when girls have to be home."
+  - "Your volunteers only gave the forms to people they know."
+  - "Nobody explained why my son was not chosen for the course."
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    A working complaints system gives the people a project serves real power over it, and keeps the
+    project honest about its effects.
+principlesForegrounded: [feedback-and-data, responsible-action]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      The system is a way for the project to keep receiving feedback from the people it serves and act
+      on it.
+  - principle: responsible-action
+    how: >-
+      Learners commit to answering concerns on time and to sending serious ones to the safeguarding
+      focal person.
+competencyCodes: [ASL1, FLC2, ALC2]
+competencyDevelopment:
+  - code: ASL1
+    how: >-
+      Designing a way to receive feedback, and practising responding without defending, builds the
+      skill of using feedback.
+  - code: FLC2
+    how: >-
+      Making it safe for the least powerful to speak is a practical way of fostering belonging.
+  - code: ALC2
+    how: >-
+      Telling everyone what changed after a complaint brings the people served into the project's
+      decisions.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Gives learners a way to monitor how their project affects people and to act on it, which the
+      objective asks for.
+relatedSlugs: [el-keeping-people-safe, el-ethical-action-plan, el-money-in-the-open, el-community-engagement-spectrum, el-leaders-and-mistakes, mentor-notice-and-respond]
+links:
+  - label: "Core Humanitarian Standard on Quality and Accountability (CHS Alliance, Groupe URD, Sphere, 2024)"
+    url: https://www.corehumanitarianstandard.org/
+    note: "The standard's commitments 5 (complaints) and 9 (resources managed ethically and responsibly). The site blocked automated checking on 2 December 2026 [to verify]; the commitment wording was checked against a published copy."
+sourceRefs:
+  - "Core Humanitarian Standard (2024), commitments 5 and 9"
+  - "Research synthesis for the Ethical Leadership course, December 2026 (docs/ethical-leadership-further-materials.md)"
+provenanceNote: >-
+  Written by Amala in December 2026. The quoted phrase is from commitment 5 of the Core Humanitarian
+  Standard (2024), reproduced for educational purposes with acknowledgement as its copyright holders
+  permit; the four parts, steps and complaints are Amala's own scaled-down version for youth projects.
+rights:
+  status: own-expression
+  holder: "CHS Alliance, Groupe URD and the Sphere Project (Core Humanitarian Standard)"
+  basis: "One short commitment phrase is quoted with acknowledgement; everything else is Amala's own words."
+  note: "Adapting CHS text needs written permission from the CHS Alliance; quote it verbatim or not at all."

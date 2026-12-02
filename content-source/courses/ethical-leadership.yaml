@@ -96,11 +96,21 @@ objectives:
           why: >-
             A draft tested once is not yet tested. Several varied scenarios show learners which
             principles hold, which clash, and which are too vague to act on.
+        - activities: [el-the-staircase]
+          why: >-
+            Turns one tested principle into a bright line, a rule specific enough to recognise the moment
+            it is about to be crossed. It follows the dilemma rounds because learners now know which of
+            their principles are too vague to act on, and the staircase shows why vague ones give way.
         - activities: [el-moral-courage]
           why: >-
             Tests the principles at their hardest point: when acting on them costs something. It comes
             after the scenarios because learners first need to know what their principles ask of them
             before facing what keeping them would cost.
+        - activities: [el-reasons-and-responses]
+          why: >-
+            Knowing what is right is not the same as having the words ready. Learners script and rehearse
+            how they will act on a principle under pushback, straight after facing what courage costs, so
+            the rehearsal answers the fears moral courage surfaced.
         - activities: [el-leaders-and-mistakes]
           why: >-
             Shows what happens when a leader does not keep a principle under pressure, and how to repair
@@ -238,6 +248,12 @@ objectives:
           why: >-
             Learners need a wider picture of what drives behaviour before they plan how to change it, or
             every strategy they design will answer the same one or two causes.
+        - activities: [el-excuse-detector, el-the-staircase]
+          why: >-
+            Two of the five forces go deeper. The excuse detector names the eight ways people talk
+            themselves into wrongdoing and practises a reply to each; the staircase shows how small steps
+            grow and how a bright line stops them. Learners leave with things to say and do, not only a
+            diagnosis.
         - activities: [el-empathy-and-perspective-taking]
           why: >-
             Turns the analysis towards real people. Learners practise seeing a situation from each
@@ -262,6 +278,10 @@ objectives:
             Takes equipping others one step further: handing over real responsibility so others can lead
             without the learner. It follows coaching because delegation only works once the skills have
             been passed on.
+        - activities: [el-reasons-and-responses]
+          why: >-
+            Learners rehearse what to say to a peer who pushes back, in threes with a coach. It comes
+            before speaking to powerful people because answering a friend is the easier first rehearsal.
         - activities: [ypar-speaking-to-powerful-people]
           why: >-
             Practises influential communication: preparing a clear ask and holding to it under pushback.

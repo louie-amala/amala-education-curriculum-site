@@ -1,0 +1,176 @@
+id: el-money-in-the-open
+slug: el-money-in-the-open
+access: public
+type: tools-approaches
+toolsFacet: facilitation
+title: "Money in the open: handling a group's money so everyone can trust it"
+summary: >-
+  Five habits that keep a group's money honest and seen to be honest - two people always, counting in
+  front of everyone, records anyone can check, a locked box, and declaring a conflict of interest.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Learners audit a group they belong to against the five habits, then agree rules for
+      their project's money together, because rules everyone agreed are rules everyone follows.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well for a learner who keeps money for a group. Go through the audit for their real group
+      and agree one change they will propose.
+  - context: independent
+    how: >-
+      A learner can audit their group and draft rules alone, then take the draft to the group to
+      agree; rules one person writes alone will not be trusted.
+duration: 60-75 min facilitated
+grouping: Whole group, then small groups by the group or project they belong to
+whatLearnersDo:
+  - "Hear how trust in a group was lost over money."
+  - "Learn five habits that keep a group's money open and honest."
+  - "Audit a group you belong to against the five habits."
+  - "Write money rules for your project, including a conflict-of-interest rule."
+materialsAndPreparation:
+  - "The five habits, the audit and the conflict-of-interest declaration in the learner content."
+  - "Optional, to show the habits: a box with three locks or three tied knots, and three 'keys' (strips of paper) held by three different learners."
+  - "Learners who belong to savings groups, clubs or committees will have the richest examples; ask them to bring what they know."
+  - "Sensitivity: money disputes can be painful and current. Learners describe what happened, never who did it."
+facilitationNotes: >-
+  The one thing to get right is that these habits protect the honest person as much as the group. A
+  treasurer who counts in front of everyone can never be falsely accused. The habits come from village
+  savings and loan associations (VSLAs), which millions of people in low-income communities use: the
+  cash box has three locks, the keys are held by three members who are not on the committee, and it is
+  opened only in meetings. Adapt to the group's size, but keep the principle: no one person alone with
+  the money, and every transaction seen. Short of time: skip the story and go straight to the audit
+  (about 45 minutes).
+steps:
+  - title: Hear how trust was lost
+    duration: 10 min
+    guidance: |
+      Read the short story in the learner content, or ask learners for an example of a group where
+      trust was lost over money (without names). Ask what went wrong. Usually it is not that someone
+      was dishonest at first, but that nobody could see what was happening, so suspicion grew.
+    keyPrompts:
+      - What made people stop trusting the treasurer?
+      - Could the treasurer prove they were honest?
+    watchOuts:
+      - "A learner describes a current dispute and names people; stop gently and ask for the situation only."
+  - title: Learn the five habits
+    duration: 15 min
+    guidance: |
+      Go through the five habits. If you brought a box, show the three locks and give the three keys to
+      three learners who are not 'leaders' in the room, and open it only with all three present. For the
+      conflict-of-interest rule, give an example: a committee member whose brother is applying for a
+      loan should say so and step out of the decision.
+    keyPrompts:
+      - Why should the people holding the keys not be on the committee?
+      - What counts as a conflict of interest in your group?
+    watchOuts:
+      - "Learners think the habits suggest people are dishonest; explain that they protect honest people from suspicion."
+  - title: Audit your own group
+    duration: 15-20 min
+    guidance: |
+      In small groups, learners take a group they belong to - a savings group, club, committee, family
+      fund or their project - and tick which habits it already follows, using the audit in the learner
+      content. Ask each group to name the habit that would make the biggest difference.
+    keyPrompts:
+      - Which habit is your group missing?
+      - What would change if you added it?
+    watchOuts:
+      - "Groups tick everything; ask what would happen if the treasurer were away for a month."
+  - title: Write your project's money rules
+    duration: 15-20 min
+    guidance: |
+      Each project team writes five short rules for any money or goods in their project, one per habit,
+      and fills in the conflict-of-interest declaration. Explain that the rules should be agreed with
+      everyone in the project, and read aloud at the first meeting.
+    keyPrompts:
+      - Who will hold the money, and who will check?
+      - How will people who cannot read check the records?
+    watchOuts:
+      - "Rules depend on one trusted person ('Amina keeps it; she is honest'); ask what happens if Amina is ill, or accused."
+learnerContent: |
+  **The story.** A youth club collected money every week for a trip. Only the chair kept it, at home,
+  and nobody wrote anything down. When the trip was planned, the money did not seem enough. Nobody could
+  say how much had been collected. The chair said he was honest, and perhaps he was, but he could not
+  prove it. Half the members left.
+
+  **Five habits for money in the open**
+
+  1. **Two people, always.** No one person is ever alone with the group's money.
+  2. **Count in front of everyone.** Money comes in and goes out only at meetings, where all members
+     can see.
+  3. **Records anyone can check.** Write each payment in a book and read it aloud. Use pictures or
+     marks so members who cannot read can check too.
+  4. **Lock it.** Keep money in a box with three locks. Three members who are not on the committee each
+     hold one key, so it can only be opened when all three are there.
+  5. **Declare your interest.** If you, your family or your friend would benefit from a decision, say
+     so, and step out of that decision.
+
+  **Audit your group**
+
+  | Habit | We do this | We do not | What we could change |
+  |---|---|---|---|
+  | Two people, always | | | |
+  | Count in front of everyone | | | |
+  | Records anyone can check | | | |
+  | Lock it | | | |
+  | Declare your interest | | | |
+
+  **Conflict of interest declaration**
+
+  "I, ......, declare that ...... (person or group) is connected to me. I will not take part in decisions
+  about them."
+
+  **Our money rules** (agreed by everyone, read at our first meeting)
+  1.
+  2.
+  3.
+  4.
+  5.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Clear, open money habits let learners run groups and projects that people trust, which is what lets
+    community action last.
+principlesForegrounded: [responsible-action, collaboration]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      The habits make responsible handling of shared money visible and checkable, including declaring
+      conflicts of interest.
+  - principle: collaboration
+    how: >-
+      The rules are written by the project team and agreed with all members, so everyone owns them.
+competencyCodes: [FR2, FLC1, FLC2]
+competencyDevelopment:
+  - code: FR2
+    how: >-
+      Learners set up rules for using their project's money and goods responsibly and transparently.
+  - code: FLC1
+    how: >-
+      The conflict-of-interest rule turns fairness into a specific action learners take when it applies
+      to them.
+  - code: FLC2
+    how: >-
+      Open money habits protect the trust and belonging a group depends on, as the story shows.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Gives learners concrete ethical practices for running their project's money and goods; the agreed
+      rules are evidence of acting on principles in the project.
+relatedSlugs: [el-ethical-action-plan, el-the-staircase, el-family-favour-cards, el-cultivating-trust, el-feedback-and-complaints]
+links:
+  - label: "VSL Associates, Programme Guide: Field Operations Manual, version 3.1 (Hugh Allen)"
+    url: https://www.rfilc.org/wp-content/uploads/2020/08/1254222281821_VSL_Programme_Guide_3.1_English.pdf
+    note: "The standard manual for village savings and loan associations, including the three-lock box. Checked live on 2 December 2026."
+sourceRefs:
+  - "VSL Associates, Programme Guide: Field Operations Manual v3.1 (Hugh Allen)"
+  - "Research synthesis for the Ethical Leadership course, December 2026 (docs/ethical-leadership-further-materials.md)"
+provenanceNote: >-
+  Written by Amala in December 2026. The three-lock box and in-meeting transactions follow the village
+  savings and loan association (VSLA) method; the habits, story, audit and declaration are Amala's.
+rights:
+  status: own-expression
+  holder: "VSL Associates (village savings and loan association method)"
+  basis: "The method is credited and linked; every word on the page is Amala's."
