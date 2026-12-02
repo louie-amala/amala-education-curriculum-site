@@ -1,0 +1,226 @@
+id: rp-what-we-already-know
+slug: rp-what-we-already-know
+access: public
+type: activity
+title: "What we already know, and what we need to find out"
+summary: >-
+  The cohort pools what it knows about the shared challenge, sorts each claim into "we know this", "we
+  only think this" and "we need to find out", and keeps the wall as its starting list.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The wall belongs to the whole cohort, so the pooling and sorting happen together.
+      The more learners contribute, the more there is to sort, and the more the "we only think this"
+      column shows how much the room took for granted.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well for the sorting, weaker for the pooling. A single learner knows less than a room, so
+      ask them to bring three things they heard from other people before the session. The mentor's job
+      is to ask "how do you know?" of every claim, which a mentor can do more steadily than a group.
+  - context: independent
+    how: >-
+      A learner can list what they know, sort it with the three-column table and the practice items,
+      and check their answers against the key. What is lost is someone else asking "how do you know?",
+      so ask them to read their "we know this" column to one other person, who challenges one claim.
+duration: "75-90 min facilitated, plus about 30 min independent time to ask one person how they know something"
+grouping: Pairs, then whole group, then pairs
+whatLearnersDo:
+  - With a partner, write or draw things you already know about the challenge, one per card.
+  - Learn the test "how do we know this?" and practise it on four example claims.
+  - Sort the cohort's cards into three columns - we know this, we only think this, we need to find out.
+  - Turn the "we only think this" cards into questions you could find out about.
+  - Choose the open questions that matter most, to carry into mapping and choosing a research question.
+materialsAndPreparation:
+  - "The cohort's working definition of the challenge, from [Meet our challenge](/materials/rp-meet-our-challenge), on the wall."
+  - "A wall or floor space with three columns: \"we know this\", \"we only think this\" and \"we need to find out\". Use a simple symbol over each (an eye, a speech bubble, a question mark) so learners who do not read easily can follow."
+  - "Cards or paper slips, and pens or chalk. About ten per pair."
+  - "The test, the practice items, the key and the worked example wall in the learner content. The worked example uses the invented rubbish project from [A research project from start to finish](/materials/rp-research-worked-example)."
+  - "Notes from any background input the cohort has had on the challenge (for a mental health challenge, the science and global concerns activities). Claims from those go on cards too, with where they came from."
+  - "Sensitivity: claims about a challenge are often claims about people (\"those families do not care\", \"the youth are lazy\"). Sort the claims, never the people who made them, and do not say who wrote a card. If a claim blames a named group or person, rewrite it with the cohort as a question about behaviour before it goes on the wall."
+facilitationNotes: >-
+  The one thing to get right is that "we only think this" is the useful column, not the shameful one.
+  A claim moves there because nobody has checked it yet, not because it is wrong, and many will turn
+  out to be true. Say this before the sort and again during it. Learners' own knowledge counts as
+  evidence. Listen for "everyone knows", which almost always marks a claim nobody has checked. Keep the wall up for the
+  whole course, and when evidence later moves a card from "only think" to "know", move it and say why.
+  Short of time: skip the practice items and sort only the twelve strongest cards (about 50 minutes).
+steps:
+  - title: Pool what we already know
+    duration: 15-20 min
+    guidance: |
+      In pairs, learners write or draw things they already know about the challenge, one per card.
+      Prompt with where, who, when, why and what is already being done. Add cards from any background
+      input, marked with where they came from. Pairs put all their cards up in a loose cloud, not yet
+      in columns. Treat every card as worth having, and do not correct anything yet.
+    keyPrompts:
+      - What do you already know about where and when this challenge shows up?
+      - Who does it affect, and who is already doing something about it?
+      - What did the background input tell us that we did not know before?
+    watchOuts:
+      - Pairs write one or two cards and stop, thinking they know nothing; ask what they have seen with their own eyes on the way here, and say that counts.
+      - A card names or blames a person or family; rewrite it together as a claim about what happens, without the name, before it goes up.
+  - title: Learn the test "how do we know this?"
+    duration: 15 min
+    guidance: |
+      Teach the test in the learner content. A claim is "we know this" if someone saw it, many people
+      say the same from their own experience, or a checked source says it. It is "we only think this"
+      if we heard it once, it seems obvious, or "everyone knows". Read the four practice items; learners
+      show one finger for "know" and two for "only think", then explain. Give the answers from the key.
+    keyPrompts:
+      - How do we know this? Did someone see it, or did we hear it?
+      - Why is "everyone knows" a warning sign?
+    watchOuts:
+      - Learners decide that only written sources count; point to practice item 1 and say that many people seeing the same thing again and again is strong evidence.
+      - Learners hear "only think" as "wrong"; say clearly that a claim goes there because it is not checked yet, and that many of those claims will turn out to be true.
+  - title: Sort the wall into three columns
+    duration: 20-25 min
+    guidance: |
+      Take the cards one at a time. For each, ask the cohort "how do we know this?" and move it to "we
+      know this" or "we only think this". Where the cohort cannot agree, it goes to "only think" for
+      now, which settles arguments without anyone losing. Questions that are already questions go
+      straight to "we need to find out". Move quickly; the aim is a sorted wall, not a debate on every
+      card.
+    keyPrompts:
+      - How do we know this one? Who saw it?
+      - If we disagree about it, what would we need to find out to settle it?
+    watchOuts:
+      - The person who wrote a card defends it hard; do not overrule them, ask what evidence would show it, and put that question in "we need to find out".
+      - Nearly everything ends up in "we know this"; ask of the strongest-sounding card, "if someone outside this room asked how we know, what would we say?"
+  - title: Turn "we only think this" into questions
+    duration: 15 min
+    guidance: |
+      In pairs, learners take two or three cards from "we only think this" and rewrite each as a
+      question someone could find out about, using the worked example to show the move. "Nobody uses
+      the bins" becomes "How many families near the path use the bins, and what stops the others?" The
+      new question cards go into "we need to find out". Keep the original claim cards up beside them.
+    keyPrompts:
+      - What question would tell us whether this claim is true?
+      - Who could we ask, or what could we look at, to find out?
+    watchOuts:
+      - Questions come out as yes or no ("Do people use the bins?"); ask them to add "how many", "who" or "what stops", so the answer will tell them something.
+  - title: Choose the open questions that matter most
+    duration: 10-15 min
+    guidance: |
+      Each learner gets three marks to put beside the "we need to find out" cards they most want
+      answered. Count the marks and circle the top five or six. Say that these will be carried into
+      mapping who is involved and into choosing a research question, and that the wall stays up and
+      will change as evidence comes in.
+    keyPrompts:
+      - Which of these questions would help the people affected most if we answered it?
+      - Which could we actually find out about, with the people and time we have?
+    watchOuts:
+      - Marks all go to the biggest, vaguest question; ask which question the cohort could answer in a few weeks, and remind them that a big question can be cut down later.
+closing: >-
+  Point out the three columns and say what they show: the cohort already knows real things, it has
+  been taking some things for granted, and it now has a list of questions worth researching. Before
+  the next session, each learner chooses one card from "we know this" and asks one person outside the
+  group how they know it, then notes whether the answer makes the claim stronger or weaker.
+learnerContent: |
+  **How do we know this?**
+
+  Everything we say about our challenge goes in one of two places.
+
+  - **We know this:** someone saw it, or many people say the same from their own experience, or a
+    source we have checked says it.
+  - **We only think this:** we heard it once, or it seems obvious, or "everyone knows".
+
+  When you hear yourself say "everyone knows", stop and ask: has anyone checked?
+
+  A claim goes in "we only think this" because nobody has checked it yet. That does not mean it is
+  wrong. Many of these claims will turn out to be true. This column is where our research questions
+  come from.
+
+  **Practice.** Does each one go in "we know this" or "we only think this"?
+
+  1. The drain by the water point floods every rainy season. Many of us walk through it every year.
+  2. Everyone knows the families near the path do not care about rubbish.
+  3. An older neighbour says there used to be a rubbish pit at the edge of the area, and she used it.
+  4. The rubbish will be much worse next year.
+
+  **Answers.** 1: we know this, because many people have seen it again and again. 2: we only think
+  this; "everyone knows" is the warning sign, and it is a claim about people that nobody has checked.
+  3: we know this, because she saw it and used it herself; one person's memory is real evidence about
+  what she saw. 4: we only think this, because nobody can see the future.
+
+  **A worked example (invented): part of a wall about rubbish**
+
+  | We know this | We only think this | We need to find out |
+  |---|---|---|
+  | The drains block in the rains (many of us have seen it) | Nobody uses the bins | How many families near the path use the bins, and what stops the others? |
+  | There are piles beside the main path (we walk past them) | The rubbish is worse than last year | Where along the path are the biggest piles? |
+  | Some neighbours clear one corner on Fridays (one of us has joined them) | Children near the piles get sick more | Who empties the bins, and how often? |
+
+  **My cards**
+
+  | We know this | We only think this | We need to find out |
+  |---|---|---|
+  | | | |
+  | | | |
+  | | | |
+
+  **The open questions our cohort chose** (copy the top five or six from the wall)
+
+  1.
+  2.
+  3.
+  4.
+  5.
+  6.
+
+  **Before the next session:** choose one card from "we know this". Ask one person outside the group,
+  "How do you know that?" Write down whether their answer makes the claim stronger or weaker.
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners treat their own knowledge of their community as evidence and decide for themselves which
+    questions are worth researching, instead of accepting what "everyone knows" about the challenge.
+principlesForegrounded: [builds-on-identities, feedback-and-data, safe-spaces]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      The wall starts from what learners have seen and lived, and the test counts many people's
+      first-hand experience as evidence, so learners' knowledge of their own community is valued.
+  - principle: feedback-and-data
+    how: >-
+      Every claim is checked with "how do we know this?" before it is trusted, and the "we need to find
+      out" column becomes the list of data the research has to gather.
+  - principle: safe-spaces
+    how: >-
+      Claims are sorted without saying who wrote them, claims that blame named people are rewritten
+      before they go up, and nothing moves to "only think" because it is wrong.
+competencyCodes: [FSI1, FPS2, FPS3]
+competencyDevelopment:
+  - code: FSI1
+    how: >-
+      Separating what is known from what still has to be investigated, and turning assumptions into
+      questions, gives the investigation its list of open questions to narrow into a research question.
+  - code: FPS2
+    how: >-
+      The test "how do we know this?" is learners' first practice in judging how much they can lean on
+      a claim, by asking where it came from before using it.
+  - code: FPS3
+    how: >-
+      Pooling and sorting claims about where, who and why surfaces the first possible contributing
+      factors, marked clearly as known or only assumed.
+objectiveIds: [research-project--o1]
+objectiveRoles:
+  - objectiveId: research-project--o1
+    how: >-
+      Is the cohort audit of what is already known and what needs to be investigated. It comes after
+      the shared definition and the background input, and its chosen open questions feed the mapping
+      and then Choosing a research question.
+relatedSlugs: [rp-meet-our-challenge, rp-choosing-a-research-question, rp-research-worked-example, ypar-who-decides-here, community-mapping-and-empathy-interviews, evidence-log-and-source-evaluation]
+sourceRefs:
+  - "Research Project course guide (objective 1 'supported to' line: distinguish what is already known about the challenge from what still needs to be investigated; further details: a cohort 'what we already know / what we need to find out' audit)"
+  - "Amala's Cox's Bazar edition activity 'What we already know' (the know / only think move), generalised for any shared challenge"
+  - "Written by Amala, December 2026, to fill a gap in the Research Project activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Research Project activity sequence. The
+  know-or-only-think move comes from Amala's own Cox's Bazar edition; the three-column wall, the
+  practice items and the worked example are new. The worked example is invented and continues the
+  rubbish project used in the bank's Research Project worked example.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It generalises Amala's own Cox's Bazar activity; the practice items and worked example are invented."

@@ -1,0 +1,183 @@
+id: dc-analysing-research-data-input
+slug: dc-analysing-research-data-input
+access: public
+type: resource
+title: "Analysing research data input: a worked example of counting and theming"
+summary: >-
+  The ready-made input for Analysing research: a two-minute explanation of numbers and words, and a
+  worked example that tallies a small survey and themes eight interviews.
+facilitationContext:
+- group
+- independent
+primaryContext: group
+deliveryAdaptations:
+- context: group
+  how: >-
+    As designed. Give the explanation, then walk through the worked example on the board before
+    teams start on their own data. Teams who get stuck in step 2 or 3 can look back at it.
+- context: independent
+  how: >-
+    A learner reads the printable page and the worked example, then analyses their own data the same
+    way. What is lost is someone checking that a theme really comes from several people, so ask them
+    to show their themes to a mentor or peer.
+educatorContent: |
+  This is the input for
+  [Analysing research: qualitative and quantitative data](/materials/dc-analysing-research-data). Use
+  the explanation and the worked example as they are, or swap in an example from your learners' own
+  challenge with the same shape: a few counted questions and a page of interview notes.
+
+  ## The explanation (2 minutes, no device)
+
+  "There are two kinds of data. **Quantitative data is numbers**: how many people, how often, what
+  proportion. It usually comes from surveys, where everyone answers the same question. You summarise
+  it by counting. **Qualitative data is words**: what people said, felt and explained. It usually
+  comes from interviews and observation. You summarise it by grouping answers that say similar things
+  and giving each group a name. Numbers tell you how big something is. Words tell you why it happens.
+  You need both."
+
+  ## The worked example (fictional)
+
+  A youth group wants to know why young people stop coming to their local learning centre. They
+  surveyed 40 young people who joined in the last year and interviewed 8 of them.
+
+  **Step 1: count the survey answers.**
+
+  | Question | Answers |
+  |---|---|
+  | Do you still come at least once a week? | Yes 16, No 24 (24 out of 40 is 60%) |
+  | If you stopped, what was the main reason? (24 people) | Sessions end after dark 10; work or family duties 7; lessons did not help 4; other 3 |
+  | How long does it take you to walk to the centre? | Average 25 minutes |
+
+  Headline: "Six in ten have stopped. The most common reason is that sessions end after dark (10 of
+  the 24)." Always say how many people a number comes from.
+
+  **Step 2: theme the interview notes.** The notes said:
+
+  1. "My mother lets me go only if my brother walks me back, and he is not always free."
+  2. "By the time we finish it is dark and the road has no lights."
+  3. "I have to help at my uncle's stall in the evening."
+  4. "I missed two weeks when I was ill, then I felt too far behind to come back."
+  5. "The lessons are good. It is getting home that is the problem."
+  6. "If it was on a Friday morning I could come."
+  7. "When I came back nobody had kept my place in the group."
+  8. "My friends stopped going, so I stopped."
+
+  Grouped:
+
+  - **Getting home safely** (notes 1, 2, 5): three people.
+  - **Clashes with work and family duties** (notes 3, 6): two people.
+  - **Falling behind and not finding a way back** (notes 4, 7): two people.
+  - **Friends leaving** (note 8): one person. One comment is not yet a pattern, so keep it as a
+  question to check.
+
+  **Step 3: pull them together.** "Most young people who stop do so because of when sessions end, not
+  because of the lessons. 10 of the 24 who stopped named sessions ending after dark, and getting home
+  safely was the strongest theme in interviews. We are fairly confident about this. We are less sure
+  about friends leaving, because only one person said it."
+
+  Point out what the example does: each number says how many people it is based on; each theme names
+  which notes it came from; the final statement combines numbers and words and says how confident the
+  group is.
+
+  ## Videos (optional, need a screen)
+
+  The original Design Challenge shared short videos out across each group. Two that explain the
+  difference between the data types, and one on theming interview notes, are linked below. They are
+  not needed to run the session. Preview them first.
+learnerContent: |
+  **Numbers and words**
+
+  - **Quantitative data is numbers.** How many, how often, what proportion. Summarise it by
+  **counting**.
+  - **Qualitative data is words.** What people said and felt. Summarise it by **grouping** similar
+  answers and giving each group a name.
+
+  **How to count:** for each question, write how many people gave each answer. Say how many people the
+  number comes from: "10 of the 24 who stopped".
+
+  **How to theme:**
+
+  1. Read all the notes.
+  2. Put answers that say similar things together.
+  3. Give each group a short name.
+  4. Count how many people are in each group. One comment is not a pattern yet.
+
+  **Pull it together:** write two or three sentences that use a number and a theme together, and say
+  how sure you are.
+
+  - Most people ______ (number) because ______ (theme).
+  - We are sure / fairly sure / not yet sure because ______.
+links:
+- label: "Watch: Quantitative vs Qualitative Data (The Career Force, YouTube)"
+  url: https://youtu.be/pavIT6b3oVs
+  note: Optional. One of the videos the original activity shared out. Preview first.
+- label: >-
+    Watch: Quantitative and Qualitative - What's the difference? (Deakin Library, YouTube)
+  url: https://youtu.be/4iws9XCyTEk
+  note: Optional alternative to the video above.
+- label: >-
+    Watch: Qualitative analysis of interview data: A step-by-step guide for coding/indexing (Kent
+    Lofgren, YouTube)
+  url: https://youtu.be/DRL4PF2u9XA
+  note: Optional, for teams theming interview notes. Preview first.
+- label: "Watch: Analyzing Survey Data in Google Forms (Naomi Lara, YouTube)"
+  url: https://youtu.be/kg49hDS-fi8
+  note: >-
+    Only for groups who ran their survey on Google Forms. Tallying by hand works just as well.
+facilitationNotes: >-
+  This page exists so no educator has to invent an example of analysis. The worked example is the
+  input: learners should see a real tally, a real set of themes with the notes they came from, and a
+  combined statement before they touch their own data. Keep it on the board while teams work.
+agencyContribution:
+  indicators:
+  - contribution-to-community
+  how: >-
+    The worked example shows a group turning what young people told them into a clear finding about
+    their own community, which is the step that lets learners act on evidence instead of guesses.
+principlesForegrounded:
+- feedback-and-data
+- authentic-challenges
+principleAlignment:
+- principle: feedback-and-data
+  how: >-
+    The example models reading data honestly: every number says how many people it rests on, and a
+    single comment is held back as a question rather than reported as a pattern.
+- principle: authentic-challenges
+  how: >-
+    The example is a real kind of community problem (young people dropping out of a learning
+    centre), so learners see analysis serving a decision someone would actually have to make.
+competencyCodes:
+- ATS1
+- APS3
+competencyDevelopment:
+- code: ATS1
+  how: >-
+    The tally and the combined statement model analysing information to reach a supported
+    conclusion, which learners then repeat with their own data.
+- code: APS3
+  how: >-
+    The example shows a group using its analysis to decide which part of the problem is best
+    supported by evidence, the step before choosing what to act on.
+objectiveIds:
+- research-project--o3
+objectiveRoles:
+  - objectiveId: research-project--o3
+    how: >-
+      The worked example for Analysing research: a short explanation of numbers and words, then a small survey tallied and eight interviews themed, which learners copy before analysing their own data in this objective.
+relatedSlugs:
+- dc-analysing-research-data
+sourceRefs:
+- >-
+  Design Challenge - Activity Guides/[60 min] Analyzing Primary research - Qualitative vs
+  Quantitative data - Activity Guide.docx
+provenanceNote: >-
+  Written for this site so the activity's "short explanation or examples" is supplied rather than
+  left to the educator. The original activity guide shared six videos across each group; four of
+  them are linked here as options. The explanation and worked example are Amala's own. The learning
+  centre example is fictional and was written for this site. It is the same example across the
+  Design Challenge inputs, so learners can follow one piece of research from data to a plan.
+rights:
+  status: amala-own
+  basis: >-
+    The briefing, examples and learner page are Amala's own writing. The videos are linked, not
+    reproduced or transcribed.

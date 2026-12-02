@@ -128,15 +128,7 @@ objectives:
             For a mental health and wellbeing challenge, this builds the shared "is and is not" meaning
             and the discussion of why it matters, which meets the first two "supported to" lines. It
             only works for that challenge.
-        - missing:
-            title: "Meet our challenge: a shared working definition"
-            need: >-
-              A generic activity where the cohort meets its shared challenge through a picture, story or
-              short input, says what it is and is not, and agrees a working definition they write up
-              and keep. The Cox's Bazar edition has this ("Meet our challenge") but the general course
-              does not; only the mental health version exists. Without it, a cohort on any other
-              challenge has no step that meets the first "supported to" line, and learners start
-              researching with different ideas of what the challenge is.
+        - activities: [rp-meet-our-challenge]
           why: >-
             A shared definition has to exist before background reading or mapping, or each group ends
             up investigating a slightly different problem.
@@ -148,15 +140,7 @@ objectives:
             and prepare respectful research with people of faith. Run the first two, then one or both
             of the others as time allows. For another challenge, use them as a model for a short input
             round on that topic.
-        - missing:
-            title: "What we already know, and what we need to find out"
-            need: >-
-              A cohort audit where learners pool what they know about the challenge, sort each claim into
-              "we know this", "we only think this" and "we need to find out", and keep the wall as the
-              starting list for research. The Cox's Bazar edition has it ("What we already know") and the
-              worked example shows the move, but the general course has no activity for it. Without it
-              the third "supported to" line is unmet, and learners have no list of open questions to
-              narrow from when they choose a research question.
+        - activities: [rp-what-we-already-know]
           why: >-
             Comes once learners have pooled their own knowledge and the background input, so the wall
             separates real knowledge from assumption. It hands the open questions to the mapping and to
@@ -224,19 +208,7 @@ objectives:
         sharpens what learners still need to ask. The sequence ends with gathering and recording,
         which is the evidence of the objective.
       steps:
-        - missing:
-            title: "Ways to find out: research methods and the data they give"
-            need: >-
-              A short input and sorting activity where learners meet the main methods (interviews,
-              surveys, observation, document research), sort example findings into primary or secondary
-              and into words (qualitative) or numbers (quantitative), and say what each method is good
-              and poor at. The bank has the pieces (the first step of Evidence log and source
-              evaluation separates primary from secondary, and the worked example "A research project
-              from start to finish" shows methods in use), and the Cox's Bazar edition has "Two ways to
-              find out", but no general activity covers the methods together or qualitative and
-              quantitative data before analysis in objective 3. Without it the first "supported to"
-              line is only half met, and learners reach the planning step choosing between methods they
-              have never been shown.
+        - activities: [rp-ways-to-find-out]
           why: >-
             Learners need a menu of methods, and a sense of what kind of data each gives, before they
             can choose methods for their own question.
@@ -281,17 +253,7 @@ objectives:
             survey, expert interview preparation if it has an expert. Both include testing questions
             on a real reader or partner. They come after the desk research so the questions ask what
             sources could not answer.
-        - missing:
-            title: "Go and gather: running and recording the fieldwork"
-            need: >-
-              An activity where learners rehearse a full interview or survey with the consent script,
-              then carry out their planned primary research between sessions and record each response
-              systematically in a simple data sheet against the sub-question it answers. The bank has
-              the consent script and checklist (Research ethics input) and the instruments from the two
-              previous activities, and the Cox's Bazar edition has "Practise being an interviewer" and
-              "Go and gather", but the general course has no step where the designed survey or interview
-              is actually run and recorded. Without it the fifth "supported to" line is unmet for
-              primary data, and objective 3 has no organised data to analyse.
+        - activities: [rp-go-and-gather]
           why: >-
             The instruments and the plan are only useful once they are used. This is where the
             objective's evidence of conducting research is produced.
@@ -458,28 +420,11 @@ objectives:
             Where the audience includes someone with power, learners turn their insights into a real ask
             and rehearse against the four ways powerful people deflect. It prepares them to respond to
             hard questions, not just to present.
-        - missing:
-            title: "Sharing our findings: the research showcase"
-            need: >-
-              A structured event where learners present their final report, poster or presentation to
-              the audience they chose (peers, families, community members, a decision-maker), take
-              questions, and record what was asked and agreed. The Cox's Bazar edition has this ("Share
-              our findings, and look back"); in the general course the only sharing is the lighter
-              first round inside Challenge research report and presentation. Without it, the final
-              product is never put in front of its audience, and the fourth "supported to" line is met
-              only by the draft.
+        - activities: [rp-research-showcase]
           why: >-
             The point of the objective is that the insights reach people who can act on them. The final
             presentation and the answers to questions are the strongest evidence of FSI1 and FLC3.
-        - missing:
-            title: "Looking back: how I have grown as a researcher"
-            need: >-
-              A structured reflection where each learner looks back over the whole investigation (the
-              question, the plan, the fieldwork, the insights, the showcase), names what went well and
-              what they would do differently, and marks how they have grown as a researcher. The Cox's
-              Bazar edition has a reflection page ("How I have grown as a researcher") but no general
-              activity exists. Without it the fifth "supported to" line has no activity and there is no
-              evidence for FSL1.
+        - activities: [rp-how-i-have-grown]
           why: >-
             Reflection comes last because it needs the whole research cycle, including how the audience
             responded, to look back on.

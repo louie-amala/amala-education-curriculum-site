@@ -1,0 +1,242 @@
+id: se-running-interviews-and-a-survey
+slug: se-running-interviews-and-a-survey
+access: public
+type: activity
+title: "Plan and run interviews and a short survey"
+summary: >-
+  Teams turn their research questions into a short interview guide and a survey of six to eight
+  questions, practise them, carry them out with agreed people and places, and record every answer.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, across two sessions with fieldwork in between: a planning session, then a check-in
+      session once teams have started. Teams practise on each other, which catches confusing questions
+      before anyone outside hears them.
+  - context: one-to-one-mentoring
+    how: >-
+      Works for a learner researching alone, but the fieldwork is slower and riskier for one person.
+      The mentor helps choose who to ask and reads the questions as a respondent would. The learner
+      always goes with a partner or a trusted adult, and aims for fewer interviews and surveys done well.
+  - context: independent
+    how: >-
+      A weak fit for the planning step, because the places and people to ask must be agreed with an
+      educator first. Once a team's ethics check is signed off, it can practise and record learner-led
+      using the worked example. Nobody goes out until an educator knows who, where and when.
+duration: "90-120 min facilitated, split over two sessions, plus 4 to 6 hours independent fieldwork spread over 1 to 2 weeks"
+grouping: Teams of 3-5, working in pairs for practice and fieldwork
+whatLearnersDo:
+  - Check who you may ask and where, from your team's ethics and risk check.
+  - Write a short interview guide from your research questions.
+  - Put together a short survey from the questions you have drafted and tested.
+  - Practise the consent script, the interview and the survey on each other.
+  - Carry out interviews and surveys in pairs, and record every answer in the tally sheet and notes.
+materialsAndPreparation:
+  - "Each team's research questions, from [Below the surface](/materials/se-below-the-surface), and what it found in its evidence log."
+  - "Each team's ethics form and risk assessment from [Research ethics and risk check](/materials/se-research-ethics-and-risk-check), or the ethics checklist from the empathy work. No team plans fieldwork without one, and you sign off each team's list of places and people before anyone goes out."
+  - "Survey questions drafted in [Designing good survey questions](/materials/dc-designing-survey-questions), run just before this. If teams have not done it, give them the weak and strong pairs in [Survey questions input](/materials/dc-designing-survey-questions-input) and 15 minutes to draft."
+  - "The worked example of the Clean Path team in the learner content (invented): an interview guide, a survey, a consent script and a filled-in tally sheet."
+  - "Optional, for teams that also want an expert's view: [Preparing for expert interviews](/materials/dc-expert-interview-preparation). You arrange and sit in on any expert interview."
+  - "Paper for notes and one copy of the survey per person to be asked, or a survey written once on a card that the interviewer reads aloud. A phone survey tool is optional; paper works and needs no connection."
+  - "Sensitivity: learners are asking people about a real problem where they live. Questions must not ask about legal status, documents, income from aid, health, violence or anyone's personal history. Learners work in pairs, in daylight and in public places, and never go into a home alone. Offer single-gender pairs and let girls choose to interview women only. Anyone asked can refuse or stop, and no names are written down."
+facilitationNotes: >-
+  The one thing to get right is that every question comes from a research question, and every answer
+  gets written down the same way. Interviews tell teams why; a survey tells them how many. A team
+  that asks twenty people "do you think waste is bad?" learns nothing it did not already know. Keep
+  pushing for questions about what people do and have seen. Sign off places and people before anyone
+  goes out, and check in during fieldwork, not only at the end. The tally sheets feed straight into
+  the analysis session. Short of time: drop the interview guide, run the survey only with eight
+  people, and keep the practice round (about 50 minutes).
+steps:
+  - title: Check who you may ask, and where
+    duration: 15 min
+    guidance: |
+      Each team takes out its ethics form and risk assessment and lists the people it wants to hear
+      from, by role, and the places it could safely meet them. Use the map from Below the surface to
+      find the roles. Go round the teams and agree each list, crossing out anyone or anywhere that
+      fails the ethics check. Aim for about eight interviews and fifteen to twenty surveys between the team.
+    keyPrompts:
+      - Whose view is missing from your map so far?
+      - Where could you meet them safely, in daylight and in public?
+      - Who on your list could say no without any trouble for them?
+    watchOuts:
+      - Teams list only friends and family because they are easy; keep two or three of them, and ask who else on the map lives with the problem.
+      - A team wants to question an official, a camp manager or a security worker; take that off the fieldwork list, and offer to raise the question yourself or arrange an expert interview you attend.
+  - title: Write a short interview guide
+    duration: 20-25 min
+    guidance: |
+      From their research questions, teams write five or six open interview questions about what
+      people do, have seen and have tried, with one follow-up for each. Show the Clean Path guide in
+      the learner content. Use the question ladder from [Preparing for expert interviews](/materials/dc-expert-interview-preparation)
+      or another technique you know if teams get stuck. Every question should point back to a research question.
+    keyPrompts:
+      - Which research question does this interview question help answer?
+      - Is this asking what people do, or only what they think?
+      - What will you ask next if they give a one-word answer?
+    watchOuts:
+      - Questions lead the person to an answer ("don't you think the market committee should act?"); ask the team to rewrite it so any answer is easy to give.
+      - Guides grow to fifteen questions; ask which five they would keep if the person had only ten minutes.
+  - title: Put together a short survey
+    duration: 15-20 min
+    guidance: |
+      Teams choose six to eight of the survey questions they drafted in Designing good survey
+      questions, and order them from easy to harder. Most should have answers that can be counted:
+      yes or no, a choice from a short list, or a number. Then each team copies the tally sheet layout
+      from the learner content, with one row per question, so every answer will be recorded the same way.
+    keyPrompts:
+      - Can every answer to this question be counted?
+      - Will the answers help you see a pattern, such as when, how often or how many?
+      - Would someone who cannot read be able to answer this if you read it aloud?
+    watchOuts:
+      - Surveys ask two things at once ("do you buy vegetables and grow them?"); split it into two questions.
+      - Teams leave out a choice like "other" or "don't know", so people are forced into an answer; add it to every list.
+    adaptation: >-
+      No printing: each pair writes the survey once on a card, reads it aloud, and ticks answers on
+      one tally sheet.
+  - title: Practise on each other
+    duration: 15-20 min
+    guidance: |
+      In pairs from different teams, one learner reads the consent script, asks three interview
+      questions and two survey questions, and the other answers as a stranger might. Then swap. The
+      listener says which question was hard to understand. Teams change anything that was misread
+      and agree who will ask and who will write during fieldwork.
+    keyPrompts:
+      - Which question did your partner understand differently from how you meant it?
+      - How will you explain who you are and why you are asking?
+      - What will you do if someone says no, or wants to stop?
+    watchOuts:
+      - Learners rush the consent script or skip it; make every pair say it aloud in full before they practise anything else.
+      - The interviewer argues with an answer they disagree with; remind them their job is to listen and write it down, not to persuade.
+  - title: Go out, then record and check in
+    duration: 20-30 min at the check-in session, plus independent fieldwork
+    guidance: |
+      Teams carry out the interviews and surveys in pairs over one to two weeks, within the agreed
+      places and people. At the check-in session, each team reports how many interviews and surveys it
+      has done, one surprise and one problem. Check every tally sheet is being filled in the same way
+      and that interview notes are written up the same day. Ask whether anyone met a safety concern.
+    keyPrompts:
+      - How many people have you heard from so far, and who is still missing?
+      - What surprised you?
+      - Did anything feel unsafe or uncomfortable?
+    watchOuts:
+      - Teams keep answers in their heads or on scraps of paper; ask them to fill in the tally sheet and notes before they leave the session.
+      - A learner reports something worrying they were told, or a risk to themselves; follow your safeguarding policy and stop that part of the fieldwork until it is resolved.
+closing: >-
+  Ask each team to read out one number from its tally sheet and one thing someone said that it did
+  not expect. Remind teams to bring every tally sheet and set of notes to the next session, where
+  they turn the answers into counts, themes and patterns. Thank them for listening carefully: the
+  people they spoke to gave their time.
+learnerContent: |
+  **A worked example: the Clean Path team** (invented)
+
+  Their research questions: When is the waste worst, and what is it made of? Who is meant to look
+  after the path? What do stall-holders do with waste now, and why? Would anyone use food waste?
+
+  *Their consent script*
+
+  "Hello. We are students on a course, and we are learning about the waste beside the market path. Can
+  we ask you a few questions? It takes about ten minutes. We will not write down your name. You can
+  say no, skip any question or stop at any time."
+
+  *Their interview guide* (for stall-holders)
+
+  1. What do you do with waste at the end of a market day? *Follow-up: why that way?*
+  2. Tell me about the last time the path was very dirty. What happened? *Follow-up: what did you do?*
+  3. Who, if anyone, clears the path now? *Follow-up: how often?*
+  4. Have you or others tried to fix this before? *Follow-up: what happened?*
+  5. What kind of waste do you throw away most? *Follow-up: how much in a day?*
+
+  *Their survey* (for shoppers and neighbours, read aloud)
+
+  1. How often do you walk on the market path? (every day / a few times a week / less)
+  2. On which days is the waste worst? (market days / other days / no difference / don't know)
+  3. Have you seen anyone clear the path in the last month? (yes / no / don't know)
+  4. Do you grow vegetables at home? (yes / no)
+  5. If yes: would you use compost made from food waste? (yes / maybe / no / don't know)
+  6. What would you most like to change about the path? (write a few words)
+
+  *Their tally sheet after 18 surveys*
+
+  | Question | Answers |
+  |---|---|
+  | 1. How often | every day: 11. a few times a week: 5. less: 2 |
+  | 2. Worst days | market days: 13. other days: 1. no difference: 2. don't know: 2 |
+  | 3. Seen it cleared | yes: 3. no: 12. don't know: 3 |
+  | 4. Grow vegetables | yes: 7. no: 11 |
+  | 5. Use compost (7 growers) | yes: 3. maybe: 3. no: 1 |
+  | 6. Change | "the smell" (6), "the flies" (4), "children's feet" (3), other (5) |
+
+  **Our tally sheet**
+
+  | Question | Answers |
+  |---|---|
+  | 1. | |
+  | 2. | |
+  | 3. | |
+  | 4. | |
+  | 5. | |
+  | 6. | |
+
+  **Before you go out**
+
+  - Go in pairs, in daylight, in public places your educator has agreed.
+  - Say the consent script every time. People can say no, skip a question or stop.
+  - Do not write down names, take photos or record voices.
+  - Do not ask about documents, money from aid, health, violence or anyone's past.
+  - Write up your notes the same day.
+  - If you feel unsafe, or someone tells you something worrying, stop and tell your educator.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners decide what they need to find out and go and ask the people who live with the problem,
+    so the understanding they build, and the solutions that come from it, rest on what their community
+    actually says.
+principlesForegrounded: [collaboration, responsible-action, feedback-and-data]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      Community members' answers become the team's data, and teams test each other's questions before
+      anyone outside hears them.
+  - principle: responsible-action
+    how: >-
+      Places and people are agreed against the ethics check before fieldwork, every conversation opens
+      with consent, and the questions stay away from anything that could put anyone at risk.
+  - principle: feedback-and-data
+    how: >-
+      The tally sheet records every answer in the same way, so the team's next step works from counts
+      and patterns rather than from the most memorable conversation.
+competencyCodes: [FSI1, FTS3, FLC1]
+competencyDevelopment:
+  - code: FSI1
+    how: >-
+      Learners plan and carry out structured primary research into the contributing factors of a real
+      problem; the interview guide, survey and notes are the evidence.
+  - code: FTS3
+    how: >-
+      The survey is designed so answers can be counted, and the tally sheet organises every answer the
+      same way, ready for analysis.
+  - code: FLC1
+    how: >-
+      Agreeing who may be asked, using the consent script and leaving out questions that could harm
+      someone are ethical choices about how primary research is done.
+objectiveIds: [social-entrepreneurship--o1]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      The structured primary research on the team's chosen problem. It runs after Designing good survey
+      questions and before Analysing research, and turns the research questions from Below the surface
+      into an interview guide, a short survey, fieldwork and a tally sheet the analysis works from.
+relatedSlugs: [se-below-the-surface, se-research-ethics-and-risk-check, dc-designing-survey-questions, dc-designing-survey-questions-input, dc-analysing-research-data, dc-expert-interview-preparation, community-mapping-and-empathy-interviews, dc-being-an-ethical-researcher]
+sourceRefs:
+  - "Social Entrepreneurship course guide, 2025 onwards (objective 1 further details: 'Community mapping, interviews, and surveys to gather local perspectives')"
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (Part 3: plan interviews, design a short survey, primary research in the community)"
+  - "Written by Amala, December 2026, to fill a gap in the Social Entrepreneurship activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Social Entrepreneurship activity sequence.
+  The bank had activities for designing survey questions and analysing data, but nothing that took a
+  team from its research questions to fieldwork and a recorded set of answers. The Clean Path team,
+  its questions and its tally are invented.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It uses Amala's own materials and reproduces no third-party text. The worked example is invented."

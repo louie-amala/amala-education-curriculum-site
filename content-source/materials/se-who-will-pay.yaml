@@ -1,0 +1,235 @@
+id: se-who-will-pay
+slug: se-who-will-pay
+access: public
+type: activity
+title: "Who will pay? Customers, beneficiaries and a way to earn"
+summary: >-
+  Teams name who would pay for their idea and who would benefit, choose one or two revenue models,
+  and write customer interview questions about what people do and spend now, ready to interview before costing.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in enterprise teams. Teams test their interview questions on another team playing
+      too-polite customers, which is the quickest way to hear a weak question.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The mentor asks "who told you that?" at each step and plays the polite customer for
+      the practice. The learner still needs to interview at least five real people between sessions,
+      with a partner.
+  - context: independent
+    how: >-
+      A team can work through the steps using the worked example, the revenue models page and the
+      customer interviews tool. What is lost is someone outside the team hearing the questions; the
+      team reads its questions to one person who is not in the course before using them, and agrees
+      its interview places with an educator.
+duration: "90-110 min facilitated, plus 2 to 3 hours independent for customer interviews and price-finding"
+grouping: Enterprise teams of 2-4; works with 6-35 learners
+whatLearnersDo:
+  - Follow the Clean Path team as it works out who pays and who benefits.
+  - Name who would pay for your idea and who would benefit, and mark what is a guess.
+  - Choose one or two ways to earn from the eight revenue models.
+  - Write customer interview questions about what people do and spend now.
+  - Plan at least five interviews and find the local prices of your three biggest costs.
+materialsAndPreparation:
+  - "Each team's shortlisted idea from the ideas session, and its place on the money or mission line if it has done [Money or mission?](/materials/se-money-or-mission-spectrum)."
+  - "The tools this activity uses: [Customers and beneficiaries](/materials/se-customers-and-beneficiaries) for step 2 and [Customer interviews](/materials/se-customer-discovery-interviews) for step 4. Read both before the session; use their worksheets if you have them."
+  - "The eight revenue models from [How social enterprises earn](/materials/se-social-enterprise-revenue-models), on the board or on cards."
+  - "The worked example of Clean Path Compost in the learner content (invented): who pays, who benefits, the models chosen and a set of interview questions."
+  - "Each team's ethics check from earlier in the course, so interview places and people are already agreed. If a team wants to ask new kinds of people, agree them before the session ends."
+  - "Sensitivity: questions about money can embarrass people who have little. Interview questions ask what people do and spend on one kind of thing, never about their income, debts or aid. Learners interview in pairs, in public places, and anyone can say no."
+facilitationNotes: >-
+  The one thing to get right is that "people would buy it" is a guess until someone has told the team
+  what they do and spend now. In a social enterprise the payer and the beneficiary are often different
+  people, which gives teams more ways to make an idea pay; make sure every team asks whether someone
+  other than the beneficiary might pay. Teams leave with interview questions that never ask "would you
+  buy this?". The answers, and the local prices, are what the costing session runs on. Short of time:
+  skip the worked example, do steps 2 and 4, and set the revenue model as independent reading (about 50 minutes).
+steps:
+  - title: Follow one team's answers
+    duration: 10-15 min
+    guidance: |
+      Read the Clean Path Compost example in the learner content. Show that the team has two groups
+      who pay, stall-holders for collection and gardeners for compost, and that the people who benefit
+      most, children and shoppers using the path, pay nothing. Show how that led them to two revenue
+      models, and how their interview questions ask about what people do now.
+    keyPrompts:
+      - Who pays Clean Path, and for what?
+      - Who benefits but pays nothing?
+      - Why does the team not ask gardeners "would you buy our compost?"
+    watchOuts:
+      - Teams assume their own idea must work the same way; say that Clean Path is one pattern of many and their answers may look very different.
+  - title: Name who pays and who benefits
+    duration: 20 min
+    guidance: |
+      Teams fill in the first part of [Customers and beneficiaries](/materials/se-customers-and-beneficiaries),
+      or another technique you know for separating payers from users. They name every group that might
+      pay and every group that would benefit, then circle anyone who is both. In the second colour, they
+      mark everything they are guessing. Ask every team whether someone who does not benefit directly
+      might still pay.
+    keyPrompts:
+      - Who would hand over money, and for what exactly?
+      - Who would be better off, even if they never pay?
+      - Who else gains if the problem shrinks, and might pay for that?
+    watchOuts:
+      - Teams write "the community" as payer and beneficiary; ask which people in the community, and what each would get.
+      - Every payer is a donor or an NGO; ask what someone could buy or pay a fee for, and keep the donor as a second source, not the only one.
+  - title: Choose one or two ways to earn
+    duration: 20 min
+    guidance: |
+      Teams look at the eight models in [How social enterprises earn](/materials/se-social-enterprise-revenue-models)
+      and choose one or two that fit their payers. For each, they write one sentence: who pays, for what,
+      and how often. Then they check the link to the change they want to make: does earning this way
+      help the purpose, or pull against it? Ask teams that chose buy-one-give-one who might lose out.
+    keyPrompts:
+      - Which model matches how your payers would actually hand over money?
+      - Does earning this way help your purpose, or could it pull against it?
+      - If one way of earning failed, could a second one carry you?
+    watchOuts:
+      - Teams pick the model with the most appealing name; ask them to describe one sale from start to finish, then find the model that matches it.
+      - A model would price out the very people the idea is for; ask whether someone else could pay part of the cost, such as through cross-subsidy.
+  - title: Write questions about what people do now
+    duration: 20-25 min
+    guidance: |
+      Teams write five or six questions for each paying group, using the three rules in
+      [Customer interviews](/materials/se-customer-discovery-interviews): ask about the past, about their
+      life rather than the idea, and about money and time they have really spent. Then each team reads
+      its questions to another team, who answer as polite customers who say yes to everything. Teams
+      rewrite any question that got a polite yes.
+    keyPrompts:
+      - Does this question ask what they did, or what they might do?
+      - Where in your questions do you find out what they spend now?
+      - Which question got a polite yes, and how will you rewrite it?
+    watchOuts:
+      - Questions describe the idea first ("we will make compost, would you buy it?"); move any mention of the idea to the very end.
+      - Teams ask about income or how much money a family has; take that question out, and ask what they spend on this one kind of thing instead.
+  - title: Plan interviews and price-finding
+    duration: 10-15 min
+    guidance: |
+      Each team plans at least five interviews with possible payers, in pairs, within the places and
+      people agreed in its ethics check, and decides who asks and who writes. Each team also lists the
+      three things it would spend most on and who will find the real local price of each before the
+      next session. Check every team's plan before it leaves.
+    keyPrompts:
+      - Who will you interview, where and when?
+      - Which three things will cost you most, and where can you find their real prices?
+    watchOuts:
+      - Teams plan to interview only family because it is easy; allow one family member at most, and ask who else on their list would pay.
+      - A team plans to interview somewhere not agreed in the ethics check; agree a safer place before the session ends.
+closing: >-
+  Ask each team to say who would pay, for what, and the one question it most wants answered. Remind
+  them that the answers they bring back, and the real prices, are what the next session runs on.
+  Teams that hear "no" from customers have learned something valuable early, while changing the idea
+  is still cheap.
+learnerContent: |
+  **A worked example: Clean Path Compost** (invented)
+
+  The Clean Path team researched the waste beside their market path. Their idea: collect food waste
+  from market stalls every evening, turn it into compost, and sell the compost to people with kitchen gardens.
+
+  | | |
+  |---|---|
+  | Who pays, and for what | Stall-holders pay a small weekly fee to have food waste collected. Gardeners buy bags of compost. |
+  | Who benefits | Children and shoppers who use a cleaner path (pay nothing). Stall-holders (fewer flies). Gardeners (better soil). The team (some income). |
+  | Both pays and benefits | Stall-holders and gardeners. |
+  | Guesses (second colour) | That stall-holders would pay at all. That gardeners would want compost instead of manure. |
+  | Ways to earn | 1. Fee for a service: weekly collection from stalls. 2. Selling a product: compost bags. |
+  | Does it help the purpose? | Yes: every collection clears waste from the path, so more paying stalls means a cleaner path. |
+
+  *Their interview questions for gardeners*
+
+  1. What do you grow at home?
+  2. What do you put on the soil now, if anything? Where do you get it?
+  3. What did you spend on it last time? How often do you buy it?
+  4. Tell me about your last harvest. What went well, and what went badly?
+  5. Have you tried anything to make your soil better? What happened?
+  6. (Last, only if there is time) If someone sold compost nearby, what would you want to know about it?
+
+  *Their interview questions for stall-holders*
+
+  1. What do you do with waste at the end of the day now?
+  2. Do you pay anyone to take it away now? How much, and how often?
+  3. What problems does the waste cause you?
+  4. Tell me about a time someone offered a service to stalls here. What happened?
+
+  **Our payers and beneficiaries**
+
+  | | |
+  |---|---|
+  | Who pays, and for what | |
+  | Who benefits | |
+  | Both pays and benefits | |
+  | Guesses | |
+  | Way to earn 1 (from the eight models) | |
+  | Way to earn 2 (if any) | |
+  | Does it help the purpose? | |
+
+  **Our interview questions** (about what people do and spend now)
+
+  1.
+  2.
+  3.
+  4.
+  5.
+  6.
+
+  **Before the next session**
+
+  - Interview at least five people who might pay. Go in pairs, to places your educator has agreed.
+  - Explain who you are and why you are asking. People can say no. Do not write down names.
+  - Do not ask about anyone's income, debts or aid.
+  - Find the real local price of the three things you would spend most on. Write where you found each price.
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Learners decide for themselves how their idea could pay its way and go and test that with real
+    people, so the enterprise they go on to build answers to the community it serves rather than to
+    the team's hopes.
+principlesForegrounded: [authentic-challenges, feedback-and-data, responsible-action]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Payers, beneficiaries and prices are worked out for each team's own idea in its own market, and
+      checked with real people between sessions.
+  - principle: feedback-and-data
+    how: >-
+      Guesses are marked from the start, and the interview questions are built to collect what people
+      do and spend, which can change the idea before it is costed.
+  - principle: responsible-action
+    how: >-
+      Teams check whether a way of earning would pull against their purpose or price out the people it
+      is for, and interview questions stay away from income, debts and aid.
+competencyCodes: [FSI2, FSI3, APS4]
+competencyDevelopment:
+  - code: FSI2
+    how: >-
+      Choosing a way to earn that supports the purpose turns a good idea into the start of a
+      revenue-generating concept; the payer table and chosen models are the evidence.
+  - code: FSI3
+    how: >-
+      Interviewing possible customers about what they do and spend now is a first, cheap test of the
+      concept with the people it is for.
+  - code: APS4
+    how: >-
+      Teams compare the eight revenue models against their own payers and justify the one or two they
+      choose, including whether each helps or harms the purpose.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      The first half of the money work. It follows Money or mission? and comes before Does it add up?,
+      producing each team's payers and beneficiaries, one or two chosen revenue models, customer interview
+      questions, and the interviews and local prices the costing session needs.
+relatedSlugs: [se-customers-and-beneficiaries, se-customer-discovery-interviews, se-social-enterprise-revenue-models, se-money-or-mission-spectrum, se-does-it-add-up, se-research-ethics-and-risk-check, se-profiling-social-enterprises]
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (Part 4: who pays and who benefits; customer interviews)"
+  - "Written by Amala, December 2026, to fill a gap in the Social Entrepreneurship activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Social Entrepreneurship activity sequence.
+  The bank had the customers and beneficiaries and customer interview tools and the revenue models
+  concept, but no activity that put them in order for a team's own idea. Clean Path Compost is invented
+  and continues the team used in Below the surface.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It uses Amala's own tool and concept pages and reproduces no third-party text. The worked example is invented."

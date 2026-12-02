@@ -1,0 +1,218 @@
+id: ail-step-check-ins
+slug: ail-step-check-ins
+access: public
+type: activity
+title: "Step check-ins: what I did, what got in the way, what next"
+summary: >-
+  A short routine at the start of every session where learners say whether they took the step they
+  committed to, what helped or got in the way, and set their next step.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in the same pairs each time so partners get to know each other's goals. Run it in
+      the first 10-15 minutes of every session. The whole room only comes together for a short close,
+      and for the pattern round every third session.
+  - context: one-to-one-mentoring
+    how: >-
+      A strong fit, and it fits naturally into the start of every mentor meeting. The mentor takes the
+      partner's place, asks the three questions and can help a learner who keeps getting stuck find a
+      smaller or different step. What is lost is hearing how other learners handle a hard week, so
+      share an anonymous example if you have one.
+  - context: independent
+    how: >-
+      Learners can run check-ins in pairs without an educator, using the three questions, the
+      "smaller or different" list and the record in the learner content. A learner completely alone can
+      fill in the record row, but nobody asks them about it, which is what makes the step happen; ask
+      them to tell one trusted person their next step each week.
+duration: "10-15 min facilitated at the start of every session, from the first action plan to the end of the course. Add 10 min to the first check-in to set up pairs. Every third session, add 5 min for the pattern round."
+grouping: Stable pairs, with a short whole-group close
+whatLearnersDo:
+  - Tell your partner the step you committed to last time, and whether you took it.
+  - Say what helped, or what got in the way.
+  - Hear one question from your partner, and decide whether your next step should be the same, smaller or different.
+  - Set your next step in your protected slot and write one row in your step record.
+  - Every few weeks, share with the room what gets in the way most, and what helps.
+materialsAndPreparation:
+  - "Learners' action plans from [Making an action plan](/materials/ail-making-an-action-plan), their help map from [Finding help and resources to learn](/materials/ail-finding-help-and-resources) and their week plan with its protected slot from [Managing your time and priorities](/materials/ail-managing-time-and-priorities)."
+  - "Learners' learning journals from [Keeping a learning journal](/materials/ail-keeping-a-learning-journal). The step record in the learner content can be copied into the back of the journal as a table, one row per check-in."
+  - "The three questions, the \"smaller or different\" list and the example rows in the learner content. Write the three questions on the board or a card for each pair. No printing or devices are needed."
+  - "Sensitivity: a step not taken is often about something hard at home, such as illness, work, caring duties, a move or a safety problem. Learners never have to explain why; \"something came up\" is enough. Agree a privacy rule with each pair at the first check-in: what is said in the pair stays in the pair. If what a learner says suggests they are at risk, follow your safeguarding policy."
+facilitationNotes: >-
+  The one thing to get right is that a step not taken is useful information, not a failure. If learners
+  learn that saying "I did not do it" brings disappointment, they will start saying "yes" and the
+  check-in becomes theatre. Thank every honest answer, and turn every "not yet" into a smaller or
+  different next step. Keep the routine exactly the same every session, so it takes no explaining after
+  the first time and runs even on a busy day. The step record is what learners will draw on when they
+  adjust their plan and reflect on their growth, so check that each learner writes a row before the
+  session moves on. Short of time: run the three questions in pairs and skip the close (about 8
+  minutes); never skip the check-in itself.
+steps:
+  - title: Open with the three questions
+    duration: 1-2 min
+    guidance: |
+      Read the three questions aloud, or point to them on the board: What step did I say I would take?
+      Did I take it, and what helped or got in the way? What is my next step? Each learner opens their
+      journal at their step record. At the first check-in only, set up pairs, agree the privacy rule and
+      explain that this will happen at the start of every session.
+    keyPrompts:
+      - What step did you say you would take last time?
+    watchOuts:
+      - A learner cannot remember their step; ask them to look at the last row of their record or their action plan, and if there is nothing there, to start with what they did towards their goal at all.
+  - title: Tell your partner what happened
+    duration: 3-5 min
+    guidance: |
+      In pairs, each learner has about two minutes to answer the first two questions: the step they
+      committed to, whether they took it (yes, part of it, or not yet), and what helped or got in the
+      way. The partner only listens. Read the example rows in the learner content at the first
+      check-in, so learners see that "not yet" with a reason is a good answer.
+    keyPrompts:
+      - Did you take it all, part of it, or not yet?
+      - What helped, or what got in the way?
+    watchOuts:
+      - Learners say "yes" every time with no detail; ask what exactly they did and when, and thank anyone who says "not yet" honestly.
+      - A learner starts explaining something private and painful; say they do not need to explain, and offer to talk after the session.
+  - title: Ask one question and decide same, smaller or different
+    duration: 3-4 min
+    guidance: |
+      After each learner speaks, the partner asks one question from the learner content, such as
+      "What would make it easier next week?" If the step was taken, the partner names it as progress.
+      If not, the learner uses the "smaller or different" list to decide: keep the same step, make it
+      smaller, or change it, for example by asking someone from their help map. The partner checks the
+      new step fits the protected slot.
+    keyPrompts:
+      - What would make it easier next week?
+      - Is there a smaller version that would still count?
+      - Who on your help map could help with this?
+    watchOuts:
+      - Partners give advice about the whole goal; bring them back to one question about this one step.
+      - A learner keeps the same step after three weeks of "not yet"; ask them to choose smaller or different this time, using the list.
+  - title: Set the next step and write your row
+    duration: 2-3 min
+    guidance: |
+      Each learner writes one row in their step record: the date, the step, yes, part or not yet, what
+      helped or got in the way, and the next step with the day it fits into. Bring the room together
+      and ask two or three learners to say their next step aloud. Celebrate any step taken, however
+      small.
+    keyPrompts:
+      - What is your next step, and which day will you take it?
+    watchOuts:
+      - Next steps are vague ("study more"); ask what exactly they will do, for how long, and on which day.
+      - Learners skip writing the row because time is short; give them one minute before moving on, because the rows are the evidence they will use later.
+  - title: Every third session, look for patterns together
+    duration: 5 min
+    guidance: |
+      Every third session, after the rows are written, ask the whole room two questions: what gets in
+      the way most often, and what has helped someone get past it? Collect answers on the board without
+      names. Learners copy any idea they want to try into their journal. This turns individual
+      struggles into shared strategies, and shows learners they are not the only ones with hard weeks.
+    keyPrompts:
+      - What gets in the way most often for people in this room?
+      - What has helped someone get past it?
+    watchOuts:
+      - The list becomes complaints with no strategies; for each thing that gets in the way, ask whether anyone has found something that helps, even a little.
+      - A learner's personal situation is named by someone else; stop it gently and remind the room that patterns are shared without names.
+closing: >-
+  Say that each row in the step record is a step towards a goal, taken or tried and adjusted, which is
+  what pursuing a goal looks like. Remind learners of their next step and the day it fits into, and
+  that the first question next session will be whether they took it.
+learnerContent: |
+  **Step check-ins.** At the start of every session, you and your partner answer three questions. It
+  takes about ten minutes. What you say in the pair stays in the pair.
+
+  **The three questions**
+  1. What step did I say I would take?
+  2. Did I take it (yes, part of it, or not yet)? What helped, or what got in the way?
+  3. What is my next step, and which day will I take it?
+
+  "Not yet" is a good answer. It tells you something about your plan. You never have to explain why;
+  "something came up" is enough.
+
+  **Questions your partner can ask** (choose one)
+  - What would make it easier next week?
+  - Is there a smaller version that would still count?
+  - Who on your help map could help with this?
+  - What helped you this week that you could do again?
+
+  **Same, smaller or different?**
+
+  | If... | Try... |
+  |---|---|
+  | You took the step | The next step on your plan. |
+  | You took part of it | The same step again, or the part you did not finish. |
+  | Not yet, because there was no time | A smaller step that fits your protected slot, even 10 minutes. |
+  | Not yet, because you were stuck | A different step: ask someone from your help map, or try another way. |
+  | Not yet, three times in a row | Make it much smaller, or talk to your mentor or educator about your plan. |
+
+  **Example rows** (invented)
+
+  | Date | My step | Taken? | What helped or got in the way | Next step, and which day |
+  |---|---|---|---|---|
+  | 3 March | Write five sentences about myself in English | Yes | I did it on Friday after lunch, my protected slot. | Ask my cousin to check them, Sunday |
+  | 10 March | Ask my cousin to check them | Not yet | My cousin was away. | Ask the volunteer at the centre instead, Wednesday |
+  | 17 March | Ask the volunteer to check them | Part | She checked three. Something came up at home. | Say the five sentences aloud every day, 10 minutes after lunch |
+
+  **My step record**
+
+  | Date | My step | Taken? (yes / part / not yet) | What helped or got in the way | Next step, and which day |
+  |---|---|---|---|---|
+  | | | | | |
+  | | | | | |
+  | | | | | |
+  | | | | | |
+  | | | | | |
+  | | | | | |
+
+  Copy the table for more weeks. You will use these rows when you look at whether to keep, change or
+  drop your goals, and when you look back at how you have grown.
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners decide their own next step every week, and choose for themselves whether to keep, shrink
+    or change it when life gets in the way, so the pursuit of their goal stays in their hands rather
+    than stopping at the first hard week.
+principlesForegrounded: [feedback-and-data, safe-spaces]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      Each check-in uses the learner's own record of what happened to decide the next step, and the
+      pattern round turns the room's experience into shared strategies.
+  - principle: safe-spaces
+    how: >-
+      Stable pairs, a privacy rule, and the rule that learners never have to explain a step not taken
+      make it safe to be honest about a hard week.
+competencyCodes: [FSL2, ASL2]
+competencyDevelopment:
+  - code: FSL2
+    how: >-
+      Learners take deliberate steps between sessions and report on them every week; over a course
+      the step record shows consistent, adjusted steps towards a goal.
+  - code: ASL2
+    how: >-
+      Fitting each next step into a protected slot, and making it smaller when time runs short, is
+      balancing time and priorities to keep progress going without costing the learner's wellbeing.
+objectiveIds: [agency-in-learning--o3]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o3
+    how: >-
+      The recurring routine that follows Making an action plan, Finding help and resources and Managing
+      your time and priorities, and runs every session to the end of the course. Learners report the
+      step they committed to and set the next one, which is deliberate action between sessions. The
+      step record is the evidence of consistent steps taken (FSL2), and it carries into tracking and
+      adjusting the plan in objective 4.
+relatedSlugs: [ail-making-an-action-plan, ail-finding-help-and-resources, ail-managing-time-and-priorities, ail-keeping-a-learning-journal, ail-keep-change-or-drop, ail-reflecting-on-your-growth, cb-ail-your-goal-steps, el-project-check-ins]
+sourceRefs:
+  - "agency-in-learning.yaml (objective 3: 'Take deliberate action between sessions, not only during them'; further details: 'A weekly planning-and-priorities routine maintained across the course')"
+  - "Learning Bridge+ (Cox's Bazar) edition of Agency in Learning: the 'Pursue your goal, and mark your learning book' practice block and its opening check-in (what step did you take, what happened, what is next?), with the My weekly steps pages"
+  - "Written by Amala, December 2026, to fill a gap in the Agency in Learning activity sequence"
+provenanceNote: >-
+  The Cox's Bazar edition opens every session with a short check-in on the step taken, recorded on
+  its My weekly steps pages, but describes it only inside a unit-plan practice block. The general course
+  had no activity that follows up the commitments its planning activities end with. Written by Amala in
+  December 2026, generalising the Cox's Bazar check-in for any setting and borrowing the shape of the
+  Ethical Leadership project check-ins. The three questions, partner questions, "smaller or different"
+  list, step record and invented example rows are Amala's.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from Amala's own course, its Cox's Bazar edition and existing bank materials. The example rows are invented."

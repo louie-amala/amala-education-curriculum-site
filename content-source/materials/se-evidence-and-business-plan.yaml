@@ -1,0 +1,224 @@
+id: se-evidence-and-business-plan
+slug: se-evidence-and-business-plan
+access: public
+type: activity
+title: "Build the evidence and a simple business plan"
+summary: >-
+  Teams gather what their pilot showed into a one-page evidence summary, separating what they did
+  from what changed, then draft a nine-section business plan from their earlier work and test it on another team.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in enterprise teams, with two teams paired for the final swap. Teams can split the
+      business plan sections between members, as long as the whole team reads the draft before the swap.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well. The mentor reads the evidence as a supporter would and asks "how do you know?"
+      about every claim. Without another team, the mentor takes the reader's part in the final step,
+      and the learner finishes the plan as independent work.
+  - context: independent
+    how: >-
+      A team can build the evidence summary and draft the plan using the worked example and the two
+      tools. What is lost is a reader who does not know the idea; before the pitch work starts, the team
+      gives its plan to one person outside the course and asks what they would still need to know.
+duration: "120-150 min facilitated, or two sessions of about 70 min, plus 1 to 2 hours independent to finish the plan"
+grouping: Enterprise teams of 2-4, then paired teams
+whatLearnersDo:
+  - Lay out everything your pilot produced, from tally sheets to things people said.
+  - Sort it into what you did, what changed for people, and what surprised you.
+  - Write a one-page evidence summary, saying how sure you are of each point.
+  - Draft the nine sections of a simple business plan from your earlier work.
+  - Swap with another team and find out what a supporter would still need to know.
+materialsAndPreparation:
+  - "Everything each team produced while testing its idea: testing logs, tally sheets, notes of what people said, any photos or counts, and the measures it planned if it used [Measuring impact simply](/materials/se-measuring-social-impact)."
+  - "Each team's concept note, costing sheet and canvas, from [Does it add up?](/materials/se-does-it-add-up) and the concept note work, and its notes from fundraising and partnerships."
+  - "The tools this activity uses: [Measuring impact simply](/materials/se-measuring-social-impact) for steps 2 and 3, and [A simple business plan](/materials/se-simple-business-plan) for steps 4 and 5. Read both before the session; their worksheets help but paper works."
+  - "The worked example of Clean Path Compost in the learner content (invented): an evidence summary and three sections of its business plan."
+  - "Paper for each team's evidence summary and plan, and pens in two colours."
+  - "Sensitivity: if a pilot went badly or a team member had to step back, the evidence can feel like a judgement on the learners. Say clearly that honest, disappointing results are strong evidence. Keep anything said by people in the pilot unnamed in the plan."
+facilitationNotes: >-
+  The one thing to get right is that every claim in the plan points to something the team actually
+  saw, counted or heard. Supporters ask "how do you know?", and teams usually answer with what they
+  did ("we sold 14 bags") rather than what changed ("waste piles on the path went from nine to
+  three"). A small, honest result, including a disappointing one, is more convincing than a big claim.
+  Teams already have most of the business plan in earlier work; today they gather it, they do not
+  start again. Short of time: write the evidence summary and draft sections 4, 5 and 6 of the plan
+  only (about 70 minutes).
+steps:
+  - title: Lay out what the pilot produced
+    duration: 15-20 min
+    guidance: |
+      Each team spreads out everything from its testing: tally sheets, logs, notes, counts and anything
+      people said. Ask teams to list it in three piles: numbers they counted, things people said, and
+      things they saw. Then each team writes the questions it set out to answer when it planned the
+      pilot, and ticks the ones it now has something on.
+    keyPrompts:
+      - What did you count, and how many times?
+      - What did people say that you wrote down at the time?
+      - Which of your test questions do you now have something on?
+    watchOuts:
+      - Teams remember the pilot better than they recorded it; only what was written down at the time goes in the piles, and memories go in a separate list marked "not recorded".
+  - title: Sort what you did from what changed
+    duration: 20-25 min
+    guidance: |
+      Teams sort the evidence using the chain in [Measuring impact simply](/materials/se-measuring-social-impact),
+      or another way of telling outputs from outcomes: what they did, what they produced or delivered,
+      and what changed for people. Most teams will have plenty of outputs and only one or two outcomes.
+      That is normal. Ask each team to find at least one outcome, however small.
+    keyPrompts:
+      - Is this something you did, or something that changed for someone?
+      - Who did it change things for, and how do you know?
+      - What would you need to measure next time to show a bigger change?
+    watchOuts:
+      - Teams call every output an outcome ("we sold 14 bags, so gardens are better"); ask what they saw or heard that shows the change, and leave it as an output if there is nothing.
+      - A team finds no outcome at all; ask what anyone said or did differently because of the pilot, and accept that as a small, honest outcome.
+  - title: Write a one-page evidence summary
+    duration: 20 min
+    guidance: |
+      Each team fills in the evidence summary in the learner content: what it measured, what changed,
+      what surprised it, what it changed as a result, and how sure it is of each point. Show the Clean
+      Path summary first. Push for a "how sure" line on every point: sure, fairly sure, or too early to
+      tell. This one page is what the pitch deck will draw its evidence slide from.
+    keyPrompts:
+      - What is your strongest piece of evidence, and why should someone believe it?
+      - What surprised you, and what did you change because of it?
+      - Which point is too early to tell, and what would make you sure?
+    watchOuts:
+      - Teams leave out a disappointing result; say that a supporter trusts a team that reports what did not work and what it changed, and put the result back in.
+      - One quote is used as if everyone said it; ask how many people said something similar, and write the number.
+  - title: Draft the business plan from earlier work
+    duration: 40-50 min
+    guidance: |
+      Teams work through the nine sections of [A simple business plan](/materials/se-simple-business-plan).
+      First they mark beside each section where they already have the answer: the problem statement,
+      the canvas, the costing, today's evidence summary, the partnerships and fundraising notes. Then
+      they draft each section in a few sentences, taking from that earlier work. Members can split the
+      sections, but each section names who drafted it.
+    keyPrompts:
+      - Where in your earlier work do you already have this answer?
+      - Does section 5 use what is on your evidence summary?
+      - Do your numbers in section 6 match your costing sheet?
+    watchOuts:
+      - Teams start every section from a blank page; send them back to the canvas, costing and evidence summary, and ask them to copy and shorten.
+      - The plan promises more than the pilot showed ("we will serve the whole camp"); ask what the evidence supports for the next three months, and write that.
+  - title: Swap with another team
+    duration: 20 min
+    guidance: |
+      Pairs of teams swap plans and read them as a possible supporter would. The reader writes three
+      things: what is clearest, what they still need to know, and which claim they would ask "how do you
+      know?" about. Teams get their plans back and write a short list of what to fix before the pitch
+      deck. Set finishing the plan as independent work.
+    keyPrompts:
+      - If you were giving this team time or money, what would you still need to know?
+      - Which claim would you ask them to prove?
+    watchOuts:
+      - Readers give only praise; ask each reader to name one question they would ask before giving any support.
+closing: >-
+  Ask each team to read out its strongest piece of evidence and one thing it still needs to find out.
+  Remind them that the evidence summary and the business plan are what the pitch deck is built from,
+  and that a supporter will ask the same "how do you know?" questions they just asked each other.
+learnerContent: |
+  **A worked example: Clean Path Compost** (invented)
+
+  *Their evidence summary after a four-week pilot*
+
+  | | | How sure? |
+  |---|---|---|
+  | What we did | Collected food waste from 5 stalls every evening for 4 weeks. Made two drums of compost. | Sure |
+  | What we produced | About 340 kg of food waste collected. 14 bags of compost sold at 70 shillings. | Sure: we weighed and counted. |
+  | What changed | Piles of waste on the path, counted each Monday: 9, 7, 4, 3. | Fairly sure: weather may have helped. |
+  | What changed | 4 of 5 stall-holders said there were fewer flies at their stalls. | Fairly sure: only 5 people. |
+  | What changed | 2 gardeners said their seedlings looked stronger. | Too early to tell. |
+  | What surprised us | Compost took 7 weeks, not 3, so we could only sell one batch. | Sure |
+  | What we changed | We started a second drum each week, so compost is ready every week from now on. | Sure |
+
+  *Three sections of their business plan*
+
+  **4. Impact.** We want a clean market path where children can walk safely, and better soil for home
+  gardens. We know it is working when we count fewer piles of waste each Monday and gardeners keep buying.
+
+  **5. What we have tested.** We ran a four-week pilot with 5 stalls. Waste piles on the path fell from
+  9 to 3. We sold 14 bags of compost. Compost took longer than we planned, so we now start a new drum
+  every week.
+
+  **6. How it works.** Stall-holders pay 50 shillings a week for evening collection. Gardeners buy
+  10 kg bags for 70 shillings. Running costs are about 2,400 shillings a month. We break even at about
+  28 bags a month. A youth group lends us its yard and a wheelbarrow.
+
+  **Our evidence summary**
+
+  | | | How sure? (sure / fairly sure / too early to tell) |
+  |---|---|---|
+  | What we did | | |
+  | What we produced | | |
+  | What changed | | |
+  | What changed | | |
+  | What surprised us | | |
+  | What we changed | | |
+
+  **Where we already have each section of the business plan**
+
+  | Section | Where we have it already |
+  |---|---|
+  | 1. The problem | |
+  | 2. Our solution | |
+  | 3. Who benefits | |
+  | 4. Impact | |
+  | 5. What we have tested | |
+  | 6. How it works | |
+  | 7. Resources | |
+  | 8. Others doing something similar | |
+  | 9. Next steps | |
+
+  Small, honest numbers are better than big claims. A result that disappointed you, and what you
+  changed because of it, is good evidence.
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Learners show with their own evidence what difference their idea has made so far, and leave with
+    a plan they can take to mentors, partners and funders after the course.
+principlesForegrounded: [recognise-communicate-growth, feedback-and-data]
+principleAlignment:
+  - principle: recognise-communicate-growth
+    how: >-
+      The evidence summary records what the pilot changed and what the team changed in response, and
+      the plan communicates it to people who could help.
+  - principle: feedback-and-data
+    how: >-
+      Every claim is tied to something counted, seen or heard, with a "how sure" judgement, and another
+      team's questions show what still needs evidence.
+competencyCodes: [ASI1, ASI3, FLC3]
+competencyDevelopment:
+  - code: ASI1
+    how: >-
+      Separating outputs from outcomes and reporting at least one outcome, with how sure the team is,
+      is a first step in measuring the impact of a solution; the evidence summary is the evidence.
+  - code: ASI3
+    how: >-
+      The business plan sets out the problem, evidence, model and next steps a supporter needs before
+      investing in or adopting the concept.
+  - code: FLC3
+    how: >-
+      Reading another team's plan as a supporter, and revising their own after hearing what confused a
+      reader, is practice in communicating to persuade.
+objectiveIds: [social-entrepreneurship--o3]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o3
+    how: >-
+      Builds the evidence base for the concept's effectiveness and the business plan the pitch deck is
+      built from. It follows the fundraising work and comes before reaching out to supporters, producing
+      a one-page evidence summary and a drafted nine-section plan.
+relatedSlugs: [se-measuring-social-impact, se-simple-business-plan, se-does-it-add-up, se-social-lean-canvas, concept-note-and-refinement, prototype-testing-with-users, se-reaching-out-to-supporters, pitch-deck-and-concept-brief]
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (5.2 Producing a Business Plan; reflect on the pilot)"
+  - "Written by Amala, December 2026, to fill a gap in the Social Entrepreneurship activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Social Entrepreneurship activity sequence.
+  The bank had the impact measurement and business plan tools but no activity that turned a team's
+  pilot into an evidence base and a plan. Clean Path Compost, its pilot and its numbers are invented
+  and continue the worked example from Does it add up?.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It uses Amala's own tool pages and reproduces no third-party text. The worked example is invented."

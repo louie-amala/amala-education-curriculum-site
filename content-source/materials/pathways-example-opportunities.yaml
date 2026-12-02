@@ -1,0 +1,200 @@
+id: pathways-example-opportunities
+slug: pathways-example-opportunities
+access: public
+type: resource
+title: "Example opportunities: three practice adverts"
+summary: >-
+  Three invented adverts, a traineeship, a college place and an internship, each with real-looking
+  requirements, documents and deadlines, for practising how to read and plan an application.
+facilitationContext:
+- group
+- one-to-one-mentoring
+- independent
+primaryContext: group
+deliveryAdaptations:
+- context: group
+  how: >-
+    As designed. Give each breakout group one advert to read, so the group comparing them sees how job,
+    college and internship applications differ. Read the advert aloud for groups with low reading
+    levels; nothing here needs a device.
+- context: one-to-one-mentoring
+  how: >-
+    Use one advert as a warm-up before the learner works on a real one: read it together, find the five
+    kinds of requirement, and spot the easily missed instruction. Then move to the learner's own
+    opportunity, since that is what matters to them.
+- context: independent
+  how: >-
+    A learner reads the learner version below and lists, for one advert, everything it asks for and
+    when. The answer notes in the educator version let a mentor or peer check the list afterwards.
+educatorContent: |
+  These adverts are practice material for [Applying for opportunities](/materials/pathways-applying-for-opportunities),
+  [Identifying requirements for accessing pathways](/materials/pathways-requirements-for-accessing-pathways)
+  and [Producing cover letters](/materials/pathways-producing-cover-letters). The organisations are
+  invented. Tell learners so plainly: nobody should apply to them. Use them when you have no video or
+  connectivity, or to practise before learners turn to a real opportunity. Real local adverts are
+  better whenever you have them, so swap these out freely.
+
+  Each advert includes one instruction that is easy to miss. Finding it is part of the practice.
+
+  ## How to use them
+
+  - **Applying for opportunities (step 2):** give each group one advert instead of a video. Ask what
+    an applicant must do before they write anything, and what someone could miss.
+  - **Identifying requirements (step 1):** walk through the traineeship advert using the worked map
+    below. It shows all five kinds of requirement.
+  - **Producing cover letters:** a learner with no real opportunity to hand writes to the
+    traineeship advert. The worked letter in [Example application](/materials/pathways-example-application)
+    answers this advert.
+
+  ## Answer notes: what each advert really asks for
+
+  **Traineeship (Riverside Health Centre).** A CV, a one-page letter, a form of identification, and
+  the names of two references, one of them not family. Deadline Friday 14 March at 5pm, and late
+  applications are not read. Easily missed: the reference number CHA-12 and the applicant's full name
+  must be at the top of the letter.
+
+  **College place (Hillview College).** The application form, a personal statement of no more than
+  400 words, school certificates or an entry-test result, and one reference from a teacher. Deadline
+  30 April. Easily missed: the box on page 2 of the form for applicants asking for a scholarship or
+  for the application fee to be waived. An applicant who does not tick it is not considered for one.
+
+  **Internship (Bright Futures Youth Centre).** A CV, answers to two questions of no more than 150
+  words each, and one reference from someone who has seen the applicant work with children or young
+  people. Easily missed: there is no fixed deadline. Places are filled as good applicants are found,
+  from 1 March, so applying early matters more than applying perfectly.
+
+  ## A worked requirements map (for the traineeship)
+
+  This is what the five categories look like for one applicant, Sami, an invented young person who
+  appears in the other worked examples in this course.
+
+  | Requirement | What the advert asks for | Where Sami is now | Next step |
+  | --- | --- | --- | --- |
+  | Entry requirements and qualifications | Finished lower secondary school or equivalent | Has this | None |
+  | Documents | CV, one-page letter, identification, two references (one not family) | Has a CV draft and one reference, a teacher | Update the CV; ask the community centre coordinator to be the second reference this week |
+  | Deadline | Friday 14 March, 5pm | Three weeks away | Aim to hand it in by Tuesday 11 March |
+  | Language level | Can read and write simple English; a second local language is useful | Speaks two local languages and some English | Practise explaining an appointment time in English |
+  | Cost | Free to apply; travel to interview not paid | Interview is a 40-minute walk | Plan the route and leave early |
+
+  Point out that documents and identification can be sensitive ground. In the worked map Sami simply
+  checks which kinds of identification are accepted. Learners researching their own requirements do
+  that privately.
+learnerContent: |
+  **These are practice adverts. The organisations are invented, so do not apply to them.**
+
+  For one advert, list: what you must send, what you need before you can send it, the deadline, the
+  language level, and any cost. Then find the one instruction that is easiest to miss.
+
+  ---
+
+  **Community Health Assistant Trainee (ref. CHA-12) - Riverside Health Centre**
+
+  A six-month paid traineeship, four days a week. You will help nurses register patients, measure
+  weight and temperature, and explain appointment times to families.
+
+  - **Who can apply:** ages 18 to 25. You must have finished lower secondary school or equivalent. No
+    health qualification is needed.
+  - **We are looking for:** someone who is good with people, reliable and careful with records. You
+    must be able to read and write simple English. Speaking a second local language is useful.
+  - **To apply, send:** your CV; a one-page letter saying why you want this role; a form of
+    identification (we accept several kinds, so ask at reception if you are unsure); the names and
+    contact details of two references, at least one of whom is not a family member.
+  - **Write the reference number CHA-12 and your full name at the top of your letter.**
+  - **Deadline:** Friday 14 March, 5pm. Late applications will not be read.
+  - **Cost:** free to apply. Travel to the interview is not paid.
+  - **How:** hand your application in at reception, or email it. Interviews are the week after the
+    deadline.
+
+  ---
+
+  **Certificate in Community Nursing - Hillview College**
+
+  A one-year, full-time course starting in September, with practical placements in local clinics.
+
+  - **Entry requirements:** completed secondary school, or a pass in the college entry test (held
+    every month). English at about B1 level: there is a short speaking test on interview day.
+  - **To apply, send:** the application form; a personal statement of no more than 400 words on why
+    you want to study nursing and what you will bring; a copy of your school certificates or entry
+    test result; one reference from a teacher.
+  - **Deadline:** 30 April.
+  - **Cost:** a small application fee, and a yearly course fee. Ten full scholarships are available
+    for applicants who cannot pay. **To be considered for a scholarship, or to have the application
+    fee waived, tick the box on page 2 of the form.**
+
+  ---
+
+  **Youth Programme Intern - Bright Futures Youth Centre**
+
+  A three-month internship, three afternoons a week, helping to plan and run after-school activities
+  for children aged 8 to 12. Unpaid, with a travel and lunch allowance.
+
+  - **Who can apply:** ages 17 to 24, interested in youth work, education or community work.
+  - **To apply, send:** your CV, and answers to these two questions (no more than 150 words each):
+    1. Tell us about a time you helped someone learn something.
+    2. What activity would you run for a group of ten children, and why?
+  - **Reference:** one person who has seen you work with children or young people.
+  - **Deadline:** none. We interview from 1 March and fill places as we find good applicants.
+  - Everyone who is offered a place completes a short safeguarding training before starting.
+facilitationNotes: |
+  This page exists so no educator has to invent a practice advert. The adverts are invented and must be
+  presented that way, because a learner who mistakes one for a real opening could waste effort applying.
+  Use them for practice in reading requirements, then move learners to real, local opportunities as
+  soon as you can: that is where the course's applications are meant to land.
+agencyContribution:
+  indicators:
+  - control-of-future-pathways
+  how: >-
+    Practising on an advert that cannot go wrong lets a learner build the habit of reading every
+    requirement and instruction before they write, which is the habit that protects their real
+    applications from avoidable rejection.
+principlesForegrounded:
+- lifeworthy-competencies
+- connect-to-futures
+principleAlignment:
+- principle: lifeworthy-competencies
+  how: >-
+    Each advert carries the requirement types and one easily missed instruction that real applications
+    carry, so reading them closely is practice at a skill every later application needs.
+- principle: connect-to-futures
+  how: >-
+    The three adverts mirror the three routes the course compares, a job, a college place and an
+    internship, so learners see how the same method fits each pathway they might take.
+competencyCodes:
+- FSL2
+- FR2
+competencyDevelopment:
+- code: FSL2
+  how: >-
+    The worked requirements map turns an advert into dated next steps, modelling how a learner sets
+    and plans towards an application goal.
+- code: FR2
+  how: >-
+    Listing what each advert needs, documents, references, time and travel, is practice at working out
+    what resources an application demands before committing to it.
+objectiveIds:
+- pathways--o1
+- pathways--o2
+objectiveRoles:
+  - objectiveId: pathways--o1
+    how: >-
+      Supplies three invented adverts, for a traineeship, a college place and an internship, that learners use to practise reading an opportunity and planning an application to it.
+  - objectiveId: pathways--o2
+    how: >-
+      Gives realistic requirements to analyse. Each advert lists the skills, documents and deadlines that learners use to practise identifying what a pathway asks for.
+relatedSlugs:
+- pathways-applying-for-opportunities
+- pathways-requirements-for-accessing-pathways
+- pathways-producing-cover-letters
+- pathways-example-application
+sourceRefs:
+- "Pathways Programme - Activity Guides/[30 mins] Applying for opportunities - Activity Guide.docx"
+- "Pathways Programme - Activity Guides/[60 minutes] Identifying pathways_ identifying requirements for accessing pathways_.docx"
+provenanceNote: >-
+  Written for this site so that the Pathways activities which ask for "a printed application form",
+  "printed adverts" or "one real example aloud" have something ready to use when no video, connectivity
+  or local advert is available. The original activity guides relied on videos and the learners' own
+  research. The adverts, organisations and worked map are invented by Amala.
+rights:
+  status: amala-own
+  basis: >-
+    The adverts, answer notes and worked map are Amala's own writing. The organisations are fictional.

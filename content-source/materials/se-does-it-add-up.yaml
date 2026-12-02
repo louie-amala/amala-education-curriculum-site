@@ -1,0 +1,234 @@
+id: se-does-it-add-up
+slug: se-does-it-add-up
+access: public
+type: activity
+title: "Does it add up? Costs, price, break-even and one canvas"
+summary: >-
+  Teams bring back what possible customers told them, list their costs with real local prices, set a
+  price, work out break-even, decide what to change, and put the whole idea on one canvas.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in enterprise teams. The report-back at the start lets teams hear how often
+      customers said something unexpected, which makes it easier for each team to change its own numbers.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well, and suits learners who are nervous about numbers. The mentor works through the
+      worked example with the learner, then checks each cost line by asking "where did that price come
+      from?". The canvas can be finished as independent work.
+  - context: independent
+    how: >-
+      A team can follow the worked example and the two tools without an educator, as long as it has
+      done its interviews and price-finding. What is lost is a challenge to optimistic numbers; before
+      the next session the team shows its break-even sum to one person who runs a small business and
+      asks what costs are missing.
+duration: "120-150 min facilitated, or two sessions of about 70 min"
+grouping: Enterprise teams of 2-4, with a whole-group report-back; works with 6-35 learners
+whatLearnersDo:
+  - Report back what your customer interviews showed, including anything that surprised you.
+  - List every cost, one-off and monthly, using the real local prices you found.
+  - Set a price and work out how many sales you need each month to break even.
+  - Decide what to change if the numbers do not work.
+  - Put your whole idea on one canvas and mark which boxes are still guesses.
+materialsAndPreparation:
+  - "Each team's notes from at least five customer interviews and the local prices it found, from [Who will pay?](/materials/se-who-will-pay)."
+  - "The tools this activity uses: [Costs, price and break-even](/materials/se-costs-pricing-and-break-even) for steps 2 to 4, and the [Social Lean Canvas](/materials/se-social-lean-canvas) for step 5. Read both before the session; their worksheets help but paper works. If your group already knows the [Business Model Canvas](/materials/business-model-canvas-concept-note), use that instead: one canvas, not both."
+  - "The worked example of Clean Path Compost in the learner content (invented), which continues from Who will pay? and shows a costing, a break-even sum and the change the team made."
+  - "Large paper for each team's canvas, and pens in two colours: one for known, one for guess. A calculator or phone helps but is not needed."
+  - "Sensitivity: talk about money can make learners who have very little feel exposed. Keep every number about the team's enterprise, never about a learner's own household, and accept rough local prices. Their own time is a cost even if nobody pays them yet."
+facilitationNotes: >-
+  The one thing to get right is honesty about costs and about what customers said. Teams leave out
+  their own time, transport, rent and waste, and they quietly ignore the customer who said the price
+  was too high. A break-even number that looks impossible is a useful result: it tells the team to
+  change the price, the costs or the way it earns, now, while that is cheap. Make sure every team
+  checks its price against what the people it serves can afford. The canvas is kept and updated after
+  testing. Short of time: run steps 2 to 4 in one session and set the canvas as the start of the next.
+steps:
+  - title: Report back what customers told you
+    duration: 20 min
+    guidance: |
+      Each team says in two minutes how many people it interviewed, what they do and spend now, and
+      one thing that surprised it. Write the surprises on the board. Then each team writes down any
+      number it heard that matters for its costs or price, such as what people pay now for something
+      similar. Show how the Clean Path team's interviews changed its plans.
+    keyPrompts:
+      - What do people do now instead of using your idea, and what does it cost them?
+      - What did someone say that you did not want to hear?
+      - Which number from your interviews will change your price?
+    watchOuts:
+      - Teams report only the people who liked the idea; ask what the least keen person said, and write that down too.
+      - A team did no interviews; let it work from the worked example today, and agree when it will interview before its numbers are used anywhere.
+  - title: List every cost with real prices
+    duration: 25-30 min
+    guidance: |
+      Teams fill in the costing sheet from [Costs, price and break-even](/materials/se-costs-pricing-and-break-even),
+      or another costing method you know: start-up costs paid once, monthly running costs, and the cost
+      of making one item or giving one service. Every price comes from the price-finding, with a note of
+      where it came from. Push for the costs teams forget: their own time, transport, rent or space,
+      breakages and waste.
+    keyPrompts:
+      - Where did this price come from?
+      - What will you need to replace every month?
+      - How many hours a week will your team give, and what is that time worth?
+    watchOuts:
+      - Teams leave out their own time because nobody is paid yet; add it as a monthly cost, even a small one, so the numbers show what it really takes.
+      - A price is a guess with no source; mark it as a guess in the second colour and add it to the list of things to check.
+  - title: Set a price and work out break-even
+    duration: 25-30 min
+    guidance: |
+      Teams set a price, using what customers said they pay now and what similar things sell for. They
+      work out the profit on one sale, then break-even: monthly running costs, less any other regular
+      income such as fees, divided by the profit on one sale. Walk through the Clean Path sum first.
+      Then teams turn break-even into a weekly or daily number they can picture.
+    keyPrompts:
+      - What do people pay now for something that does the same job?
+      - How many sales a week does your break-even number mean?
+      - Can the people your idea is for afford this price?
+    watchOuts:
+      - Teams make the price very low to be kind, and the profit on one sale becomes almost nothing; show what that does to break-even, and ask who else could pay part of the cost.
+      - Arithmetic errors hide a broken idea; ask another team to check each sum.
+    adaptation: >-
+      Learners who find numbers hard can work with round numbers and counters, such as stones or
+      bottle tops, to show sales and costs.
+  - title: Decide what to change
+    duration: 15 min
+    guidance: |
+      Each team looks at its break-even number and asks whether it could really make that many sales.
+      If not, it chooses at least one change: raise the price, cut or borrow a cost, add a second way to
+      earn, or find someone else to pay part of it. It writes the change and the new break-even. Check
+      that no change drops the people the idea is for.
+    keyPrompts:
+      - Could you really make this many sales each month? How do you know?
+      - Which one change would help most?
+      - Does this change still serve the people your idea is for?
+    watchOuts:
+      - Teams decide they will simply sell more without saying how; ask who the extra customers are and how they will hear about it.
+      - A team gives up on its idea because the numbers look bad; say that changing the price, costs or model is the normal next step, and help it test one change.
+  - title: Put the whole idea on one canvas
+    duration: 30-35 min
+    guidance: |
+      Teams fill in the [Social Lean Canvas](/materials/se-social-lean-canvas), or another one-page
+      canvas they know, in the order the tool gives, starting from purpose and problem. Customer
+      segments, revenue and cost structure come straight from today's work. Every box is marked known
+      or guess. Each team then circles its two biggest guesses: these are what its testing must check.
+    keyPrompts:
+      - Which box do you have the best evidence for?
+      - Which guess, if it is wrong, would sink the idea?
+      - What would you need to see in testing to move a guess to known?
+    watchOuts:
+      - Teams fill every box with confident words and no marks; ask "how do you know?" for each box, and mark the ones without an answer as guesses.
+      - The impact box repeats the problem; ask what will be different for people if the enterprise works.
+closing: >-
+  Ask each team to say its break-even number as sales per week, the change it made, and its two
+  biggest guesses. Point out that the canvas now shows a paying offer, not just a good deed, and that
+  testing is how the guesses get checked. Teams keep the costing sheet and the canvas: they update
+  both after testing and use them in the concept note and the business plan.
+learnerContent: |
+  **A worked example: Clean Path Compost** (invented; the numbers are for practice only, prices
+  where you live will be different)
+
+  *What their interviews showed*
+
+  - 5 gardeners: 3 put goat manure on their soil and sometimes pay about 50 shillings a sack for it. 2
+    use nothing.
+  - 8 stall-holders: 5 said they would pay 50 shillings a week, but only if waste is collected every
+    evening. 3 said 20 shillings at most.
+  - Surprise: stall-holders cared most about the smell, not about a tidy path.
+
+  *Their first costing*
+
+  | | Shillings |
+  |---|---|
+  | Start-up (paid once): wheelbarrow 6,000; two shovels 1,600; gloves 1,200; two old drums 1,000 | 9,800 |
+  | Monthly running costs: space for composting 1,000; sacks and gloves 400; small payment for the team's time 2,000 | 3,400 |
+  | Cost of one 10 kg bag (the sack) | 20 |
+  | Price of one bag | 100 |
+  | Profit on one bag | 80 |
+  | Fees from stalls each month: 8 stalls x 50 x 4 weeks | 1,600 |
+  | Break-even: (3,400 - 1,600) / 80 | about 23 bags a month |
+
+  *What they changed after the interviews*
+
+  - Price of a bag down to 70 shillings, because gardeners pay about 50 for manure. Profit on one bag: 50.
+  - Only 5 stalls will pay 50 a week: fees are 1,000 a month.
+  - A youth group offered its yard and lent a wheelbarrow, so space costs nothing and start-up drops
+    to 3,800. Monthly running costs: 2,400.
+  - New break-even: (2,400 - 1,000) / 50 = 28 bags a month, about 7 a week.
+  - Their biggest guesses: that compost will be ready in time, and that gardeners will pay 70 when
+    manure costs 50.
+
+  **Our costing**
+
+  | | Amount |
+  |---|---|
+  | Start-up costs (paid once), with where each price came from | |
+  | Monthly running costs, including our own time | |
+  | Cost of one item or one service | |
+  | Our price, and what people pay now for something similar | |
+  | Profit on one sale (price - cost of one item) | |
+  | Other regular income each month (fees, other sales) | |
+  | Break-even: (monthly running costs - other income) / profit on one sale | |
+  | That is about ..... sales a week | |
+
+  **What we will change**
+
+  | | |
+  |---|---|
+  | The change | |
+  | New break-even | |
+  | Does it still serve the people our idea is for? | |
+  | Our two biggest guesses to test | |
+
+  A break-even number that looks too high is not a failure. It tells you what to change.
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Costing their own idea with real prices and choosing what to change turns a hope into a plan
+    learners can act on or decide against, and leaves them able to cost any small venture they consider later.
+principlesForegrounded: [connect-to-futures, responsible-action, feedback-and-data]
+principleAlignment:
+  - principle: connect-to-futures
+    how: >-
+      The break-even number tells learners what their idea would actually take to run, so the future
+      they imagine is costed rather than hoped for.
+  - principle: responsible-action
+    how: >-
+      Every price is checked against what the people the enterprise serves can afford, and no change is
+      accepted if it drops them.
+  - principle: feedback-and-data
+    how: >-
+      What customers said and the real prices teams found change the numbers, and the canvas marks
+      which parts still need evidence from testing.
+competencyCodes: [APS4, FR3, FSI2]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      Teams use the break-even number to compare price, cost and model options and justify the change
+      they choose; the costing and the written change are the evidence.
+  - code: FR3
+    how: >-
+      Deciding which costs to cut, borrow or keep is prioritising resources under a real limit.
+  - code: FSI2
+    how: >-
+      Bringing customers, revenue, costs and impact onto one canvas shows whether the idea holds
+      together as a revenue-generating solution, and which parts to test.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      The second half of the money work, covering revenue, cost and profit. It follows Who will pay? and
+      comes before the theory of change, producing a costing with real prices, a break-even number, a
+      stated change and a canvas that the concept note's business model step draws on.
+relatedSlugs: [se-who-will-pay, se-costs-pricing-and-break-even, se-social-lean-canvas, business-model-canvas-concept-note, se-customers-and-beneficiaries, se-social-enterprise-revenue-models, se-case-study-eco-briquettes, concept-note-and-refinement]
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (Part 4: costs, price and break-even; the Social Lean Canvas)"
+  - "Written by Amala, December 2026, to fill a gap in the Social Entrepreneurship activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Social Entrepreneurship activity sequence.
+  The bank had the costing and canvas tools but no activity that took a team from customer interviews
+  to a costed canvas. Clean Path Compost and all its numbers are invented for practice.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It uses Amala's own tool pages and reproduces no third-party text. The worked example and its numbers are invented."

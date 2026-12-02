@@ -1,0 +1,247 @@
+id: pip-from-plan-to-action
+slug: pip-from-plan-to-action
+access: public
+type: activity
+title: "From plan to action: steps, timeline, resources and risks"
+summary: >-
+  Learners break their PIP plan into dated steps, list what each step needs, name what could go wrong
+  for themselves and others and what they will do about it, then revise after feedback.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Each learner or team works on their own action plan, and the peer feedback in step 5
+      is where unrealistic dates and missing risks get caught. Teams divide the steps and write a name
+      against each one.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well. A mentor knows what the learner can reach and can judge the risks to other people
+      more honestly than a peer. Ask the learner to draft the steps and dates before the meeting, so the
+      time is spent on resources and risks.
+  - context: independent
+    how: >-
+      A learner can follow the steps alone using the worked example, but plans written alone are
+      usually too fast and miss risks to other people. Before acting on the first step, they show the
+      plan to their mentor and ask the three feedback questions in step 5.
+duration: 85-100 min facilitated
+grouping: Individuals or PIP teams, then pairs, then individuals; works with 5-35 learners
+whatLearnersDo:
+  - Write the intended outcome from your updated PIP plan at the top of the page.
+  - Break it into dated steps, working back from the end date.
+  - List the people, materials, money, places and permission each step needs.
+  - Name what could go wrong, for you and for other people, and what you will do about it.
+  - Swap plans with a partner, answer their three questions, and revise.
+materialsAndPreparation:
+  - "Each learner's updated PIP plan from [Writing your PIP plan](/materials/pip-planning-template), with the approach they chose in [Ways forward](/materials/pip-ways-forward). A learner without an updated plan writes their intended outcome and chosen approach in two sentences first."
+  - "The PIP calendar for your group: the date the PIP ends, the dates of mentor check-ins, and when the reflection, artefact and presentation are due. Write it on the board, because learners date their steps against it."
+  - "The worked example, the action plan table, the resources table and the risk table in the learner content, printed or copied into journals."
+  - "[Research ethics and risk check](/materials/se-research-ethics-and-risk-check), or another check you know, for learners whose steps include interviewing, surveying or photographing people."
+  - "Check before the session what learners in your setting need permission for, and from whom: using a room, meeting children, collecting money, holding events, putting up notices."
+  - "Sensitivity: risk talk can bring up real dangers in learners' lives. Keep the risk step about the project, never ask learners to describe past harm, and talk through any risk involving authorities, armed groups or family conflict privately. If a learner describes current danger, follow your safeguarding policy."
+facilitationNotes: >-
+  The one thing to get right is that the first step can be done this week. A plan whose first step is
+  "start the club" stalls, because nobody knows what to do on Monday; a plan whose first step is "ask
+  the learning centre manager for the room on Thursday" moves. Push every learner to make their first
+  two steps small and dated. Give the most time to risks to other people, which learners leave out:
+  children, families, people they interview, and anyone whose expectations the project raises.
+  Short of time: do steps 2 and 4 in the session and set step 3 as independent work (about 60
+  minutes).
+steps:
+  - title: Start from the outcome
+    duration: 10 min
+    guidance: |
+      Learners write the intended outcome from their updated PIP plan at the top of a new page, and
+      under it the date the PIP ends. Ask them to check the outcome is something they could show
+      someone at the end: a number of sessions run, a thing made, a skill they can demonstrate. If it is
+      vague, they sharpen it now, because every step today has to lead to it.
+    keyPrompts:
+      - How would someone else know you had reached this outcome?
+      - How many weeks do you have between today and the end date?
+    watchOuts:
+      - The outcome is a feeling ("children will love maths"); ask what they would see or count if it happened, and write that instead.
+      - Learners count weeks without taking out holidays, exams or other courses; ask them to cross off the weeks they already know will be busy.
+  - title: Break it into steps and put dates on them
+    duration: 20-25 min
+    guidance: |
+      Learners list five to eight steps from today to the outcome, working back from the end date, and
+      give each one a date. Each step should be an action someone could see them do. Add the mentor
+      check-ins and the reflection, artefact and presentation dates from the board. Walk through Amani's
+      table first. Push for a first step they can do this week.
+    keyPrompts:
+      - What is the very first thing you will do, and on which day?
+      - Which step has to happen before the others can start?
+      - Where in your plan will you collect evidence of what you did?
+    watchOuts:
+      - Steps are big stages ("run the project"); ask what they would do first inside that stage, and split it until each step is one action.
+      - All the steps are crowded into the first month; spread them across the weeks, and leave gaps for things taking longer than planned.
+  - title: List what each step needs
+    duration: 15-20 min
+    guidance: |
+      For each step, learners list what it needs: people, materials, money, places and permission.
+      They mark each one have, can get, or do not have. For every "do not have", ask for a free or
+      cheaper route, or a different step. Talk about using resources fairly: asking before borrowing,
+      not taking what others need, and being honest about any money.
+    keyPrompts:
+      - Who could you ask for this, and what would you say?
+      - Is there a free way to get this?
+      - Would using this take it away from someone who needs it?
+    watchOuts:
+      - A plan depends on money the learner does not have; ask what the step would look like with no money, and plan that version first.
+      - Permission is missing from every row; go through each step and ask whose place, whose children or whose time it involves.
+    adaptation: >-
+      Short time: learners fill in resources for their first three steps only, and add the rest before their next mentor check-in.
+  - title: Name what could go wrong, and what you will do
+    duration: 20 min
+    guidance: |
+      Learners name three to five risks: things that could stop the project, and things that could
+      harm them or other people. For each, they write what they will do to prevent it and what they
+      will do if it happens. Ask every learner for at least one risk to someone else. If a step
+      involves questioning or photographing people, they use the research ethics check.
+    keyPrompts:
+      - What is most likely to stop your project, and what would you do then?
+      - Who else is affected by your project, and could anything go wrong for them?
+      - Could your project raise expectations you cannot meet?
+    watchOuts:
+      - Risks are only about the learner ("I might be busy"); ask about the people the project works with, such as children, families or people interviewed.
+      - A learner names a serious risk to their own safety; take it seriously, talk it through privately, and help them change the step rather than accept the risk.
+  - title: Get feedback and revise
+    duration: 15-20 min
+    guidance: |
+      Learners swap plans with a partner, who answers three questions in writing: can the first step be
+      done this week, is any date unrealistic, and is a risk missing, especially to someone else.
+      Learners read the answers and revise their plan, with a short note beside each change. They bring
+      the revised plan to their next mentor check-in.
+    keyPrompts:
+      - Which of your partner's answers changed your plan most?
+      - What will you do first, and when?
+    watchOuts:
+      - The partner writes "looks good" to all three questions; ask them to find one date or one risk they would change, because every plan has one.
+      - Learners treat the revised plan as fixed; say that it will change as the project moves, and that changes are evidence of adapting.
+closing: >-
+  Remind learners that a plan with steps, resources and risks is something they can act on from
+  tomorrow. Each learner leaves with a revised, dated action plan and a first step for this week. The
+  plan goes to their mentor at the next check-in, and they come back to it whenever something does not
+  go as planned.
+learnerContent: |
+  **Worked example: Amani** (invented)
+
+  Intended outcome: run eight maths club sessions for at least 12 children in Grade 4, and see their
+  multiplication improve. PIP ends: week 40.
+
+  | Step | By (week) | Who |
+  |---|---|---|
+  | 1. Ask the learning centre manager if we can use a room on Thursday afternoons | Week 14 | Me |
+  | 2. Talk to parents at the water point and ask who wants their child to join | Week 15 | Me and my friend Esther |
+  | 3. Make a simple multiplication quiz to see where the children start | Week 16 | Me |
+  | 4. Run sessions 1-4, every two weeks, and keep a register | Weeks 17-24 | Me and Esther |
+  | 5. Mentor check-in: what is working? | Week 24 | Me and my mentor |
+  | 6. Run sessions 5-8, and make cards for home | Weeks 26-32 | Me and Esther |
+  | 7. Give the quiz again and compare | Week 33 | Me |
+  | 8. Prepare my reflection, artefact and presentation | Weeks 34-40 | Me |
+
+  | Step | What it needs | Have, can get, or do not have |
+  |---|---|---|
+  | 1 | Room, permission from the manager | Can get |
+  | 3 | Paper and pens | Have |
+  | 4 | Chalk and a board | Can get: ask my maths teacher |
+  | 6 | Card for multiplication cards | Do not have: use old notebook covers |
+
+  | What could go wrong | Who for | To prevent it | If it happens |
+  |---|---|---|---|
+  | Parents do not agree | The project | Meet parents first and explain | Start with fewer children |
+  | Children walk home late in the dark | The children | End sessions by 4:30 | Walk them back in a group with Esther |
+  | Children feel bad about a low quiz score | The children | Call it a game, never share scores | Talk to the child privately |
+  | I fall behind with exams | Me | Skip club in exam week | Esther runs one session |
+
+  **My action plan**
+
+  | | |
+  |---|---|
+  | My intended outcome | |
+  | My PIP ends (week or date) | |
+
+  | Step | By (week or date) | Who |
+  |---|---|---|
+  | 1. | | |
+  | 2. | | |
+  | 3. | | |
+  | 4. | | |
+  | 5. | | |
+  | 6. | | |
+  | 7. | | |
+  | 8. | | |
+
+  **What each step needs**
+
+  | Step | People, materials, money, places, permission | Have, can get, or do not have |
+  |---|---|---|
+  | | | |
+  | | | |
+  | | | |
+
+  **What could go wrong**
+
+  | What could go wrong | Who for | To prevent it | If it happens |
+  |---|---|---|---|
+  | | | | |
+  | | | | |
+  | | | | |
+
+  **Partner feedback**
+  1. Can the first step be done this week?
+  2. Is any date unrealistic?
+  3. Is a risk missing, especially to someone else?
+
+  You never have to keep a step that could put you or anyone else in danger. Change the step instead.
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, control-of-future-pathways]
+  how: >-
+    Learners turn their own outcome into steps, dates and resources they control, and plan for what
+    could go wrong, so they can start acting this week and keep going when something changes.
+principlesForegrounded: [responsible-action, feedback-and-data, lifeworthy-competencies]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      The risk table asks every learner for at least one risk to someone else, and the resources step
+      asks whether using something takes it from someone who needs it.
+  - principle: feedback-and-data
+    how: >-
+      A partner answers three written questions about the plan, the learner revises with a note beside
+      each change, and the plan includes the points where they will collect evidence.
+  - principle: lifeworthy-competencies
+    how: >-
+      Breaking an outcome into dated steps, listing resources and planning for risks is project planning
+      learners can reuse in further study, work and community life.
+competencyCodes: [FR2, FLC1, FSL2]
+competencyDevelopment:
+  - code: FR2
+    how: >-
+      Learners list what each step needs, mark what they have, can get or do not have, find free or
+      cheaper routes, and check that using a resource is fair to others.
+  - code: FLC1
+    how: >-
+      The risk table makes learners name risks to themselves and to other people, with a way to prevent
+      each and a response if it happens, so the approach is designed to be safe.
+  - code: FSL2
+    how: >-
+      The dated steps, with a first step this week, turn the intended outcome into a goal the learner
+      can pursue step by step and track at mentor check-ins.
+objectiveIds: [pip--o3]
+objectiveRoles:
+  - objectiveId: pip--o3
+    how: >-
+      Closes the planning work. It follows the update of the PIP plan with the chosen approach, and
+      breaks that plan into dated steps, resources and risks, revised after peer feedback. The revised
+      action plan is what learners act on when they start taking action.
+relatedSlugs: [pip-planning-template, pip-ways-forward, pip-mentor-check-ins, se-research-ethics-and-risk-check, pip-testing-your-ideas]
+sourceRefs:
+  - "Personal Interest Project (PIP) Course Guide - 2025 Onwards (objective 3 supported-to lines 'Plan specific steps, timelines, and resources required for implementation' and 'Identify potential challenges and ways to address them'; further details 'Risk and ethics discussions to assess appropriateness and feasibility')"
+  - "Written by Amala, December 2026, to fill a gap in the PIP activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the PIP activity sequence: the PIP plan stopped at
+  next steps, with no activity for steps, timelines, resources or risks. The tables are Amala's own.
+  The worked example of Amani is invented. No student work from the PIP source pack is used.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The worked example is invented, and the page reproduces no third-party text or student work."

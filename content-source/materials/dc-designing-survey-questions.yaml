@@ -155,6 +155,7 @@ competencyDevelopment:
     the data it returns, which is source evaluation applied to their own research.
 objectiveIds:
 - research-project--o2
+- social-entrepreneurship--o1
 educatorMoves:
   - slug: cf-examples-non-examples
     why: >-
@@ -165,7 +166,16 @@ educatorMoves:
     why: >-
       When a group gets its step 4 cold-reader test back, help them turn each hesitation into a
       specific rewrite. Feedback that names what to change next is what makes the test worth doing.
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      The survey-planning part of this objective. Learners match question types to the data they need, draft and check questions for bias and clarity, and test them on a real reader, so the survey they run gathers usable data.
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      Teaches teams to write survey questions for their chosen problem. It runs after the desk research and existing solutions, just before Plan and run interviews and a short survey, which turns the drafted questions into the survey teams carry out.
 relatedSlugs:
+- dc-designing-survey-questions-input
+- se-running-interviews-and-a-survey
 - dc-secondary-research-methods
 - dc-expert-interview-preparation
 - dc-analysing-research-data

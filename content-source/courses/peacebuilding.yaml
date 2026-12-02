@@ -170,30 +170,12 @@ objectives:
             The hinge from experiencing causes to analysing them. Learners list what they would need
             to know about a violence and how they would find out, and find they cannot answer half of
             it. That felt need is what makes the tools that follow useful rather than worksheets.
-        - missing:
-            title: "Meeting the analysis tools, one at a time"
-            need: >-
-              A run of short sessions where learners learn and practise each analysis tool on a case
-              of violence: the Needs-fears mapping tool, the Problem tree and Conflict systems
-              mapping, with the Systems thinking and the iceberg model concept behind them. The
-              Example bank: cases of violence has suitable cases, and The land of Harmonia and Brown
-              eyes, blue eyes give longer ones. Nothing in the bank teaches these tools, yet One
-              conflict, four tools starts by asking learners to recall them and the independent
-              analysis asks them to use all of them. Without this step learners are expected to use
-              tools they have never met, and the first "supported to" line (explore causes in case
-              studies and literature) has no activity of its own.
+        - activities: [pb-meeting-the-analysis-tools]
           why: >-
             Learners have the questions from the previous step. Each tool should be met as an answer
             to some of those questions, on a case outside their own community, before they combine
             the tools.
-        - missing:
-            title: "How conflicts escalate: meeting Glasl's nine stages"
-            need: >-
-              A short input and sorting activity that introduces Glasl's nine stages of conflict
-              escalation, using the tool material, and has learners order behaviours into stages and
-              tell neighbouring stages apart. Staging five conflicts begins by checking the group can
-              already separate adjacent stages, but no activity teaches them. Without it the staging
-              exercise becomes guesswork.
+        - activities: [pb-escalation-stage-sort]
           why: >-
             Escalation adds time to the analysis: how a conflict became violent, not only why. It
             needs to be taught before learners apply it.
@@ -213,19 +195,7 @@ objectives:
             every tool on it, interview people affected where it is safe, and produce a report others
             can question. It is the main evidence for FSI1 and FPS3, and the interviews meet the
             "supported to" line about listening to people directly affected.
-        - missing:
-            title: "Building the collective picture: a world café on our analyses"
-            need: >-
-              A structured sharing session, such as a world café or a shared systems map, where
-              learners bring their reports together, compare the causes they found, draw out
-              patterns and disagreements, and build one picture of violence in their context. It
-              would close with each learner writing or recording how their own identity and
-              experience shaped what they noticed and missed, returning to their identity chart.
-              At present the analysis ends with individual reports and a round of questions. Without
-              this step the objective's core aim, contributing to collective understanding, is never
-              practised, and the "share and compare findings" and "reflect on how their own
-              perspectives influence their understanding" lines have no activity. It is also where
-              FLC3 and FSL1 evidence would be produced.
+        - activities: [pb-world-cafe-on-our-analyses]
           why: >-
             The objective is met when individual analyses add up to something shared. This can only
             happen once every learner has a finished analysis to contribute.
@@ -364,19 +334,7 @@ objectives:
             Widens to many ideas, with the transformative platform plan as one candidate, then
             prioritises. The safe-to-fail check in step 4 is where ethical implications are first
             applied to the learners' own ideas.
-        - missing:
-            title: "Taking the shortlist to the people it affects"
-            need: >-
-              An activity where learners take their shortlisted ideas to people directly affected by
-              the violence and, where it is safe, to people contributing to it, through short
-              interviews, focus groups or story circles. They would ask what each idea might do for
-              them, what could go wrong and who could be harmed, then record how the answers change
-              the ideas and the ethical risks. The Stakeholder and community mapping tool and the
-              Needs-fears mapping tool support it, and Community mapping and empathy interviews could
-              be adapted. Nothing in the bank does this. Without it the second "supported to" line
-              (seek out perspectives and use them to shape ideas) is unmet, the third (evaluate
-              benefits, risks and ethical implications of each idea) rests on a single safe-to-fail
-              check, and the first contact with affected people is the test itself.
+        - activities: [pb-taking-ideas-to-people-affected]
           why: >-
             Ideas should meet the people they are for before they are tested, so that what is
             tested is already shaped by them. It also lets learners weigh risks with the people who
@@ -518,36 +476,11 @@ objectives:
             Learners map every stakeholder's perspective on a conflict they know and design the
             conditions under which those parties could talk. It turns the interviews into a plan for
             how dialogue about the idea could happen.
-        - missing:
-            title: "Presenting and hosting: role-playing different audiences"
-            need: >-
-              A role-play where learners present their idea to classmates playing different
-              audiences (elders, officials, young people, someone harmed by the violence, someone
-              contributing to it), adapt how they explain it for each, and practise hosting the
-              questions and objections that follow: inviting concerns, staying calm, and being open
-              about what the idea cannot do. It could use the Pitch deck and elevator pitch tool and
-              Respect and humiliation: what Gandhi did. The bank has no non-violent communication
-              material, which the course guide names, and no activity where learners practise
-              presenting or facilitating. Without it the second and third "supported to" lines
-              (adapt communication for audiences; facilitate dialogue) are unpractised before the
-              real thing.
+        - activities: [pb-presenting-to-different-audiences]
           why: >-
             Learners should rehearse presenting and hosting in a safe room before they do it with
             real stakeholders, where mistakes cost trust.
-        - missing:
-            title: "Community dialogue on our idea"
-            need: >-
-              A real or, where safety requires, simulated dialogue session in which learners host
-              stakeholders, explain their idea with its intentions, limits and possible harms,
-              invite questions and alternatives, and record how they will change the idea in
-              response. It would end with a structured reflection on how the interactions went and
-              what they did to the relationships. The transformative platform plan gives the
-              conditions for the session, and Lederach's three tracks of peacebuilding leadership
-              can help learners decide whom to invite. Nothing in the bank has learners engage
-              stakeholders with their idea. Without it the lines on facilitating dialogue,
-              responding to feedback, ethical transparency and reflecting on relationships have no
-              activity, and the final pitch presents an idea no stakeholder has shaped. This is
-              where the core FLC2 and ALC2 evidence would come from.
+        - activities: [pb-community-dialogue-on-our-idea]
           why: >-
             The objective is about building trust and support with real people. The idea needs to be
             refined in dialogue with them before it is pitched.

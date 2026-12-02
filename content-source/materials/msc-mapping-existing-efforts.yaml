@@ -1,0 +1,219 @@
+id: msc-mapping-existing-efforts
+slug: msc-mapping-existing-efforts
+access: public
+type: activity
+title: "Who is already doing this? Mapping existing efforts"
+summary: >-
+  Learners find the people, groups and organisations already working on their issue, sort what each
+  does using the five ways to make change, and decide whether to join, support or start something.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Learners pool what they already know, which is usually more than any one person
+      expected, then share out the finding-out between sessions. Groups working on the same issue map
+      together.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. A mentor often knows organisations the learner does not, and can make an introduction
+      that a young person could not make alone. Ask the learner to bring a first list to the meeting.
+  - context: independent
+    how: >-
+      A learner can follow the steps alone with the worked example. What is lost is the pooled
+      knowledge of a group, so ask them to ask three people, such as a teacher, an older relative and a
+      friend, who else is working on the issue before they draw their map.
+duration: "75-90 min facilitated across two short sittings, plus 1-2 hours independent time to find out more"
+grouping: Whole group, then groups of three to five
+whatLearnersDo:
+  - List everyone you already know of who is working on your issue.
+  - Find out more between sessions by asking people and looking at notices.
+  - Draw a map of existing efforts and sort what each does using the five ways to make change.
+  - Find the gaps and the efforts your group could join or support.
+  - Decide whether to join, support or start something, and who to contact first.
+materialsAndPreparation:
+  - "Each group's issue, from its system brief and strategy statement, and its change log if it has one."
+  - "The five categories from [Five ways to make change](/materials/ypar-ways-to-make-change) on the board, or another way of sorting kinds of action you know."
+  - "[Stakeholder and community mapping](/materials/stakeholder-community-mapping), or another mapping technique you know, for step 3. A quick paper version is enough."
+  - "The finding-out sheet, effort map example and join-support-start table in the learner content, printed or copied into notebooks."
+  - "Your own list of organisations and groups active in your setting, so you can fill gaps learners do not know about. Do not hand it out at the start; add to their map in step 3."
+  - "Sensitivity: some groups working on an issue may be political, armed or under suspicion from authorities, and contact with them could put learners at risk. Learners do not approach any group you have not checked. They ask questions in pairs, of people they know or of staff in public roles, and never give out other learners' names or contact details."
+facilitationNotes: >-
+  The one thing to get right is that joining or supporting an existing effort counts as much as
+  starting one. Young people often assume they must start something new, and end up duplicating work
+  that a women's group or a committee has been doing for years, or competing with it. Push every
+  group to ask what already exists before deciding what to build, and to notice who is affected but
+  not yet involved in any of the efforts. Short of time: skip the finding-out between sessions, map
+  from what the group and you already know, and go straight to the join-support-start decision (about
+  50 minutes).
+steps:
+  - title: List who you already know of
+    duration: 15 min
+    guidance: |
+      Each group writes its issue in the middle of a page. Then everyone lists every person, group or
+      organisation they know of that is doing anything about it, however small: a committee, a women's
+      group, a teacher, an agency, a faith group, a youth club, a neighbour. Read the worked example's
+      list first. Groups mark anything they are unsure about with a question mark.
+    keyPrompts:
+      - Who has tried to do something about this, even once?
+      - Who would people go to if they had this problem?
+      - Is there a group of the people affected who already meet?
+    watchOuts:
+      - Lists show only big agencies; ask about ordinary people and small groups, such as a group of mothers or a committee, because they are often the ones doing the most.
+      - A group says nobody is working on it; ask who the people affected go to now, and who decides about it, and start there.
+  - title: Plan how to find out more
+    duration: 10-15 min, then 1-2 hours independent time
+    guidance: |
+      Groups fill in the finding-out sheet: three or four people to ask who might know of other efforts,
+      and two or three places to look, such as noticeboards, the learning centre or agency offices.
+      Agree the safety rules: in pairs, people they know or staff in public roles, no approaching any
+      group you have not checked. Between sessions, groups ask and look, and add to the list.
+    keyPrompts:
+      - Who would know who is working on this?
+      - What will you ask, and what will you say about why you are asking?
+    watchOuts:
+      - A group plans to contact a group you do not know; ask them to bring the name to you first, and check it before anyone approaches.
+      - Learners plan to ask for help straight away; for now they only ask who is doing what, so nobody is committed before the group decides.
+  - title: Map the efforts and sort them
+    duration: 20 min
+    guidance: |
+      Groups draw their map using [Stakeholder and community mapping](/materials/stakeholder-community-mapping),
+      or another technique you know: the issue in the middle, each effort around it, with lines to show
+      who works with whom. Beside each effort they write which of the [five ways to make change](/materials/ypar-ways-to-make-change)
+      it uses. Add organisations from your own list that groups have missed.
+    keyPrompts:
+      - Which of the five ways is each effort using?
+      - Who works with whom? Who works alone?
+      - Which of the five ways is nobody doing?
+    watchOuts:
+      - Groups judge efforts that only provide services as worthless; remind them that the five are not a ranking, and ask what each effort does well.
+      - The map shows only organisations; ask where the people affected are on it, and whether any of them are leading an effort.
+  - title: Find the gaps and the openings
+    duration: 15 min
+    guidance: |
+      Groups look across the map and answer three questions: which of the five ways is missing, who is
+      affected but not involved in any effort, and which efforts are close to their own strategy. Then
+      they fill in the join-support-start table for the two or three efforts closest to their work. Show
+      the worked example.
+    keyPrompts:
+      - Which effort is closest to what you want to do?
+      - What could you offer them that they do not have?
+      - Is there a gap that nobody is filling, and is it one you could fill?
+    watchOuts:
+      - A group decides to start something new without looking at the efforts close to it; ask what it would lose by not working with them, and what it could offer them instead.
+  - title: Decide join, support or start
+    duration: 10-15 min
+    guidance: |
+      Each group decides: join an existing effort, support one from outside, start something new with
+      others, or a mix. They write the decision and a reason, then name the first effort or person they
+      will contact and who will do it. Groups read decisions aloud. Tell them the next step is working
+      out who else they need on their side.
+    keyPrompts:
+      - Will you join, support or start, and why?
+      - Who is the first person you will contact, and what will you ask?
+    watchOuts:
+      - A group wants to join an effort it knows little about; ask them to meet it first and see how it works and who it includes before committing.
+closing: >-
+  Say what the maps show: most issues already have people working on them, and a young group adds
+  most by joining, supporting or filling a gap, not by starting from nothing. Ask groups to keep their
+  map; the next step, deciding who their allies are, starts from the efforts already on it.
+learnerContent: |
+  **Worked example: the water days** (invented)
+
+  *Our issue:* morning classes clash with water days, so many girls miss school.
+
+  *Who we already knew of:* the water committee (block leaders and agency staff); the learning
+  centre's student council; a women's group that organises the water queue; the parents' committee at
+  the learning centre; a youth club run by an agency; the maths teacher who shares notes.
+
+  *After finding out:* the women's group had already asked the water committee to add a third water
+  day, two years ago. The agency's youth club runs a homework session, but in the afternoons.
+
+  **Our effort map, sorted** (worked example)
+
+  | Effort | What they do | Which of the five ways | Works with |
+  |---|---|---|---|
+  | Women's group at the water point | Organises the queue; once asked for a third water day | Self-help, advocacy | Water committee |
+  | Water committee | Sets water rules with the agency | (Decides) | Agency, block leaders |
+  | Student council | Raises learners' concerns with the manager | Advocacy | Learning centre |
+  | Youth club | Homework help in the afternoons | Services | Agency |
+  | Maths teacher | Shares notes with learners who miss class | Services | Students |
+
+  *Gap:* nobody had brought learners and the women's group together, and nobody affected was asking
+  the water committee and the learning centre at the same time.
+
+  | Effort | Join, support or start? | What we could offer | What we would gain |
+  |---|---|---|---|
+  | Women's group | Join forces | Our attendance numbers | Their experience with the water committee |
+  | Student council | Support | Our pilot results | A regular way to reach the manager |
+
+  *Decision:* work with the women's group and the student council, not start a new group. First
+  contact: a neighbour of Asha's who is in the women's group, asked by Asha and Bilal.
+
+  **Finding out more**
+
+  | People to ask (3 or 4) | Places to look (2 or 3) | Who will do it |
+  |---|---|---|
+  | | | |
+
+  **Our effort map, sorted**
+
+  | Effort | What they do | Which of the five ways | Works with |
+  |---|---|---|---|
+  | | | | |
+
+  **Join, support or start?**
+
+  | Effort | Join, support or start? | What we could offer | What we would gain |
+  |---|---|---|---|
+  | | | | |
+
+  Our decision: .................................................... First contact, and who will make
+  it: ....................................................
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners find where they fit in the efforts already under way in their community and choose how to
+    contribute, so their action adds to what exists rather than competing with it.
+principlesForegrounded: [collaboration, authentic-challenges]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      The activity starts from the people and groups already working on the issue, and ends with a
+      decision to join, support or start something with others.
+  - principle: authentic-challenges
+    how: >-
+      Learners map real efforts in their own community by asking people and looking at notices, and
+      decide where to act on their own issue.
+competencyCodes: [ASL3, FSI1, FUS2]
+competencyDevelopment:
+  - code: ASL3
+    how: >-
+      Learners identify the networks already working on their issue and plan how to use them, through
+      the join-support-start table and a named first contact.
+  - code: FSI1
+    how: >-
+      Groups investigate who is acting on a real issue, by asking people and checking notices, and
+      sort what each effort does.
+  - code: FUS2
+    how: >-
+      Mapping the efforts asks learners to understand what each group does and needs, and who is
+      affected but not yet involved.
+objectiveIds: [making-societal-change--o3]
+objectiveRoles:
+  - objectiveId: making-societal-change--o3
+    how: >-
+      Opens the sequence, before Seeking allies. Learners identify the individuals, groups and
+      organisations already working on their issue and decide whether to join an existing effort or
+      co-create a new one; the map and decision feed the allies list.
+relatedSlugs: [ypar-ways-to-make-change, stakeholder-community-mapping, se-mapping-the-local-ecosystem, ypar-seeking-allies, msc-what-worked-what-next]
+sourceRefs:
+  - "Making Societal Change course guide, 2025 onwards (objective 3 supported-to line 'Identify individuals, groups, and organisations who are already working towards positive change'; further details: 'Stakeholder-mapping and partnership-building exercises identifying who is already doing relevant work')"
+  - "Written by Amala, December 2026, to fill a gap in the Making Societal Change activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Making Societal Change activity sequence.
+  Nothing had learners look for work already under way on their issue. The finding-out sheet, the
+  join-support-start table and the invented water days example are Amala's own.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The worked example is invented and no third-party text is reproduced."

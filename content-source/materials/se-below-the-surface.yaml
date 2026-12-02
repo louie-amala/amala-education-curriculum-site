@@ -1,0 +1,237 @@
+id: se-below-the-surface
+slug: se-below-the-surface
+access: public
+type: activity
+title: "Below the surface: causes, effects and who is involved"
+summary: >-
+  Teams draw a first iceberg, a problem tree and a map of who is involved in their chosen problem,
+  then sort what they know from what they guess and write their research questions.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in the teams formed when learners chose a focus. Each team works on large paper on
+      a wall or the floor, so other teams can walk past and ask questions. Two teams on the same
+      problem can compare their trees at the end, which shows quickly how many causes are still guesses.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well for a learner researching alone. The mentor plays the part of the team by asking
+      "but why does that happen?" and "who told you that?". Draw the three pictures smaller, on one
+      sheet, and spend most of the time on the final table of known, guessed and to find out.
+  - context: independent
+    how: >-
+      A team can follow the steps and the worked example without an educator. What is lost is an
+      outside eye on guesses written as facts, and teams alone tend to mark too much as "known". Before
+      the next session, the team shows its table to one person who lives with the problem and asks
+      which guesses they would question.
+duration: "90-120 min facilitated"
+grouping: Teams of 3-5 working on one chosen problem, with a short whole-group start and close
+whatLearnersDo:
+  - Look at a worked example of the three pictures for an invented problem.
+  - Draw a first iceberg for your problem, from what you see down to the beliefs that hold it in place.
+  - Grow a problem tree with causes as roots and effects as branches.
+  - Map the people and groups involved, and mark anyone you are unsure about.
+  - Sort everything into known, guessed and to find out, and write three to five research questions.
+materialsAndPreparation:
+  - "The three tools, which this activity uses rather than repeats: [Iceberg model](/materials/iceberg-model), [Problem tree](/materials/problem-tree) and [Stakeholder and community mapping](/materials/stakeholder-community-mapping). Read each one's learner content before the session. Use the tools' worksheets if you have them; large paper works just as well."
+  - "Background for you: [Systems thinking and the iceberg model](/materials/systems-thinking-iceberg-model) and, if a team is ready for it, [Leverage points in a system](/materials/leverage-points)."
+  - "The worked example of the Clean Path team in the learner content (invented), drawn large on the board or read aloud. It shows all three pictures and the final table for one problem."
+  - "Three large sheets of paper per team, or one sheet folded into three, and pens in two colours: one for what the team knows, one for what it is guessing. Sticky notes help but are not needed."
+  - "Each team's problem statement and notes from choosing a focus, and anything they heard during the empathy walks and conversations."
+  - "Sensitivity: causes and players can lead to authorities, armed groups, aid distribution, landlords or employers. Keep the map about roles, not named individuals, and do not let anyone write down a named official or a person they fear. If a team's problem leads somewhere unsafe to research, help them choose a part of it they can safely study."
+facilitationNotes: >-
+  The one thing to get right is that these are first drafts made from what teams already know, and
+  that the gaps are the point. A thin lower iceberg or a root marked with a question mark is a good
+  result: it becomes a research question. Insist on two colours from the start so guesses never
+  pass as facts. Teams keep all three pictures; they update them after their desk and field research,
+  and again for the research report. Short of time: skip the iceberg, draw the tree and a quick map
+  only, and go straight to the table (about 60 minutes).
+steps:
+  - title: Walk through one team's three pictures
+    duration: 10-15 min
+    guidance: |
+      Show the Clean Path worked example from the learner content. Point to how the same problem
+      looks from three angles: the iceberg goes down from what you can see, the tree separates causes
+      from effects, and the map shows who is involved. Then show the final table and the questions it
+      produced. Say plainly that the Clean Path team got some things wrong at first, and that the table
+      is what told them where to look.
+    keyPrompts:
+      - What does each picture show that the other two do not?
+      - Which of the Clean Path team's ideas were guesses, and how can you tell?
+    watchOuts:
+      - Teams try to copy the example onto their own problem; say it is there to show the shape, and that their own pictures will look different because their problem is different.
+  - title: Draw a first iceberg
+    duration: 20-25 min
+    guidance: |
+      Teams draw the four levels of the [Iceberg model](/materials/iceberg-model), or use another
+      technique you know for looking below a problem's surface. Start at the tip with events they have
+      seen or heard about, then move down to patterns over time, then structures, then beliefs.
+      Everything they know goes in one colour; anything they think but cannot back up goes in the
+      other. Tell them the lower levels are meant to be hard.
+    keyPrompts:
+      - What have you actually seen happen, and when?
+      - Does it happen more at some times, or in some places, than others?
+      - What rule, system or arrangement makes this keep happening?
+      - What do people believe that keeps things the way they are?
+    watchOuts:
+      - Every level fills with the same idea in different words; ask what has to be true for the level above to keep happening, and write that instead.
+      - Teams write blame ("people are lazy") in the beliefs level; ask what someone in that situation might believe that makes their choice sensible to them.
+  - title: Grow a problem tree
+    duration: 20-25 min
+    guidance: |
+      Teams write their problem as one sentence on the trunk of a [Problem tree](/materials/problem-tree),
+      or use another way of separating causes from effects. They add causes as roots, asking "but why
+      does that happen?" at least twice for each, and effects as branches, asking "so what does this
+      lead to?". Keep the two colours. Ask each team to circle the one or two roots they think matter
+      most, with a question mark if they are not sure.
+    keyPrompts:
+      - But why does that happen?
+      - So what does this lead to, and for whom?
+      - Which root, if it got weaker, would shrink the whole tree?
+    watchOuts:
+      - Teams argue for a long time over whether something is a cause or an effect; let it sit in both places with an arrow, and note it as a question for the research.
+      - The trunk is too broad ("poverty", "pollution"); ask which part of it shows up in their own place, and rewrite the trunk before going on.
+  - title: Map who is involved
+    duration: 20 min
+    guidance: |
+      Teams put the problem in the middle and add everyone connected to it, using
+      [Stakeholder and community mapping](/materials/stakeholder-community-mapping) or another mapping
+      technique you know. Ask for roles and groups, not named people. Teams draw lines between those
+      who are connected and write on each line what the link is. Mark in the second colour anyone they
+      think is involved but have not heard from.
+    keyPrompts:
+      - Who lives with this problem every day?
+      - Who could change it if they wanted to?
+      - Who might prefer nothing to change, and why?
+      - Who is already trying to fix it?
+    watchOuts:
+      - Maps show only the team's own families and friends; ask who else uses the place or the service, and who decides how it runs.
+      - A team names a powerful or armed person or a named official; write the role instead, or leave it off, and help the team keep that part out of its fieldwork.
+  - title: Sort what you know from what you are guessing
+    duration: 15-20 min
+    guidance: |
+      Teams look across their three pictures and fill in the table in the learner content: what they
+      know and how, what they are guessing, and what they need to find out. Each team then writes three
+      to five research questions from the last column. Collect one question from each team aloud.
+      Tell teams these questions will steer their desk research and their interviews and survey.
+    keyPrompts:
+      - How do you know that? Who told you, or where did you see it?
+      - Which guess, if it turned out wrong, would change your whole picture?
+      - Which question could you answer by reading, and which only by asking people?
+    watchOuts:
+      - Teams put almost everything in the "known" column; for each item ask "who told you that?", and move anything without an answer to "guessing".
+      - Questions are too big to answer ("why is there waste?"); ask what one thing they would need to find out first, and write that.
+closing: >-
+  Ask each team to hold up its three pictures and name the guess it most wants to test. Point out
+  that every question mark on the wall is now a research question, not a mistake. Teams keep the
+  pictures and the table safely: they come back to them after the desk research and the interviews,
+  and draw the updated versions for the research report.
+learnerContent: |
+  **A worked example: the Clean Path team** (invented)
+
+  The Clean Path team lives in a settlement in Kenya. Their problem: plastic and food waste piles up
+  along the path beside the market, and children walk through it to school.
+
+  *Their first iceberg*
+
+  | | |
+  |---|---|
+  | Events (what we see) | Piles of waste beside the market path. Smell on hot days. Children stepping in it. |
+  | Patterns (over time) | Worse after market days? Worse in the rainy season? (guess) |
+  | Structures (what keeps it happening) | No bins near the market. Nobody's job to clear the path? (guess) |
+  | Beliefs (what people think) | "Someone else will clear it." "Waste is not my business if it is not at my door." (guess) |
+
+  *Their problem tree*
+
+  - Trunk: waste piles up along the market path.
+  - Roots: no bins nearby; stall-holders throw away food waste at the end of the day; nobody is
+    paid or chosen to clear it (guess); people do not know food waste could be used (guess).
+  - Branches: bad smell; flies near food stalls; children's shoes and feet get dirty; the path
+    floods when waste blocks the drain (guess).
+
+  *Their map of who is involved* (roles, not names)
+
+  Stall-holders, shoppers, children walking to school, parents, the market committee, a youth group
+  that once did a clean-up, households with kitchen gardens. Marked as "not heard from yet": the
+  market committee and the gardeners.
+
+  *Their table*
+
+  | What we know, and how | What we are guessing | What we need to find out |
+  |---|---|---|
+  | Waste piles up beside the path. We walk past it every day. | It is worse after market days. | When is it worst, and how much is there? |
+  | There are no bins near the market. We looked. | Nobody's job is to clear it. | Who, if anyone, is meant to clear the path? |
+  | Most of the waste is food. We looked twice. | Gardeners would want food waste. | Would anyone use food waste, and how? |
+
+  Their research questions: When is the waste worst, and what is it made of? Who is meant to look
+  after the path? What do stall-holders do with waste now, and why? Would anyone use food waste?
+
+  **Your table**
+
+  | What we know, and how | What we are guessing | What we need to find out |
+  |---|---|---|
+  | | | |
+  | | | |
+  | | | |
+
+  **Our research questions**
+
+  1.
+  2.
+  3.
+  4.
+  5.
+
+  Use two colours: one for what you know, one for what you are guessing. A question mark is not a
+  mistake. It tells you where to look next.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners build their own first account of why a problem in their community persists and who keeps
+    it in place, and turn the gaps into questions they will go and answer, so the research that
+    follows is theirs to steer.
+principlesForegrounded: [authentic-challenges, feedback-and-data]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      All three pictures are drawn for the problem the team chose in its own community, and the map
+      names the roles of real people the team will later talk to.
+  - principle: feedback-and-data
+    how: >-
+      The two colours and the final table separate evidence from guesses from the start, and the
+      pictures are kept so the team can see later what its research changed.
+competencyCodes: [FPS3, FSI1, APS3]
+competencyDevelopment:
+  - code: FPS3
+    how: >-
+      The tree's roots and the map's lines are a first list of the people, systems and activities
+      contributing to the problem; the "guessing" column shows which ones still need evidence.
+  - code: FSI1
+    how: >-
+      Turning the gaps in the pictures into three to five research questions plans the primary and
+      secondary research the team will carry out next.
+  - code: APS3
+    how: >-
+      The patterns level of the iceberg asks what happens over time and in which places, which is the
+      start of looking for trends the team will test with data.
+objectiveIds: [social-entrepreneurship--o1]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      Gives each team a first picture of the causes, effects and players in its chosen problem. It
+      follows naming the change the team wants to see and comes before the tragedy of the commons lens
+      and the evidence log, producing the first iceberg, tree and map the research report later updates,
+      and the research questions the desk research, interviews and survey answer.
+relatedSlugs: [iceberg-model, problem-tree, stakeholder-community-mapping, systems-thinking-iceberg-model, leverage-points, se-identifying-a-focus, se-tragedy-of-the-commons, evidence-log-and-source-evaluation, se-running-interviews-and-a-survey, challenge-research-report-and-presentation]
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (Part 3: Iceberg Model Take 1, Ecosystems Mapping Take 1, problem tree)"
+  - "Written by Amala, December 2026, to fill a gap in the Social Entrepreneurship activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Social Entrepreneurship activity sequence.
+  The course had the iceberg, problem tree and stakeholder map as tools but no activity that put them
+  together for a team's chosen problem. The Clean Path team and everything in its worked example are
+  invented.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It uses Amala's own tool and concept pages and reproduces no third-party text. The worked example is invented."

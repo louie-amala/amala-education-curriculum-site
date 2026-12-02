@@ -80,16 +80,7 @@ objectives:
             With a focus chosen, each team names the change it wants to see. This keeps the research
             pointed at what a solution would need to change, rather than collecting facts for their own
             sake.
-        - missing:
-            title: "Below the surface: causes, effects and who is involved"
-            need: >-
-              An activity where teams draw a first iceberg, a problem tree and a map of who is involved in
-              their chosen problem, then mark what they know and what they still need to find out. The
-              bank has the tools (Iceberg model, Problem tree, Stakeholder and community mapping) and the
-              Systems thinking and the iceberg model and Leverage points concepts, but they are typed as
-              tools, so no activity on this page puts them in the sequence. Without it, the fourth
-              "supported to" line (contributing factors) has no structured start, and the research report
-              asks learners to "update" a systems map and iceberg they never drew.
+        - activities: [se-below-the-surface]
           why: >-
             Teams need a first picture of causes and players before they research further, so their
             sources and interviews test real guesses rather than wander.
@@ -108,21 +99,18 @@ objectives:
             Part of understanding the problem is knowing what is already being done about it and what is
             missing. Teams report on one solution each, which also gives the primary research better
             questions to ask.
-        - missing:
-            title: "Plan and run interviews and a short survey"
-            need: >-
-              An activity where teams plan structured interviews and design a short survey for their
-              chosen problem, carry them out within the places and people agreed in the ethics check, and
-              turn the answers into simple counts and patterns. The bank already has Preparing for expert
-              interviews, Designing good survey questions and Analysing research: qualitative and
-              quantitative data, but all three are linked only to the Research Project course; the
-              Changemaker unit plan uses them here. Without it, the third and fourth "supported to" lines
-              (primary research methods, research into contributing factors) rest on the open empathy
-              conversations alone, and there is no survey data for the pattern and data competencies
-              (FTS3, APS3, ATS1).
+        - activities: [dc-designing-survey-questions]
+          why: >-
+            Teams draft the survey questions first, from the research questions their iceberg and desk
+            research left open, so the fieldwork asks about causes rather than repeating the empathy talks.
+        - activities: [se-running-interviews-and-a-survey]
           why: >-
             The empathy work found the problem; this research tests what the team now thinks causes it. It
             has to come after the iceberg and the desk research, so the questions are informed.
+        - activities: [dc-analysing-research-data]
+          why: >-
+            Turns the tally sheets and interview notes into counts and patterns, which is the survey data
+            the pattern and data competencies need and what the personas that follow are built from.
         - activities: [dc-creating-personas]
           why: >-
             Synthesis starts with people. Teams turn their interviews into evidence-based personas, so the
@@ -198,16 +186,7 @@ objectives:
           why: >-
             Opens the objective by defining the target. Arguing over borderline cards gives learners the
             three or four test questions their own concept will have to pass later.
-        - missing:
-            title: "Profile a real social enterprise: how it earns and what it changes"
-            need: >-
-              An activity where learners work through one or two social enterprises from the case studies
-              (for example Kakuma soap, Peace's eco briquettes, Sitti or Aarong) and name how each earns
-              money, who pays, who benefits and what it changes, using the eight revenue models. The bank
-              has the Social enterprise profile tool, which the Changemaker unit plan runs as a two-hour
-              session, the case studies and the How social enterprises earn concept, but the profile is
-              typed as a tool, so no activity on this page has learners analyse a business model. Without
-              it, the first "supported to" line rests on one guest conversation.
+        - activities: [se-profiling-social-enterprises]
           why: >-
             Once learners can tell a social enterprise from a charity or a business, they need to see how
             real ones actually work and earn, before they meet a founder and ask better questions.
@@ -260,20 +239,15 @@ objectives:
             With a shortlist in hand, teams place their own idea honestly on the line from money-making to
             problem-solving and decide how it will sustain itself. This sets up the questions about who
             pays that come next.
-        - missing:
-            title: "Who pays, and does it add up? Customers, costs and price"
-            need: >-
-              An activity where teams name who pays and who benefits, choose a revenue model, interview
-              possible customers about what they do now, list their costs with real local prices, set a
-              price and work out break-even, then put it all on one canvas. The bank has every input (the
-              tools Customers and beneficiaries, Customer interviews, Costs, price and break-even and the
-              Social Lean Canvas, plus the How social enterprises earn concept), and the Changemaker unit
-              plan runs them as four sessions, but all are typed as tools, so no activity on this page
-              covers it. Without it, the fourth "supported to" line (revenue, cost and profit) is unmet,
-              and the concept note's business model canvas step has nothing to draw on.
+        - activities: [se-who-will-pay]
           why: >-
             An idea is not an enterprise until someone will pay for it and the numbers work. Teams need
             this before they test, so the pilot tests a paying offer, not just a good deed.
+        - activities: [se-does-it-add-up]
+          why: >-
+            Brings back what customers said and the real local prices, and turns them into a price, a
+            break-even point and a Social Lean Canvas with every guess marked, so the pilot starts from
+            numbers the team has checked.
         - activities: [dc-theory-of-change]
           why: >-
             Checks the other side of the concept: that its activities really lead to the change it claims.
@@ -351,16 +325,7 @@ objectives:
             The invest side of the same question: realistic sources of money and support, and a short
             honest case for backing the project. Teams need to know what they are asking for before they
             write to anyone.
-        - missing:
-            title: "Build the evidence and a simple business plan"
-            need: >-
-              An activity where teams gather what their pilot showed into a small evidence base (what they
-              measured, what changed, what surprised them) and write a simple business plan from their
-              concept note and costing. The bank has the tools Measuring impact simply and A simple
-              business plan, and the Changemaker unit plan runs the business plan as a session, but both
-              are typed as tools, so no activity on this page covers them. Without it, the second "supported
-              to" line (an evidence base for effectiveness) has no activity, and the pitch deck activity
-              asks learners to build from a business plan they never wrote.
+        - activities: [se-evidence-and-business-plan]
           why: >-
             Supporters want proof and a plan. Teams need both before they make a real ask, and the pitch
             deck is built from them.

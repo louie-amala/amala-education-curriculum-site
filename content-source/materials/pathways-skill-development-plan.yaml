@@ -1,0 +1,207 @@
+id: pathways-skill-development-plan
+slug: pathways-skill-development-plan
+access: public
+type: activity
+title: "Skill development plan: goals and milestones for closing your gaps"
+summary: >-
+  Learners take the gaps from their requirements map, choose the two or three skills that matter most,
+  and write realistic and ambitious goals with milestones, resources and supporters.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Learners plan individually, but the partner check at the end catches goals that are
+      too big or too vague. Group learners aiming at similar pathways together so they can share
+      resources.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well. A mentor knows what the learner can realistically fit in and can name resources
+      and people the learner would not find alone. Ask the learner to bring their requirements map so
+      the meeting is spent planning.
+  - context: independent
+    how: >-
+      A learner can follow the steps alone with Tariq's worked example. What is lost is the outside
+      check on size; before starting, they show the plan to one trusted person and ask "could I really
+      do this by these dates?"
+duration: "60-75 min facilitated"
+grouping: Individuals, then pairs
+whatLearnersDo:
+  - Sort the gaps from your requirements map and choose the two or three skill gaps that matter most.
+  - Write a realistic goal and an ambitious goal for each.
+  - Break each goal into three dated milestones and say how you will know you have met each.
+  - Name the resources you will use and who will support you.
+  - Check the plan with a partner and write it in your Pathways Journal.
+materialsAndPreparation:
+  - "Learners' requirements maps from [Identifying requirements for accessing pathways](/materials/pathways-requirements-for-accessing-pathways), and their notes from [Applying for opportunities](/materials/pathways-applying-for-opportunities)."
+  - "The four tests of a good goal (specific, achievable, meaningful, time-bound) from [What makes a good learning goal](/materials/ail-what-makes-a-good-goal), on the board. If learners have not done that activity, spend 5 minutes on the tests in step 2."
+  - "Tariq's worked example, the gap sort, the resource ideas and the plan template in the learner content, printed or copied into journals. Tariq's target is the Community Health Assistant traineeship in [Example opportunities](/materials/pathways-example-opportunities)."
+  - "A short list of learning resources you know are available to your learners, such as courses at your centre, a library, a study group, offline apps already on shared devices. Add it to the resource ideas before the session. [to verify] Check costs and access; do not list anything learners cannot reach."
+  - "Sensitivity: some gaps are about documents, legal status, age or money, which no skill plan can close. Learners record those privately and are never asked to explain them to the room."
+facilitationNotes: >-
+  The one thing to get right is choosing few gaps and making them concrete. Learners tend to list
+  every gap and plan for all of them, then do none. Two or three skill gaps, each with a goal they
+  could reach in the months the course runs, are better than ten. Separate skills from things outside
+  the learner's control early, so nobody writes a goal like "get a passport" as if practice could
+  close it. Give each skill gap a realistic goal and an ambitious one, so learners have something to
+  aim past. Short of time: one gap only, one goal with three milestones, and the partner check (about
+  35 minutes).
+steps:
+  - title: Sort your gaps and choose two or three
+    duration: 10-15 min
+    guidance: |
+      Learners copy the gaps from their requirements map into the gap sort: skills I can build;
+      things I need from someone else, such as a document or reference; things outside my control for
+      now. They circle the two or three skill gaps that matter most for the opportunity they want
+      most. Show Tariq's sort first.
+    keyPrompts:
+      - Which of these gaps could practice close?
+      - If you closed only one gap this term, which would make the biggest difference?
+    watchOuts:
+      - A learner lists a document or status issue as a skill; move it gently to "outside my control for now", and point to who could advise them privately.
+      - Learners choose the easiest gaps rather than the ones that matter; ask which gap the opportunity would actually check.
+  - title: Write a realistic goal and an ambitious goal
+    duration: 15-20 min
+    guidance: |
+      For each chosen gap, learners write two goals: a realistic one they are confident they can reach,
+      and an ambitious one that would stretch them. Each goal must pass the four tests from
+      [What makes a good learning goal](/materials/ail-what-makes-a-good-goal), or another goal method
+      you know: specific, achievable, meaningful, time-bound. Read Tariq's two English goals aloud.
+    keyPrompts:
+      - How would someone else know you had reached this goal?
+      - What would the stretch version look like?
+    watchOuts:
+      - Goals stay vague ("improve my English"); ask what they will be able to do, by when, and how anyone would check.
+      - The realistic and ambitious goals are the same goal with different dates; ask what extra the ambitious one would let them do.
+  - title: Break each goal into three milestones
+    duration: 15 min
+    guidance: |
+      Learners split the realistic goal into three dated milestones and write, for each, how they will
+      know they have met it: a test passed, a piece of work finished, someone's feedback. Space the
+      dates across the weeks the course runs. Use [Making an action plan](/materials/ail-making-an-action-plan)
+      if learners need more help ordering steps.
+    keyPrompts:
+      - What is the first milestone you could reach in the next two weeks?
+      - What will you have in your hand when you reach each one?
+    watchOuts:
+      - All three milestones fall in the last week; ask what they could have done by the end of this month.
+      - Milestones are activities ("study every day") rather than results; ask what they will be able to show afterwards.
+  - title: Name your resources and supporters
+    duration: 10-15 min
+    guidance: |
+      For each goal, learners name one or two resources from the resource ideas and your local list,
+      and one person who will support them: give feedback, practise with them or check progress. If
+      they have done [Finding help and resources to learn](/materials/ail-finding-help-and-resources),
+      they start from that map. Everything named must be something they can actually reach.
+    keyPrompts:
+      - What could you use for free, this week, with what you have?
+      - Who would notice if you stopped?
+    watchOuts:
+      - Learners name resources they cannot reach, such as a paid course or a laptop they do not have; ask what the no-cost version would be.
+      - The supporter is "my teacher" for everything; ask for one person outside class as well, such as a peer, relative or mentor.
+  - title: Check the plan with a partner
+    duration: 10 min
+    guidance: |
+      In pairs, each learner reads their plan aloud. The partner asks two questions from the prompts,
+      then says one thing that would make the plan more likely to happen. Learners make one change and
+      copy the final plan into their Pathways Journal, where the skills log will track it.
+    keyPrompts:
+      - Could you really fit this into your week, alongside everything else?
+      - What is most likely to stop you, and what will you do then?
+    watchOuts:
+      - Partners only praise; ask each partner to find one date that looks too tight, and say why.
+closing: >-
+  Say that a gap list is only useful once it becomes a plan with dates, resources and a person
+  behind it. Remind learners that the skills log starts from these milestones, and ask each to do the
+  first step of their first milestone before the next session.
+learnerContent: |
+  **Worked example: Tariq's plan** (Tariq is invented)
+
+  Tariq wants the Community Health Assistant traineeship. His requirements map showed these gaps.
+
+  | Skills I can build | Things I need from someone else | Outside my control for now |
+  |---|---|---|
+  | Reading and writing simple English | A second reference who is not family | Travel money for the interview |
+  | Keeping careful records | | |
+  | Explaining things clearly to families | | |
+
+  He chose English and record keeping.
+
+  | | Goal 1: English | Goal 2: Record keeping |
+  |---|---|---|
+  | Realistic goal | By the end of March, read a one-page health leaflet and write a short summary of it in English without help. | By the end of March, keep a weekly attendance register for my football group with no missing names or dates. |
+  | Ambitious goal | By the end of March, also explain the leaflet aloud to a partner in English for two minutes. | Also keep a simple stock list for the centre's first-aid box and show it to the nurse. |
+  | Milestone 1 and how I will know | End of January: read one leaflet a week, underlining new words to ask my teacher about. Five leaflets read. | End of January: register set up, four weeks complete. |
+  | Milestone 2 and how I will know | End of February: summary written with fewer than five mistakes, checked by my study partner. | End of February: eight weeks complete, checked by the coach. |
+  | Milestone 3 and how I will know | End of March: summary written alone, checked by my teacher. | End of March: twelve weeks, no gaps, and the coach writes one line about it. |
+  | Resources | Leaflets from the health post; English study group on Tuesdays | A notebook and ruler |
+  | Who will support me | My study partner, my teacher | The football coach |
+
+  **Ideas for resources** (add the ones available where you are)
+  - A course or study group at your learning centre.
+  - Leaflets, notices, newspapers or forms to practise reading.
+  - A practice task inside another course, such as a project, a presentation or a report.
+  - Volunteering that uses the skill, such as keeping a register or helping a teacher.
+  - A person who already has the skill and will let you watch or practise with them.
+  - Free learning apps or videos, if you have a device and data.
+
+  **My skill development plan**
+
+  | | Goal 1: ......... | Goal 2: ......... |
+  |---|---|---|
+  | Realistic goal | | |
+  | Ambitious goal | | |
+  | Milestone 1 and how I will know | | |
+  | Milestone 2 and how I will know | | |
+  | Milestone 3 and how I will know | | |
+  | Resources | | |
+  | Who will support me | | |
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Learners choose which gaps to work on and set their own goals and dates, so closing the distance to
+    a pathway becomes a plan they own rather than a list of things they lack.
+principlesForegrounded: [lifeworthy-competencies, connect-to-futures]
+principleAlignment:
+  - principle: lifeworthy-competencies
+    how: >-
+      The goals target skills a real opportunity checks, such as language, record keeping or speaking
+      to the public, and the milestones use practice tasks from learners' own lives.
+  - principle: connect-to-futures
+    how: >-
+      Every goal starts from the requirements of one opportunity the learner wants, so the plan is
+      aimed at a real next step.
+competencyCodes: [FSL2, FR2, FR3]
+competencyDevelopment:
+  - code: FSL2
+    how: >-
+      Learners set realistic and ambitious skill goals with dated milestones and a way of checking
+      each, which is the plan the skills log later tracks.
+  - code: FR2
+    how: >-
+      Naming reachable resources and a supporter for each goal is planning to use the tools and people
+      around them to close a gap.
+  - code: FR3
+    how: >-
+      Sorting gaps and choosing only the two or three that matter most is deciding where limited time
+      and effort should go.
+objectiveIds: [pathways--o2]
+objectiveRoles:
+  - objectiveId: pathways--o2
+    how: >-
+      Comes after Identifying requirements and Applying for opportunities, which produce the gaps, and
+      before the skills log, which tracks the practice. Learners set realistic and ambitious goals for
+      pathway-specific skills, and the written plan is the evidence for goal setting (FSL2).
+relatedSlugs: [pathways-requirements-for-accessing-pathways, pathways-applying-for-opportunities, pathways-skills-log, pathways-example-opportunities, ail-what-makes-a-good-goal, ail-making-an-action-plan, ail-finding-help-and-resources, pathways-journal]
+sourceRefs:
+  - "Pathways course guide, 2025 onwards (objective 2 further details: 'Guide learners in creating a personal skill development plan with clear goals and milestones'; 'Use a gap-analysis template for learners to map current skills against desired pathway skills')"
+  - "Written by Amala, December 2026, to fill a gap in the Pathways activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Pathways activity sequence. The course
+  guide asks for a skill development plan with goals and milestones; the bank had the goal-setting
+  parts in Agency in Learning but nothing that applied them to pathway skills. This activity uses
+  those materials rather than repeating them. The gap sort and plan template are Amala's; Tariq is
+  invented.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026, building on Amala's own Pathways and Agency in Learning materials. The example is invented."

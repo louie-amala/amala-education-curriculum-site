@@ -157,6 +157,7 @@ competencyDevelopment:
     data into something a team can analyse.
 objectiveIds:
 - research-project--o3
+- social-entrepreneurship--o1
 educatorMoves:
   - slug: cf-examples-non-examples
     why: >-
@@ -167,7 +168,16 @@ educatorMoves:
     why: >-
       Step 4 asks teams to write statements that combine numbers and themes. Show one model statement
       that does both before they start, so they can see what a good combined finding looks like.
+objectiveRoles:
+  - objectiveId: research-project--o3
+    how: >-
+      Gives learners the analysis methods this objective depends on. They summarise survey data by counting, proportions and simple charts, theme interview answers, and then pull numbers and words together into patterns ready for insight statements.
+  - objectiveId: social-entrepreneurship--o1
+    how: >-
+      Turns the tally sheets and interview notes from Plan and run interviews and a short survey into counts, themes and patterns about the team's chosen problem. It comes straight after the fieldwork and before personas and insight statements.
 relatedSlugs:
+- dc-analysing-research-data-input
+- se-running-interviews-and-a-survey
 - dc-creating-insight-statements
 - dc-designing-survey-questions
 sourceRefs:

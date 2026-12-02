@@ -1,0 +1,219 @@
+id: pip-ways-forward
+slug: pip-ways-forward
+access: public
+type: activity
+title: "Ways forward: generating and comparing approaches"
+summary: >-
+  Learners turn what their investigation found into at least five possible approaches, compare them
+  for effort and impact on a simple grid, and choose one or two to take forward, with reasons.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Learners generate approaches for their own project, but in pairs or threes for the
+      grid, because a partner is the person who says "that is not really low effort for you". Teams
+      working on one PIP generate and place approaches together.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well, and fits the options stage of a GROW check-in. A mentor can push on how honest each
+      effort placement is, because they know what the learner can reach. What is lost is the range of
+      ideas a group produces, so ask the learner to bring a list of approaches to the meeting.
+  - context: independent
+    how: >-
+      Workable for generating approaches, weaker for comparing them: one person tends to rate their own
+      favourite as low effort and high impact. A learner working alone should ask one other person to
+      challenge where they placed their top three, before choosing.
+duration: 70-90 min facilitated
+grouping: Individuals, then pairs or threes, then individuals; works with 5-35 learners
+whatLearnersDo:
+  - Write one sentence saying what your investigation found and what opportunity it opens.
+  - List at least five different approaches you could take, using the kinds of approach as prompts.
+  - Place each approach on an effort and impact grid, and give a reason for each placement.
+  - Let a partner challenge your placements.
+  - Choose one or two approaches to take forward, with reasons, and note what changes in your PIP plan.
+materialsAndPreparation:
+  - "Each learner's notes from investigating their focus: research summary, reflective journal entry, interview notes or practice log. A learner without notes writes three things they now know about their focus that they did not know at the start."
+  - "[Effort/impact matrix](/materials/effort-impact-matrix), for step 4, or another technique you know for comparing options. Learners draw the grid in their journal; small paper slips for each approach make it easier to move them."
+  - "[Examples of student PIP journeys](/materials/pip-examples-of-student-journeys), for step 3. Journeys 1, 2 and 4 show three different kinds of approach."
+  - "The kinds of approach, the worked example and the choice box in the learner content, printed or copied into journals."
+  - "Sensitivity: some approaches learners suggest, such as asking authorities for change, collecting money or gathering people, may be unsafe or not allowed in your setting. Treat these as a matter of effort and permission on the grid, not as bad ideas, and talk through anything that looks risky privately."
+facilitationNotes: >-
+  The one thing to get right is that learners have more than one approach before they choose. Most
+  learners come out of their investigation with a single idea of what to do, and a plan built on it is never tested against anything else. Hold them on
+  generating until each has at least five, including one they would never normally try. On the grid,
+  push for honesty about effort in their own context: time, money, permission and skills. The grid
+  informs the choice; a learner may still choose a harder approach they care about, as long as they
+  can say why. Short of time: skip step 3 and generate four approaches (about 50 minutes).
+steps:
+  - title: Start from what you found
+    duration: 10 min
+    guidance: |
+      Learners reread their investigation notes and complete one sentence: "I found that ..., so there
+      is a chance to ...". Read Amani's sentence in the learner content first. Say that a good approach
+      answers what the investigation found, so this sentence is what every approach today must serve.
+    keyPrompts:
+      - What surprised you most when you investigated your focus?
+      - What did the people you spoke to say they needed?
+    watchOuts:
+      - The sentence repeats the focus from the plan and says nothing new; ask what they know now that they did not know when they wrote the plan.
+      - A learner's investigation was thin; let them use what they have, and note one question to keep investigating alongside the action.
+  - title: List at least five approaches
+    duration: 15-20 min
+    guidance: |
+      Learners list at least five approaches. Use the kinds of approach in the learner content as
+      prompts: learn or practise something, make something, teach or share, bring people together,
+      join and improve something that exists, or find out more and recommend. Ask for at least three
+      different kinds. Say that quantity matters now and judging comes later.
+    keyPrompts:
+      - What could you make that would help?
+      - Who already does something like this, and could you join or improve it?
+      - What is an approach you would never normally try?
+    watchOuts:
+      - Learners stop at one or two approaches that are really the same idea; ask them to pick a kind of approach they have not used yet and write one in that kind.
+      - Learners start judging ("that would not work") while listing; ask them to write it anyway, because the grid will sort it out.
+  - title: See how different approaches serve one kind of focus
+    duration: 10 min
+    guidance: |
+      Read journeys 1, 2 and 4 from the Examples of student PIP journeys, or summarise them. In pairs,
+      learners name the kind of approach each student took and what it needed: one relaunched an
+      existing project, one researched and recommended, one learned on the job. Learners then add one
+      more approach to their own list if the journeys gave them an idea.
+    keyPrompts:
+      - Which kind of approach did each student take?
+      - Which of these approaches would suit your focus?
+    watchOuts:
+      - Learners decide their project must look like one of the journeys; say that the journeys show the range, and that the best approach is the one that answers their own finding.
+  - title: Place each approach on an effort and impact grid
+    duration: 20-25 min
+    guidance: |
+      Learners draw the grid from the [Effort/impact matrix](/materials/effort-impact-matrix), or use
+      another technique you know, and place each approach, saying why it is high or low on each axis.
+      Agree first what effort means here: hours, money, permission and skills. Impact means how much it
+      moves the intended outcome in their PIP plan. In pairs, partners challenge at least two
+      placements each.
+    keyPrompts:
+      - What would this approach really take, here, in hours, money and permission?
+      - How much would this approach move your intended outcome?
+      - Which placement did your partner challenge, and were they right?
+    watchOuts:
+      - Learners place their favourite approach as low effort and high impact without reasons; ask what it would need in the first week, and whether they have that now.
+      - Impact is judged by how big the approach sounds; bring it back to the intended outcome in their plan, and ask how they would see the difference.
+    adaptation: >-
+      No paper slips: learners write each approach as a number and place the numbers on the grid. A learner who reads slowly can draw each approach as a small picture.
+  - title: Choose and give your reasons
+    duration: 10-15 min
+    guidance: |
+      Learners choose one main approach, and a second if they want one to fall back on, and fill in the
+      choice box: the approach, why they chose it, what it means for their plan, and one thing it
+      depends on. Tell them they will update their PIP plan with this choice, and that their mentor will
+      ask about the approaches they did not choose.
+    keyPrompts:
+      - Why this approach and not the one next to it on the grid?
+      - What would make you switch to your second approach?
+    watchOuts:
+      - A learner chooses an approach from the "avoid for now" corner; ask them to give their reason, and accept it if they can, noting what extra help they will need.
+      - Learners choose three or four approaches to keep everyone happy; ask which one they would do if they could only do one, and make that the main approach.
+closing: >-
+  Remind learners that they now have a chosen approach and the reasons for it, and that the
+  approaches they did not choose are still useful: if the first one does not work, they go back to
+  the grid. Before the next session they update their PIP plan's current understanding, intended
+  outcome and next steps with this choice, ready for mentor feedback.
+learnerContent: |
+  **Kinds of approach**
+
+  | Kind | For example |
+  |---|---|
+  | Learn or practise something | Take a short course, practise a skill every week, find a mentor in the field |
+  | Make something | A poster, a guide, a set of cards, a recording, a product |
+  | Teach or share | Run a club, a session or a class; share what you know |
+  | Bring people together | A meeting, a group, an event |
+  | Join and improve something that exists | Help a club, a project or a group that already does this |
+  | Find out more and recommend | Research a question and give your findings to someone who can act |
+
+  **Worked example: Amani** (invented)
+
+  Amani's focus: helping younger children in her block with maths.
+
+  What she found: "I found that children in Grade 4 struggle most with multiplication, and most have
+  nobody at home to help after school, so there is a chance to give them practice close to home."
+
+  Her approaches:
+  1. Run a weekly maths club at the learning centre.
+  2. Make sets of multiplication cards that families can use at home.
+  3. Train two friends to help, so more children get support.
+  4. Ask the school for an extra maths lesson.
+  5. Record short maths lessons on a phone.
+  6. Help one child at a time at their home.
+
+  | Approach | Effort | Impact | Why |
+  |---|---|---|---|
+  | 1. Maths club | Medium | High | Needs a room and parents' agreement. Reaches many children every week. |
+  | 2. Cards for home | Low | Medium | Paper and pens only. Helps only if someone at home uses them. |
+  | 3. Train two friends | Medium | High | Takes time to train them. Doubles how many children get help. |
+  | 4. Extra school lesson | High | Medium | The school decides, not me. |
+  | 5. Phone recordings | High | Low | Few families have a phone the children can use. |
+  | 6. One child at a time | Low | Low | Easy, but reaches very few children. |
+
+  Amani chose approach 1, the maths club, with approach 2, the cards, as a second step. Her reason:
+  "The club reaches the most children, and the cards keep practice going at home between club days."
+
+  **My choice**
+
+  | | |
+  |---|---|
+  | What I found, and the chance it opens | |
+  | My main approach | |
+  | My second approach (if any) | |
+  | Why I chose it | |
+  | What changes in my PIP plan | |
+  | One thing it depends on | |
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Learners decide how they will act on what they found, choosing between approaches they generated
+    themselves, so the way forward is a considered choice they can explain rather than the first idea
+    that occurred to them.
+principlesForegrounded: [authentic-challenges, feedback-and-data, responsible-action]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Every approach starts from what the learner's own investigation found about a real focus, and is
+      judged by how much it would move their own intended outcome.
+  - principle: feedback-and-data
+    how: >-
+      Learners use their investigation notes as the starting evidence, and a partner challenges their
+      placements on the grid before they choose.
+  - principle: responsible-action
+    how: >-
+      Permission and risk count as effort on the grid, so approaches that are unsafe or not allowed in
+      the learner's setting are considered openly rather than ignored.
+competencyCodes: [FSI2, FPS1]
+competencyDevelopment:
+  - code: FSI2
+    how: >-
+      Learners generate several approaches to the opportunity their investigation found and compare
+      them for effort and impact, which is ideating solutions and evaluating them before acting.
+  - code: FPS1
+    how: >-
+      Listing approaches across different kinds, keeping a second approach, and knowing what would make
+      them switch asks learners to hold several paths forward instead of one.
+objectiveIds: [pip--o3]
+objectiveRoles:
+  - objectiveId: pip--o3
+    how: >-
+      Opens the planning work. It comes after learners investigate their focus and before they update
+      their PIP plan: learners generate at least five approaches, compare them on an effort and impact
+      grid, and choose one or two, with reasons, to write into the plan.
+relatedSlugs: [effort-impact-matrix, pip-examples-of-student-journeys, pip-planning-template, pip-mentor-check-ins, pip-testing-your-ideas, pip-from-plan-to-action]
+sourceRefs:
+  - "Personal Interest Project (PIP) Course Guide - 2025 Onwards (objective 3 supported-to lines 'Generate multiple ideas or strategies', 'Evaluate the feasibility and potential impact of different approaches', 'Select one or more approaches to take forward'; further details 'Ideation workshops or mind-mapping of possible actions')"
+  - "Written by Amala, December 2026, to fill a gap in the PIP activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the PIP activity sequence: nothing had learners
+  generate or compare approaches. It uses Amala's effort/impact matrix tool; the kinds of approach and
+  the choice box are Amala's own. The worked example of Amani is invented. No student work from the PIP
+  source pack is used.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It uses Amala's own effort/impact matrix tool, the worked example is invented, and the page reproduces no third-party text or student work."

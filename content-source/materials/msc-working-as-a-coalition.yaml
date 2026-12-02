@@ -1,0 +1,225 @@
+id: msc-working-as-a-coalition
+slug: msc-working-as-a-coalition
+access: public
+type: activity
+title: "Working as a coalition: pooling or protecting your own"
+summary: >-
+  Learners play a coalition simulation, debrief when teams pooled or protected their own and whose
+  knowledge was heard, then agree how their own coalition will decide and include everyone.
+facilitationContext: [group]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Group only. The simulations need several teams who depend on each other, and the agreement at the
+      end is made by the learners who will act together. With fewer than 10 learners, play the shared
+      shield game with three teams of two or three.
+duration: "120-180 min facilitated, in one long session or two shorter ones (simulation and debrief, then the agreement)"
+grouping: Teams for the simulation, then mixed small groups, then the whole coalition
+whatLearnersDo:
+  - Play a simulation as one team among several that need each other.
+  - Step out of your role and agree what happened.
+  - Find the moments teams pooled their resources and the moments they protected their own.
+  - Work out whose knowledge and experience was heard, and what that did to the result.
+  - Agree in writing how your own coalition will make decisions and include everyone.
+materialsAndPreparation:
+  - "One simulation, chosen in advance. [Hurricane](/materials/hurricane-simulation) is free, needs only paper and suits most groups; follow the author's guidance on numbers and timing. [World Climate](/materials/world-climate-simulation) is free but needs a computer and ideally a projector. If you cannot download either, play the shared shield game in the learner content, which needs only beans or bottle tops and is fully written out here."
+  - "For the shared shield game: 10 beans, stones or bottle tops per team per round (40 per team for four rounds), a cup for each team, slips of paper, and one card for one team, the Near Colony, written out by hand: 'Your colony is nearest the meteors. Your scientists are sure the shower comes straight after round 4, so there are only four chances to build the shield. The other colonies have not been told.' Only you and the Near Colony know that the shower comes straight after round 4: check the shield then, and do not print or read out the card to the other teams."
+  - "[Debrief a simulation in four passes](/materials/cf-debrief-a-simulation): read it before the session. Steps 3 and 4 follow its order."
+  - "[Four ways a group can decide](/materials/ypar-forms-of-decision-making), or another way of naming decision methods you know, for step 5."
+  - "Each group's effort map from [Who is already doing this?](/materials/msc-mapping-existing-efforts) and allies list from [Seeking allies](/materials/ypar-seeking-allies), so the agreement names the real partners."
+  - "One or two observers per simulation, to note who speaks for each team, whose suggestions are taken up and whose are ignored."
+  - "Sensitivity, and the test to apply first: is anyone in this room being asked to play their own life? Hurricane is about evacuating people from a storm, and World Climate about climate harm; learners who have lived through cyclones, floods, landslides or displacement may be playing something close to their own experience. With those groups, use the shared shield game, which is set on an invented planet. Tell learners before you start that anyone can step out without explaining."
+facilitationNotes: >-
+  The one thing to get right is the move from the game to the group's own coalition. The debrief is
+  valuable, but the session is for the agreement at the end: how the group and its partners will
+  decide, share and make sure every voice is heard. Watch the simulation for whose knowledge is
+  ignored, because it is usually the quietest team or the one with least power, and that is the
+  pattern most likely to repeat when learners work with real partners. Short of time: play the shared
+  shield game (about 30 minutes), run a short debrief on pooling and voice, and write the agreement
+  (about 90 minutes in all).
+steps:
+  - title: Set up the game and the right to step out
+    duration: 10-15 min
+    guidance: |
+      Put learners into teams and hand out the materials for the simulation you chose, following the
+      author's instructions or the shared shield rules. Give the Near Colony card to one team without
+      comment. Say clearly that anyone can step out at any time without a reason, and show where they
+      can sit. Brief the observers to note who speaks for each team and whose ideas are taken up or
+      ignored.
+    keyPrompts:
+      - Does every team know what it is trying to do?
+      - Observers, what will you be writing down?
+    watchOuts:
+      - Teams form along existing friendships or gender lines; mix them, or offer single-gender teams if that is what makes it safe for everyone to speak.
+      - A learner seems uneasy about the theme; offer them the observer role privately.
+  - title: Run the simulation
+    duration: 30-75 min
+    guidance: |
+      Run the game and stay out of it. Note the moments that matter: the first time a team holds back,
+      the first time teams agree to pool, a promise that is broken, and whether anyone listens to the
+      team with special knowledge. In the shared shield game, announce each round's total contribution
+      but not who gave what. Stop when the instructions say, even if teams want more time.
+    keyPrompts:
+      - What is your team deciding this round, and why?
+      - Is there anything you want to say to the other teams?
+    watchOuts:
+      - You want to warn teams that the shield will fail; do not, because the debrief needs the result they produced.
+      - Teams accuse each other personally after a broken promise; remind everyone it is a game and keep going.
+    adaptation: >-
+      Short time or no download: play the shared shield game, four rounds, about 30 minutes.
+  - title: End the roles and find when teams pooled or protected
+    duration: 20-25 min
+    guidance: |
+      Say the game is over and nobody is in role, and seat learners in mixed groups with one person from
+      each team. First the facts: what each team did each round, and the result. Then feelings: what
+      frustrated them, what built trust. Then ask groups to find the moments teams pooled and the
+      moments they protected their own, and why each made sense at the time.
+    keyPrompts:
+      - When did your team decide to protect its own? What made that feel right?
+      - What made it possible for teams to pool, when they did?
+      - What happened to trust after a promise was broken?
+    watchOuts:
+      - Teams that held back are blamed as selfish; ask who they were answerable to, because protecting your own people is a real duty, not just greed.
+      - The group skips to lessons before agreeing what happened; go back to the facts, round by round.
+  - title: Ask whose knowledge was heard
+    duration: 15-20 min
+    guidance: |
+      Ask the observers to report who spoke for each team and whose ideas were taken up or ignored.
+      Ask the Near Colony team to read its card aloud and say whether anyone listened. Then ask the
+      whole group what that did to the result, and where the same thing happens in real groups: whose
+      knowledge gets ignored because of age, gender, language or status.
+    keyPrompts:
+      - Whose suggestions were taken up, and whose were ignored?
+      - Did anyone know something important that others did not hear? Why not?
+      - In real groups you belong to, whose experience tends not to be heard?
+    watchOuts:
+      - Observers name and shame individuals; ask them to describe what happened, not judge who did it.
+      - The discussion turns to a real person or group in learners' lives; keep it on the pattern, and follow up privately if something needs raising.
+  - title: Write your coalition agreement
+    duration: 25-30 min
+    guidance: |
+      Groups now turn to their own coalition: the group plus the efforts and allies on their map. Using
+      [Four ways a group can decide](/materials/ypar-forms-of-decision-making), or another way you know,
+      they fill in the coalition agreement: how they will decide, what each partner pools and keeps, how
+      every voice will be heard, and what happens when they disagree. Read the worked example first.
+      Everyone who will act together agrees it aloud.
+    keyPrompts:
+      - Which decisions need everyone, and which can one person make?
+      - What will each partner put in, and what will each keep for itself?
+      - How will you make sure the quietest partner's knowledge is heard?
+    watchOuts:
+      - The agreement is full of nice words ("we will respect each other"); ask what each line would look like in a real meeting, and write that instead.
+      - The group writes the agreement without its partners; mark it as a draft to take to them, and add a line on how partners will change it.
+closing: >-
+  Say what the game showed: groups that need each other still protect their own when trust is low,
+  and the knowledge of the least powerful team is the easiest to ignore. Ask the group to keep its
+  coalition agreement where everyone can see it and to take it to its partners as a draft. Before the
+  group makes an ask of anyone powerful, it uses the agreement to decide who leads and what it will
+  settle for.
+learnerContent: |
+  You can step out of the game at any time without explaining.
+
+  **The shared shield game** (use this if you are not playing Hurricane or World Climate)
+
+  *The story (invented):* four or five colonies live on a distant planet. A meteor shower is coming.
+  If the colonies build a big enough shield together, everyone is safe. Every colony also needs
+  supplies of its own.
+
+  *The rules*
+  1. Each round, every team gets 10 beans. These are its supplies.
+  2. Each team secretly decides how many beans to put into the shield, and how many to keep. It
+     writes the number on a slip and gives the slip and the beans to the facilitator.
+  3. The facilitator announces the total put into the shield that round, but not who gave what.
+     Beans you keep are yours.
+  4. In rounds 1 and 2, teams may not talk to each other. Before rounds 3 and 4, one person from each
+     team meets the others for 3 minutes.
+  5. The shower comes at some point. When it comes, if the shield has at least 80 beans in total
+     (with five teams; 64 with four teams), it holds and every colony keeps all its beans. If not,
+     every colony loses half of the beans it kept.
+  6. The colony with the most beans at the end has done best for its own people.
+
+  **After the game**
+
+  - When did your team protect its own? When did it pool? Why?
+  - What happened to trust after a promise was broken?
+  - Did anyone know something important that others did not hear?
+  - What would have had to be true for pooling to feel safe?
+
+  **Worked example: a coalition agreement** (invented, for the water days group)
+
+  | | |
+  |---|---|
+  | Who is in our coalition | Our group of six, the women's group at the water point, the student council. |
+  | Decisions everyone must accept | What we ask for, and who we ask. |
+  | Decisions one person can make after asking | Meeting times (the student council chair). |
+  | What each partner puts in | Us: the attendance numbers and the pilot. Women's group: what they learned from the water committee. Student council: a meeting with the manager. |
+  | What each keeps for itself | Each group keeps its own name and its own other work. |
+  | How every voice is heard | Each partner speaks once before anyone speaks twice. The women's group's experience is heard first on anything to do with water. |
+  | When we disagree | We stop, list both views, and decide at the next meeting so people can ask their groups. |
+  | How partners can change this | Any partner can ask to change a line at a meeting. |
+
+  **Our coalition agreement**
+
+  | | |
+  |---|---|
+  | Who is in our coalition | |
+  | Decisions everyone must accept | |
+  | Decisions one person can make after asking | |
+  | What each partner puts in | |
+  | What each keeps for itself | |
+  | How every voice is heard | |
+  | When we disagree | |
+  | How partners can change this | |
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners experience what makes collective action hold or break, then design how their own
+    coalition will decide and include everyone, so the collective action they take next rests on
+    rules they made together.
+principlesForegrounded: [collaboration, safe-spaces]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      The simulation makes teams depend on each other, and the agreement is written by the learners and
+      partners who will act together, naming what each puts in and how each is heard.
+  - principle: safe-spaces
+    how: >-
+      The page gives the "whose life is being played" test, offers a game set on an invented planet
+      for learners who have lived through disasters, ends the roles before any analysis, and lets anyone
+      step out without explaining.
+competencyCodes: [ALC2, FLC2, FUS2]
+competencyDevelopment:
+  - code: ALC2
+    how: >-
+      Learners design the decision rules for their own coalition, saying which decisions need
+      everyone, which one person can make, and what happens when partners disagree.
+  - code: FLC2
+    how: >-
+      The debrief finds what built and broke trust between teams, and the agreement sets out how every
+      partner's voice will be heard, which builds the conditions for cooperation.
+  - code: FUS2
+    how: >-
+      Asking who each team was answerable to, and whose knowledge was ignored, makes learners see the
+      game from other teams' positions.
+objectiveIds: [making-societal-change--o3]
+objectiveRoles:
+  - objectiveId: making-societal-change--o3
+    how: >-
+      Comes after Seeking allies and before Speaking to powerful people. Learners debrief a coalition
+      simulation for pooling, protecting and whose expertise was heard, then write a coalition
+      agreement on decisions and inclusion; the agreement is the evidence for FLC2 and ALC2.
+relatedSlugs: [hurricane-simulation, world-climate-simulation, cf-debrief-a-simulation, ypar-forms-of-decision-making, ypar-agreeing-how-we-decide, msc-mapping-existing-efforts, ypar-seeking-allies, ypar-speaking-to-powerful-people]
+sourceRefs:
+  - "Making Societal Change course guide, 2025 onwards (objective 3 supported-to lines 'Practise inclusive and respectful communication', 'Recognise and value different perspectives, expertise, and lived experiences' and 'Reflect on how collaboration, solidarity, and participation strengthen impact'; further details: 'Group simulations of coalition-building, negotiation, or advocacy')"
+  - "Written by Amala, December 2026, to fill a gap in the Making Societal Change activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Making Societal Change activity sequence.
+  The bank had pointers to two published coalition simulations but no activity that debriefed them or
+  turned the lessons into the group's own way of working. The published simulations are not
+  reproduced. The shared shield game is Amala's own invented version of a common threshold game, in
+  which players choose how much to give to a shared good, and the coalition agreement and worked
+  example are Amala's own.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It points to published simulations without reproducing them; the shared shield game uses a generic game structure in Amala's own words and setting."

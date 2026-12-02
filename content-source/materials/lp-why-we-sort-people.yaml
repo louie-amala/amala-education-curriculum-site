@@ -1,0 +1,237 @@
+id: lp-why-we-sort-people
+slug: lp-why-we-sort-people
+access: public
+type: activity
+title: "Why we sort people: the brain and the psychology of us and them"
+summary: >-
+  Learners feel in-group bias form on a meaningless label, then test six ideas from social
+  neuroscience and psychology against their own stereotype lists and say which could help them relate
+  across difference.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The opening sort needs at least eight people so that two groups form, and the idea
+      cards work best in groups of three or four, one card per group, so every group teaches the room
+      something the others have not read.
+  - context: one-to-one-mentoring
+    how: >-
+      Works, with a change to the opening: the mentor tells the learner about the dots and stripes
+      experiment and asks how they think people shared the beans, instead of running it. Then read
+      three of the six cards together, the learner's choice, and spend longer on the last step. What
+      is lost is feeling the bias form in your own group, which is the strongest part.
+  - context: independent
+    how: >-
+      A weak fit. Learners working together without an educator can read the cards and test them
+      against their lists using the questions in the learner content, but the opening sort does not
+      work when everyone knows what it is for. Ask them to bring their sentence from the last step to
+      the next session, so an educator can hear it.
+duration: "75-95 min facilitated. No independent time."
+grouping: Whole group, then groups of 3-4, then individuals
+whatLearnersDo:
+  - Pick a card at random and share beans between two people you have never met.
+  - Read one idea card with your group and test it against your stereotype list and your own experience.
+  - Teach your idea to the room in two minutes, with an example.
+  - Hear the other ideas and say where you have seen each one.
+  - Write or say which idea is most useful to you, and one thing you will do differently because of it.
+materialsAndPreparation:
+  - "The group's stereotype lists from [Busting stereotypes](/materials/ypar-busting-stereotypes), on the wall or in learners' notebooks. If the group has not done that activity, ask each group to write, in two minutes, five things people commonly say about \"young people\" and five about \"old people\", and use those instead."
+  - "The six idea cards in the learner content, one card per group. Copy each onto a sheet, or read it aloud to the group if learners do not read easily."
+  - "For the opening sort: small folded slips, half marked with a dot and half with a stripe, one per learner, and ten beans, stones or bottle tops per learner. No other printing, devices or money are needed."
+  - "The glossary entries for [bias](/glossary/bias), [social identity](/glossary/social-identity), [othering](/glossary/othering), [prejudice](/glossary/prejudice) and [empathy](/glossary/empathy), for your own reading, and [Stereotype threat](/materials/ypar-stereotype-threat) if the group did not meet it at the end of Busting stereotypes."
+  - "Sensitivity: talk of us and them can bring up persecution, displacement and being the group others feared or blamed. Learners may draw on their own experience but are never asked to. Examples on the board use groups nobody in the room belongs to, or invented ones (two football teams, two villages, young and old), never ethnic, religious or national groups present in the room or in local tension. If a learner wants to talk about something that happened to them, thank them, and offer to talk after the session."
+facilitationNotes: >-
+  The one thing to get right is that the ideas are tested, not just taught. Each card ends with a
+  question that sends learners back to their own stereotype list and their own life, and the session
+  only works if groups do that before they teach. Keep the science honest: two of the cards (mirror
+  neurons and oxytocin) carry ideas scientists still argue about, and the cards say so. Do not make
+  them sound more certain than the card does. Short of time: skip the opening sort and describe it in
+  two minutes instead, and use three cards (in-group bias, attribution, contact) instead of six
+  (about 50 minutes).
+steps:
+  - title: Share beans between dots and stripes
+    duration: 10-15 min
+    guidance: |
+      Give each learner a folded slip and ten beans without explaining why. Half the slips have a dot
+      and half a stripe. Ask each learner to look at their slip privately, then put their beans into
+      two piles on paper: one for an unnamed person with a dot and one for an unnamed person with a
+      stripe. Nobody keeps any beans. Then ask for a show of hands: who gave more to their own mark?
+      Count the totals on the board. Only then explain that the marks meant nothing.
+    keyPrompts:
+      - You will never meet either person. Why did you give more to one of them?
+      - How long did it take for a dot to feel like one of us?
+    watchOuts:
+      - Most learners split evenly and the bias does not show; say that this happens, and that in the original experiments the tilt was small but appeared almost every time, then ask whether anyone felt even a small pull.
+      - Dots and stripes start teasing each other; let it run for a moment, because it shows the point, then stop it and name what just happened.
+    adaptation: >-
+      With fewer than eight learners, or no beans, describe the experiment and ask learners to predict
+      the result before you tell them.
+  - title: Read one idea card and test it
+    duration: 20-25 min
+    guidance: |
+      Explain that the dots and stripes experiment comes from a psychologist called Henri Tajfel, and
+      that scientists have tried to explain why we sort people so fast. Give each group one of the six
+      idea cards. Groups read the card, then answer its test question using their stereotype list and
+      their own experience. Each group prepares a two-minute teach-back: the idea in their own words, one
+      example from the list or from life, and what it could help someone do.
+    keyPrompts:
+      - Which line on your stereotype list could this idea explain?
+      - Have you seen this happen? Where, and to whom?
+      - Does the idea fit your experience, or does your experience push back on it?
+    watchOuts:
+      - The group copies the card out as its teach-back; ask them to close the card and tell you the idea in one sentence, then build the teach-back from that.
+      - A group uses a group in the room, or one in local tension, as its example; ask them to use the football teams, two villages or young and old instead.
+  - title: Teach the ideas to each other
+    duration: 20-25 min
+    guidance: |
+      Each group teaches its idea in two minutes. After each one, ask the room one question: where
+      have you seen this? Take two answers, then move on. On the board, keep a short list with the name
+      of each idea and the example that landed best. When the oxytocin and mirror neuron groups teach,
+      ask them to say what scientists are still arguing about, as the card does.
+    keyPrompts:
+      - Where have you seen this idea at work?
+      - Which of these ideas explains what happened with the dots and stripes?
+      - Which two ideas fit together?
+    watchOuts:
+      - Learners treat an idea as an excuse ("it is just the brain, so we cannot help it"); point to the contact card and the reward card, which show that the same brain also learns to trust and enjoys working together.
+      - One group's example names a real local group in a way that blames it; thank them, and reword it on the board as an invented example with the same shape.
+  - title: Decide which idea is most useful to you
+    duration: 10-15 min
+    guidance: |
+      Each learner chooses the idea they think is most useful for building a better relationship with
+      someone whose beliefs or background differ from theirs. They write, draw or say to a partner one
+      sentence: "The most useful idea for me is ... because ... . Next time I meet someone different
+      from me, I will ...". Collect a few aloud. Tell learners to keep the sentence, because the
+      listening and disagreement activities that follow will test it.
+    keyPrompts:
+      - Which idea changes something you will actually do?
+      - What exactly will you do differently, and with whom?
+    watchOuts:
+      - Sentences stay general ("I will be open-minded"); ask what they would do in the first minute of meeting someone new, and write that.
+      - A learner says none of the ideas are useful; ask which one they disagree with most and why, and accept a sentence about that.
+closing: >-
+  Say what the session showed: sorting people into us and them happens fast and on almost nothing,
+  even on a dot or a stripe. The same brain that sorts also responds to cooperation, and contact under
+  the right conditions can change what people think of each other. Ask learners to notice, before the
+  next session, one moment when they sorted someone quickly, and to keep their sentence for the
+  listening activity that comes next.
+learnerContent: |
+  **Why we sort people.** Six ideas from scientists who study the brain and how people behave in
+  groups. Read your card, then answer its test question with your group.
+
+  **Card 1. Us and them (in-group bias)**
+  In the 1970s, the psychologist Henri Tajfel put people into groups using things that meant almost
+  nothing, such as which of two paintings they preferred. People still gave more to their own group,
+  even when they would never meet anyone in it. This is called in-group bias: we favour "us" very
+  quickly, on very little.
+  *Test it:* Find a line on your stereotype list that makes "us" look better than "them". Who wrote
+  the list, and which group were they in?
+
+  **Card 2. Their character, my situation (attribution)**
+  When we make a mistake, we usually explain it by the situation: "I was late because the road was
+  blocked." When someone else makes a mistake, we often explain it by their character: "They were late
+  because they are lazy." Psychologists call this attribution. Research suggests we do it even more
+  with people from another group.
+  *Test it:* Find a line on your list that describes a group's character. What situation could explain
+  the same behaviour?
+
+  **Card 3. Feeling what others feel (mirror neurons and empathy)**
+  In the 1990s, scientists in Italy found brain cells in monkeys that fired both when a monkey
+  picked something up and when it watched another monkey do it. They called them mirror neurons.
+  Many scientists think something similar helps people feel what others feel. Others think the idea has
+  been made to sound bigger than the evidence. Studies of empathy also suggest our brains often respond
+  less to the pain of people we see as "them".
+  *Test it:* Have you felt someone else's pain or joy as if it were yours? Was it easier with someone
+  close to you than with a stranger?
+
+  **Card 4. The trust chemical, and its other side (oxytocin)**
+  Oxytocin is a chemical the body makes, for example when people hug or care for a baby. In one 2005
+  study, people given oxytocin trusted strangers more in a money game. Later attempts to repeat it
+  often found a much smaller effect or none, and other studies suggest oxytocin can also make people
+  favour their own group more.
+  Scientists are still arguing about it.
+  *Test it:* If the same chemical makes us trust "us" more, what would it take to bring "them" into
+  "us"?
+
+  **Card 5. Cooperation feels good (the reward of working together)**
+  In a 2002 study, scientists scanned people's brains while they played a game where they could work
+  together or against each other. When both players cooperated, the parts of the brain linked to reward
+  and pleasure were more active. Working together is not only useful; it can feel good.
+  *Test it:* Think of a time you worked well with someone you did not expect to get on with. How did it
+  feel?
+
+  **Card 6. Meeting changes minds, under the right conditions (the contact hypothesis)**
+  In 1954 the psychologist Gordon Allport suggested that meeting people from another group can reduce
+  prejudice, but only under certain conditions: people meet as equals, work towards a shared goal,
+  cooperate rather than compete, and leaders, laws or the people around them support it. A large
+  review of more than 500 studies in 2006 found that contact usually does reduce prejudice, and that it
+  works best when these conditions are met.
+  *Test it:* Find a line on your list. What kind of meeting would change it, and what kind would make
+  it worse?
+
+  **Your teach-back (2 minutes)**
+  1. The idea in one sentence, in your own words.
+  2. One example, from your list or from life. Use invented groups or groups nobody here belongs to.
+  3. What the idea could help someone do.
+
+  **Your sentence**
+  The most useful idea for me is ... because ... . Next time I meet someone different from me, I will ... .
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Learners see that the quick sorting they do is a habit of the brain they can notice and act
+    against, rather than a fact about the people they sort, and they choose one thing they will do
+    differently when they next meet someone different from them.
+principlesForegrounded: [authentic-challenges, safe-spaces]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Every idea is tested against the stereotype list the group itself wrote and against learners'
+      own experience, so the science explains something real in the room rather than something in a
+      textbook.
+  - principle: safe-spaces
+    how: >-
+      Examples use invented groups or groups nobody present belongs to, and learners may draw on their
+      own experience of being "them" but are never asked to.
+competencyCodes: [FUS2, FUS1, AUS2]
+competencyDevelopment:
+  - code: FUS2
+    how: >-
+      The attribution and empathy cards ask learners to explain another group's behaviour by its
+      situation and to notice when they feel less for "them", which is the start of taking another
+      person's perspective.
+  - code: FUS1
+    how: >-
+      Testing the cards against their own stereotype list and their own bean piles shows learners how
+      their own group membership shapes what they think of others.
+  - code: AUS2
+    how: >-
+      The contact card and the closing sentence ask learners what conditions help people of different
+      beliefs and backgrounds understand each other, and what they will do to create them.
+objectiveIds: [living-peacefully--o2]
+objectiveRoles:
+  - objectiveId: living-peacefully--o2
+    how: >-
+      Comes after Busting stereotypes and before What were you like at fifteen. Learners use social
+      neuroscience (mirror neurons, oxytocin, the reward of cooperation) and social and cognitive
+      psychology (in-group bias, attribution, contact) to explain the assumptions they have just seen in
+      their own lists, and say how the ideas could help them build relationships across difference. The
+      sentence from the last step is carried into the listening and disagreement activities.
+relatedSlugs: [ypar-busting-stereotypes, ypar-stereotype-threat, ypar-what-were-you-like-at-fifteen, lp-disagreeing-well-nvc-role-plays, lp-what-works-constructive-dialogue, el-empathy-and-perspective-taking]
+sourceRefs:
+  - "Living Peacefully Course Guide - 2025 Onwards (objective 2 concepts: mirror neurons and empathy, oxytocin and trust, the reward response to cooperation, in-group/out-group bias, attribution theory, the contact hypothesis)"
+  - "Written by Amala, December 2026, to fill a gap in the Living Peacefully activity sequence"
+provenanceNote: >-
+  The course guide names the social neuroscience and psychology concepts but gives no activity that
+  uses them. Written by Amala in December 2026. The idea cards summarise well-known research in
+  Amala's own words (Tajfel's minimal group studies, attribution research, mirror neuron research,
+  oxytocin and trust studies from 2005 onwards, a 2002 brain-imaging study of cooperation, Allport's
+  contact hypothesis and a 2006 review of contact research); no published text is reproduced. The
+  research claims were fact-checked on 2 December 2026 against the original papers and later reviews
+  (Tajfel 1970 and 1971; Rilling and colleagues 2002; Kosfeld and colleagues 2005 and Nave, Camerer and
+  McCullough 2015; Pettigrew and Tropp 2006). The dots and stripes opening is a simplified classroom
+  version of the minimal group method.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from the 2025 course guide. The research is described in Amala's own words; methods and findings are not reached by copyright."

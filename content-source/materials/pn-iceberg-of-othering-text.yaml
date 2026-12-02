@@ -1,0 +1,159 @@
+id: pn-iceberg-of-othering-text
+slug: pn-iceberg-of-othering-text
+access: public
+type: resource
+title: "Iceberg text: an invented news item that others a group"
+summary: >-
+  A short invented news item about an invented group, written to use the common techniques of
+  othering, with guiding questions for each band of the iceberg and one worked row.
+facilitationContext: [group, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the news item aloud once, then hand it out or write the key sentences on a
+      board. Groups find the techniques above the waterline and use the guiding questions to dig below
+      it. Nothing here needs a device.
+  - context: independent
+    how: >-
+      A learner reads the item and fills an iceberg using the guiding questions, aiming for at least
+      three hidden attitudes. The worked row shows what one finished link looks like.
+educatorContent: |
+  This is a ready-made text for [The iceberg of othering](/materials/pn-iceberg-of-othering). It is
+  invented on purpose. The town and the group do not exist, so no learner is being written about, and
+  the group is not a displaced or migrant group. That lets learners take the techniques apart without
+  anyone in the room being the target. Once they can do it here, move them to a real text: the
+  [Nacirema reading](/materials/pn-body-ritual-among-the-nacirema), or a news item or advert you have
+  chosen. You can also write your own invented item with the same techniques.
+
+  Tell learners plainly that the item is invented, and that it was written to be unfair.
+
+  ## The news item (read aloud or hand out)
+
+  > **TOWN FEARS GROW OVER FERRANI CAMP**
+  >
+  > Residents of Lowfield say they no longer feel safe walking near the eastern fields, where the
+  > Ferrani have once again put up their tents. "You never know what they are planning," said one
+  > shopkeeper.
+  >
+  > The Ferrani, who keep goats and move with the seasons, have always lived differently from ordinary
+  > families. Their animals wander onto the road, and on a warm day the smell carries into town. Some
+  > parents now keep their children indoors.
+  >
+  > A council member said the town must "protect our way of life", and asked how long Lowfield can be
+  > expected to put up with them. Last year a bicycle went missing near the camp.
+  >
+  > Nobody from the Ferrani community was available to comment.
+
+  ## What is in it (for you, not to hand out first)
+
+  - **One group, all the same:** "the Ferrani", "they", "them", never a single named person.
+  - **Us and them:** "ordinary families", "our way of life", set against the Ferrani.
+  - **Threat without evidence:** "you never know what they are planning"; children kept indoors.
+  - **A link that is implied, not shown:** a bicycle went missing "near the camp".
+  - **Disgust:** the animals and the smell.
+  - **Repetition as a problem:** "once again"; "put up with them".
+  - **Unnamed sources:** "one shopkeeper", "a council member".
+  - **The missing voice:** nobody from the Ferrani "was available". Did anyone ask?
+
+  ## Guiding questions
+
+  **Above the waterline (what you can see)**
+
+  - Which words make the group sound like one thing, all the same?
+  - Which words make them sound dirty, dangerous or strange?
+  - What is said without any evidence?
+  - Whose voices are in the text, and whose voice is missing?
+
+  **Below the waterline (what you cannot see)**
+
+  - What would a reader have to believe for this to sound fair?
+  - What does the writer think "ordinary" means?
+  - Who does the writer think "we" are?
+  - Who gains if readers believe this?
+
+  ## One worked row (model it aloud)
+
+  | Above the waterline | Below the waterline |
+  | --- | --- |
+  | "Last year a bicycle went missing near the camp." | "They are probably thieves." "Anything bad that happens near them is their fault." |
+
+  ## If you have time: rewrite one sentence
+
+  Ask each group to rewrite one sentence so it is fair: named people, evidence, and a Ferrani voice.
+  For example: "Amira Tesh, who has brought her family's goats to the eastern fields every spring for
+  twenty years, said the herd is kept away from the road."
+learnerContent: |
+  **This news item is invented, and it was written to be unfair.** Lowfield and the Ferrani do not
+  exist.
+
+  > **TOWN FEARS GROW OVER FERRANI CAMP**
+  >
+  > Residents of Lowfield say they no longer feel safe walking near the eastern fields, where the
+  > Ferrani have once again put up their tents. "You never know what they are planning," said one
+  > shopkeeper.
+  >
+  > The Ferrani, who keep goats and move with the seasons, have always lived differently from ordinary
+  > families. Their animals wander onto the road, and on a warm day the smell carries into town. Some
+  > parents now keep their children indoors.
+  >
+  > A council member said the town must "protect our way of life", and asked how long Lowfield can be
+  > expected to put up with them. Last year a bicycle went missing near the camp.
+  >
+  > Nobody from the Ferrani community was available to comment.
+
+  **Above the water:** which exact words make the Ferrani seem all the same, dangerous or strange?
+  What is said without evidence? Whose voice is missing?
+
+  **Below the water:** for each one, what would a reader have to believe for it to sound fair?
+
+  **Example:** "A bicycle went missing near the camp" sits above the water. Below it: "They are
+  probably thieves."
+facilitationNotes: |
+  This page exists so the iceberg activity has a text ready that needs no device and targets no group in
+  the room. The one thing to get right: say clearly that the item is invented and was written to be
+  unfair, so no learner takes it as news. Use it to learn the method, then apply the method to a real
+  text, because that is where the activity's point lands.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Practising on a text where the techniques are packed close together gives learners a method they
+    can then turn on real news about real groups, and later use to show others how a harmful story
+    works.
+principlesForegrounded: [safe-spaces, feedback-and-data]
+principleAlignment:
+  - principle: safe-spaces
+    how: >-
+      The group being othered is invented and is not a displaced or migrant group, so learners can name
+      unfair techniques without any of them being the subject of the text.
+  - principle: feedback-and-data
+    how: >-
+      The guiding questions and worked row tie every hidden attitude to an exact phrase in the text, so
+      groups can check each other's icebergs against the words on the page.
+competencyCodes: [AUS1, FUS2]
+competencyDevelopment:
+  - code: AUS1
+    how: >-
+      Finding the beliefs a text depends on, then rewriting a sentence fairly, is practice at
+      understanding a social problem at its root and responding to it.
+  - code: FUS2
+    how: >-
+      Asking what a reader would have to believe for the item to sound fair is practice at
+      understanding what drives other people's judgements of a group.
+objectiveIds: [powerful-narratives--o1]
+objectiveRoles:
+  - objectiveId: powerful-narratives--o1
+    how: >-
+      Supplies the text for the iceberg of othering: an invented news item written with common othering techniques, with guiding questions for each band and one worked row, so learners can analyse othering without a real group being targeted.
+relatedSlugs: [pn-iceberg-of-othering, pn-body-ritual-among-the-nacirema, pn-stereotypes-concept-map]
+sourceRefs: ["Amala Course Planner - Powerful Narratives - 2025 (Week 4: Iceberg Models / Othering)"]
+provenanceNote: >-
+  Written for this site so the iceberg activity's "short text or clip that others a group" is supplied
+  rather than left to the educator. The course planner used the Nacirema reading and a Guardian article
+  on othering, both linked from the activities; this invented item adds a short, no-device text that
+  targets no real group. The town, the group and the news item are Amala's own invention.
+rights:
+  status: amala-own
+  basis: >-
+    The news item, guiding questions and worked row are Amala's own writing. The group and town are
+    fictional.

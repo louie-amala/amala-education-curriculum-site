@@ -1,0 +1,242 @@
+id: rp-meet-our-challenge
+slug: rp-meet-our-challenge
+access: public
+type: activity
+title: "Meet our challenge: a shared working definition"
+summary: >-
+  The cohort meets its shared challenge through a short before-and-now story, says what it notices and
+  wonders, sorts what the challenge is and is not, and agrees a working definition to keep.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The point is one definition the whole cohort shares, so the sorting and the final
+      wording happen together, even if pairs do the noticing and wondering first. Keep the agreed
+      definition on the wall for the rest of the course.
+  - context: one-to-one-mentoring
+    how: >-
+      Works, with one change: the definition is agreed between the learner and the mentor, and then
+      checked against the cohort's version if there is one. If the learner is the only one researching,
+      the mentor reads the story, plays the second voice in the is and is not sort, and pushes on
+      anything vague.
+  - context: independent
+    how: >-
+      A weak fit. A learner can read the story, fill in the is and is not table and write a draft
+      definition alone, using the worked example. What is lost is the argument over borderline cards,
+      which is where a definition gets sharp. Ask them to show their draft to two other people and
+      change one thing after hearing them.
+duration: "70-90 min facilitated, plus about 30 min independent time to ask one person at home what they think the challenge is"
+grouping: Whole group, then pairs, then whole group
+whatLearnersDo:
+  - Hear a short story of the challenge, before and now, and say what you notice.
+  - In pairs, say one thing you wonder about the challenge, and add it to the wonder wall.
+  - Sort cards into "this is part of our challenge" and "this is not".
+  - Agree, as a cohort, a working definition of the challenge in one or two sentences.
+  - Write the definition in your notebook and say, in your own words, why it matters.
+materialsAndPreparation:
+  - "One before-and-now story for the cohort's shared challenge. Three ready-made ones are in the learner content: rubbish in our neighbourhood, bare hills and trees, and water we can safely drink. All three are invented. If your challenge is different, write one with the same shape: a place learners know, how it was before, how it is now, one hopeful sign, five to eight sentences. A picture or a drawing of before and now works as well as the story."
+  - "The is and is not cards for your challenge, written on paper slips or read aloud. Sets for the three ready-made challenges are in the learner content. In each set, cards 1, 3, 5 and 7 are clearly part of the challenge, cards 2 and 6 are clearly not, and cards 4 and 8 are borderline, for the cohort to decide. For another challenge, write eight cards with the same mix."
+  - "A wall or floor space with two sides labelled \"part of our challenge\" and \"not our challenge\", and a third space for the wonder wall. Chalk on a floor works."
+  - "The worked example of a working definition in the learner content, for step 4."
+  - "Sensitivity: most challenges a cohort chooses touch real losses. Rubbish touches illness, bare hills touch landslides and lost shelters, water touches sickness in children. Some learners will have lived exactly what the story describes. No learner has to speak from their own life, and every prompt can be answered about what people in general notice. Have your setting's referral route to hand before you start."
+facilitationNotes: >-
+  The one thing to get right is that the definition belongs to the cohort and is written down. A
+  definition that stays in the facilitator's head, or that each group words differently, means groups
+  later research slightly different problems and cannot pool their evidence. Start from the story, not
+  from a definition, and let learners react before you frame anything. Keep the tone curious and
+  hopeful: every ready-made story ends with someone already acting. The definition is a working one;
+  say that it can change once evidence comes in. Short of time: skip the wonder wall, use six cards
+  instead of eight, and write the definition from the worked example's frame (about 45 minutes).
+steps:
+  - title: Tell the story of the challenge, before and now
+    duration: 10-15 min
+    guidance: |
+      Read the before-and-now story for your challenge slowly, or tell it in your own words, or show a
+      picture of before and now. Say that the story is invented but the kind of place is real. Then
+      stop and let learners react before you explain anything. Ask what they noticed, and accept every
+      answer without correcting. Write a few words from what they say on the board, because some of
+      them will end up in the definition.
+    keyPrompts:
+      - What did you notice in the story?
+      - What has changed between before and now?
+      - Is there a place near here that looks like this?
+    watchOuts:
+      - A learner starts to describe a personal loss linked to the challenge; thank them, do not ask for more, and steer the room back to what people in general notice. Check in with them privately afterwards.
+      - You start teaching facts about the challenge straight away; hold them back, because this step is for learners' own first view and the facts come later in the course.
+  - title: Say what you wonder
+    duration: 10-15 min
+    guidance: |
+      In pairs, each learner says one thing they wonder about the challenge, starting "I wonder why",
+      "I wonder who" or "I wonder what would happen if". Pairs write or draw their wonderings on slips
+      and put them on the wonder wall. Read several aloud. Do not answer any of them. Say that these
+      are the first seeds of the research, and that the wall stays up.
+    keyPrompts:
+      - What do you wonder about this challenge?
+      - Who do you wonder about, the people most affected or the people who could change it?
+    watchOuts:
+      - Wonderings are all "why is it bad"; ask for one that starts "I wonder who" or "I wonder what is already working", so the wall has range.
+      - A pair writes nothing because they cannot write easily; a drawing or a spoken wondering you write for them counts the same.
+    adaptation: >-
+      No paper: learners say their wondering aloud and you write the key word on the board.
+  - title: Sort what the challenge is and is not
+    duration: 15-20 min
+    guidance: |
+      Read the is and is not cards one at a time. For each, learners point to or walk to "part of our
+      challenge" or "not our challenge", and one or two say why. Place the card where most of the room
+      points. Leave the borderline cards in the middle until the end, then decide them together. The
+      borderline cards are where learners find out where the edges of the challenge are.
+    keyPrompts:
+      - Is this part of our challenge, or a different challenge? Why?
+      - Would we be able to find out about this in the time we have?
+      - What would we have to leave out to keep the challenge a size we can investigate?
+    watchOuts:
+      - Everything goes on the "part of our challenge" side, so the challenge becomes everything; ask which cards the cohort could actually find out about in the course, and move the rest.
+      - Two confident learners decide every card; ask for a show of hands first, then ask someone from the smaller side to explain.
+  - title: Agree a working definition
+    duration: 15-20 min
+    guidance: |
+      Show the worked example definition and its frame: what the challenge is, where, who it affects,
+      and what it does not include. In pairs, learners draft one sentence for each part using the
+      cards on the wall. Gather drafts, then write one cohort definition on the board, taking the
+      clearest words from different pairs. Read it aloud and ask if anyone cannot live with it.
+    keyPrompts:
+      - Where does this challenge happen, and who does it affect most?
+      - What are we deliberately leaving out?
+      - Can anyone not live with this wording? What would you change?
+    watchOuts:
+      - The definition turns into a solution ("our challenge is that we need more bins"); point out that it names an answer, and ask what problem the bins would solve.
+      - The definition copies the worked example word for word; ask which word from their own wall should replace one of its words.
+  - title: Keep it and say why it matters
+    duration: 10 min
+    guidance: |
+      Every learner copies the definition into their notebook, or draws a picture of it with a few key
+      words. Ask two or three learners to say, in their own words, why this challenge is worth
+      finding out about. Say that the definition is a working one: it can change if evidence shows it
+      is wrong. Set the independent task.
+    keyPrompts:
+      - In your own words, why is this challenge worth finding out about?
+      - What would make us change this definition later?
+    watchOuts:
+      - Learners treat the definition as fixed for ever; say that researchers change definitions when evidence pushes back, and that changing it later would be a good sign.
+closing: >-
+  Read the definition aloud one more time and point to the wonder wall. Say that the cohort now shares
+  one picture of the challenge, which means everyone's evidence will fit together later. Before the
+  next session, each learner asks one person at home or nearby what they think the challenge is, and
+  notes one thing that person said that the definition leaves out.
+learnerContent: |
+  **Three before-and-now stories.** All three are invented. Your facilitator will read the one for
+  your challenge.
+
+  **Rubbish in our neighbourhood.** When the families first came to this area, the main path was
+  just earth and grass. People carried what little rubbish they had to a pit at the edge. Now there
+  are many more families and many more plastic bags and bottles. Piles grow beside the path, and in
+  the rains the drains block and water stands for days. Children play near the piles. Last month a
+  group of neighbours started clearing one corner every Friday.
+
+  **Bare hills and trees.** The older people say the hills around here were once covered in trees,
+  with shade even at midday. Many trees were cut for building and for cooking fuel. Now many slopes
+  are bare. In heavy rain, soil slides down onto the paths, and in the hot season the bare ground is
+  very hot. In some places, young trees and grass have been planted, and those slopes are starting to
+  turn green again.
+
+  **Water we can safely drink.** A few years ago, most families collected water from one well. Now
+  there are taps in some blocks, a water truck in others, and some families still use the old well.
+  Water is carried home and kept in containers for days. Every year, some children get sick with
+  stomach illness, more in some months than others. A health volunteer has started visiting homes to
+  talk about storing water.
+
+  **Is and is not cards**
+
+  | | Rubbish | Bare hills and trees | Safe drinking water |
+  |---|---|---|---|
+  | 1 | Where rubbish piles up | Which slopes have no trees | Where families collect water |
+  | 2 | The price of food | The weather in other countries | Medicine for every illness |
+  | 3 | Why people do or do not use the bins | Why trees were cut | How water is stored at home |
+  | 4 | Rubbish at the market | Fuel for cooking | Washing hands |
+  | 5 | Blocked drains in the rains | Soil sliding in heavy rain | How often children get sick from water |
+  | 6 | How factories make plastic | How to build a house | How the water company is run nationally |
+  | 7 | Who clears rubbish now | Who is planting trees now | Who is already helping families |
+  | 8 | Smoke from burning rubbish | Heat in shelters | Water for washing clothes |
+
+  **A worked example (invented): a cohort's working definition for rubbish**
+
+  - **What it is:** Rubbish that piles up in the open instead of going to bins or pits.
+  - **Where:** Along the main path and the drains in our area.
+  - **Who it affects most:** Families living near the piles, and children who play there.
+  - **What we are leaving out:** Rubbish at the market, and how plastic is made.
+
+  In one sentence: "Our challenge is rubbish that piles up in the open along the main path and drains
+  in our area, and how it affects the families and children who live nearest."
+
+  **Our working definition**
+
+  | | |
+  |---|---|
+  | What our challenge is | |
+  | Where it happens | |
+  | Who it affects most | |
+  | What we are leaving out | |
+  | Our definition in one sentence | |
+
+  **Why it matters to me** (one sentence, or a drawing): .......................................
+
+  **Before the next session:** ask one person at home or nearby, "What do you think the problem with
+  ...... is?" Write down one thing they said that our definition leaves out.
+
+  You do not have to talk about your own life in this activity. Saying what people in general notice
+  is enough.
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners decide together where the edges of their community's challenge are, rather than receiving
+    a definition from outside, so the investigation that follows starts from a problem they have named
+    and agreed.
+principlesForegrounded: [authentic-challenges, builds-on-identities, safe-spaces]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      The story is set in the kind of place learners live, and the definition names where the
+      challenge happens and who it affects, so the cohort is investigating a real local problem rather
+      than a topic.
+  - principle: builds-on-identities
+    how: >-
+      Learners react to the story and wonder before any outside input, and words from their own
+      reactions go into the definition, so it is built from what they already notice.
+  - principle: safe-spaces
+    how: >-
+      The stories are invented, every prompt can be answered about people in general, and the
+      facilitator has a referral route to hand in case the challenge touches a learner's own loss.
+competencyCodes: [FSI1, FPS3]
+competencyDevelopment:
+  - code: FSI1
+    how: >-
+      Sorting what is and is not part of the challenge, and writing what the cohort is leaving out, is
+      the first scoping move of an investigation: deciding what the research is about before deciding
+      what to ask.
+  - code: FPS3
+    how: >-
+      The cards make learners separate the challenge from neighbouring problems and name who it affects
+      most, which begins to show the people and conditions connected to it.
+objectiveIds: [research-project--o1]
+objectiveRoles:
+  - objectiveId: research-project--o1
+    how: >-
+      Gives the cohort its shared working definition of the challenge, after learners have surfaced
+      their own concerns (web of concerns, four corners, who is my community) and before the background
+      input and the what we already know audit. The written definition is what every group researches
+      from.
+relatedSlugs: [rp-what-we-already-know, rp-choosing-a-research-question, rp-research-worked-example, ypar-web-of-concerns, ypar-four-corners, ypar-who-is-my-community, dc-intro-mental-health]
+sourceRefs:
+  - "Research Project course guide (objective 1 'supported to' line: develop a shared, working definition of the challenge the cohort is investigating)"
+  - "Amala's Cox's Bazar edition activity 'Meet our challenge' (the before-and-now opening), generalised for any shared challenge"
+  - "Written by Amala, December 2026, to fill a gap in the Research Project activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Research Project activity sequence. The
+  general course had a definition activity only for a mental health challenge. The before-and-now
+  opening comes from Amala's own Cox's Bazar edition; the three stories, the is and is not cards and
+  the worked example definition are invented, and the rubbish example matches the worked example
+  project already in the bank.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It generalises Amala's own Cox's Bazar activity; the stories, cards and worked example are invented."

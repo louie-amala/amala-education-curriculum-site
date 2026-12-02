@@ -1,0 +1,214 @@
+id: pb-escalation-stage-sort
+slug: pb-escalation-stage-sort
+access: public
+type: activity
+title: "How conflicts escalate: meeting Glasl's nine stages"
+summary: >-
+  Learners meet Glasl's nine stages of escalation, sort eighteen behaviour cards from one invented
+  conflict onto the staircase, and practise telling neighbouring stages apart.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Pairs sort the cards, then pairs disagree with each other, and the disagreements
+      about neighbouring stages are where learners learn the model. Keep the staircase visible all
+      session.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The learner sorts the cards aloud and the mentor takes the other side on every
+      close placement, asking why not the stage above or below. It is quicker than in a group, so
+      spend the saved time on the storyboard question in step 5.
+  - context: independent
+    how: >-
+      A learner or pair can sort the cards alone with the stage list and the key. What is lost is the
+      argument, so ask them to write one sentence for each card saying what behaviour put it there,
+      and to check against the key only after all eighteen are placed.
+duration: 70-85 min facilitated
+grouping: Pairs, then fours, then whole group
+whatLearnersDo:
+  - Meet the nine stages and the three groups they fall into.
+  - In pairs, sort eighteen behaviour cards from the Tamsa market conflict onto the staircase.
+  - Argue the close calls between neighbouring stages with another pair.
+  - Notice when two sides, or one person and their group, are at different stages.
+  - Say what could have stopped the conflict at each big step down.
+materialsAndPreparation:
+  - "[Glasl's nine stages of conflict escalation](/materials/glasls-conflict-escalation): read the tool page before the session, and have its Swisspeace link open for Glasl's own description of each stage. Write the nine stage names on the board as a downward staircase, or use the tool's nine stages reference card. Do not write your own summaries of the stages on the board; teach from the source, as the tool page asks."
+  - "The eighteen behaviour cards in the learner content, one set per pair. Copy them onto slips, or number them on the board and have pairs write the letters onto a staircase drawn in a notebook. No printing is needed."
+  - "The Tamsa case from [Meeting the analysis tools, one at a time](/materials/pb-meeting-the-analysis-tools). Learners who met it will recognise the cards; if your group did not, read the case aloud first (5 minutes)."
+  - "Suggested placements, for you only. Stage 1: C, L. Stage 2: F, J. Stage 3: A, N. Stage 4: G, P. Stage 5: D, K. Stage 6: H, M. Stage 7: B, Q. Stage 8: I, O. Stage 9: E, R. A pair that can defend a neighbouring stage from the behaviour on the card is right too."
+  - "Sensitivity: the later cards describe burning, beating and threats in an invented town. Some learners will recognise the descent from their own lives. Nobody is asked to stage a conflict they lived through, and anyone can step out without explaining."
+facilitationNotes: >-
+  The one thing to get right is that a stage is a change in behaviour, not a level of anger. Learners
+  first sort by how bad a card sounds; push them to name what people are now doing that they were not
+  doing before. Spend most of the time on neighbouring stages, because [Staging five
+  conflicts](/materials/pb-escalation-case-studies) depends on learners already telling them apart.
+  Cards 8 and 9 go beyond what happened in the case on purpose: they show how much further Tamsa
+  could still fall. Short of time: drop step 4 and sort twelve cards instead of eighteen, keeping
+  both cards for stages 2, 3, 4, 5, 6 and 7 (about 50 minutes).
+steps:
+  - title: Meet the staircase
+    duration: 15 min
+    guidance: |
+      Show the nine stage names as a staircase going down. Read Glasl's description of each stage
+      from the source linked on [Glasl's nine stages of conflict escalation](/materials/glasls-conflict-escalation),
+      or have pairs read three stages each and report back. Then point out the three groups: in the
+      first three stages people still think they can sort it out; in the middle three they try to
+      win; in the last three they try to harm. Mark stage 7 as the point where the other side stops
+      being seen as people.
+    keyPrompts:
+      - What is the first stage where people stop talking and start acting?
+      - What changes at stage 7 that had not changed at stage 6?
+    watchOuts:
+      - Learners copy the stage names and stop listening to the descriptions; ask a pair to explain one stage in their own words before moving on.
+      - A learner asks which side is right; say the staircase shows how a conflict moves, not who is right, and that a side defending itself can be on the same stage as the side attacking.
+  - title: Sort the Tamsa cards onto the staircase
+    duration: 20-25 min
+    guidance: |
+      Pairs take the eighteen cards and place each on a stage. Two cards belong to each stage, but
+      do not tell them which. For every card they write, or say, the behaviour that put it there.
+      Circulate and ask, every time, why not the stage above or the stage below. Say that some cards
+      go further than the case did; those show where Tamsa could still go.
+    keyPrompts:
+      - What are people doing on this card that they were not doing on the stage above?
+      - Why is this not one stage further down?
+    watchOuts:
+      - Pairs sort by how violent the words sound; take one card, read it without the dramatic words, and ask what action is left.
+      - A pair finishes in five minutes; ask them to find the two cards they are least sure about and prepare to defend them.
+    adaptation: >-
+      Low literacy: read each card aloud as pairs place it, and let pairs point to a stage on a staircase drawn on the floor with chalk or string.
+  - title: Argue the close calls
+    duration: 15-20 min
+    guidance: |
+      Each pair joins another pair. They compare placements and find every card they placed
+      differently. For each one, both pairs say what behaviour on the card supports their stage, and
+      try to agree. Then bring three close calls to the whole group: cards J and A (stage 2 or 3?),
+      cards P and D (4 or 5?) and cards M and Q (6 or 7?). Read the suggested placement only after
+      the room has argued.
+    keyPrompts:
+      - What would have to change on this card to move it one stage down?
+      - Which word on the card tells you the stage?
+    watchOuts:
+      - Fours settle by voting; ask the pair that lost the vote for their best reason, and test it against the stage description.
+      - The room treats the suggested placements as the only answer; say that a pair who can defend a neighbouring stage from the card is also right.
+  - title: Notice different stages at once
+    duration: 10 min
+    guidance: |
+      Ask the room whether the stallholders and the riders were always on the same stage. Use cards
+      A and N: the committee acted without talking before the riders did. Then card R: one rider says
+      something the riders' association might not agree with. Say that the two sides are often at
+      different stages, and a person can be further down than their group. Ask where that gap could
+      give a peacebuilder an opening.
+    keyPrompts:
+      - Who went down a step first in Tamsa, and what did the other side do next?
+      - Could someone on one side still be at stage 2 while their group is at stage 5?
+    watchOuts:
+      - Learners decide the side that went first is the guilty one; bring it back to what the gap between the two sides makes possible.
+  - title: Find where it could have stopped
+    duration: 10-15 min
+    guidance: |
+      Pairs choose one place on the staircase, between stages 2 and 3, 4 and 5, or 6 and 7, and say
+      what someone in Tamsa could have done to stop the conflict going down that step, and who that
+      person could have been. Take one answer for each gap. Close by saying that each step down was
+      someone's decision, which means each step could have gone differently.
+    keyPrompts:
+      - Who in Tamsa could have stopped this step, and how?
+      - What would have worked at stage 2 that would not work at stage 7?
+    watchOuts:
+      - Answers are all "the police should arrest them"; ask what could have happened before anyone needed the police, and who else had a part.
+closing: >-
+  Say what the staircase adds to the analysis tools: not only why a conflict became violent, but how,
+  step by step, through choices people made. Tell learners that next they will stage five real
+  conflicts at very different sizes, and that the skill is the one they practised today: naming the
+  behaviour that puts a conflict on one stage and not the next.
+learnerContent: |
+  **The nine stages** (Glasl's names). Read the full description of each stage with your facilitator.
+
+  1. Hardening
+  2. Debate and polemics
+  3. Actions, not words
+  4. Images and coalitions
+  5. Loss of face
+  6. Strategies of threat
+  7. Limited destructive blows
+  8. Fragmentation
+  9. Together into the abyss
+
+  **The Tamsa cards.** These come from the invented case of the market lane in Tamsa. Some go further
+  than the case did. Place each one on a stage, and say what behaviour put it there.
+
+  - **A.** The market committee bans bikes from the lane without telling the riders. The riders find out when the police fine them.
+  - **B.** A rider's bike is burned at night. Some stallholders say he deserved it.
+  - **C.** Stallholders complain to each other every morning about the bikes, but still greet the riders, and expect it to sort itself out.
+  - **D.** At a wedding, a riders' leader tells everyone that one stallholder cheats customers with her scales, so the whole town will know what she is really like.
+  - **E.** Both sides say they will keep fighting even if the market closes for good and their own families go hungry.
+  - **F.** At every meeting, each side repeats its arguments more loudly and counts who won.
+  - **G.** Stallholders tell customers that hill people are thieves, and ask the town youth group to stand with them.
+  - **H.** The committee tells the riders' association: leave the lane by Friday, or every bike will be seized.
+  - **I.** A group sets out to break the riders' association: it threatens anyone who rides with it, and tells fuel sellers not to serve hill riders.
+  - **J.** At a public meeting, a stallholder says riders only care about money, and a rider shouts that the women want the whole lane for themselves. Neither listens to the other.
+  - **K.** Someone puts up a notice in the market saying the riders' association leader is a liar who takes bribes.
+  - **L.** A rider and a stallholder argue about a parked bike, then agree to talk about it next week.
+  - **M.** The riders announce that if one more rider is fined, no rider will carry any town person anywhere.
+  - **N.** The riders stop going to meetings and park in a row in the lane every morning anyway.
+  - **O.** Some riders plan to burn the committee's storehouse so the market cannot open at all.
+  - **P.** The riders ask the hill village elders and the bus drivers to back them, and start calling every stallholder "the committee's women".
+  - **Q.** Two stalls are overturned and the goods trampled.
+  - **R.** A rider says: "If we lose our living, the town loses its market too. I do not care what happens to us."
+
+  **For each card, ask:** what are people doing now that they were not doing on the stage above? Why
+  is it not one stage further down?
+
+  You can step out at any point without explaining.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Seeing that each step down the staircase was someone's choice gives learners a way to judge, in a
+    conflict near them, how far it has gone and where someone could still act.
+principlesForegrounded: [authentic-challenges, safe-spaces]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      The cards follow one conflict over a market lane, with the rumours, bans, threats and attacks
+      that mark real escalation, so learners practise on the shape of a conflict they may meet.
+  - principle: safe-spaces
+    how: >-
+      The conflict is invented and set nowhere real, nobody stages a conflict from their own life, and
+      learners can step out without explaining.
+competencyCodes: [FPS3, APS3, FUS2]
+competencyDevelopment:
+  - code: FPS3
+    how: >-
+      Learners justify each placement from the behaviour on the card, which is identifying what is
+      driving a conflict from evidence rather than from how it feels.
+  - code: APS3
+    how: >-
+      Sorting one conflict's events onto a nine-stage pattern, then arguing close calls, tests whether
+      the pattern fits and where it does not.
+  - code: FUS2
+    how: >-
+      Step 4 asks why one side went down a step before the other, and why one person can be further
+      down than their group, which is working out what drives other people's behaviour.
+objectiveIds: [peacebuilding--o1]
+objectiveRoles:
+  - objectiveId: peacebuilding--o1
+    how: >-
+      Comes after learners meet the needs-fears map, problem tree and systems map, and before they
+      stage five conflicts at different scales. It teaches Glasl's nine stages on the invented Tamsa
+      case and practises telling neighbouring stages apart, which the staging exercise assumes.
+relatedSlugs: [glasls-conflict-escalation, pb-escalation-case-studies, pb-meeting-the-analysis-tools, pb-defining-conflict, galtungs-violence-triangle]
+sourceRefs:
+  - "Amala Changemaker Course Planner - Peacebuilding in Your Community - 2025, Week 3 Activity 2.2 (Glasl's model)"
+  - "Written by Amala, December 2026, to fill a gap in the Peacebuilding activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Peacebuilding activity sequence: the staging
+  exercise assumed learners could already tell neighbouring stages apart, but nothing taught them.
+  The model is Friedrich Glasl's and is taught from the source the tool page links to. The Tamsa
+  cards and suggested placements are Amala's own and invented.
+rights:
+  status: amala-own
+  basis: >-
+    Written by Amala in December 2026. The nine stage names are Glasl's and are credited; his stage
+    descriptions are not reproduced, and facilitators are sent to the Swisspeace source as the tool
+    page directs. The behaviour cards are Amala's own invented text.
+  note: "Do not add Glasl's stage descriptions to this page; keep pointing at the source."

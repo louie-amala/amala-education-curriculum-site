@@ -1,0 +1,237 @@
+id: rp-go-and-gather
+slug: rp-go-and-gather
+access: public
+type: activity
+title: "Go and gather: running and recording the fieldwork"
+summary: >-
+  Learners set up a simple data sheet, rehearse their interview or survey with the consent script,
+  carry out their planned primary research between sessions, and record every response against the
+  question it answers.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, across two sessions with fieldwork in between. Learners rehearse in threes and
+      gather in pairs or small groups, and the second session's check-in is where stuck pairs get help
+      and the cohort sees its data growing.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The mentor plays the respondent in the rehearsal, including one who says no, and
+      checks the learner's safety plan more closely than a group can. What is lost is a partner in the
+      field, so agree who the learner will gather with, or limit them to people in their own home and
+      close network.
+  - context: independent
+    how: >-
+      Gathering is already done between sessions, so the fieldwork itself suits learner-led work. The
+      rehearsal and the safety check do not: a learner must not go out without someone having checked
+      who they will ask and where. If no educator is available, a learner rehearses with a trusted
+      adult and shows them the safety plan before starting.
+duration: "90-110 min facilitated across two sessions, plus 2-4 hours independent time for fieldwork"
+grouping: Threes for the rehearsal; pairs or small groups for fieldwork; whole group for the check-in
+whatLearnersDo:
+  - Set up a data sheet with a column for each sub-question in your plan.
+  - Rehearse your interview or survey in threes, with the consent script, including someone who says no.
+  - Check your safety plan - who you will ask, where, with whom, and who knows where you are.
+  - Carry out your interviews, survey or observation between sessions, recording each response straight away.
+  - Bring your data sheet back, share what happened, and count what you have against each sub-question.
+materialsAndPreparation:
+  - "Each group's research plan from [Planning your research](/materials/rp-planning-your-research), showing the sub-questions, methods and people."
+  - "Each group's instrument: survey questions from [Designing good survey questions](/materials/dc-designing-survey-questions), interview questions from [Preparing for expert interviews](/materials/dc-expert-interview-preparation), or an observation checklist made with the plan."
+  - "The consent script and the class checklist from [Research ethics input](/materials/dc-being-an-ethical-researcher-input), agreed in [Being an ethical researcher](/materials/dc-being-an-ethical-researcher). Every learner must be able to say the consent script in the language they will use."
+  - "The data sheet template, the filled-in example, the safety plan and the stop card in the learner content. Learners copy the data sheet into a notebook if you cannot print."
+  - "Before the session, check with your programme which places, people and times are safe for learners to gather in, and whether learners under 18 need a parent's or carer's agreement to take part. Agree a referral route for anything a learner hears that worries them."
+  - "Gender and safety: in many settings girls cannot safely approach people they do not know, or move about alone. Do not send everyone out the same way. Offer routes that fit: gathering from people in their own home and close network, gathering in same-gender pairs, gathering with a trusted adult, or doing the observation or the counting while others interview. No learner is left out because of how gathering is arranged."
+  - "Sensitivity: learners may hear about illness, loss, conflict or hardship. They never ask a person to describe their own trauma, and they stop if someone becomes upset. Nothing they record names a person, and nothing they ask about could put anyone at risk with authorities, armed groups or their family."
+facilitationNotes: >-
+  The one thing to get right is the ethics line in the field, every time: consent asked, no names
+  written, no one pressed, and no learner sent anywhere unsafe for evidence. Praise "they said no" as
+  loudly as a good interview, or learners will start pressing people. The second thing is recording at
+  the moment: a pair who writes up at home records an impression, not data. Hold the check-in in the
+  second session even if it squeezes other work, because it is where you catch a pair who has not gone
+  out. Short of time: rehearse in pairs instead of threes and do the safety check as a whole group
+  (about 60 minutes across both sessions).
+steps:
+  - title: Set up the data sheet
+    duration: 15-20 min
+    guidance: |
+      Show the data sheet template and the filled-in example. Each row is one person or one
+      observation; each column is one sub-question from the plan; the first columns say what kind of
+      person, when and where, never a name. Groups write their own sub-questions across the top and
+      agree who records. Survey groups add a tally box so answers can be counted later.
+    keyPrompts:
+      - Which column will each of your questions fill?
+      - How will you describe the person without naming them?
+      - Who in your group writes while the others ask?
+    watchOuts:
+      - Groups plan to write answers on loose scraps or phones and sort them later; insist on one data sheet per group now, because scattered notes are usually lost before analysis.
+      - A group adds a "name" column so they can go back later; take it out, and suggest they number each person instead.
+  - title: Rehearse with the consent script
+    duration: 25-30 min
+    guidance: |
+      In threes: an asker, a person being asked and a recorder. The asker says the consent script and
+      runs the full interview or survey; the recorder fills one row of the data sheet. Swap roles each
+      round. In round two, the person being asked is busy or shy; in round three, they say no or stop
+      halfway. Every learner practises accepting a no warmly. The roles are invented; nobody answers
+      as themselves.
+    keyPrompts:
+      - How did it feel when they said no? What did you say?
+      - Did the recorder write what the person said, or what the asker hoped?
+      - Which question confused your partner? How will you change it?
+    watchOuts:
+      - The asker skips the consent script in round two because the group knows each other; stop the round and start again with it, because the script must be automatic before the field.
+      - The asker pushes after a no ("just one more"); call it out kindly, and practise the line "Thank you for your time" until it comes easily.
+      - A practice answer touches something real for a learner; anyone can show the stop card to end the round, and you check in with that learner privately.
+    adaptation: >-
+      Odd numbers: work in pairs, with the person being asked also recording afterwards.
+  - title: Check the safety plan and send off
+    duration: 10-15 min
+    guidance: |
+      Each pair or group fills in the safety plan in the learner content: who they will ask, where,
+      when, who goes with them, who knows where they are, and what they will do if someone is upset or
+      they feel unsafe. Read every plan before they leave and change any that are not safe. Agree how
+      many responses each group aims for, and the date of the check-in.
+    keyPrompts:
+      - Who knows where you will be, and when?
+      - What will you do if someone gets upset, or if you feel unsafe?
+      - Is there anyone on your list it would be risky to ask? Why?
+    watchOuts:
+      - A plan names a place or person that could put learners at risk, such as a checkpoint, a stranger's home after dark or someone with power over them; change it with the group, and offer a safer route to the same sub-question.
+      - Girls in a group have the same plan as boys where that would not be safe for them; agree a route that fits, such as gathering at home or with a trusted adult, without singling them out.
+  - title: Check in after the first round of gathering
+    duration: 20-25 min
+    guidance: |
+      At the start of the next session, each pair says who they spoke to (by kind of person, not name),
+      what surprised them, and what got in the way. Celebrate every attempt, including refusals.
+      Solve problems together: a question nobody understood, a place that did not work, a pair who
+      could not go out. Agree how each group will reach its aim before the analysis starts.
+    keyPrompts:
+      - Who did you ask, and what surprised you?
+      - Did anyone say no? What happened next?
+      - What got in the way, and how could we get around it?
+    watchOuts:
+      - A pair has not gone out at all and stays quiet; ask them privately what got in the way, and agree a smaller, safer first step such as two people at home.
+      - A learner reports something worrying they heard, such as a person at risk; thank them, take it outside the group, and follow your setting's referral route.
+  - title: Count and tidy the data
+    duration: 15-20 min
+    guidance: |
+      Groups go through their data sheets: fill any gaps from notes made in the field, count how many
+      responses they have for each sub-question, and circle sub-questions with very few. Survey groups
+      add up their tallies. Each group writes one line: what they have plenty of, what is thin, and
+      what they will do about it. The tidy sheets are what the analysis sessions start from.
+    keyPrompts:
+      - Which sub-question has the most answers, and which has the fewest?
+      - Is there anything on the sheet you cannot read or do not remember?
+    watchOuts:
+      - Learners "improve" answers while tidying, rewriting what people said into what they meant; say that the words stay as recorded, and any thought of their own goes in the notes column marked as theirs.
+closing: >-
+  Say what the cohort now has: evidence it gathered itself, recorded so it can be counted and sorted,
+  from people who agreed to help. Thank learners for keeping the ethics line. Remind them that thin
+  sub-questions are useful to know about: they show where the evidence is weak, which the insights
+  will have to say honestly.
+learnerContent: |
+  **Our data sheet.** One row for each person you ask, or each place you observe. One column for each
+  of your sub-questions. Never write a name.
+
+  | No. | Kind of person (no name) | When and where | Sub-question 1: ...... | Sub-question 2: ...... | Sub-question 3: ...... | Notes (my own thoughts, marked as mine) |
+  |---|---|---|---|---|---|---|
+  | 1 | | | | | | |
+  | 2 | | | | | | |
+  | 3 | | | | | | |
+
+  **A filled-in example (invented), from a project about rubbish**
+
+  Sub-question 1: How far is the nearest bin? Sub-question 2: What stops you using the bin? Sub-question
+  3: What would help?
+
+  | No. | Kind of person | When and where | 1 | 2 | 3 | Notes |
+  |---|---|---|---|---|---|---|
+  | 1 | Mother, lives next to the biggest pile | Tuesday morning, outside her home | "Too far, ten minutes." | "Carrying it every day with small children." | "A bin at the corner." | |
+  | 2 | Older man | Tuesday morning, on the path | "Not far." | "When I go, it is full." | "Empty it more often." | He said this twice. |
+  | 3 | Young man | Tuesday afternoon | - | - | - | Said no. Thanked him. |
+
+  Row 3 is a success. A person saying no means our consent worked.
+
+  **The consent script** (say it in your own language, every time)
+
+  "Hello. We are learners from ...... . We are finding out about ...... . Can we ask you ...... short
+  questions? It will take about ...... minutes. We will not write down your name. You do not have to
+  answer, and you can stop at any time. Is that all right?"
+
+  If they say no: "Thank you for your time." Then go to the next person.
+
+  **Our safety plan**
+
+  | | |
+  |---|---|
+  | Who we will ask (kinds of people) | |
+  | Where, and when | |
+  | Who goes with us | |
+  | The adult who knows where we are | |
+  | If someone gets upset, we will | stop, stay kind, thank them, and tell our facilitator |
+  | If we feel unsafe, we will | leave straight away and tell our facilitator |
+  | How many people or places we aim for | |
+
+  **The stop card.** In the rehearsal, anyone can hold up a hand or say "stop" to end the round at
+  once, without explaining.
+
+  **Remember:** record what people say while they are saying it, in their words. Never press. Never
+  go anywhere that does not feel safe. Never ask someone to tell you about something painful that
+  happened to them.
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners go out and collect evidence about their own community's challenge themselves, under rules
+    they agreed, and decide how to get round what got in the way, rather than relying on what others
+    have found.
+principlesForegrounded: [responsible-action, authentic-challenges, safe-spaces]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      The consent script is rehearsed until it is automatic, refusals are praised, no names are
+      recorded, and every safety plan is checked before learners go out.
+  - principle: authentic-challenges
+    how: >-
+      The data comes from real people and places in learners' own community, gathered with the
+      instruments they designed for their own question.
+  - principle: safe-spaces
+    how: >-
+      Rehearsal roles are invented, a stop card ends any round, gathering routes are adjusted so girls
+      and other learners who cannot move freely still take part, and worrying disclosures go to the
+      referral route.
+competencyCodes: [FSI1, FTS3, FLC1]
+competencyDevelopment:
+  - code: FSI1
+    how: >-
+      Carrying out the planned interviews, survey or observation is the core of conducting primary
+      research into a real-world challenge, and the data sheets are the evidence it was done.
+  - code: FTS3
+    how: >-
+      Recording each response against the sub-question it answers, then counting responses per
+      sub-question, is systematic gathering and organising of primary data.
+  - code: FLC1
+    how: >-
+      Learners act on the consent, privacy and safety rules they agreed, in real encounters, including
+      accepting a refusal and stopping when someone is upset.
+objectiveIds: [research-project--o2]
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      Closes planning and conducting research: learners run the survey or interview they designed and
+      record every response. It follows Designing good survey questions and Preparing for expert
+      interviews, and its tidy data sheets are what the analysis work starts from. The data sheets are
+      the evidence of conducting primary research.
+relatedSlugs: [rp-planning-your-research, dc-designing-survey-questions, dc-expert-interview-preparation, dc-being-an-ethical-researcher, dc-being-an-ethical-researcher-input, dc-analysing-research-data, rp-ways-to-find-out, challenge-research-report-and-presentation]
+sourceRefs:
+  - "Research Project course guide (objective 2 'supported to' line: gather and record data systematically from primary and secondary sources; further details: community interviews and surveys)"
+  - "Amala's Cox's Bazar edition activities 'Practise being an interviewer, and get ready to go' and 'Go and gather', generalised for any shared challenge"
+  - "Written by Amala, December 2026, to fill a gap in the Research Project activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Research Project activity sequence. The
+  rehearsal, the check-in and the gender-responsive gathering routes come from Amala's own Cox's Bazar
+  edition. The data sheet, safety plan and filled-in example are new; the example is invented and
+  continues the rubbish project in the bank's worked example. The consent script follows the bank's
+  research ethics input.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It generalises Amala's own Cox's Bazar activities; the example data is invented."

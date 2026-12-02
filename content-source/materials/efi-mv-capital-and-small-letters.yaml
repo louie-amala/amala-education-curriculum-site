@@ -1,0 +1,238 @@
+# English for Impact - My Voice (Unit 1) teaching activity. Letter forms: capital and small letters.
+# Written by Amala, December 2026, to fill a gap in the My Voice activity sequence (objective 1).
+id: efi-mv-capital-and-small-letters
+slug: efi-mv-capital-and-small-letters
+access: public
+type: activity
+title: "Capital and small letters: writing my name"
+summary: >-
+  Learners match each capital letter to its small letter, practise writing both on lines, learn the
+  four places English uses a capital, and write their own name and place correctly.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The matching game works in pairs, letter writing is individual with you moving
+      around, and partners check each other's capitals at the end. Writing together means nobody's
+      letters are on show, so keep it shared and quiet.
+  - context: one-to-one-mentoring
+    how: >-
+      A strong fit for a learner new to English letters, or worried about being seen to write slowly.
+      A mentor can watch the letters being formed and correct a shape early, before it becomes a habit.
+      What is lost is the matching game, so play it with the mentor taking turns.
+  - context: independent
+    how: >-
+      Workable for practice once the letter shapes have been shown. The learner page has the letter
+      pairs, the four places for a capital and a short fix-it task with answers at the end, so a learner
+      can check themselves. What is lost is someone watching how the letters are formed, so ask them to
+      show their page to a peer or mentor next session.
+duration: 70-90 min facilitated, plus 10 min independent practice
+grouping: Pairs, then individuals, then pairs; works with 5-35 learners
+whatLearnersDo:
+  - Match capital letters to small letters in a game with a partner.
+  - Write capital and small letters on lines, starting with the letters in your name.
+  - Learn the four places English uses a capital letter.
+  - Fix five short sentences, then write your own name, your place and your languages.
+  - Check your partner's capitals and say which ones are right.
+materialsAndPreparation:
+  - "Letter cards: 26 capital letters and 26 small letters on separate pieces of paper, one set per pair. Cut from any paper and write the letters large. Use the alphabet order learners met in [Alphabet and first sounds](/materials/efi-mv-alphabet-and-first-sounds)."
+  - "Lines for writing on the board and in notebooks: draw a top line, a middle dotted line and a bottom line, so learners see where tall letters, small letters and tails go."
+  - "Each learner's name written clearly in capital and small letters on a card (\"Amina\", not \"AMINA\"), spelled the way the learner chooses."
+  - "The letter pairs, the four places for a capital, the fix-it sentences and the answers in the learner content. Write them on the board if you cannot print."
+  - "Each learner's [Phonics Table (build your own)](/materials/efi-phonics-table-student), and the frames from [My Voice: key vocabulary and sentence frames](/materials/efi-mv-key-vocabulary-and-frames)."
+  - "Sensitivity: some learners have never written in English letters, and some may never have seen their name written down. Never correct the spelling of a learner's name; the spelling they choose is their name. Learners write \"I live in\" for the place they live now, so nobody has to write where they are from."
+facilitationNotes: >-
+  The one thing to get right is that learners use small letters for most of their writing, and
+  capitals only in four places. Many beginners write everything in capitals, because capitals are
+  what they see on signs and documents, and it makes their writing hard to read later. Start every
+  practice with the letters in the learner's own name, because a learner works hardest on their own
+  name. Learners who write another script, such as Arabic, Amharic or Burmese, may be surprised that
+  English has two forms of each letter; say that this is new for many people. Short of time: skip step 2 and run steps 1, 3 and 4 (about 45 minutes).
+steps:
+  - title: Match capital and small letters
+    duration: 15-20 min
+    guidance: |
+      Write A a, B b and C c on the board and say: "Big A, small a. Same letter, same sound." In pairs,
+      learners spread out the small letter cards and take turns picking a capital card, saying its sound
+      and finding its small letter. Then they sort the pairs into two groups: letters that look almost
+      the same, like C c, and letters that look different, like A a.
+    keyPrompts:
+      - Which small letter goes with this capital?
+      - Which letters look almost the same in both forms?
+      - Which pair surprised you?
+    watchOuts:
+      - Learners mix up b, d, p and q; lay those four cards in a row, say each sound, and trace each shape in the air together.
+      - A learner says letter names, not sounds; that is fine for matching, but say the sound back to them so the two stay linked.
+    adaptation: >-
+      No cards: write the 26 capitals on the board in a row, and learners write the matching small letter under each one in their notebook.
+  - title: Write the letters on lines
+    duration: 20-25 min
+    guidance: |
+      Draw three lines on the board and show where letters sit: small letters like a, o and s sit
+      between the bottom line and the dotted line; tall letters b, d, f, h, k, l and t reach the top
+      line; g, j, p, q and y have a tail below. Capitals are all tall. Learners first write the letters
+      in their own name, capital and small, then the rest of the alphabet.
+    keyPrompts:
+      - Which letters in your name are tall? Which have a tail?
+      - Where does this letter start?
+    watchOuts:
+      - Learners write every letter as a capital; point to the small letters on their name card and ask them to write the small form beside each capital.
+      - A learner presses hard and gets tired; let them write a few letters large in the air or with a finger first, and keep the pencil practice short.
+  - title: Find the four places for a capital
+    duration: 10-15 min
+    guidance: |
+      Teach the four places in the learner content: names of people, the word I, names of places and
+      languages, and the first word of a sentence. Show one example of each on the board. Then learners
+      do the fix-it task: five short sentences with the capitals missing. They rewrite each one, then
+      check with the answers at the end of the learner content.
+    keyPrompts:
+      - Why does "Nairobi" have a capital?
+      - Is "i" right, or does it need a capital?
+      - Which word in this sentence needs a capital, and why?
+    watchOuts:
+      - Learners add capitals to every important-looking word ("My Friend"); go back to the four places and ask which place the word belongs to.
+      - Learners check their answers before trying; ask them to cover the answers until all five are done.
+  - title: Write your name and your place
+    duration: 15-20 min
+    guidance: |
+      Learners write three sentences using the frames on the learner page: "My name is ...", "I live
+      in ..." and "I speak ...". They copy their name from their name card. Show one example first:
+      "My name is Amina. I live in Kakuma. I speak Swahili and English." Learners who finish add one
+      more sentence, using a frame from the key vocabulary list.
+    keyPrompts:
+      - Where are the capitals in your three sentences?
+      - Which place do you want to write after "I live in"?
+    watchOuts:
+      - A learner is unsure how to spell their name in English; let them choose, write it on their card, and use that spelling from now on.
+      - A learner does not want to name where they live; they can write their city, their town or "a big city" instead, and that is fine.
+  - title: Check with a partner
+    duration: 10 min
+    guidance: |
+      Partners swap notebooks and use the checklist in the learner content: a capital for the name, for
+      I, for places and languages, and for the first word of each sentence. The partner says which
+      capitals are right first, then points to one place a capital is missing. Learners fix their own
+      sentences and add their name to their Phonics Table.
+    keyPrompts:
+      - Which capitals did your partner get right?
+      - Is there one place a capital is missing?
+    watchOuts:
+      - A partner corrects the spelling of the learner's name; remind pairs that we only check capitals today, and nobody changes another person's name.
+closing: >-
+  Ask a few learners to read one of their sentences aloud and say where the capitals are. Remind them
+  that English has two forms of each letter, small letters for most writing and capitals in four
+  places. Independent task: write your name and the name of your place on a card at home, in capital
+  and small letters, and bring it next session.
+learnerContent: |
+  **Capital and small letters**
+
+  Every letter has two forms: a **capital** (big) and a **small** letter. They make the same sound.
+
+  These look almost the same. Only the size changes:
+
+  C c   K k   O o   P p   S s   U u   V v   W w   X x   Z z
+
+  These look different:
+
+  A a   B b   D d   E e   F f   G g   H h   I i   J j   L l   M m   N n   Q q   R r   T t   Y y
+
+  **On the lines**
+
+  - Small letters sit on the bottom line: a c e m n o r s u v w x z
+  - Tall letters go up to the top line: b d f h k l t
+  - These have a tail below the line: g j p q y
+  - All capital letters are tall.
+
+  **Four places for a capital**
+
+  | | Example |
+  |---|---|
+  | 1. Names of people | Amina, Sara, Amir |
+  | 2. The word I | I am a student. |
+  | 3. Names of places and languages | Kakuma, Nairobi, Kenya, English, Swahili |
+  | 4. The first word of a sentence | My name is Amina. |
+
+  Use small letters for everything else.
+
+  **Fix it.** Write each sentence again with the right capitals.
+
+  1. my name is ali.
+  2. i live in nairobi.
+  3. I am from kenya.
+  4. she speaks arabic.
+  5. My friend is amina.
+
+  **My sentences**
+
+  - My name is ______.
+  - I live in ______.
+  - I speak ______.
+
+  You choose how to spell your name in English. Nobody will change it.
+
+  **Partner check**
+
+  | Is there a capital for... | Yes / Not yet |
+  |---|---|
+  | the name? | |
+  | the word I? | |
+  | places and languages? | |
+  | the first word of each sentence? | |
+
+  **Answers to Fix it**
+
+  1. My name is Ali.
+  2. I live in Nairobi.
+  3. I am from Kenya.
+  4. She speaks Arabic.
+  5. My friend is Amina.
+agencyContribution:
+  indicators: [control-of-future-pathways, power-over-wellbeing-and-self-direction]
+  how: >-
+    Writing their own name, place and languages correctly in English lets learners fill in forms,
+    labels and introductions themselves, and choosing the spelling of their own name keeps how they
+    are written down in their own hands.
+principlesForegrounded: [builds-on-identities, safe-spaces, lifeworthy-competencies]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      Letter practice starts with the letters in the learner's own name, and learners finish by writing
+      their own name, place and languages, spelled the way they choose.
+  - principle: safe-spaces
+    how: >-
+      Nobody's name is corrected, learners write where they live now rather than where they are from,
+      and partners say which capitals are right before pointing to one that is missing.
+  - principle: lifeworthy-competencies
+    how: >-
+      Capital and small letters, and the four places for a capital, are used in every form, message and
+      piece of writing learners will do in English.
+competencyCodes: [FLC3, FUS1]
+competencyDevelopment:
+  - code: FLC3
+    how: >-
+      Recognising and writing both forms of each letter, and using capitals in the right places, lets
+      learners write personal information that others can read easily.
+  - code: FUS1
+    how: >-
+      Learners choose how their own name is written in English and write sentences about their name,
+      place and languages, putting their identity into words.
+objectiveIds: [efi-my-voice--o1]
+objectiveRoles:
+  - objectiveId: efi-my-voice--o1
+    how: >-
+      Comes after learners meet the alphabet by ear and the first listening activity, and before Words
+      about me. Learners match and write capital and small letters, learn the four places for a capital,
+      and write their own name, place and languages, ready for the identity words and later writing.
+relatedSlugs: [efi-mv-alphabet-and-first-sounds, efi-mv-listening-hello-and-names, efi-mv-words-about-me, efi-mv-key-vocabulary-and-frames, efi-phonics-table-student, efi-mv-writing-about-myself, cb-mv-writing-my-name]
+sourceRefs:
+  - "Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1 (supported-to line 'Recognise and use the uppercase and lowercase letters of the English alphabet')"
+  - "Written by Amala, December 2026, to fill a gap in the My Voice activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the My Voice activity sequence: the alphabet
+  activity teaches letters by ear only, and no activity taught capital and small letters before
+  learners write names and places. The letter groups, the four places for a capital and the fix-it
+  task are Amala's own. A Cox's Bazar edition, Writing my name, covers first handwriting for learners
+  who have never held a pencil.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The page reproduces no third-party text."

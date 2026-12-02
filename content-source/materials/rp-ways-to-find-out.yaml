@@ -1,0 +1,238 @@
+id: rp-ways-to-find-out
+slug: rp-ways-to-find-out
+access: public
+type: activity
+title: "Ways to find out: research methods and the data they give"
+summary: >-
+  Learners meet four research methods, sort example findings into primary or secondary and into words
+  or numbers, say what each method is good and poor at, and match methods to questions.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The two card sorts work best in small groups of three or four, because arguing over
+      a card that could go either way is where learners work out the difference. Bring the room
+      together after each sort to settle the hard cards.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The learner sorts the cards and the mentor asks "why there?" of every one. Use the
+      learner's own open questions in step 5 instead of the example questions, so the session ends
+      with a first choice of methods for their own research.
+  - context: independent
+    how: >-
+      A learner can read the four methods, sort the finding cards and check against the key, then fill
+      in the good-at and poor-at table and compare it with the model. What is lost is the argument
+      over hard cards. Ask them to show their method choices in step 5 to one other person before
+      planning.
+duration: 75-90 min facilitated
+grouping: Whole group, then groups of 3-4, then pairs
+whatLearnersDo:
+  - Hear what four research methods are - interviews, surveys, observation and document research.
+  - Sort twelve finding cards into "we found it out ourselves" (primary) and "someone else found it" (secondary).
+  - Sort the same cards again into "words" (qualitative) and "numbers" (quantitative).
+  - Say what each method is good at and poor at.
+  - Choose a method for three questions, and say why.
+materialsAndPreparation:
+  - "The four methods, the twelve finding cards, the answer key and the good-at and poor-at model in the learner content. Copy the finding cards onto paper slips, one set per group, or read them aloud and have groups hold up a symbol. All twelve come from the invented rubbish project in [A research project from start to finish](/materials/rp-research-worked-example)."
+  - "Two pairs of labels for the sorts: \"we found it ourselves\" and \"someone else found it\"; then \"words\" and \"numbers\". Draw a simple symbol on each (a hand and a book; a speech bubble and a tally)."
+  - "The cohort's open questions from [What we already know, and what we need to find out](/materials/rp-what-we-already-know), or the research question from [Choosing a research question](/materials/rp-choosing-a-research-question), for step 5. If neither exists yet, use the three example questions in the learner content."
+  - "No devices or printing needed: everything can be read aloud and written on a board."
+facilitationNotes: >-
+  The one thing to get right is that learners leave knowing what kind of data each method gives, not
+  only the method names. A learner who knows that a survey gives numbers and an interview gives
+  reasons can choose methods for their own question. Keep the input short and let the card sorts
+  do the teaching. Some cards could go either way, and that is on
+  purpose: arguing about them is how the difference lands. Say plainly that no method is best; each
+  is good at some things and poor at others, and most good research uses two. Short of time: skip
+  the second sort and fold words and numbers into step 4 (about 50 minutes).
+steps:
+  - title: Meet the four methods
+    duration: 10-15 min
+    guidance: |
+      Read the four methods from the learner content: interviews, surveys, observation and document
+      research. For each, give the example from the rubbish project and ask learners where they have
+      seen it done, for example a health worker asking questions door to door. Then introduce the two
+      big groups: research we do ourselves (primary) and research other people have already done
+      (secondary).
+    keyPrompts:
+      - Where have you seen someone use this method?
+      - Which of these have you done yourselves without calling it research?
+    watchOuts:
+      - The input grows into a lecture on research words; stop after the four methods and the two groups, because the sorts will teach the rest.
+      - Learners think research only means reading; point out that three of the four methods involve asking or looking at the place itself.
+  - title: Sort the findings into primary and secondary
+    duration: 15 min
+    guidance: |
+      Give each group the twelve finding cards. They sort them into "we found it out ourselves" and
+      "someone else found it". Walk around and ask "who found this out?" of any card a group is unsure
+      about. Then go through the key together, spending time only on cards groups disagreed about. Card
+      9, the community office saying it has no records, is a good one to argue about.
+    keyPrompts:
+      - Who found this out, us or someone else?
+      - If a person tells us something they saw, is that our finding or theirs?
+    watchOuts:
+      - Groups decide that anything a person told them is secondary; say that asking people ourselves is primary research, even though the knowledge is theirs.
+      - Groups finish fast and stop thinking; ask them to find the card they were least sure about and explain their choice to another group.
+  - title: Sort them again into words and numbers
+    duration: 15 min
+    guidance: |
+      The same cards, sorted a second way: "words" (what people say, describe or explain, called
+      qualitative) and "numbers" (things counted or measured, called quantitative). Some cards have
+      both. Go through the key. Then ask what each kind is good for: numbers tell you how many or how
+      much, and words tell you why and how.
+    keyPrompts:
+      - Does this card tell us how many, or why?
+      - Which cards have both words and numbers in them?
+    watchOuts:
+      - Learners decide that numbers are better because they look more serious; read card 8 aloud and ask what the numbers alone would miss.
+      - Learners stall on the words qualitative and quantitative; let them use "words" and "numbers" and give the research words once, written on the board.
+    adaptation: >-
+      Short time: do this sort as a whole group, holding up each card and asking for a show of hands.
+  - title: Say what each method is good and poor at
+    duration: 15-20 min
+    guidance: |
+      Each group takes one method and fills in its row of the good-at and poor-at table: what kind of
+      data it gives, what it is good at, what it is poor at, and one thing to be careful about. Groups
+      report back and you fill in a class table. Then show the model table in the learner content and
+      ask what the class table has that the model does not.
+    keyPrompts:
+      - What can this method tell you that the others cannot?
+      - What would this method miss?
+      - What could go wrong if you used only this method?
+    watchOuts:
+      - Groups list only good points for their method; ask what the method would miss about the rubbish piles, and write that in.
+      - A group says interviews are poor because people lie; ask what else could explain different answers, and add "people may say what they think you want to hear" as the thing to be careful about.
+  - title: Match a method to a question
+    duration: 15 min
+    guidance: |
+      In pairs, learners take three questions, either the cohort's own open questions or the example
+      questions, and choose a method for each, saying what kind of data it would give. Push for two
+      methods where one is not enough. Gather a few choices and ask the room whether they would work.
+      Say that the research plan will do this properly for their own question.
+    keyPrompts:
+      - Which method would answer this question best, and what would it give you?
+      - Would one method be enough, or would you add a second?
+    watchOuts:
+      - Pairs choose a survey for every question because it sounds most like research; ask which question is really about why, and what a survey would miss there.
+      - A pair chooses a method that would put people at risk, such as asking strangers about something dangerous; say that the ethics sessions come next and will rule some methods out, and note the question for then.
+closing: >-
+  Say what the sorts showed: research can be done by us or by others, and can give words or numbers,
+  and each method is good at something different. Most good research uses more than one. Learners
+  will use the class table when they plan their research, after they have agreed how to treat the
+  people they will ask.
+learnerContent: |
+  **Four ways to find out**
+
+  - **Interviews:** you ask one person questions and listen to their answers. Example: asking a family
+    near a rubbish pile what stops them using the bin.
+  - **Surveys:** you ask many people the same short questions, so you can count the answers. Example:
+    asking twenty families "How far is the nearest bin from your home?"
+  - **Observation:** you look carefully at a place or at what people do, and record what you see.
+    Example: walking the path and marking every rubbish pile on a map.
+  - **Document research:** you read or listen to what other people have already found out - reports,
+    records, news, books. Example: asking the community office for any records about rubbish.
+
+  **Primary research:** we find it out ourselves (interviews, surveys, observation).
+  **Secondary research:** someone else found it out, and we use what they found (documents).
+
+  **Finding cards** (all from an invented project about rubbish)
+
+  1. We counted eleven rubbish piles along the main path.
+  2. A mother near the biggest pile said, "The bin is too far to carry rubbish every day."
+  3. A report from a health organisation says blocked drains can spread illness. [invented]
+  4. Seven of the ten families we asked said the nearest bin is too far.
+  5. We saw children playing next to the pile by the school.
+  6. A radio programme said plastic bags are a problem in many towns. [invented]
+  7. On both walks, two of the four bins were full.
+  8. An older man told us, "If I walk all that way and it is full, I will not go again."
+  9. The community office told us they have no records about rubbish on the path.
+  10. We measured that the three biggest piles are more than five minutes' walk from a bin.
+  11. A teacher told us the school asked for a bin two years ago and did not get one.
+  12. A newspaper article says a nearby town halved its rubbish piles by adding bins. [invented]
+
+  **Answer key**
+
+  | Card | Primary or secondary? | Words or numbers? |
+  |---|---|---|
+  | 1 | Primary (we counted) | Numbers |
+  | 2 | Primary (we asked) | Words |
+  | 3 | Secondary (a report) | Words |
+  | 4 | Primary (we asked) | Numbers |
+  | 5 | Primary (we saw) | Words |
+  | 6 | Secondary (the radio) | Words |
+  | 7 | Primary (we saw) | Numbers |
+  | 8 | Primary (we asked) | Words |
+  | 9 | Primary (we asked), though it tells us about records, which would be secondary | Words |
+  | 10 | Primary (we measured) | Numbers |
+  | 11 | Primary (we asked) | Words |
+  | 12 | Secondary (a newspaper) | Words and numbers |
+
+  **Words (qualitative)** tell us why and how. **Numbers (quantitative)** tell us how many and how
+  much. Good research often uses both.
+
+  **What each method is good and poor at (a model)**
+
+  | Method | Gives mostly | Good at | Poor at | Be careful |
+  |---|---|---|---|---|
+  | Interviews | Words | Finding out why, in people's own words | Telling you how many people think the same | People may say what they think you want to hear |
+  | Surveys | Numbers | Counting how many people say or do something | Finding out why | Questions must be clear, or the numbers mean nothing |
+  | Observation | Numbers and words | Showing what really happens, not what people say happens | Finding out what people think | You only see the times you were there |
+  | Document research | Words and numbers | Learning what others found, quickly | Telling you about your own place | Check who wrote it, and whether it is still true |
+
+  **Practice: choose a method** (or use your cohort's own questions)
+
+  | Question | Method I would use | What it would give me |
+  |---|---|---|
+  | How many families on our street store water in open containers? | | |
+  | Why do some young people stop coming to the learning centre? | | |
+  | Has anyone in another place tried to solve this, and did it work? | | |
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Knowing what each method can and cannot tell them lets learners choose for themselves how to
+    investigate their community's challenge, rather than following a method someone else picked.
+principlesForegrounded: [lifeworthy-competencies, feedback-and-data]
+principleAlignment:
+  - principle: lifeworthy-competencies
+    how: >-
+      Telling first-hand from second-hand information, and counts from reasons, is a skill learners
+      will use whenever they read the news, hear a claim or have to find something out at work.
+  - principle: feedback-and-data
+    how: >-
+      The card sorts and the good-at and poor-at table make learners think about what kind of data
+      they need before they gather any, so the data they collect can answer their question.
+competencyCodes: [FSI1, FTS3, FPS2]
+competencyDevelopment:
+  - code: FSI1
+    how: >-
+      Matching methods to questions, and naming what each method would miss, is the groundwork for
+      planning primary and secondary research into a real challenge.
+  - code: FTS3
+    how: >-
+      Sorting findings into primary or secondary and qualitative or quantitative is direct practice in
+      categorising the four kinds of data the competency names.
+  - code: FPS2
+    how: >-
+      The "be careful" column asks learners what can go wrong with each kind of source, the start of
+      judging how far they can rely on what a method gives them.
+objectiveIds: [research-project--o2]
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      Opens planning and conducting research. Learners meet the main methods and the kinds of data each
+      gives, before the ethics sessions and before Planning your research, which asks them to choose
+      methods for their own question. It meets the first "supported to" line.
+relatedSlugs: [rp-planning-your-research, rp-research-worked-example, rp-what-we-already-know, rp-choosing-a-research-question, dc-being-an-ethical-researcher, evidence-log-and-source-evaluation, dc-analysing-research-data, rp-go-and-gather]
+sourceRefs:
+  - "Research Project course guide (objective 2 'supported to' lines: distinguish primary from secondary research, and qualitative from quantitative data; choose appropriate methods)"
+  - "Amala's Cox's Bazar edition activity 'Two ways to find out' (primary and secondary), widened to four methods and two kinds of data"
+  - "Written by Amala, December 2026, to fill a gap in the Research Project activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Research Project activity sequence. The
+  primary and secondary split follows Amala's own Cox's Bazar edition. The finding cards come from the
+  invented rubbish project in the bank's worked example; cards 3, 6 and 12 describe invented secondary
+  sources and are marked as invented.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. All finding cards and the model table are invented or Amala's own."

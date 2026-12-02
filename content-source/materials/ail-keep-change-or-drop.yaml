@@ -1,0 +1,228 @@
+id: ail-keep-change-or-drop
+slug: ail-keep-change-or-drop
+access: public
+type: activity
+title: "Keep, change or drop: adjusting your goals and plan"
+summary: >-
+  Halfway through the course, learners read their journal and step record against their milestones,
+  add the feedback they kept, and decide for each goal whether to keep it, change it or drop it.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Learners read their own evidence and decide alone, then explain their decision to a
+      partner who checks that the reason comes from the evidence. Use the pairs from the step
+      check-ins, since partners already know each other's goals.
+  - context: one-to-one-mentoring
+    how: >-
+      A strong fit. The mentor reads the evidence with the learner, asks the decision questions and
+      takes the partner's place in the last step. A mentor can also tell when a learner wants to drop a
+      goal because of one bad week, and slow the decision down. Ask the learner to bring their journal,
+      step record and action plan.
+  - context: independent
+    how: >-
+      Workable for learners who have kept their journal and step record. They can work through the
+      evidence, the decision guide and the four tests alone or in pairs. What is lost is someone
+      checking that the decision follows the evidence, so ask them to explain it to a mentor, educator
+      or trusted peer before they act on a change or drop.
+duration: "50-65 min facilitated, about halfway through the course. Plus 10 min independent time to tell one person what changed."
+grouping: Individuals, then pairs
+whatLearnersDo:
+  - Read your journal and step record against each milestone, and mark how far you have got.
+  - Add the feedback you kept, and anything in your life that has changed.
+  - Decide for each goal whether to keep it, change the goal or plan, or drop it and set another.
+  - Check any changed or new goal against the four tests, and update your plan with a next step.
+  - Explain your decision to a partner, with a reason from the evidence.
+materialsAndPreparation:
+  - "Learners' goals and milestones from [Setting your learning goals](/materials/ail-setting-your-goals), their action plan from [Making an action plan](/materials/ail-making-an-action-plan), their learning journal from [Keeping a learning journal](/materials/ail-keeping-a-learning-journal) and their step record from [Step check-ins](/materials/ail-step-check-ins)."
+  - "The feedback each learner sorted into keep, park and discard in [Seeking and using feedback](/materials/ail-seeking-and-using-feedback)."
+  - "The four tests from [What makes a good learning goal](/materials/ail-what-makes-a-good-goal), on the board: specific, achievable, meaningful, time-bound."
+  - "The evidence table, the decision guide, the worked example and the decision record in the learner content. Learners can copy the record into their journal; no printing or devices are needed."
+  - "Sensitivity: goals often change because life changed, through illness, a move, work, family duties or a safety problem. Learners never have to explain the life change behind a decision; \"my circumstances changed\" is enough. If what a learner writes suggests they are at risk, follow your safeguarding policy."
+facilitationNotes: >-
+  The one thing to get right is that the decision comes from the evidence, not from a mood. A learner
+  who drops a goal after one bad week, or keeps one out of pride when the record shows months of "not
+  yet", has not adapted; a learner who says "my record shows I took the step four weeks out of six, so
+  I am keeping it and making the next milestone smaller" has. Ask every learner for the reason behind
+  each decision, and point them to the row or comment it comes from. Changing or dropping a goal is
+  not failure. Short of time: have learners decide on one goal only, skip the four-tests check unless
+  the goal changes, and keep the partner step (about 35 minutes).
+steps:
+  - title: Read your evidence against each milestone
+    duration: 12-15 min
+    guidance: |
+      Learners lay out their goals and milestones, journal and step record. For each milestone they
+      mark the evidence table: reached, part of the way, or not started, and count how many weeks their
+      step record says yes, part or not yet. Show the worked example first. Give quiet time; this is the
+      first time many learners will have looked at weeks of their own record together.
+    keyPrompts:
+      - Which milestones have you reached? How do you know?
+      - What does your step record show about how often you took your step?
+    watchOuts:
+      - Learners judge from memory ("I have done nothing"); ask them to count the rows, which usually show more progress than they remember.
+      - A learner has kept no journal or record; ask them to fill the evidence table from memory with a partner's help, and to start a step record today.
+  - title: Add your feedback and what has changed
+    duration: 5-8 min
+    guidance: |
+      Learners add two more things to the evidence table: the feedback they kept from Seeking and using
+      feedback, and anything in their life that has changed since they set the goal, such as more or
+      less time, a new duty or a new opportunity. Remind them they can write "circumstances changed"
+      without explaining.
+    keyPrompts:
+      - What did the feedback you kept say about this goal?
+      - What is different in your life from when you set the goal?
+    watchOuts:
+      - Learners skip the feedback because it was uncomfortable; ask them to find the one comment they kept and write it in.
+      - A learner shares a serious change in their life with the room; thank them, and offer to talk privately after the session.
+  - title: Decide keep, change or drop
+    duration: 12-15 min
+    guidance: |
+      Read the decision guide aloud. For each goal, learners choose: keep the goal and the plan, keep
+      the goal and change the plan, change the goal, or drop the goal and set another. They write the
+      decision and one reason taken from the evidence table, using "My evidence shows ... so I will ...".
+      Circulate and ask for the evidence behind each reason.
+    keyPrompts:
+      - Which row or comment in your evidence is this decision based on?
+      - Is the goal wrong, or is the plan wrong?
+      - If you drop this goal, what will you work towards instead?
+    watchOuts:
+      - A learner wants to drop a goal after one hard week; ask what the rest of their record shows, and suggest changing the plan first.
+      - Every decision is "keep" because changing feels like failing; ask what they would change if a friend had this record, and say that adjusting is part of the skill.
+  - title: Check the new version and update your plan
+    duration: 10-12 min
+    guidance: |
+      Any changed or new goal goes through the four tests from What makes a good learning goal:
+      specific, achievable, meaningful, time-bound. Then learners update their action plan with today's
+      date: new or smaller milestones, changed steps, and one next step for their protected slot. A
+      kept goal still gets a next step. The old version stays on the page, crossed through, so the
+      change can be seen later.
+    keyPrompts:
+      - Does the new version pass all four tests?
+      - What is your next step, and which day will you take it?
+    watchOuts:
+      - Learners rub out the old goal or plan; ask them to cross it through instead, because the change is evidence of adapting.
+      - A changed goal is now so small it no longer matters to the learner; ask whether it still passes the meaningful test.
+  - title: Explain your decision to a partner
+    duration: 8-10 min
+    guidance: |
+      In pairs, each learner explains their decision for each goal in under two minutes: what the
+      evidence showed, what they decided and what they will do next. The partner asks one question:
+      "Which part of your evidence led to that?" If the reason does not come from the evidence, the
+      learner looks again. Swap. Close by asking two or three learners to share a change and its reason.
+    keyPrompts:
+      - Which part of your evidence led to that?
+      - What will you do differently in the next two weeks?
+    watchOuts:
+      - Partners argue with the decision itself; remind them their only job is to check the reason comes from the evidence, and that the decision is the learner's.
+      - Learners who kept everything have nothing to explain; ask them which evidence made them sure.
+closing: >-
+  Say what learners have done: they read their own evidence, listened to feedback, and decided what to
+  keep, change or drop, with a reason. That is what adapting a plan means, and it is a skill they will
+  use long after the course. Ask them to keep the dated decision record with their plan, to take their
+  next step before the next check-in, and to tell one person what changed.
+learnerContent: |
+  **Keep, change or drop.** You have been working towards your goals for some weeks. Now look at the
+  evidence and decide what to do next. Changing or dropping a goal is not failing. It is how people who
+  reach goals work.
+
+  **1. Read your evidence** (one table for each goal)
+
+  | | |
+  |---|---|
+  | My goal | |
+  | Milestones: reached / part of the way / not started | |
+  | Weeks in my step record: yes / part / not yet | |
+  | The feedback I kept | |
+  | What has changed in my life (you can write "circumstances changed") | |
+
+  **2. Decide**
+
+  | Decision | Choose it when... |
+  |---|---|
+  | **Keep** the goal and the plan | You are moving, most weeks say yes or part, and the goal still matters to you. |
+  | **Keep the goal, change the plan** | The goal still matters, but the steps are too big, the slot does not work, or you need different help. |
+  | **Change the goal** | It still matters, but it is too big, too small, or no longer fits your life or what the feedback showed. |
+  | **Drop it and set another** | It no longer matters to you, or your life has changed so much that it cannot work now. Choose what you will work towards instead. |
+
+  Say your reason like this: "My evidence shows ... so I will ... ."
+
+  **3. Check any changed or new goal against the four tests:** specific, achievable, meaningful,
+  time-bound. Cross through the old version; do not rub it out.
+
+  **Worked example** (invented)
+
+  | | |
+  |---|---|
+  | My goal | Read a whole short book in English by the end of the course. |
+  | Milestones | 1. Read one page a day for two weeks: part of the way. 2. Finish the first story: not started. |
+  | Weeks in my step record | Yes 2, part 2, not yet 3. |
+  | The feedback I kept | "You read better aloud with someone than alone." (my mentor) |
+  | What has changed in my life | I started work in the afternoons, so my reading slot has gone. |
+  | Decision | Keep the goal, change the plan. |
+  | Reason | My evidence shows I read on the days I read with my sister, and my afternoon slot has gone, so I will read with my sister for 15 minutes before dinner instead, and make milestone 1 "half a page a day". |
+  | Next step, and which day | Read half a page with my sister, Monday before dinner. |
+
+  **My decision record** (one for each goal)
+
+  | | |
+  |---|---|
+  | Date | |
+  | My goal | |
+  | Decision: keep / keep and change the plan / change the goal / drop and set another | |
+  | My reason: "My evidence shows ... so I will ..." | |
+  | The new or changed goal, if any (passes all four tests?) | |
+  | Next step, and which day | |
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, control-of-future-pathways]
+  how: >-
+    Learners decide for themselves, from their own evidence, whether a goal still serves them and how
+    to pursue it, so a hard week or a change in their life leads to an adjusted plan rather than a goal
+    quietly abandoned.
+principlesForegrounded: [feedback-and-data, responsible-action]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      Each decision rests on the learner's own step record, milestones and the feedback they kept, and
+      the reason must point to that evidence.
+  - principle: responsible-action
+    how: >-
+      Learners take ownership of their goals by changing them honestly when the evidence or their life
+      demands it, and protect their wellbeing by making a plan fit their real circumstances.
+competencyCodes: [FPS1, FSL2, FSL1]
+competencyDevelopment:
+  - code: FPS1
+    how: >-
+      Learners adjust their goals or plans in response to their progress, feedback and changed
+      circumstances, and the dated decision record shows the change and the reason for it.
+  - code: FSL2
+    how: >-
+      Reading progress against milestones and setting a next step after adjusting the plan is keeping
+      a goal on track over time.
+  - code: FSL1
+    how: >-
+      Reading weeks of their own record against their milestones asks learners to judge honestly how
+      far they have come and what helped or got in the way.
+objectiveIds: [agency-in-learning--o4]
+objectiveRoles:
+  - objectiveId: agency-in-learning--o4
+    how: >-
+      Comes after Seeking and using feedback and before Reflecting on your growth, about halfway
+      through the course. Learners use their journal, step record and kept feedback to decide whether
+      to keep, change or drop each goal, so they adapt their plans when circumstances or evidence change
+      and try the adjusted plan before the final reflection. The dated decision record is the evidence
+      for Adaptable thinking (FPS1).
+relatedSlugs: [ail-keeping-a-learning-journal, ail-step-check-ins, ail-seeking-and-using-feedback, ail-what-makes-a-good-goal, ail-setting-your-goals, ail-making-an-action-plan, ail-reflecting-on-your-growth, cb-ail-reflecting-on-your-growth]
+sourceRefs:
+  - "agency-in-learning.yaml (objective 4: 'Adapt their goals or plans when circumstances or evidence change'; concepts: 'Using progress and feedback as data to adjust a plan')"
+  - "Learning Bridge+ (Cox's Bazar) edition of Agency in Learning: the second 'Pursue your goal' practice block, where learners adjust their steps using the feedback they gathered and treat adapting the plan as the real skill"
+  - "Written by Amala, December 2026, to fill a gap in the Agency in Learning activity sequence"
+provenanceNote: >-
+  The Cox's Bazar edition asks learners to adjust their steps when something is not working, but only
+  inside a unit-plan practice block, and the general course had no activity where learners change a
+  goal or plan. Written by Amala in December 2026, generalising that practice for any setting. The
+  evidence table, decision guide, decision record and invented worked example are Amala's; the four
+  tests come from the bank's What makes a good learning goal.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from Amala's own course, its Cox's Bazar edition and existing bank materials. The worked example is invented."

@@ -1,0 +1,234 @@
+id: pn-test-and-refine
+slug: pn-test-and-refine
+access: public
+type: activity
+title: "Test and refine: peer review and audience response"
+summary: >-
+  Learners get specific feedback on their story draft from peers, try it on a few people from their real
+  audience, record how those people responded, and revise the story with a log of what changed.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Peer review runs in threes in a session, the audience test happens out of session or
+      with another class, and learners sort feedback and revise back in the group.
+  - context: one-to-one-mentoring
+    how: >-
+      Works, with one change. The mentor does the peer review with the ladder of feedback, and the
+      learner still tests the story on a few people from their audience. A mentor can push hard on the
+      revision log. What is lost is hearing two peers disagree, so ask the learner to get one more
+      peer's review sheet if they can.
+  - context: independent
+    how: >-
+      Workable if two or three learners do it together: they can review each other with the sheet and
+      run their own audience tests. A learner alone can run the audience test but loses the peer review,
+      so ask them to get one review sheet filled in by a peer before revising.
+duration: "75-100 min facilitated, across one or two sessions, plus 30-60 min independent time for the audience test and 1-2 hours to revise"
+grouping: Threes for peer review, individuals or pairs for the audience test and revision
+whatLearnersDo:
+  - Decide what you want to find out about your story.
+  - Share your draft in a three and get feedback on the peer review sheet.
+  - Try your story on 3-5 people from your real audience, and record how they responded.
+  - Sort the feedback into keep, change and leave.
+  - Revise your story and log what you changed and why.
+materialsAndPreparation:
+  - "Each learner's planning sheet and draft from [Make a story for change](/materials/pn-make-a-story-for-change)."
+  - "[Story peer review sheet](/materials/pn-peer-review-sheet), two copies per learner, or learners copy the prompts into a notebook."
+  - "[The ladder of feedback](/materials/el-ladder-of-feedback), with its four rungs on the board, or another feedback technique you know."
+  - "The audience questions, audience record, sorting table, revision log and worked example in the learner content. The worked example is invented by Amala and follows the example from Make a story for change."
+  - "Before the session, agree where learners can safely try their stories on their real audience: another class, a youth club, a group of friends. If they cannot reach their audience outside the session, arrange for another class or group in the centre to be the audience."
+  - "Sensitivity: getting feedback on something personal can sting, especially a story drawn from the learner's own life. Set the norm that feedback is about the story, not the person. Audience members must agree to listen and answer; learners note what people say without names, and do not record or photograph anyone without their permission."
+facilitationNotes: >-
+  The one thing to get right is that learners test the story on the people it is for, not only on
+  classmates. Peers are good at spotting what is unclear; only the real audience can show whether the
+  story moves them. The second thing is the log: a revision only counts if the learner can say which
+  feedback led to which change, and why they ignored some. Keep both drafts. Short of time: skip the
+  peer review, run the audience test with another class in the session, and revise from the audience
+  record alone (about 50 minutes facilitated).
+steps:
+  - title: Decide what you want to find out
+    duration: 10 min
+    guidance: |
+      Learners reread what they wrote on their planning sheet: what they want the audience to feel,
+      think and do. From it, each writes two questions they most want answered about their draft, such
+      as "Do people get to the ask before they stop listening?". Say that feedback is most useful when
+      the storyteller knows what they are asking for.
+    keyPrompts:
+      - What are you least sure about in your story?
+      - How would you know if your story worked on your audience?
+    watchOuts:
+      - Learners ask "Is it good?"; ask what "good" would mean for their audience, and turn it into a question someone can answer.
+  - title: Get peer feedback in threes
+    duration: 25-30 min
+    guidance: |
+      In threes, each learner shares their draft, reading, telling, showing or playing it, then says
+      their two questions. The other two fill in a peer review sheet each, using the ladder of feedback:
+      a clarifying question first, then what worked, then a concern, then a suggestion. They answer the
+      storyteller's two questions. Call time so each storyteller gets 8-10 minutes, and check that
+      every three reaches the concern rung.
+    keyPrompts:
+      - What is the one moment in this story you will still remember tomorrow?
+      - Does this story suit the audience it is for? Why or why not?
+    watchOuts:
+      - Reviewers give only praise because the story is personal; ask each reviewer for one specific concern about the story, not the person.
+      - The storyteller explains and defends every point; ask them to write the feedback down now, say only "thank you", and decide later what to use.
+  - title: Try the story on your real audience
+    duration: 30-60 min, out of session or with another class
+    guidance: |
+      Each learner shares their story with three to five people from the audience it is for, after
+      asking if they are willing and telling them it is a draft. While sharing, they watch: where did
+      people lean in, laugh, look away or drift? Afterwards they ask the three audience questions and
+      fill in the audience record straight away, without names. If a learner cannot reach their
+      audience, they use the group you arranged.
+    keyPrompts:
+      - Where did your audience lean in, and where did they drift?
+      - Did anyone say they would do what your story asks?
+    watchOuts:
+      - Learners only test on close friends, who are kind; ask them to include at least one person they know less well from the audience.
+      - An audience member reacts badly or the story touches something painful for them; the learner stops, thanks them, and tells you, and you follow up if anyone needs support.
+    adaptation: >-
+      No access to the real audience: learners swap stories with another group in the centre whose
+      members are closest to the intended audience, and run the same questions.
+  - title: Sort the feedback
+    duration: 15-20 min
+    guidance: |
+      Learners lay out their two peer review sheets and their audience record. They sort every piece
+      of feedback into the table: keep (it worked), change (it did not work, and they will act) and
+      leave (they have decided not to act, with a reason). Ask them to give the audience's reactions
+      more weight than peers' opinions where the two disagree, because the audience is who the story is
+      for.
+    keyPrompts:
+      - Where did your peers and your audience disagree? Whose view matters more here?
+      - Which piece of feedback will you leave, and why?
+    watchOuts:
+      - Learners try to act on every comment and the story loses its shape; ask them to choose the two or three changes that answer their original questions.
+      - A learner ignores all the feedback; ask what the audience actually did, and whether that matches what the story was meant to do.
+  - title: Revise and log what changed
+    duration: 20-30 min, plus independent time
+    guidance: |
+      Learners revise the story, starting with the change most likely to help their audience feel,
+      think or do what they planned. For each change, they fill in a row of the revision log: what
+      they changed, which feedback led to it, and why. They keep the first draft and the revised
+      draft together. Learners finish revising in independent time, by a date you set.
+    keyPrompts:
+      - Which change will make the biggest difference to your audience?
+      - Can you point to the feedback behind each change?
+    watchOuts:
+      - Revisions are only spelling and neatness; ask which change affects what the audience feels or does.
+      - A learner throws away the first draft; ask them to keep it, because the difference between the two drafts is evidence of their work.
+closing: >-
+  Say what learners have done: their stories have met real people, and they now know where they worked
+  and where they did not, from evidence rather than guesses. Every story improved by being tested,
+  including the ones that did not land at first. Ask learners to keep both drafts, the review sheets,
+  the audience record and the log, because they will need them to write their storyteller statement.
+learnerContent: |
+  **Test and refine your story.** A story is not finished until it has met an audience.
+
+  **What I want to find out** (two questions)
+  1. ........................................................
+  2. ........................................................
+
+  **Trying your story on your real audience**
+  - Choose 3-5 people from the audience your story is for. Include at least one person you know less well.
+  - Ask if they are willing to listen and answer three questions. Tell them it is a draft.
+  - While you share it, watch: where do they lean in, laugh, look away or drift?
+  - Do not record or photograph anyone without their permission. Write no names.
+
+  **The three audience questions**
+  1. What do you remember from the story?
+  2. What did you feel, and at which moment?
+  3. Will you do anything differently after hearing it? What?
+
+  **Audience record**
+
+  | | |
+  |---|---|
+  | Who listened (no names: "3 learners from the morning class") | |
+  | Where they leaned in | |
+  | Where they drifted | |
+  | What they remembered | |
+  | What they felt, and when | |
+  | What they said they would do | |
+
+  **Sorting the feedback**
+
+  | Keep (it worked) | Change (I will act on it) | Leave (and why) |
+  |---|---|---|
+  | | | |
+  | | | |
+
+  **Revision log**
+
+  | What I changed | Which feedback led to it | Why |
+  |---|---|---|
+  | | | |
+  | | | |
+
+  **Worked example (invented): "The first week"**
+
+  *Audience record.* Four learners who had been at the centre for a year listened. They leaned in
+  at the girl saying "Nobody owns the benches. Except that one." Two laughed. They drifted during a
+  long part about the classrooms. All four remembered standing by the gate. Two said they had stood
+  alone in their own first week. One said she would sit with a new learner; the others were not sure
+  how.
+
+  *Revision log.*
+
+  | What I changed | Which feedback led to it | Why |
+  |---|---|---|
+  | Cut the part about the classrooms | Audience drifted there; a peer said it was "a list" | It took the audience away from the gate |
+  | Made the ask more exact: "At break on Monday, look for someone eating by the gate. Sit with them. Say where the toilets are." | Three of four were not sure how to help | They wanted to act but did not know what to do |
+  | Kept the line about the broken bench | Both peers and two of the audience mentioned it | It makes people laugh and remember the girl |
+  | Left the suggestion to add music | One peer suggested it | The story is told live at an assembly, with no speaker |
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Learners decide what they want to find out, gather evidence from the people their story is for, and
+    choose for themselves which feedback to act on, so the finished story is theirs and has been tried
+    on their community.
+principlesForegrounded: [feedback-and-data, authentic-challenges]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      Revision rests on evidence: two peer review sheets, an audience record of what real listeners
+      did and said, and a log linking each change to the feedback behind it.
+  - principle: authentic-challenges
+    how: >-
+      The story is tried on the real people it is for, outside the classroom where possible, so
+      learners find out whether it actually moves anyone.
+competencyCodes: [FSL2, FLC3, ASL1]
+competencyDevelopment:
+  - code: FSL2
+    how: >-
+      Learners carry their story from draft to a revised version by a set date, keeping both drafts and
+      a log, which is refining and completing a sustained project.
+  - code: FLC3
+    how: >-
+      The audience record shows whether the story actually influenced its listeners, and the revisions
+      make it more likely to.
+  - code: ASL1
+    how: >-
+      Learners seek feedback from peers and their audience, judge which feedback to act on, and record
+      why they left some.
+objectiveIds: [powerful-narratives--o2]
+objectiveRoles:
+  - objectiveId: powerful-narratives--o2
+    how: >-
+      Tests and refines the story learners drafted in Make a story for change, before the storyteller
+      statement reflects on it. The peer review sheets, audience record, revision log and the two
+      drafts are evidence that learners refined and completed a sustained storytelling project (FSL2)
+      and that it influenced an audience (FLC3).
+relatedSlugs: [pn-make-a-story-for-change, pn-peer-review-sheet, el-ladder-of-feedback, pn-storyteller-statement, pn-self-us-now]
+sourceRefs:
+  - "Powerful Narratives course guide, 2025 onwards (objective 2 'supported to': test and refine their narrative based on feedback and audience response; further details: 'Seek feedback through peer review, focus groups, or live sharing events')"
+  - "Written by Amala, December 2026, to fill a gap in the Powerful Narratives activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026. The course guide asks learners to test and refine their stories
+  with an audience; the source pack had a peer review sheet but no session around it. The audience
+  questions, record, sorting table, revision log and worked example are Amala's own; the worked example
+  is invented. The peer review sheet and the ladder of feedback are used as described in their own
+  materials.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The worked example is invented and no third-party text is reproduced."

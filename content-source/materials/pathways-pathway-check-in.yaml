@@ -1,0 +1,217 @@
+id: pathways-pathway-check-in
+slug: pathways-pathway-check-in
+access: public
+type: activity
+title: "Pathway check-in: revisit and refine your plan"
+summary: >-
+  A short repeatable session, each term or after an application result, where learners name what has
+  changed, reread their journal, talk it through with a partner and update their shortlist and plan.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in the same pairs each time if you can, so partners know each other's plans. Run it
+      at the start of a term and after application results come in. The whole room only comes together
+      for the opening and the close.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well and fits into a regular mentor meeting. The mentor takes the partner's place and
+      can be more honest about whether a plan still fits. What is lost is hearing how other learners
+      adjusted, so share an anonymous example if you have one.
+  - context: independent
+    how: >-
+      Learners can run the check-in in pairs using the record in the learner content. A learner alone
+      can do the rereading and the update, but loses the outside question; ask them to show the updated
+      shortlist to one trusted person before acting on it.
+duration: "40-55 min facilitated each time, once a term or after an application result (3 to 5 check-ins across the course)"
+grouping: Individuals, then stable pairs, with a short whole-group opening and close
+whatLearnersDo:
+  - Name what has changed since your last check-in.
+  - Reread your purpose, ambitions, circumstances and shortlist, and mark what still fits.
+  - Talk your changes through with a partner or mentor and hear their questions.
+  - Keep, change or drop each opportunity on your shortlist, with a reason.
+  - Set one dated next action and fill in a row of the check-in record.
+materialsAndPreparation:
+  - "Learners' Pathways Journals, with their purpose, ambitions, circumstances map and prioritised shortlist from [Prioritising pathway opportunities](/materials/pathways-prioritising-pathway-opportunities)."
+  - "The 'what has changed' prompts, Hana's worked example and the check-in record in the learner content, printed or copied into journals."
+  - "[The ladder of feedback](/materials/el-ladder-of-feedback), or another feedback routine your group knows, on the board for step 3."
+  - "Optional: the [Pathways Opportunity Database](/materials/pathways-opportunity-database), so learners can add new opportunities to their shortlist."
+  - "Sensitivity: check-ins can follow a rejection, a family change, news about relocation or resettlement, or a door closing because of documents or rules. Learners choose what to share with their partner and can keep a change private. Never ask a learner to explain why a door closed. If a change shows a learner at risk, follow your safeguarding policy."
+facilitationNotes: >-
+  The one thing to get right is that learners actually change something. A check-in that ends with
+  "all the same" teaches nothing about adapting a plan. Something has always moved: a result, a new
+  opening, a deadline passed, a skill gained, or simply a clearer sense of what they want. Keep the
+  structure the same every time so it runs with little explaining, and run one soon after real
+  application results, when learners most need to decide what to do next. Treat a rejection as
+  information for the plan, not a verdict on the learner. Short of time: skip the rereading, go
+  straight to what has changed, one partner question, and the update (about 25 minutes).
+steps:
+  - title: Name what has changed
+    duration: 5-10 min
+    guidance: |
+      Read the "what has changed" prompts aloud. Each learner writes down two or three changes since
+      the last check-in, however small. Read Hana's example to show the right size at the first
+      check-in. Say that every change counts, including a no, a missed deadline or a change of mind.
+    keyPrompts:
+      - What has happened since we last did this?
+      - What do you know now that you did not know then?
+    watchOuts:
+      - A learner says nothing has changed; go through the prompts one by one with them, starting with "a deadline that has passed", until they find one.
+  - title: Reread your journal pages
+    duration: 10 min
+    guidance: |
+      Learners reread four pages of their Pathways Journal: their purpose, their ambitions, their
+      circumstances map and their shortlist. Beside each, they write a tick for "still true", a
+      circle for "changed" or a question mark for "not sure". Walk round and ask about one circle or
+      question mark per learner.
+    keyPrompts:
+      - Which of these would you write differently today?
+      - Does your shortlist still match what you said matters to you?
+    watchOuts:
+      - Learners skim and tick everything; ask them to read their ambition aloud to themselves and say whether they would still write it today.
+      - A learner finds their purpose page no longer fits and feels they have failed; say that a changed purpose is a sign of growth, and ask what they would write now.
+  - title: Talk it through with a partner
+    duration: 10-15 min
+    guidance: |
+      In pairs, each learner has four minutes to say what changed and what they think it means for
+      their plan. The partner listens, then uses [The ladder of feedback](/materials/el-ladder-of-feedback),
+      or another routine you know: one clarifying question, one thing they value, one concern or
+      suggestion. Then swap.
+    keyPrompts:
+      - What do you think this change means for your plan?
+      - Is there an opportunity on your list you are keeping only out of habit?
+      - What would you do if that door stays closed?
+    watchOuts:
+      - The partner gives advice about the whole plan; bring them back to the change the speaker named.
+      - A learner shares a change that is private or painful; remind the pair that what is said stays between them, and that the speaker chooses how much to say.
+  - title: Keep, change or drop each opportunity
+    duration: 10-15 min
+    guidance: |
+      Each learner goes down their shortlist and writes keep, change or drop beside each opportunity,
+      with a one-line reason. They add any new opportunity and check the balance is still there: at
+      least one realistic, one ambitious and one wildcard. Remind them that dropping an opportunity is
+      a decision, not a defeat.
+    keyPrompts:
+      - Is your shortlist still balanced between realistic, ambitious and wildcard?
+      - What would make you add this back later?
+    watchOuts:
+      - After a rejection a learner drops every ambitious option; ask what the rejection actually told them, and whether a changed version of the same goal could stay.
+      - Learners add many new opportunities and keep everything; ask them to keep the list short enough to act on this term.
+  - title: Set one dated next action
+    duration: 5 min
+    guidance: |
+      Each learner writes one next action with a date and fills in a row of the check-in record.
+      Bring the room together and take two or three changes as examples, so learners hear how others
+      adapted. Tell them when the next check-in will be.
+    keyPrompts:
+      - What will you do first, and by when?
+      - Who could help you with it?
+    watchOuts:
+      - Actions are vague ("look for more scholarships"); ask for one opportunity, one action and a day.
+closing: >-
+  Say that each row of the check-in record shows a learner changing their plan in response to what
+  happened, which is what working towards a pathway over time looks like. Remind learners to bring
+  their journal to the next check-in, and to come early if a result arrives before then.
+learnerContent: |
+  **What has changed?** Write two or three.
+  - A result: an offer, a no, an interview, no reply yet.
+  - A new opportunity you heard about.
+  - A deadline that has passed, or a new one coming.
+  - A door that closed, or opened: a rule, a cost, a document, a place.
+  - Something in your life: family, work, health, where you live.
+  - A skill or document you now have.
+  - A change in what you want.
+
+  **Worked example: Hana's check-in** (Hana is invented)
+
+  "Since last term I was turned down for the nursing certificate. The letter said my English
+  speaking test was too low. I also heard about a community health traineeship that needs only
+  simple English. I still want to work in health; that has not changed. My partner asked whether I
+  could do the traineeship this year and reapply for nursing next year. I am keeping nursing but
+  moving it to next year, adding the traineeship as my realistic option, and dropping the office job
+  I only added because my cousin did. My next action: ask the centre about an English speaking group,
+  by Friday."
+
+  **My check-in record**
+
+  | | |
+  |---|---|
+  | Check-in 1: date | |
+  | What changed | |
+  | What I still believe about my pathway | |
+  | My partner's most useful question | |
+  | Kept, changed or dropped, and why | |
+  | My next action and date | |
+
+  | | |
+  |---|---|
+  | Check-in 2: date | |
+  | What changed | |
+  | What I still believe about my pathway | |
+  | My partner's most useful question | |
+  | Kept, changed or dropped, and why | |
+  | My next action and date | |
+
+  | | |
+  |---|---|
+  | Check-in 3: date | |
+  | What changed | |
+  | What I still believe about my pathway | |
+  | My partner's most useful question | |
+  | Kept, changed or dropped, and why | |
+  | My next action and date | |
+
+  Copy the table for more check-ins. You choose what to share with your partner; you can keep any
+  change private.
+agencyContribution:
+  indicators: [control-of-future-pathways, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners decide for themselves what to keep, change or drop when circumstances shift, so their
+    pathway plan stays theirs and stays live rather than being made once and left behind by events.
+principlesForegrounded: [feedback-and-data, connect-to-futures, safe-spaces]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      Each check-in uses real results, a partner's questions and the learner's own earlier pages as
+      evidence, and ends with a dated change to the plan.
+  - principle: connect-to-futures
+    how: >-
+      The shortlist being updated is made of real opportunities with real deadlines, so every check-in
+      ends with a next step the learner can take this term.
+  - principle: safe-spaces
+    how: >-
+      Learners choose what to share, can keep changes private, and are never asked why a door closed.
+competencyCodes: [FPS1, FSL1, FSL2]
+competencyDevelopment:
+  - code: FPS1
+    how: >-
+      Learners respond to a result, a closed door or new information by changing their shortlist and
+      plan, and the check-in record shows those adaptations over time.
+  - code: FSL1
+    how: >-
+      Rereading their purpose, ambitions and circumstances and marking what still fits is reflection on
+      how their own thinking has moved.
+  - code: FSL2
+    how: >-
+      Each check-in ends with a balanced shortlist and one dated next action, so goals are revisited
+      and pursued, not set once.
+objectiveIds: [pathways--o1]
+objectiveRoles:
+  - objectiveId: pathways--o1
+    how: >-
+      Closes the sequence after Applying for opportunities: student choice, and can be repeated as
+      often as the programme allows. Learners revisit and refine their pathway choices after real
+      results, and the check-in record is the evidence of adaptable thinking (FPS1).
+relatedSlugs: [pathways-prioritising-pathway-opportunities, pathways-applying-student-choice, pathways-finding-your-purpose, pathways-outlining-ambitions, pathways-understanding-the-challenge, pathways-opportunity-database, el-ladder-of-feedback, pathways-journal]
+sourceRefs:
+  - "Pathways course guide, 2025 onwards (objective 1 further details: 'Encourage learners to keep self-reflection journals to track evolving interests and goals'; 'Guide learners in creating and regularly updating pathway maps'; 'Lead group discussions and peer feedback sessions to help learners refine their choices')"
+  - "Written by Amala, December 2026, to fill a gap in the Pathways activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Pathways activity sequence. The course
+  guide asks learners to revisit and refine their pathway choices over time, but no session did this.
+  The prompts and check-in record are Amala's; Hana is invented. It uses the existing Pathways Journal
+  pages and the ladder of feedback rather than repeating them.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026, building on Amala's own Pathways materials. The example is invented."

@@ -1,0 +1,238 @@
+id: se-profiling-social-enterprises
+slug: se-profiling-social-enterprises
+access: public
+type: activity
+title: "Profile a real social enterprise: how it earns and what it changes"
+summary: >-
+  Pairs profile real social enterprises from five short cards, naming who pays, who benefits, which
+  revenue model each uses and what it changes, then compare two that earn in different ways.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Each pair profiles one enterprise and the whole group fills in one comparison wall,
+      so everyone sees five business models while reading only one or two. With fewer than ten
+      learners, give each pair two cards.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Profile Kocho's soap together as the model, then the learner profiles two more cards
+      while the mentor asks "who pays?" and "how do you know?". What is lost is hearing other pairs
+      explain their enterprises, so the learner reads all five cards before the comparison.
+  - context: independent
+    how: >-
+      Learners can work through the worked example and profile two cards alone or in pairs. The
+      revenue models page and the full case studies give them all they need. What is lost is the
+      challenge from others when a profile skips how the money works, so they check each profile
+      against the four questions in the learner content before they compare.
+duration: "90-110 min facilitated, plus 1 hour independent to profile a second enterprise"
+grouping: Whole group, then pairs, then whole group
+whatLearnersDo:
+  - Watch your educator profile one enterprise, Kocho's soap business in Kakuma.
+  - In pairs, profile one enterprise from the cards, naming who pays, who benefits and the revenue model.
+  - Add your enterprise to a comparison wall with the rest of the group.
+  - Compare two enterprises that earn money in different ways.
+  - Write one thing you would borrow, and one question to ask a founder.
+materialsAndPreparation:
+  - "The five enterprise cards and the worked example in the learner content, one card per pair, printed or read aloud. Each card is a short summary of a case study in the bank; the full versions are [Kocho's soap business](/materials/se-case-study-kakuma-soap), [Peace's eco briquettes](/materials/se-case-study-eco-briquettes), [Sitti](/materials/se-case-study-sitti), [Aarong](/materials/se-case-study-aarong) and [Solar Sister](/materials/se-case-study-solar-sister)."
+  - "The eight revenue models from [How social enterprises earn](/materials/se-social-enterprise-revenue-models), written on the board or on cards on the wall."
+  - "The profile headings from [Social enterprise profile](/materials/se-social-enterprise-profile). This activity uses the money, impact and challenges parts of the profile; the full tool, with the traits brainstorm and an interview, can follow as independent work."
+  - "A comparison wall: a large sheet with the five enterprise names across the top and the rows from the learner content down the side."
+  - "If you have local enterprises that learners know, add one as a sixth card. Write it in the same shape, and mark anything you are not sure of with a question mark."
+  - "Sensitivity: some cards describe people in refugee camps or villages. Ask learners to describe the people each enterprise serves with the same respect they would want for their own community."
+facilitationNotes: >-
+  The one thing to get right is the money. Learners will describe the good an enterprise does and
+  skip how it pays for itself, which is what makes it a social enterprise rather than a charity. Ask
+  "who pays, and for what?" at every table, and do not accept "donors" or "the enterprise" as an
+  answer without the detail. The cards only say what the sources say; when learners want to know
+  more, they write it as a question rather than guess. Short of time: profile Kocho's soap together,
+  give each pair one card, and fill in the wall without the paired comparison (about 50 minutes).
+steps:
+  - title: Profile one enterprise together
+    duration: 15-20 min
+    guidance: |
+      Read the Kocho's soap card aloud and fill in the worked profile on the board with the whole
+      group, using the four questions in the learner content. Name the revenue model from the eight on
+      the wall: reselling at a fair price. Then show how the money links to the change: low prices are
+      the reason people buy, and they are also the benefit. Point out the open question about credit.
+    keyPrompts:
+      - Who pays Kocho's team, and for what?
+      - Who benefits, and are they the same people who pay?
+      - How does the way it earns help the change it wants to make?
+    watchOuts:
+      - The group answers "it helps the community"; ask who exactly, how, and how the story shows it.
+  - title: Profile one enterprise in pairs
+    duration: 25-30 min
+    guidance: |
+      Give each pair one card. Pairs fill in the profile table: the problem, what it sells or does,
+      who pays, who benefits, which revenue model or models from [How social enterprises earn](/materials/se-social-enterprise-revenue-models)
+      fit best, what it has changed, one challenge, and one thing the card does not tell them. Circulate
+      and ask every pair "who pays?" before anything else.
+    keyPrompts:
+      - Where exactly does the money come from?
+      - Which of the eight models fits, and is there a second one?
+      - What does the card not tell you that you would want to know?
+    watchOuts:
+      - Pairs choose a model by its name rather than how the money moves; ask them to trace one sale from the customer to the person who benefits.
+      - Pairs fill gaps with guesses written as facts; ask them to move anything not on the card into the "what we do not know" row.
+  - title: Fill in the comparison wall
+    duration: 20 min
+    guidance: |
+      Each pair adds its enterprise to the wall in a few words per row and explains it to the group in
+      one minute. Listeners may ask one question each. When all five are up, ask the group to look
+      across the rows. Draw out that some enterprises are paid by the people they help and some by
+      people far away, and that some earn from what they sell while others earn from the people they employ.
+    keyPrompts:
+      - Which enterprises are paid by the people they help, and which by someone else?
+      - Which one depends most on donors or a big organisation behind it?
+      - Which challenge comes up more than once?
+    watchOuts:
+      - Presentations retell the whole story and run long; ask each pair for who pays, who benefits and the model only.
+  - title: Compare two that earn differently
+    duration: 15-20 min
+    guidance: |
+      Each pair takes its own enterprise and one from another pair that earns in a different way, for
+      example Peace's briquettes and Aarong, or Kocho's soap and Sitti. They fill in the comparison
+      table from the [Social enterprise profile](/materials/se-social-enterprise-profile) tool and write
+      the three closing sentences: one thing they share, one big difference, and which approach would
+      work best where the learners live.
+    keyPrompts:
+      - What do these two have in common, even though they earn differently?
+      - Which one would be easier to start where you live, and why?
+    watchOuts:
+      - The comparison turns into a vote on which enterprise is best; ask instead which approach fits which problem and which place.
+  - title: Take one lesson and one question
+    duration: 10 min
+    guidance: |
+      Each learner writes one thing they would borrow from any of the five enterprises, and one
+      question they would ask a founder about earning money or setbacks. Collect the questions on the
+      board. Tell learners they will use them when they meet a social entrepreneur, and set the
+      independent task: profile a second enterprise from the bank or from their own area.
+    keyPrompts:
+      - What would you borrow from one of these for an idea of your own?
+      - What would you most want to ask the founder?
+    watchOuts:
+      - Questions are about the founder's feelings only; ask for at least one about money, customers or what went wrong.
+closing: >-
+  Remind learners what they now know how to look for in any enterprise: who pays, who benefits, how
+  the money turns into change, and what can go wrong. Every enterprise on the wall uses a model on
+  the list, and most use more than one. Ask learners to keep their profile and questions for the
+  guest founder conversation.
+learnerContent: |
+  **Four questions for any social enterprise**
+
+  1. Who pays, and for what?
+  2. Who benefits? Are they the same people who pay?
+  3. Which way of earning does it use? (Look at the eight revenue models.)
+  4. How does the money turn into change?
+
+  **Worked example: Kocho's soap business** (Kakuma, Kenya)
+
+  | | |
+  |---|---|
+  | The problem | Soap is needed every day but is expensive in supermarkets. |
+  | What it sells or does | Buys liquid soap in bulk and sells it in small amounts at a fair price. |
+  | Who pays | About 40 regular customers: neighbours, family members and restaurants. |
+  | Who benefits | The same customers, who pay less for soap; the team, who earn. |
+  | Revenue model | Reselling at a fair price. |
+  | What it has changed | Cheaper soap for regular customers; a business the team pitched on this course and grew with seed funding. |
+  | One challenge | Some customers pay a month later, so there is less money to buy more soap. |
+  | What the card does not tell us | How much profit the team makes on each litre. |
+
+  **The enterprise cards** (short summaries of case studies in the bank)
+
+  **Card A. Kocho's soap business (Kakuma, Kenya).** Kocho took this course and his team won seed
+  funding at the pitch. They buy 60 litres of liquid soap at a good price and sell it in small amounts
+  to neighbours, family and restaurants, at a fair price. They have about 40 regular customers. Some
+  customers pay up to a month later, which keeps them loyal but leaves less money to buy more soap.
+
+  **Card B. Peace's eco briquettes (Kakuma and Kalobeyei, Kenya).** Families buy charcoal every day
+  for cooking. Peace mixes charcoal dust, soaked recycled paper, sawdust and soil into balls and dries
+  them in the sun. She sells a kilo for 30 Kenyan shillings and usually sells about 10 kilos a day. The
+  story says one briquette burns for about two days, twice as long as standard charcoal.
+
+  **Card C. Sitti (Jerash camp, Jordan).** Started in 2014 by Noora Sharrab and Jacqueline Sofia. Women
+  in the camp, home to Palestinian refugees, make soap by hand from olive oil. Sitti trains and employs
+  them, and sells the products at a higher price in shops in North America and the Middle East and to
+  hotels. In 2020 a report said 5 women worked full-time and more than 50 had been trained. We do not
+  know how many women work there now, though its online shop was still open in December 2026.
+
+  **Card D. Aarong (Bangladesh).** Started in 1978 by BRAC, a large Bangladeshi organisation. Women in
+  villages make crafts such as embroidery and weaving. Aarong sells them in its own shops in cities,
+  where shoppers pay a good price. The money pays the artisans and runs the shops. Aarong and BRAC
+  both say it works with more than 87,000 artisans, most of them women. Some pages give 25,000, which
+  counts only one group of them.
+
+  **Card E. Solar Sister (Nigeria, Tanzania and Kenya).** Started in Uganda in 2010 by Katherine
+  Lucey. Many villages have no electricity and shops are far away. Solar Sister trains women
+  in these villages to run their own small businesses selling solar lights and clean cookstoves to
+  neighbours. The women earn from each sale. Solar Sister also gets money from donors.
+
+  **Our profile** (enterprise: ....................)
+
+  | | |
+  |---|---|
+  | The problem | |
+  | What it sells or does | |
+  | Who pays | |
+  | Who benefits | |
+  | Revenue model (one or two of the eight) | |
+  | What it has changed | |
+  | One challenge | |
+  | What the card does not tell us | |
+
+  **One thing I would borrow:**
+
+  **One question I would ask the founder:**
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Seeing how five real enterprises, two of them started by people in Kakuma, turn earning into
+    change shows learners concrete routes they could take themselves, and gives them the questions to
+    judge any enterprise they might start or join.
+principlesForegrounded: [authentic-challenges, connect-to-futures]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Every card is a real enterprise described from its case study, with its real challenges and the
+      gaps in what is known left open, rather than a tidy textbook model.
+  - principle: connect-to-futures
+    how: >-
+      Two of the enterprises were started by people who took Amala courses, and the closing questions
+      prepare learners to question a working founder about how they earn and what went wrong.
+competencyCodes: [APS4, FSI1, FSI2]
+competencyDevelopment:
+  - code: APS4
+    how: >-
+      The paired comparison asks learners to set two business models side by side and justify which
+      would work best where they live.
+  - code: FSI1
+    how: >-
+      Learners analyse real responses to real problems from written sources, and mark what the source
+      does not tell them as a question rather than a guess.
+  - code: FSI2
+    how: >-
+      Naming how each enterprise's income is linked to the change it makes shows learners what makes
+      an idea for a product or service sustainable, ready for their own ideas later.
+objectiveIds: [social-entrepreneurship--o2]
+objectiveRoles:
+  - objectiveId: social-entrepreneurship--o2
+    how: >-
+      Learners analyse how existing social enterprises earn and what they change. It follows Charity,
+      business or social enterprise? and comes before the guest social entrepreneur, producing a profile,
+      a comparison of two business models and a set of questions for the founder.
+relatedSlugs: [se-social-enterprise-profile, se-social-enterprise-revenue-models, se-charity-business-or-social-enterprise, se-guest-social-entrepreneur, se-case-study-kakuma-soap, se-case-study-eco-briquettes, se-case-study-sitti, se-case-study-aarong, se-case-study-solar-sister, se-founder-stories-and-talks]
+sourceRefs:
+  - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (1.2 Understanding Social Entrepreneurs; Compare Two Models Activity)"
+  - "Written by Amala, December 2026, to fill a gap in the Social Entrepreneurship activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Social Entrepreneurship activity sequence.
+  The five enterprise cards are short summaries of Amala's own case studies and use facts stated
+  in them, corrected where outside sources differ; uncertain figures are shown as the case studies show them. The worked profile of Kocho's
+  soap business is Amala's own reading of that case study. The cards were fact-checked against the
+  case studies and outside sources on 2 December 2026 (Amala blog posts on Kocho and Peace, WOMENA
+  2020 and Sitti's own shop, Aarong and BRAC USA artisan pages, Solar Sister's FAQ and Forbes for its
+  founding year and countries).
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The cards condense Amala's own case studies, which were written from public sources and Amala blog posts; no third-party text is reproduced."

@@ -1,0 +1,202 @@
+id: msc-who-wins-who-loses
+slug: msc-who-wins-who-loses
+access: public
+type: activity
+title: "Who wins, who loses: running and debriefing a trading simulation"
+summary: >-
+  Learners play a published trading simulation, then debrief it in a fixed order: what the rules
+  were, who they favoured, how the winners used their power, and where the same pattern appears locally.
+facilitationContext: [group]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Group only. The simulations need several teams who cannot see each other's starting position,
+      and the debrief depends on winners and losers hearing each other. Plan for at least 12 learners;
+      with fewer, run The Trading Game with three small countries.
+duration: 120-150 min facilitated, ideally in one long session
+grouping: Teams for the simulation, then mixed small groups, then whole group
+whatLearnersDo:
+  - Play a trading game in a team, with the materials you are given.
+  - Step out of your role and agree what actually happened.
+  - Work out what the rules were and who they favoured.
+  - Say how the winning teams used their advantage, and how the others responded.
+  - Find where the same pattern shows up in your own economy, schools or health care, and name one rule you would change.
+materialsAndPreparation:
+  - "One published simulation, chosen in advance. [The Trading Game](/materials/the-trading-game) is the default: it is free, needs only paper, scissors and rulers, and works offline. [Trading Trainers](/materials/trading-trainers-game) is shorter and also free. [StarPower](/materials/starpower-simulation) is the strongest on power but is a kit you must buy. Download and read the publisher's instructions; this page does not reproduce them."
+  - "The materials the publisher's instructions list, shared out unequally exactly as they say. Count them out into bags or envelopes before learners arrive."
+  - "The rules-and-power chart in the learner content, drawn on the board with four columns, and the worked example to show if the group is slow to start."
+  - "[Debrief a simulation in four passes](/materials/cf-debrief-a-simulation): read it before the session. The steps below follow its order and add the questions about rules and power."
+  - "One or two observers, if you have spare learners or a co-facilitator, to write down what people say during the game. Quotes are the best evidence in the facts pass."
+  - "Sensitivity, and the test to apply first: is anyone in this room being asked to play their own life? The Trading Game uses invented countries and is usually safe. Trading Trainers is set in an invented shanty-town making goods for very low pay; for learners whose families do piecework or informal labour, that may be their own life. Choose The Trading Game for that group, or move the setting to an invented planet. StarPower deliberately humiliates one group, so run it only with an established group and a debrief as long as the game. Tell learners before you start that anyone can step out of the game at any time without explaining, and agree where they can sit if they do."
+facilitationNotes: >-
+  The one thing to get right is that the debrief ends on the rules, not on people. Winners will
+  explain their success by their own skill and losers may blame themselves or other teams. Both
+  explanations leave the structure invisible. Hold the four questions in order: what were the rules,
+  who did they favour, how did the winners use their power, and where else do we see this? Give the
+  debrief at least as long as the game. Short of time: play a shorter round of The Trading Game
+  (about 30 minutes), then run only the rules, favour and real-life questions (about 75 minutes in all).
+steps:
+  - title: Set up the game and the right to step out
+    duration: 10 min
+    guidance: |
+      Put learners into teams before they see any materials, and hand out the unequal bags without
+      comment. Read the short learner introduction and nothing more: do not explain that the start is
+      unequal. Say clearly that anyone can step out of the game at any time without giving a reason,
+      and show where they can sit. Give each observer a notebook and ask them to write down exact words
+      people use about other teams.
+    keyPrompts:
+      - Does everyone know what their team has to do to win?
+      - Who will watch and write down what people say?
+    watchOuts:
+      - Learners compare bags and complain before the game starts; say "play with what you have" and start the clock, because the complaint is part of what the debrief will use.
+      - A learner looks uneasy about competing; remind them privately they can observe instead, and give them the observer's notebook.
+  - title: Run the simulation and stay out of it
+    duration: 40-60 min
+    guidance: |
+      Run the game as the publisher's instructions say. Play your role, such as the banker or the
+      market, and do nothing to rescue a struggling team. Note the moments that matter: a team that
+      gives up, a deal between teams, rule-breaking, a price change, and who gets angry with whom. If a
+      team breaks the rules, apply the publisher's response and keep going. Stop at the time the
+      instructions give, even if a team is about to catch up.
+    keyPrompts:
+      - What is your team trying to do now?
+      - Is there a deal you could make with another team?
+    watchOuts:
+      - You feel sorry for the losing team and quietly help them; do not, because an unfair game you fix halfway teaches nothing about unfair rules.
+      - Anger between teams turns personal, with names or insults; pause the game for one minute, remind everyone it is a game with rules you made, and restart.
+    adaptation: >-
+      Short time: cut the game to 25-30 minutes. The inequality shows within the first 15 minutes.
+  - title: End the roles and agree what happened
+    duration: 15-20 min
+    guidance: |
+      Say plainly that the game is over and nobody is in role. Ask everyone to stand, shake out their
+      hands and sit in mixed groups, with someone from each team in every group. Then ask for facts
+      only: what each team was given, what each team ended with, and what happened in order. Observers
+      read out the words they wrote down. Ask the losing teams how it felt before you ask the winners,
+      and say clearly that you set the unequal start, not them.
+    keyPrompts:
+      - What did your team have at the start, and what did you end with?
+      - How did it feel to be in your team? What frustrated you?
+      - What did people say about the other teams while you played?
+    watchOuts:
+      - Learners jump straight to who cheated; write it down for later and ask "what happened first?", because a group that has not agreed the facts will argue about the meaning.
+      - The winning team is defensive; say clearly that they played the game they were given, and that nobody is being judged.
+  - title: Name the rules and who they favoured
+    duration: 20-25 min
+    guidance: |
+      Draw the rules-and-power chart on the board. With the whole group, list the rules of the game,
+      including the unwritten ones, such as "nobody told you the start was unequal". For each rule,
+      ask who it helped and who it hurt. Then ask how the winners used their advantage: did they share,
+      trade fairly, set prices or protect what they had? Ask the other teams what they did in response:
+      gave up, broke rules, joined together.
+    keyPrompts:
+      - Which rule decided the result more than anything a team did?
+      - If the winning team had been given another team's bag, what would have happened?
+      - When a team broke a rule, what made that seem reasonable at the time?
+    watchOuts:
+      - Winners explain the result by their skill or hard work; ask what they would have achieved with the poorest team's materials, and let the room answer.
+      - Learners treat rule-breaking as simply bad; ask what made it reasonable, because people break rules they cannot win under in real economies too.
+  - title: Find the same pattern in your own life
+    duration: 25-30 min
+    guidance: |
+      In the mixed groups, learners take one area: work and the local economy, schools, or health care.
+      Each group finds one real rule or arrangement where some people start with more and the rule keeps
+      it that way, and fills in the last column of the chart. Groups report back. Finish by asking each
+      group for one rule they would change and who has the power to change it.
+    keyPrompts:
+      - Where in your economy, schools or health care do some people start with more?
+      - Who wrote that rule, and do they benefit from it?
+      - Which one rule, if it changed, would make the biggest difference, and who could change it?
+    watchOuts:
+      - Examples become personal stories of hardship; thank the learner, and ask the group to name the rule behind it rather than the person's situation.
+      - A group names a powerful local person or authority as the problem; keep it on the rule, not the person, and do not write names of local officials on the board.
+closing: >-
+  Say what the game showed: the result was decided mostly by the starting position and the rules,
+  not by how hard anyone worked, and the winners found that fair from the inside. Ask learners to keep
+  the rules-and-power chart; the next work on who holds power in their own lives starts from it. Before
+  they leave, ask each learner for one rule in their own life they now see differently.
+learnerContent: |
+  **Before the game**
+
+  Your team will make and sell things. The team with the most wealth at the end wins. You will be
+  given materials. That is all you need to know before you start.
+
+  You can step out of the game at any time without explaining. Tell the facilitator, or just go and
+  sit in the agreed place.
+
+  **After the game: the rules-and-power chart**
+
+  | The rule (written or unwritten) | Who it helped | Who it hurt | Where we see the same pattern in real life |
+  |---|---|---|---|
+  | | | | |
+  | | | | |
+  | | | | |
+
+  **Worked example** (from an invented class that played The Trading Game)
+
+  | The rule (written or unwritten) | Who it helped | Who it hurt | Where we see the same pattern in real life |
+  |---|---|---|---|
+  | Teams started with different tools and paper, and nobody was told. | The two teams with scissors and rulers. | The teams with only paper. | Some families start with land, savings or a trade, and some start with nothing after moving. |
+  | Only the banker could buy shapes, and the banker set the price. | Whoever made shapes the banker wanted. | Teams who could not make those shapes. | A farmer can only sell to one trader in the area, who sets the price. |
+  | Shapes had to be exactly the right size. | Teams with rulers. | Teams cutting by hand. | Jobs that ask for a certificate many people never had the chance to get. |
+
+  The class's one rule to change: "Share the tools at the start." Who could change it: whoever makes
+  the rules. In real life, they asked, who decides who gets a certificate or a market licence?
+
+  **Questions to think about**
+
+  - How did your team end up where it did? How much of that was you?
+  - If you won: what did you do with your advantage? Did it feel fair at the time?
+  - If you lost: what did you stop doing, and why?
+  - Which one rule, if it had been different, would have made the result fairest?
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners experience losing under rules they did not choose, then trace the result to the rules
+    rather than to effort, so an unfair outcome in their own lives becomes something produced by
+    decisions that people could change.
+principlesForegrounded: [authentic-challenges, safe-spaces]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      The inequality is produced live in the room by the rules, and the last step ties it to a real
+      rule in learners' own economy, schools or health care.
+  - principle: safe-spaces
+    how: >-
+      The page gives the "whose life is being played" test, steers groups in informal work away from
+      Trading Trainers, ends the roles before any analysis, and lets anyone step out without explaining.
+competencyCodes: [FPS3, FUS2, FSL1]
+competencyDevelopment:
+  - code: FPS3
+    how: >-
+      The rules-and-power chart separates the factors that produced the result, the starting position
+      and the rules, from what teams did, and then finds the same factors in a real local arrangement.
+  - code: FUS2
+    how: >-
+      Hearing the losing teams first, and asking winners what they would have done with another bag,
+      shows learners how the same rules land differently on different groups.
+  - code: FSL1
+    how: >-
+      Learners look back at what they themselves did with an advantage or a disadvantage, and why it
+      felt reasonable at the time.
+objectiveIds: [making-societal-change--o1]
+objectiveRoles:
+  - objectiveId: making-societal-change--o1
+    how: >-
+      Follows Island paradise and comes before Rights and power. After building a society they chose,
+      learners lose under rules they did not choose, and the rules-and-power chart (who benefits, who
+      is disadvantaged) gives them the language of rules and advantage the power mapping draws on.
+relatedSlugs: [the-trading-game, trading-trainers-game, starpower-simulation, cf-debrief-a-simulation, ypar-island-paradise, ypar-rights-and-power]
+sourceRefs:
+  - "Making Societal Change course guide, 2025 onwards (objective 1 supported-to line 'Analyse who benefits and who is disadvantaged within existing structures or policies')"
+  - "Written by Amala, December 2026, to fill a gap in the Making Societal Change activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Making Societal Change activity sequence.
+  The bank had pointers to three published trading simulations but no activity that set up the
+  debrief. The simulations themselves are not reproduced; facilitators download them from their
+  publishers. The debrief order follows Amala's own four-pass debrief move, and the rules-and-power
+  chart and the invented worked example are Amala's own.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It points to published simulations without reproducing any of their rules, materials or wording."

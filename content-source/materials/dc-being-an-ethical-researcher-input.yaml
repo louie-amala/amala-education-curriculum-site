@@ -1,0 +1,136 @@
+id: dc-being-an-ethical-researcher-input
+slug: dc-being-an-ethical-researcher-input
+access: public
+type: resource
+title: "Research ethics input: six principles, a consent script and a checklist"
+summary: >-
+  The ready-made input for Being an ethical researcher: a short guide to six research ethics
+  principles, an example of asking for consent, and a model class checklist.
+facilitationContext:
+- group
+- independent
+primaryContext: group
+deliveryAdaptations:
+- context: group
+  how: >-
+    As designed. Read the six principles aloud or hand out the printable page for step 1. Keep the
+    model checklist back until groups have drafted their own in step 2, then compare.
+- context: independent
+  how: >-
+    A learner reads the printable page and writes their own checklist and a consent script for their
+    research. What is lost is agreeing rules with others, so ask them to check their list with a
+    mentor before they research.
+educatorContent: |
+  This is the input for [Being an ethical researcher](/materials/dc-being-an-ethical-researcher). Use
+  it as it is, or add rules your setting already has.
+
+  ## The six principles (read aloud or hand out, 3-4 minutes)
+
+  1. **Ask permission (informed consent).** Before you ask anything, tell people who you are, what the
+  research is for, what you will do with their answers, and that they can say no or stop at any time.
+  Only go ahead if they agree. For anyone under 18, also ask a parent or carer, and follow your
+  setting's rules.
+  2. **Keep private things private.** Do not write down names unless you must. Do not share what one
+  person told you with others in a way that could identify them. Keep notes somewhere safe.
+  3. **Do no harm.** Do not ask questions that could upset, shame or endanger someone. If a question
+  might bring back something painful, leave it out.
+  4. **Be respectful.** Listen more than you talk. Accept answers you do not agree with. Thank people
+  for their time.
+  5. **Keep everyone safe, including yourself.** Research in pairs or groups, in places you know, with
+  an adult aware of where you are. Stop if you feel unsafe.
+  6. **Be honest.** Do not promise things you cannot deliver, such as money or a solution. Report what
+  people actually said, not what you hoped they would say.
+
+  ## What asking for consent can sound like
+
+  "Hello, my name is ______. We are a group of students finding out why young people stop coming to
+  the learning centre. We would like to ask you five short questions. It will take about ten minutes.
+  We will not write down your name, and we will only share answers as a group, not who said what. You
+  do not have to answer, and you can stop at any time. Is that okay?"
+
+  ## A model class checklist (compare after groups write their own)
+
+  - We say who we are and why we are asking.
+  - We ask permission and accept "no".
+  - We do not write names.
+  - We never ask about ______ (the class fills in topics that are off limits).
+  - We stop if anyone is upset, and we stop if we feel unsafe.
+  - We go in pairs and an adult knows where we are.
+  - We report what people really said.
+
+  ## For a sensitive topic such as mental health
+
+  Add: we do not ask people about their own diagnosis, treatment or worst experiences; we carry
+  information about where to get help; if someone tells us they or someone else is at risk, we tell
+  our educator straight away and do not promise to keep it secret.
+learnerContent: |
+  **Six rules for ethical research**
+
+  1. **Ask permission.** Say who you are and why you are asking. People can say no or stop at any
+  time.
+  2. **Keep private things private.** Do not write names. Do not share who said what.
+  3. **Do no harm.** Leave out questions that could upset, shame or put someone in danger.
+  4. **Be respectful.** Listen. Accept answers you disagree with. Say thank you.
+  5. **Keep everyone safe, including you.** Go in pairs. An adult knows where you are. Stop if you
+  feel unsafe.
+  6. **Be honest.** Do not promise what you cannot give. Report what people really said.
+
+  **Asking for consent:** "My name is ______. We are finding out ______. It will take about ______
+  minutes. We will not write your name. You can stop at any time. Is that okay?"
+
+  **If someone tells you they or someone else is at risk, tell your educator straight away.**
+facilitationNotes: >-
+  This page exists so no educator has to write their own summary of research ethics. The six
+  principles, the consent script and the model checklist are the input. The original activity used a
+  screenshot from a published field guide that is no longer online, so this page replaces it. Add
+  any rules your own organisation or setting requires, especially on researching with under-18s.
+agencyContribution:
+  indicators:
+  - contribution-to-community
+  how: >-
+    The principles protect the community learners research and the learners themselves, so learners
+    see that acting for their community includes looking after the people who share their stories.
+principlesForegrounded:
+- responsible-action
+- safe-spaces
+principleAlignment:
+- principle: responsible-action
+  how: >-
+    The principles and the consent script turn "do no harm" into specific things a learner says and
+    does before, during and after asking questions.
+- principle: safe-spaces
+  how: >-
+    The sensitive-topic additions make clear that learners must not ask about personal trauma and
+    must pass on risk, which keeps participants and learners safe.
+competencyCodes:
+- FLC1
+- FSI1
+competencyDevelopment:
+- code: FLC1
+  how: >-
+    The consent script models communicating purpose and rights clearly and respectfully to a
+    research participant.
+- code: FSI1
+  how: >-
+    The checklist models planning research that gathers information without harming the people who
+    give it.
+objectiveIds:
+- research-project--o2
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      The ready-made input for Being an ethical researcher: six ethics principles, an example consent request and a model class checklist that learners compare against before agreeing their own rules.
+relatedSlugs:
+- dc-being-an-ethical-researcher
+sourceRefs:
+- >-
+  Design Challenge - Activity Guides/[30 mins] Being an ethical researcher - Activity Guide.docx
+provenanceNote: >-
+  Written for this site so the activity's "short, accessible summary of research ethics principles"
+  is supplied rather than left to the educator. The original activity guide used a screenshot from a
+  published ethnography field guide; that PDF no longer resolves, so it is not linked. The
+  principles, consent script and checklist are Amala's own. The learning centre in the consent
+  script is the fictional example used across the Design Challenge inputs.
+rights:
+  status: amala-own
+  basis: The briefing, examples and learner page are Amala's own writing.

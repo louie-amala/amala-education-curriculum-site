@@ -1,0 +1,236 @@
+id: pathways-mock-interview
+slug: pathways-mock-interview
+access: public
+type: activity
+title: "Mock interview: putting the whole interview together"
+summary: >-
+  In trios, each learner takes a full mock interview for a real or example opportunity, answering an
+  opener, STAR questions and closing with their own questions, then gets structured feedback and reruns one answer.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in trios that rotate candidate, interviewer and observer. If you can bring in a
+      visitor, mentor or staff member to interview one learner per trio, the pressure feels more real;
+      peers interview the rest.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well. The mentor interviews and gives the feedback, and can make it feel more like the
+      real thing. What is lost is watching others answer, so if possible let the learner observe one
+      peer's mock interview too.
+  - context: independent
+    how: >-
+      Learners can run it in trios with the interviewer cards and the observer sheet. What is lost is an
+      experienced eye on the answers; ask each learner to record one answer on a phone, if they can, and
+      play it back against the observer sheet.
+duration: "90-120 min facilitated for a trio rotation; plus 15-20 min independent preparation before"
+grouping: Trios (candidate, interviewer, observer), rotating, with whole-group opening and close
+whatLearnersDo:
+  - Choose the opportunity you are interviewing for and prepare your opener, two STAR stories and two questions.
+  - Take a full 8-10 minute mock interview as the candidate.
+  - Play interviewer and observer for your trio partners.
+  - Give and receive feedback using the observer sheet.
+  - Choose one thing to improve and answer that question again.
+materialsAndPreparation:
+  - "Learners' prepared work from [Tell me about yourself](/materials/pathways-interview-tell-me-about-yourself), [The STAR method](/materials/pathways-interview-star-method) and [Questions to ask them](/materials/pathways-interview-questions-for-them), and the worked answers in [Interview examples](/materials/pathways-interview-examples)."
+  - "The three adverts in [Example opportunities](/materials/pathways-example-opportunities), or a real opportunity from a learner's shortlist. Learners interviewing for a real opportunity bring its advert."
+  - "The interviewer cards, the observer sheet and the stop rule in the learner content, one set per trio. The cards match the three example adverts, plus a general card for any real opportunity."
+  - "Optional: one or two visitors to interview, such as a mentor, staff member or alumnus. Brief them with the interviewer card, ask them to be realistic but kind, and not to ask about documents, status or why a learner left home. A visitor is never alone with a learner."
+  - "Set the room so trios sit apart and face each other across a table if you have one, like a real interview."
+  - "Sensitivity: real interviews sometimes ask about gaps in education or where someone is from, which can touch displacement. The interviewer cards leave these out. The gap question is an opt-in card the candidate chooses, with a model answer that needs no personal story. Any candidate can say \"stop\" and the interview pauses with no explanation needed."
+facilitationNotes: >-
+  The one thing to get right is that the interview runs from start to finish without stopping for
+  help. Each part has been practised alone; the point now is answering under some pressure, in order,
+  and recovering when an answer goes wrong. Ask interviewers to stay in role and keep going even when
+  the candidate stumbles, and save all feedback for the end. The observer sheet keeps feedback
+  specific. Make sure every learner ends by redoing one answer, so they leave having improved, not
+  only been judged. Short of time: run 6-minute interviews with the opener, one STAR question and one
+  question from the candidate (about 60 minutes).
+steps:
+  - title: Prepare and set up the trios
+    duration: 15 min
+    guidance: |
+      Form trios and explain the three roles. Each learner chooses their opportunity and rereads their
+      opener, two STAR stories and two questions to ask. Interviewers read the card for their
+      candidate's opportunity. Read the stop rule aloud and ask each candidate whether they want the
+      opt-in gap question included.
+    keyPrompts:
+      - Which two stories from your life fit this opportunity best?
+      - What do you most want the interviewer to remember about you?
+    watchOuts:
+      - A learner has prepared nothing; give them the past-present-future frame and five minutes to note three points, and put them last in the rotation.
+  - title: Model the first two minutes
+    duration: 5-10 min
+    guidance: |
+      With a confident volunteer as candidate, play the interviewer for the first two minutes: greet
+      them, ask "tell me about yourself", then one STAR question. Then stop and ask the room what the
+      candidate did well. Show how an interviewer keeps going after a weak answer, with a neutral "thank
+      you" and the next question.
+    keyPrompts:
+      - What did the candidate do in the first ten seconds that helped?
+      - What should an interviewer do when an answer goes wrong?
+    watchOuts:
+      - The volunteer freezes; step out of role, reassure them, and let them start again, which shows the room that recovering is normal.
+  - title: Run the interviews
+    duration: 30-40 min (three rounds of 10-13 min)
+    guidance: |
+      Each round is one candidate's 8-10 minute interview: the opener, two or three STAR questions from
+      the card, and the candidate's own questions at the end. The observer fills in the sheet silently.
+      Call time for each round. Then rotate roles until everyone has been the candidate. Walk round and
+      listen, without stepping in.
+    keyPrompts:
+      - Interviewer, are you asking the next question even if the last answer was weak?
+      - Observer, are you writing what they said, not only what you thought of it?
+    watchOuts:
+      - Interviewers drop out of role to help or laugh; remind them that the candidate gains most from a realistic interview.
+      - A candidate says "stop"; the interview pauses at once, nobody asks why, and the candidate chooses whether to continue, skip a question or swap to observer.
+  - title: Give structured feedback
+    duration: 15-20 min (5-6 min per candidate)
+    guidance: |
+      After each interview, or after all three, the observer reads the sheet to the candidate: one thing
+      that worked in the opener, whether each STAR answer had a result, how the questions at the end
+      went, and one change. The interviewer adds how the answers felt from their side. The candidate
+      only listens and notes the change.
+    keyPrompts:
+      - Which answer would you remember if you were the interviewer, and why?
+      - Which STAR answer was missing its result?
+    watchOuts:
+      - Feedback is about the person ("you are shy"); ask the observer to name what the candidate did and what to try instead ("look up at the end of each answer").
+      - Every trio says "all good"; ask each observer to find one answer that could have been shorter or clearer.
+  - title: Rerun one answer
+    duration: 10-15 min
+    guidance: |
+      Each candidate chooses the one answer they most want to improve, using the feedback, and answers
+      it again to their interviewer. The observer says what changed. Bring the room together and ask
+      two or three learners what they changed and how it felt. Learners write their one improvement in
+      their Pathways Journal.
+    keyPrompts:
+      - What did you do differently the second time?
+      - What will you practise before a real interview?
+    watchOuts:
+      - Learners rerun their best answer; ask them to choose the one the feedback pointed to.
+closing: >-
+  Say that a whole interview tests more than any single answer: keeping going, staying calm and
+  making the parts fit together. Remind learners that the observer sheet and their one improvement are
+  what to practise before their next real interview, and that a mentor or friend can run the cards with
+  them again at any time.
+learnerContent: |
+  **The stop rule.** If you are the candidate and want to stop, say "stop". The interview pauses at
+  once and nobody asks why. You choose whether to continue, skip a question or swap roles.
+
+  **Roles**
+  - **Candidate:** answers as if this is the real interview.
+  - **Interviewer:** asks the questions on the card, stays in role, and keeps going even if an answer
+    goes wrong.
+  - **Observer:** says nothing during the interview and fills in the observer sheet.
+
+  **Interviewer card A: Community Health Assistant Trainee**
+  1. Tell me about yourself.
+  2. Why do you want to work in a health centre?
+  3. Tell me about a time you had to be very careful with information or records.
+  4. Tell me about a time you helped someone who was worried or upset.
+  5. What would you do if a family did not understand their appointment time?
+  6. Do you have any questions for us?
+
+  **Interviewer card B: Certificate in Community Nursing**
+  1. Tell me about yourself.
+  2. Why do you want to study nursing?
+  3. Tell me about a time you had to learn something difficult. What did you do?
+  4. Tell me about a time you worked as part of a team.
+  5. Studying full time is demanding. How will you manage your time?
+  6. Do you have any questions for us?
+
+  **Interviewer card C: Youth Programme Intern**
+  1. Tell me about yourself.
+  2. Why are you interested in working with children?
+  3. Tell me about a time you helped someone learn something.
+  4. Tell me about a time a plan went wrong. What did you do?
+  5. What would you do if two children in your group were arguing?
+  6. Do you have any questions for us?
+
+  **Interviewer card D: any real opportunity**
+  1. Tell me about yourself.
+  2. Why do you want this opportunity?
+  3. Tell me about a time you showed a skill from the advert.
+  4. Tell me about a time something was difficult and you kept going.
+  5. Where would you like to be in two years?
+  6. Do you have any questions for us?
+
+  **Opt-in card: the gap question** (only if the candidate asks for it)
+  "I see there is a gap in your education. Can you tell me about that?"
+  You never have to explain why. A model answer: "My studies were interrupted for reasons outside my
+  control. Since then I have [taken a course / volunteered / worked], and it taught me [a skill].
+  That is part of why I am applying now."
+
+  **Observer sheet**
+
+  | | What I saw and heard |
+  |---|---|
+  | Opener: did it cover past, present and future, and link to the opportunity? | |
+  | STAR answer 1: situation, task, action, result? Was the result there? | |
+  | STAR answer 2: situation, task, action, result? Was the result there? | |
+  | Their questions at the end: did they ask something the advert does not answer? | |
+  | Voice and body: could you hear them, did they look up? | |
+  | One thing that worked well | |
+  | One thing to change | |
+
+  **My one improvement**
+
+  | | |
+  |---|---|
+  | The answer I reran | |
+  | What I changed | |
+  | What I will practise before a real interview | |
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Facing a full interview in a safe room, and improving an answer straight away, gives learners
+    control over a high-stakes moment that often decides whether a pathway opens.
+principlesForegrounded: [lifeworthy-competencies, feedback-and-data, safe-spaces]
+principleAlignment:
+  - principle: lifeworthy-competencies
+    how: >-
+      Learners rehearse a complete interview for a real or realistic opportunity, the same task they
+      will face for jobs, courses and scholarships.
+  - principle: feedback-and-data
+    how: >-
+      A structured observer sheet records what the candidate actually said, and every learner acts on
+      the feedback by rerunning one answer.
+  - principle: safe-spaces
+    how: >-
+      The stop rule, interviewer cards without status questions and an opt-in gap question let learners
+      practise under pressure without being made to tell their own story.
+competencyCodes: [FLC3, ASL1, FSL3]
+competencyDevelopment:
+  - code: FLC3
+    how: >-
+      Learners speak clearly and persuasively to an interviewer for 8-10 minutes, linking their
+      experience to what one opportunity wants.
+  - code: ASL1
+    how: >-
+      Learners hear specific feedback from the observer and interviewer, then rerun one answer to act on
+      it, and the observer says what changed.
+  - code: FSL3
+    how: >-
+      Bringing the opener, STAR answers and questions together builds an interview skill learners can
+      use for any pathway, and they name what to practise next.
+objectiveIds: [pathways--o3]
+objectiveRoles:
+  - objectiveId: pathways--o3
+    how: >-
+      Closes the spoken strand after the three interview activities. Learners answer the opener, STAR
+      questions and their own questions under realistic pressure, and the observer sheet and rerun
+      answer are the assessable evidence of verbal communication and of applying feedback.
+relatedSlugs: [pathways-interview-tell-me-about-yourself, pathways-interview-star-method, pathways-interview-questions-for-them, pathways-interview-examples, pathways-example-opportunities, pathways-journal]
+sourceRefs:
+  - "Pathways course guide, 2025 onwards (objective 3 further details: 'Facilitate opportunities for presentations and mock interviews'; 'Encourage peer and facilitator feedback to support revision and skill growth')"
+  - "Written by Amala, December 2026, to fill a gap in the Pathways activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Pathways activity sequence. The course
+  guide asks for mock interviews, but each existing interview activity practised one part alone. The
+  interviewer cards, observer sheet, stop rule and opt-in gap question are Amala's and use the three
+  invented adverts already in Example opportunities.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026, building on Amala's own Pathways interview materials. Reproduces no third-party text."

@@ -1,0 +1,230 @@
+id: msc-pilot-it-small
+slug: msc-pilot-it-small
+access: public
+type: activity
+title: "Pilot it small: testing a strategy safely and gathering evidence"
+summary: >-
+  Groups shrink their chosen strategy to a small test, run a safety and ethics check, decide what
+  evidence and feedback to collect, then run the pilot between sessions and keep a log.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Each group plans and runs its own pilot, and a partner group checks the safety and
+      ethics answers, because people outside a plan see its risks more clearly. Every group member gets
+      a named job in the pilot.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The mentor knows the learner's situation and can judge the safety check better than
+      peers can. The learner runs the pilot between meetings and brings the log. A lone learner's pilot
+      should be smaller still, and involve at least one other person they trust.
+  - context: independent
+    how: >-
+      A learner can plan a pilot alone from the worked example, but must not run it until an educator
+      or trusted adult has read the safety and ethics check and agreed. What is lost is the partner
+      group's challenge, which is where most risks are spotted.
+duration: "75-90 min facilitated, plus 2-4 hours independent time over one to three weeks to run the pilot"
+grouping: Groups of three to five, then pairs of groups
+whatLearnersDo:
+  - Turn your strategy into the smallest test that would still teach you something.
+  - Check the test for safety and ethics, and say who must agree before it goes ahead.
+  - Choose two or three kinds of evidence and feedback to collect, and how.
+  - Give everyone in the group a job, and set up the pilot log.
+  - Run the pilot between sessions and record what happens.
+materialsAndPreparation:
+  - "Each group's strategy statement from [Five ways to make change: generating strategies](/materials/msc-generating-strategies), and the participation plan from [Where are we on the ladder?](/materials/ypar-ladder-of-participation) if the group has done it."
+  - "The pilot plan, safety and ethics check, evidence plan, pilot log and worked example in the learner content, printed or copied into notebooks."
+  - "The consent script in [Research ethics input](/materials/dc-being-an-ethical-researcher-input), for any pilot that asks people questions."
+  - "Check before the session what learners in your setting may do without permission: holding meetings, putting up notices, collecting signatures, speaking to agency staff. Pilots that need permission must name who gives it, and get it before they start."
+  - "Sensitivity: a pilot puts learners in front of real people with real power. Do not approve any pilot that involves protest, public criticism of an authority or agency, collecting money, or meeting officials without an adult. Girls and young women may face more limits on where they can go and who they can meet; plan roles so every learner can take part safely. If a pilot goes wrong, learners stop and tell you."
+facilitationNotes: >-
+  The one thing to get right is size. Groups want to pilot the whole strategy, and a big pilot either
+  never happens or goes wrong in public. A good pilot is small enough to run in two or three weeks
+  with people the group already knows, and still tests the riskiest assumption in the strategy. The
+  second thing is the safety and ethics check: approve every pilot yourself before it runs, and do not
+  approve one with an unanswered question. Short of time: skip the partner review and set the evidence
+  plan as homework, but never skip the safety and ethics check (about 50 minutes).
+steps:
+  - title: Shrink the strategy to a small test
+    duration: 15-20 min
+    guidance: |
+      Read the worked example's pilot plan aloud. Then each group asks which part of its strategy it
+      is least sure will work, and designs the smallest test of that part: what they will do, with
+      whom, where, for how long. Push for a pilot that runs in two or three weeks with people the group
+      already knows. Groups fill in the pilot plan.
+    keyPrompts:
+      - Which part of your strategy are you least sure will work?
+      - What is the smallest thing you could do that would still tell you something?
+      - Could you run this in the next three weeks with people you already know?
+    watchOuts:
+      - The pilot is the whole strategy ("run a campaign across the camp"); ask what one class, one block or one meeting would look like.
+      - The pilot tests the easy part, such as making a poster, rather than the part most likely to fail; ask which part you are most nervous about, and test that.
+  - title: Run the safety and ethics check
+    duration: 15-20 min
+    guidance: |
+      Groups answer every question in the safety and ethics check in the learner content: who could
+      be harmed, who must agree, how people will give consent, and when they will stop. Then pairs of
+      groups swap and challenge each other's answers. Read every check yourself before the end of the
+      session; a pilot with an unanswered question does not run until it is answered.
+    keyPrompts:
+      - Who could be harmed by this, even by accident, and how?
+      - Whose permission do you need, and how will you ask for it?
+      - What would make you stop the pilot straight away?
+    watchOuts:
+      - Groups write "nobody" for who could be harmed; ask who might be embarrassed, blamed or angry if the pilot worked, including the people who run the system.
+      - A pilot depends on a powerful person agreeing and the group has not asked; make asking them the first task of the pilot, and have a back-up plan if they say no.
+  - title: Decide what evidence and feedback to collect
+    duration: 15 min
+    guidance: |
+      Groups choose two or three kinds of evidence from the evidence plan: a count of something before
+      and during the pilot, what people say about it, and what they observe. For each, they say who
+      collects it, when and how. Show how the worked example compares a count before and during. Remind
+      groups that feedback from the people affected matters most.
+    keyPrompts:
+      - What will be different if your pilot works? How could you count or see it?
+      - Who will you ask for feedback, and what will you ask them?
+      - What would tell you the pilot is not working?
+    watchOuts:
+      - The only evidence planned is "people liked it"; ask what people did differently, and how the group could count it.
+      - Groups plan to ask only friends for feedback; ask who the pilot was meant to help, and who might be left out by it, and add them.
+  - title: Share out the jobs and set up the log
+    duration: 10-15 min
+    guidance: |
+      Each group lists every task in the pilot and puts a name and a date beside each one, using the
+      participation plan if they have one. Every member has at least one job. Groups copy the pilot log
+      into a notebook. Explain that the log is filled in every time something happens, not at the end,
+      and that the next session starts from it.
+    keyPrompts:
+      - Does everyone in the group have a job they can actually do?
+      - Who will fill in the log, and when?
+    watchOuts:
+      - One or two confident members take every job; ask the group to check the jobs against the rung of the ladder it aimed for.
+      - A learner cannot take a public-facing job because of family or safety limits; give them a real job such as counting, writing up feedback or keeping the log.
+  - title: Run the pilot and keep the log
+    duration: 5 min, then 2-4 hours independent time
+    guidance: |
+      Before the session ends, confirm which pilots are approved and fix the date of the review
+      session. Between sessions, groups run the pilot and fill in the log each time something happens,
+      including what went wrong. Check in with each group once during the pilot, briefly, in person or
+      by message.
+    keyPrompts:
+      - What is the first thing you will do, and when?
+      - Who will you tell if something goes wrong?
+    watchOuts:
+      - A group stops after one setback and decides the pilot failed; remind them a setback is evidence, ask them to write it in the log, and help them decide whether to carry on.
+      - A pilot meets anger or a threat from someone with power; the group stops at once and tells you, and you follow your safeguarding policy.
+closing: >-
+  Say that a strategy is only an idea until it meets real people, and that a pilot which goes wrong
+  teaches as much as one that goes right, as long as it is safe and logged. Remind groups of the date
+  of the review session and that they bring the log, the evidence and the feedback. Nothing goes ahead
+  until you have approved its safety and ethics check.
+learnerContent: |
+  **Worked example: the water days pilot** (invented)
+
+  *Our strategy:* learners who miss class collect the numbers themselves and ask the learning centre
+  manager, together, to move one morning class for a three-week trial.
+
+  | Pilot plan | |
+  |---|---|
+  | The part we are least sure about | Whether the manager will agree, and whether moving a class helps. |
+  | What we will do | Count attendance in Thursday maths for two weeks (with the teacher's agreement, no names). Ask 20 learners in two classes why they miss Thursdays. Six of us who miss class ask the manager, together, to move Thursday maths to the afternoon for three weeks. |
+  | With whom | Learners in two classes, the maths teacher, the manager. |
+  | Where and when | At the learning centre, in class time, over five weeks. |
+
+  | Safety and ethics check | |
+  |---|---|
+  | Who could be harmed, and how? | The maths teacher might feel blamed. Learners with afternoon jobs might miss the new time. |
+  | What we will do about it | Ask the teacher first, and show them the plan. Ask in our survey who could not come in the afternoon. |
+  | Who must agree? | The teacher (to share numbers), the manager (to move the class). |
+  | How people will give consent | We use the consent script. Nobody has to answer. No names are written. |
+  | When we will stop | If the manager says no, or anyone is upset or in trouble because of it. |
+
+  | Evidence plan | Who collects it, when, how |
+  |---|---|
+  | Count: learners in Thursday maths before and during the trial | Hamid, every Thursday, from the teacher's register total. |
+  | Feedback: what learners and the teacher say | Asha and Bilal, in week 3 of the trial, five short questions. |
+  | Observation: who still cannot come | Everyone, noted in the log. |
+
+  **Our pilot plan**
+
+  | | |
+  |---|---|
+  | The part we are least sure about | |
+  | What we will do | |
+  | With whom | |
+  | Where and when | |
+
+  **Our safety and ethics check**
+
+  | | |
+  |---|---|
+  | Who could be harmed, and how? | |
+  | What we will do about it | |
+  | Who must agree, and have we asked? | |
+  | How people will give consent | |
+  | When we will stop | |
+
+  **Our evidence plan**
+
+  | What we will collect | Who collects it, when, how |
+  |---|---|
+  | A count (before and during) | |
+  | Feedback from the people affected | |
+  | What we observe | |
+
+  **Our pilot log** (fill in every time something happens)
+
+  | Date | What we did | What happened | What people said | Problems, and what we did |
+  |---|---|---|---|---|
+  | | | | | |
+
+  You never have to do a pilot that puts you in danger. If anything feels unsafe, stop and tell your
+  educator.
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners take their own strategy out into their community and test it with real people, deciding
+    for themselves how to keep it safe and what would count as working.
+principlesForegrounded: [responsible-action, feedback-and-data]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      Every pilot passes a safety and ethics check, read by a partner group and approved by the
+      educator, that names who could be harmed and who must agree before anything starts.
+  - principle: feedback-and-data
+    how: >-
+      Groups plan a count before and during the pilot and feedback from the people affected, and log
+      what happens as it happens, so the review rests on evidence.
+competencyCodes: [FSI3, FLC1, FSL2]
+competencyDevelopment:
+  - code: FSI3
+    how: >-
+      Groups design and run a small pilot of their strategy and collect evidence and feedback on
+      whether it works.
+  - code: FLC1
+    how: >-
+      The safety and ethics check asks learners who could be harmed, how to get consent and when to
+      stop, and to act on their answers before the pilot runs.
+  - code: FSL2
+    how: >-
+      Each member takes named tasks with dates, and the group keeps a log against its plan over two
+      to three weeks.
+objectiveIds: [making-societal-change--o2]
+objectiveRoles:
+  - objectiveId: making-societal-change--o2
+    how: >-
+      Comes after the ladder of participation and before the review. Groups test their shortlisted
+      strategy small and safely between sessions, and the pilot plan, safety and ethics check and log
+      are the evidence for FSI3 and FLC1, and the input for What worked, what next.
+relatedSlugs: [msc-generating-strategies, ypar-ladder-of-participation, dc-being-an-ethical-researcher-input, msc-what-worked-what-next]
+sourceRefs:
+  - "Making Societal Change course guide, 2025 onwards (objective 2 supported-to line 'Test small-scale strategies safely and ethically, gathering feedback and evidence of impact'; further details: 'Testing and refining ideas through feedback loops or pilot actions')"
+  - "Written by Amala, December 2026, to fill a gap in the Making Societal Change activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Making Societal Change activity sequence.
+  Nothing in the course had learners test a strategy. The pilot plan, safety and ethics check,
+  evidence plan, log and the invented water days example are Amala's own.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The worked example is invented and no third-party text is reproduced."

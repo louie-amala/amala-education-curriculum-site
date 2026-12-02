@@ -1,0 +1,227 @@
+id: pb-meeting-the-analysis-tools
+slug: pb-meeting-the-analysis-tools
+access: public
+type: activity
+title: "Meeting the analysis tools, one at a time"
+summary: >-
+  Over three short sessions, learners use the needs-fears map, the problem tree and the systems map
+  on one invented case, and check each against the questions they already wrote.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed, in the same groups of three for all three sessions so each group builds up three
+      analyses of the same case. Run each tool as its own session of about an hour, ideally on
+      consecutive days or in consecutive weeks, so the question table stays fresh.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The mentor reads the case aloud and asks the tool's questions; the learner fills in
+      each sheet. A mentor can push harder on evidence for each entry than a group usually does. What
+      is lost is comparing maps across groups, so show the learner the worked lines in the learner
+      content as a second view.
+  - context: independent
+    how: >-
+      Learners can follow the steps alone or in pairs using the case, the tool pages and the question
+      table, one tool per sitting. What is lost is someone asking "who is missing?" and "how do you
+      know?", so require evidence beside every entry and ask them to bring all three sheets to an
+      educator or peer before the next activity.
+duration: "150-190 min facilitated, best split into three sessions of 50-65 min, one per tool"
+grouping: Stable groups of three, with short whole-group checks
+whatLearnersDo:
+  - Bring back your question table and read the case of the market lane in Tamsa.
+  - Make a needs-fears map of everyone in the case, with evidence for each entry.
+  - Grow a problem tree for the same case and sort its roots into the iceberg's layers.
+  - Draw a systems map of how the people in the case are connected.
+  - After each tool, tick which of your questions it answered, and which it did not.
+materialsAndPreparation:
+  - "Each group's question table from [What do we need to know to transform this?](/materials/pb-what-do-we-need-to-know). Groups who lost theirs spend 5 minutes writing six questions about the Tamsa case before step 2."
+  - "The case \"The market lane in Tamsa\" in the learner content: read it aloud and give each group a copy, or copy it on the board. It is invented, so no one is analysing a conflict they lived through. You can swap in a case from [Example bank: cases of violence](/materials/pb-examples-of-violence), [The land of Harmonia](/materials/pb-land-of-harmonia) or [Brown eyes, blue eyes](/materials/pb-brown-eyes-blue-eyes), but keep one case for all three tools."
+  - "The three tools, open for you to teach from: [Needs-fears mapping](/materials/needs-fears-mapping), [Problem tree](/materials/problem-tree) and [Conflict systems mapping](/materials/conflict-systems-mapping), with [Systems thinking and the iceberg model](/materials/systems-thinking-iceberg-model) for the iceberg layers in step 3. Read each tool page before its session; this activity uses them and does not repeat them."
+  - "Large paper or three notebook pages per group per session, and pens. Sticky notes help for the problem tree but slips of paper work."
+  - "A wall or floor where each group's three sheets can stay up, or be laid out again, until the next activity."
+  - "Sensitivity: the case involves a beating, rumours about a group from outside the town and the police. It is invented and set nowhere real, but it may sit close to some learners' experience of being the outsiders. Say before reading it that nobody needs to share anything personal, and that learners can step out for a few minutes without explaining."
+facilitationNotes: >-
+  The one thing to get right is that every tool is met as an answer to the group's own questions. Open
+  each session by having groups read their question table, and close it by ticking what the tool
+  answered. That record is what later shows learners why no single tool is enough. Keep the same case
+  for all three tools, so differences come from the tools, not the cases. Do not rush to the
+  combination; that is the job of [One conflict, four tools](/materials/pb-consolidating-analysis-tools).
+  Short of time: run the needs-fears map and the problem tree fully, and do the systems map as a 15
+  minute whole-group sketch on the board (about 120 minutes in all).
+steps:
+  - title: Read your questions, then read the case
+    duration: 10-15 min
+    guidance: |
+      Groups reread their question table and star the three questions they most want answered. Read
+      the Tamsa case aloud while learners follow. Ask each group to add two new questions about Tamsa
+      to their table, in the same two columns. Explain the plan: one tool per session, the same case
+      each time, and after each tool they will tick which questions it answered. Say that a question
+      none of the tools answers is a useful finding.
+    keyPrompts:
+      - Which of your questions would you most like answered about Tamsa?
+      - Who in the case do you know least about?
+    watchOuts:
+      - Groups start judging who is to blame in the case; note the judgement on the board as a question ("is it the riders' fault?") and say the tools will test it.
+      - A learner says the case is just like their own town; thank them, and remind the group that they analyse Tamsa here and nobody needs to say more.
+  - title: Map needs and fears for everyone in the case
+    duration: 45-55 min
+    guidance: |
+      Teach the needs-fears map from [Needs-fears mapping](/materials/needs-fears-mapping), or another
+      technique you know for listing parties and what drives them. Start with learners' own needs and
+      fears for five minutes, as the tool suggests. Then groups list every party in Tamsa, including
+      people never named, and fill in needs and fears with the line of the case that shows each one.
+      Use the worked line in the learner content as the model. End with the tool's reading questions:
+      common needs, common fears.
+    keyPrompts:
+      - Who is affected in Tamsa but never named in the case?
+      - Which line in the case tells you that?
+      - Is there a fear that the stallholders and the riders share?
+    watchOuts:
+      - Groups list only the stallholders and the riders; ask about the families, the customers and the boy's mother until at least eight parties are on the map.
+      - Entries describe what learners assume ("the police are corrupt"); ask for the line in the case, and if there is none, move it to the question table as something to find out.
+    adaptation: >-
+      No large paper: each learner draws the three-column table in their notebook and the group shares one copy of the case.
+  - title: Grow a problem tree and sort its roots into the iceberg
+    duration: 45-55 min
+    guidance: |
+      Teach the [Problem tree](/materials/problem-tree), or another technique you know for separating
+      causes from effects. Groups agree one sentence for the trunk, then ask "why?" at least three
+      times down each root and "so what?" up each branch. In the last 15 minutes, introduce the four
+      layers from [Systems thinking and the iceberg model](/materials/systems-thinking-iceberg-model)
+      and have groups label each root as an event, a pattern, a structure or a belief.
+    keyPrompts:
+      - Why does that happen? And why does that happen?
+      - Which of your roots is a rule or a structure, and which is a belief?
+      - Which root, if it were weakened, would shrink the whole tree?
+    watchOuts:
+      - The trunk is the beating; ask whether the beating is the problem or one effect of it, and let the group argue it out before writing.
+      - Every root is an event; ask what keeps producing those events, and point to the market committee and the rumour in the case.
+  - title: Draw how the people in Tamsa are connected
+    duration: 40-50 min
+    guidance: |
+      Teach [Conflict systems mapping](/materials/conflict-systems-mapping), or another technique you
+      know for mapping relationships. Groups draw each party from their needs-fears map as a circle,
+      then join pairs with a line and write on it what the relationship is and whether their needs
+      pull against each other or line up. Show the worked line in the learner content first. End with
+      the tool's reading question: who has the most lines, and what could a change there disturb?
+    keyPrompts:
+      - Which relationship in Tamsa could carry a solution?
+      - Who has the most lines on your map, and why might that matter?
+      - If the market committee changed one rule, which lines would feel it?
+    watchOuts:
+      - Lines say only "bad" or "enemies"; ask what each side needs from the other, and what stops them getting it.
+      - Groups map only conflicts; ask for at least two lines where needs line up, such as the customers and the riders.
+  - title: Tick what each tool answered
+    duration: 10-15 min
+    guidance: |
+      Run this at the end of every session, not only the last. Groups go back to their question
+      table and mark each question with the tool that helped answer it, or leave it blank. After the
+      third session, take a quick count across the room: which questions did no tool answer? Say that
+      these are mostly questions only people in Tamsa could answer, which is why the analysis of their
+      own community later asks them to go and talk to people.
+    keyPrompts:
+      - Which question did this tool answer that the last one did not?
+      - Which questions are still blank, and who could answer them?
+    watchOuts:
+      - Groups tick every question for every tool; ask them to read out the answer the tool gave, and untick any they cannot.
+closing: >-
+  Lay the three sheets side by side for each group. Ask what each tool made easy to see and what it
+  hid: the needs-fears map shows what people want, the problem tree shows causes beneath causes, the
+  systems map shows how a change travels. Ask groups to keep their sheets and question table for the
+  escalation work and for combining the tools on a new conflict.
+learnerContent: |
+  **The market lane in Tamsa** (an invented case)
+
+  Tamsa is a town by a river. Its market runs along one long lane. Most stallholders are older women
+  from the town, and many have had the same stall for twenty years.
+
+  Last year the town council moved the bus stop to the top of the market lane. Young men from the
+  hill villages, who earn a living as motorbike-taxi riders, now wait for passengers in the lane.
+  Stallholders say the bikes block their customers and make the lane dangerous for children who help
+  at the stalls. Riders say there is nowhere else to wait, and that passengers want them near the bus.
+
+  The market committee is five men from the town. It does not include any stallholder women or any
+  riders. In March it banned bikes from the lane. Riders were not asked. The police began fining
+  riders found in the lane; riders say they are fined more often than town drivers who park there.
+
+  A rumour spread that hill riders were stealing from stalls at night. Nobody could say who had
+  seen it. Some stallholders stopped selling to hill families. One night a rider's bike was burned.
+  The next week two stalls were overturned. Then a 16-year-old rider was beaten by a group of town
+  youths and spent a week in hospital. His mother has asked the hill village elder to "do something".
+
+  Many customers say they like the riders, because they are cheap and come to the door. The riders
+  have an association, but the committee has never met it.
+
+  **Like this: one line of a needs-fears map**
+
+  | Party | Needs | Fears | How we know |
+  |---|---|---|---|
+  | Riders | To earn money near the bus stop | Being fined, being beaten | "Nowhere else to wait"; fines; the beating |
+
+  **Like this: one line of a systems map**
+
+  *Market committee and riders.* The committee needs a lane that is safe and open for customers. The
+  riders need somewhere to wait near the bus. They have never met, so the committee decides without
+  hearing them. Their needs pull against each other, but both want passengers and customers to keep
+  coming.
+
+  **After each tool, go back to your question table**
+
+  | My question | Which tool helped answer it? | Still not answered? |
+  |---|---|---|
+
+  The questions that no tool answers are usually questions only people in the place can answer.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners leave with three ways of taking a conflict apart and a record of which questions each one
+    answers, so when they meet a violence in their own community they can choose how to examine it
+    rather than reacting to it.
+principlesForegrounded: [authentic-challenges, safe-spaces, feedback-and-data]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      The tools are met as answers to questions learners wrote themselves, on a case with the tangle of
+      rules, rumours and money that real community violence has.
+  - principle: safe-spaces
+    how: >-
+      The Tamsa case is invented and set nowhere real, so learners practise the tools without
+      analysing a conflict they lived through, and can step out without explaining.
+  - principle: feedback-and-data
+    how: >-
+      Every session ends by checking the tool against the question table, so learners judge each tool
+      by evidence of what it answered rather than by whether they liked it.
+competencyCodes: [FPS3, FUS2, FSI1]
+competencyDevelopment:
+  - code: FPS3
+    how: >-
+      Each tool asks learners to name, with a line from the case as evidence, the people, rules and
+      beliefs that contribute to the violence in Tamsa.
+  - code: FUS2
+    how: >-
+      Filling in the fears of the stallholders, the riders and the committee asks learners to work out
+      why each acts as they do, including people they may have judged at first.
+  - code: FSI1
+    how: >-
+      The question table turns the case into an investigation: learners see which questions the tools
+      can answer from a page and which need primary research.
+objectiveIds: [peacebuilding--o1]
+objectiveRoles:
+  - objectiveId: peacebuilding--o1
+    how: >-
+      Comes after learners list what they would need to know about a violence and before they meet
+      the escalation stages and combine the tools. It teaches the needs-fears map, the problem tree
+      and the systems map one at a time on an invented case, and gives the case-study practice in
+      exploring causes of violence. It produces three analyses and a ticked question table.
+relatedSlugs: [pb-what-do-we-need-to-know, needs-fears-mapping, problem-tree, conflict-systems-mapping, systems-thinking-iceberg-model, pb-examples-of-violence, pb-land-of-harmonia, pb-brown-eyes-blue-eyes, pb-consolidating-analysis-tools, pb-escalation-stage-sort, pb-analysing-violence-in-your-community]
+sourceRefs:
+  - "Peacebuilding course guide, 2025 onwards (objective 1 supported-to line 'Explore causes of violence in case studies and literature'; further details: visual mapping with problem trees and systems maps)"
+  - "Written by Amala, December 2026, to fill a gap in the Peacebuilding activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the Peacebuilding activity sequence: the bank
+  held the analysis tools, but no activity taught them before learners were asked to combine them.
+  The Tamsa case is invented. The activity uses the existing tool pages rather than repeating them.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It uses Amala's own tool pages and an invented case, and reproduces no third-party text."

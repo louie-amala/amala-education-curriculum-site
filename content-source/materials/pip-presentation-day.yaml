@@ -1,0 +1,228 @@
+id: pip-presentation-day
+slug: pip-presentation-day
+access: public
+type: activity
+title: "Presentation day: presenting to a real audience and naming next steps"
+summary: >-
+  Learners present their PIP to an invited audience who respond in writing, then meet a mentor or
+  small group to name their strengths, one area to grow, and the next step the PIP opens.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The cohort presents at one event to an invited audience, and the review afterwards
+      runs in small groups of three or four with a mentor or facilitator moving between them. With more
+      than 15 presenters, run two rooms or two sessions so nobody presents to a tired audience.
+  - context: one-to-one-mentoring
+    how: >-
+      The event needs an audience, so a learner on their own presents to a small invited group: family,
+      a teacher, someone the project worked with. The review afterwards is a strong one-to-one fit: the
+      mentor knows the whole journey and can name strengths with evidence a peer group would not have.
+  - context: independent
+    how: >-
+      A weak fit for the event, because the point is a real audience. A learner who cannot attend can
+      record their presentation, which is an accepted PIP format, and share it with an audience who
+      write responses. The review must still happen with a mentor, even briefly, because naming growth
+      and next steps alone tends to stay vague.
+duration: "2.5-4 hours facilitated: the event takes 2-3 hours for 10-15 presenters, the review 45-60 min, on the same day or within a week"
+grouping: Whole group with an invited audience, then mentor or groups of 3-4, then individuals
+timingNote: >-
+  Invitations and the running order are prepared 2-3 weeks before the event. The review can follow the
+  event the same day, after a break, or at the learner's next mentor meeting within a week, while the
+  audience responses are fresh.
+whatLearnersDo:
+  - Present your PIP to the invited audience and answer one or two questions.
+  - Listen to other presenters and write a response card for each.
+  - Celebrate the finished projects together.
+  - Read your audience cards and feedback notes, and name two strengths and one area to grow.
+  - Write the next step your PIP opens in education, work or community life, and who can help.
+materialsAndPreparation:
+  - "Learners' rehearsed presentations from [Preparing your PIP presentation](/materials/pip-preparing-your-presentation), with their artefacts if they want to show them."
+  - "An invited audience, arranged 2-3 weeks ahead: families, teachers, community members, people the projects worked with, local organisations, younger learners who will start a PIP next. Follow your safeguarding procedures for any outside guest."
+  - "A running order on the board, with 5-8 minutes per presenter and 2-3 minutes for questions, and a break every 5 or 6 presenters."
+  - "Audience response cards, about three per audience member per presenter group: small paper slips with the two prompts in the learner content. No printing needed; slips of any paper work."
+  - "The [PIP presentation assessment rubric](/materials/pip-assessment-rubric) for the facilitator or mentor, to take notes for feedback during each presentation. Notes are for the review, not for grading in front of the audience."
+  - "The strengths and next step sheet in the learner content, for the review."
+  - "For mentors leading the review: [Hold regular pathways conversations](/materials/mentor-pathways-conversations), for the move into next steps."
+  - "Sensitivity: learners decide what they share in public, including anything about the people their project worked with. Take photos or recordings only with the consent of each person shown, and never show the faces or names of children or interviewees without their and their family's consent. Where a learner cannot present to a mixed audience, offer a women-only session or a recorded presentation, without asking them to explain."
+facilitationNotes: >-
+  The one thing to get right is that the review happens. The event is the celebration, but the review
+  is where learners turn a finished project into a next step, and it is the first thing dropped when
+  time runs short. Book it in the timetable before the event. Keep the event warm and free of
+  correction: the audience responds with what they learned and what they want to know, never with
+  grades. Strengths are named with evidence from the presentation, the cards or the project, and areas
+  to grow are framed as what to do next. Short of time: hold the event as planned and run the review as
+  a 20-minute one-to-one at the next mentor meeting.
+steps:
+  - title: Set up the room and brief the audience
+    duration: 15-20 min
+    guidance: |
+      Before presenters start, welcome the audience and tell them three things: what the PIP is, that
+      each learner chose and led their own project over at least 40 weeks, and how to respond. Hand out
+      the response cards and read the two prompts aloud. Say that questions should be about the
+      project, not about the learner's personal life, and that photos need permission.
+    keyPrompts:
+      - What do you think it takes to lead your own project for most of a year?
+      - What is one thing you hope to learn today?
+    watchOuts:
+      - Guests take photos of presenters or children's work without asking; repeat the consent rule at the start and again after the break.
+      - The audience is very small or does not arrive; seat the learners as audience for each other and record the presentations to share with families later.
+  - title: Present and respond
+    duration: 90-150 min, depending on numbers
+    guidance: |
+      Learners present in the running order, each followed by one or two audience questions. The
+      audience writes a response card for each presenter. You or the mentor take short notes against
+      the four rubric areas: focus, methodology, knowledge and understanding, critical thinking. Keep
+      time kindly but firmly, and give a short, warm thank-you after each presenter.
+    keyPrompts:
+      - "To the audience: what would you like to ask about this project?"
+      - "To a presenter after a question: what would you do differently if you started again?"
+    watchOuts:
+      - A presenter freezes; let them look at their notes or artefact, ask them one easy question about why they chose the project, and let them finish in their own time.
+      - An audience question pushes into personal or risky ground, such as family, money or authorities; step in, thank the person, and move to the next question.
+      - Presentations run long and the last presenters get a tired audience; keep to the running order, and put a break before the last group.
+    adaptation: >-
+      Many presenters: run two rooms at once with a facilitator in each, or a gallery where learners stand by their artefacts and the audience moves between them.
+  - title: Celebrate the finished projects
+    duration: 10-15 min
+    guidance: |
+      Close the event as a celebration. Name what the group did together: how many projects, how many
+      people they reached or learned from, how many weeks of work. Give each learner their audience
+      cards to keep. If your setting does this, hand out certificates or invite a guest to say a few
+      words. Thank the audience and remind them how much their presence mattered.
+    keyPrompts:
+      - What is one project, other than your own, that you will remember?
+      - How does it feel to have finished?
+    watchOuts:
+      - The celebration focuses only on the most polished projects; name every learner, and say that projects which changed course or stopped early show real learning too.
+  - title: Name your strengths and one area to grow
+    duration: 20-25 min
+    guidance: |
+      With a mentor or in groups of three or four, each learner reads their audience cards and the
+      feedback notes. They name two strengths their PIP showed, each with a piece of evidence, and one
+      area to grow, written as something they will do. Peers add strengths only. Use Bilal's worked
+      example in the learner content to show the level of detail.
+    keyPrompts:
+      - What did more than one audience card say about your project?
+      - Which moment in your PIP shows this strength best?
+      - What is one thing you would like to get better at next?
+    watchOuts:
+      - Learners name strengths with no evidence ("I am a good leader"); ask for one moment in the project that shows it, and write that beside the strength.
+      - A learner turns the area to grow into a list of failures; ask what they would do next time, and write that instead.
+  - title: Name the next step your PIP opens
+    duration: 15-20 min
+    guidance: |
+      Each learner completes the next step section: what they can now do because of the PIP, the next
+      step it opens in education, work or community life, a date, and one person who can help. The
+      mentor asks what the project showed about what the learner wants to do more of. Learners keep the
+      sheet with their PIP submissions.
+    keyPrompts:
+      - What did your PIP show you about what you want to do more of?
+      - What could you do in the next month that builds on your PIP?
+      - Who could help you take that step?
+    watchOuts:
+      - The next step is far off and vague ("go to university"); ask what they could do in the next month towards it, and write that as the step.
+      - A learner says the PIP led nowhere; ask what they can now do that they could not before, and what that skill could be used for next.
+closing: >-
+  Remind learners that they have now done what the PIP asked of them: chosen a project, led it,
+  learned from it and shared it with real people. Each learner leaves with their audience cards, two
+  strengths with evidence, one area to grow and a dated next step. Ask them to keep the sheet and take
+  the first small action towards their next step this month.
+learnerContent: |
+  **Audience response card**
+
+  | | |
+  |---|---|
+  | One thing I learned from your project | |
+  | One question I still have | |
+
+  **The review**
+
+  If you review in a group, other people name your strengths only. Nobody will name your areas to
+  grow for you; you choose your own.
+
+  **Worked example: Bilal** (invented)
+
+  Bilal is 20 and lives in Kampala. His PIP was learning to repair bicycles and teaching three younger
+  boys in his area to fix punctures.
+
+  | | |
+  |---|---|
+  | Strength 1, and the evidence | Patience: two audience cards said my step-by-step demonstration was easy to follow. |
+  | Strength 2, and the evidence | Keeping going: when the first workshop space closed, I found another and still ran all six sessions. |
+  | One area to grow | Keeping records: I will write down every repair, the cost and the time, so I can show what I did. |
+  | Because of my PIP, I can now | Repair punctures, brakes and chains, and teach someone else to do it. |
+  | My next step | Ask the bicycle shop near the market about an apprenticeship. |
+  | By when | End of next month. |
+  | Who can help | My mentor, who knows the shop owner. |
+
+  **My strengths and next step**
+
+  | | |
+  |---|---|
+  | Strength 1, and the evidence | |
+  | Strength 2, and the evidence | |
+  | One area to grow | |
+  | Because of my PIP, I can now | |
+  | My next step (education, work or community) | |
+  | By when | |
+  | Who can help | |
+
+  You choose what you share about your project in public. If you would rather present to a smaller
+  group, or record your presentation, tell your facilitator or mentor.
+agencyContribution:
+  indicators: [control-of-future-pathways, contribution-to-community]
+  how: >-
+    Learners present a project they chose and led to people from their own community, and then decide
+    the next step it opens for them, so the PIP ends in a choice about their future rather than a
+    finished file.
+principlesForegrounded: [recognise-communicate-growth, connect-to-futures, safe-spaces]
+principleAlignment:
+  - principle: recognise-communicate-growth
+    how: >-
+      Learners communicate their project to a real audience, then name their strengths with evidence
+      from the audience cards and feedback notes, and one area to grow.
+  - principle: connect-to-futures
+    how: >-
+      The review ends with a dated next step in education, work or community life and a named person
+      who can help, so the PIP feeds straight into what comes next.
+  - principle: safe-spaces
+    how: >-
+      Learners decide what they share in public, photos need consent, questions stay on the project,
+      peers name strengths only, and a learner can present to a smaller group or by recording.
+competencyCodes: [FLC3, FSL1, ASL4]
+competencyDevelopment:
+  - code: FLC3
+    how: >-
+      Learners present their process and findings to an authentic audience and answer questions, and
+      the audience cards show them what came across.
+  - code: FSL1
+    how: >-
+      The review asks learners to name strengths with evidence and one area to grow, which is analysing
+      their own learning and growth across the project.
+  - code: ASL4
+    how: >-
+      Learners name what the PIP has made them able to do and turn it into a dated next step in
+      education, work or community life, with someone who can help.
+objectiveIds: [pip--o5]
+objectiveRoles:
+  - objectiveId: pip--o5
+    how: >-
+      The last step, after the reflection, artefact and presentation are prepared. Learners deliver
+      their presentation to a real audience, then name strengths, one area to grow and a next step in a
+      mentor or peer review. The presentation, audience cards and next step sheet are evidence for FLC3,
+      FSL1 and ASL4.
+relatedSlugs: [pip-preparing-your-presentation, pip-preparing-your-reflection, pip-preparing-your-artefact, pip-assessment-rubric, pip-mentor-check-ins, mentor-pathways-conversations]
+sourceRefs:
+  - "Personal Interest Project (PIP) Course Guide - 2025 Onwards (objective 5 further details 'Preparation and delivery of a PIP presentation to an authentic audience' and 'Peer or mentor review sessions to celebrate and discuss growth'; requirements: presentation at a culminating event)"
+  - "Written by Amala, December 2026, to fill a gap in the PIP activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026 to fill a gap in the PIP activity sequence: it stopped at
+  rehearsal, so the presentation was never delivered within an activity and the review of growth and
+  next steps had no home. It uses the PIP presentation assessment rubric already in the bank. The
+  audience card and review sheet are Amala's own, and the worked example of Bilal is invented. No
+  student work from the PIP source pack is used.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. It uses Amala's own PIP rubric, the worked example is invented, and the page reproduces no third-party text or student work."

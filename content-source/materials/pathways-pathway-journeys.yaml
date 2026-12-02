@@ -1,0 +1,261 @@
+id: pathways-pathway-journeys
+slug: pathways-pathway-journeys
+access: public
+type: activity
+title: "Pathway journeys: how people here got where they are"
+summary: >-
+  Learners read six short pathway journeys from contexts like their own, hear one real journey from
+  a guest if possible, and note the routes, setbacks, constraints and supports in each.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Each small group reads two journeys and reports to the room, so everyone hears all
+      six, and a guest or small panel adds one real local journey. The comparison across stories in
+      step 4 needs the whole group.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The mentor and learner read two or three journeys together, choosing ones close to
+      the learner's own ambitions, and the mentor can tell their own route as the real journey. What is
+      lost is the spread of routes across many stories, so ask the learner to skim the rest alone.
+  - context: independent
+    how: >-
+      Learners can read the journeys in pairs and fill in the journey cards without an educator. Do not
+      invite a guest or interview anyone learner-led: that part needs an educator or partner to brief
+      and keep it safe. Replace it with the sixth journey, read aloud between the pair.
+duration: "75-100 min facilitated, plus 30-45 min educator preparation if a guest is coming"
+grouping: Small groups of 3-4, then whole group
+whatLearnersDo:
+  - Compare a straight-line idea of a pathway with how journeys really go.
+  - Read two short journeys and fill in a journey card for each.
+  - Hear one real journey from a guest, or a sixth story read aloud, and ask your own questions.
+  - Find the routes, setbacks, constraints and supports that keep coming up across all the stories.
+  - Note one route, one likely setback and one support that apply to you.
+materialsAndPreparation:
+  - "The six journeys and the journey card in the learner content, one or two journeys per group, printed or read aloud. All six people are invented, from contexts like Kakuma, Cox's Bazar, Uganda, Lebanon and Afghanistan; say so to learners. Swap in a local journey with the same shape if you have one."
+  - "Learners' Pathways Journals, with their ambitions and circumstances from [Understanding your challenge and circumstances](/materials/pathways-understanding-the-challenge) and the categories from [Types of pathways](/materials/pathways-types-of-pathways)."
+  - "Optional guest or panel of 2-3 people: an Amala alumnus, a graduate of a local training course, someone who started a small business, a teacher or community member with a pathway story. Use the guest briefing and safeguarding rules in the learner content, and the hosting format in [Meet a social entrepreneur](/materials/se-guest-social-entrepreneur). A phone or video call works if they cannot come."
+  - "Optional homework, only where an educator can check it is safe: learners ask one trusted adult they already know about their pathway, using three questions from the bank. See the interview rules in the learner content."
+  - "Sensitivity: journeys involve interrupted school, closed doors, rejection and displacement, and some learners may have lost the route they planned. Keep discussion on the routes and choices, not on why people had to leave. Nobody is asked to share their own journey or their documents or status. A learner can step out or read a different story without explaining."
+facilitationNotes: >-
+  The one thing to get right is that learners treat each journey as information about how routes
+  work here, not as an inspiring tale. Push every group to find the turning point, the setback and
+  who or what helped, because those are what learners can plan for. Make sure the setbacks get as
+  much attention as the successes: none of these routes ran straight, and learners who expect that
+  are less likely to give up after the first refusal. A real local guest is the strongest version,
+  but the activity works fully without one. Short of time: one journey per group, skip the guest, and
+  go straight to the comparison (about 50 minutes).
+steps:
+  - title: Draw the straight line and the real line
+    duration: 10 min
+    guidance: |
+      Draw a straight line on the board from "finish school" to "good job". Ask learners what most
+      people think a pathway looks like, then ask how journeys really go where they live. Draw a
+      winding line beside it as they answer, with stops, turns and steps back. Say that today they will
+      read and hear real-shaped journeys and look for what made each one bend.
+    keyPrompts:
+      - What do people around you think a pathway looks like?
+      - What makes a journey bend or stop where you live?
+    watchOuts:
+      - A learner starts telling their own story of interruption; thank them, say nobody needs to share their own journey today, and move the answers to people in general.
+  - title: Read two journeys and fill in a journey card
+    duration: 20-25 min
+    guidance: |
+      Give each group two of the six journeys, mixing routes so the room covers scholarship, training,
+      work and starting a business. Groups read them aloud, then fill in a journey card for each:
+      route, turning point, setbacks, constraints, supports, and what the person would tell a younger
+      learner. Model the card with one line from Amina's journey first.
+    keyPrompts:
+      - Where did this journey change direction, and why?
+      - Which setback was about the person, and which was about the system around them?
+      - Who or what helped at the hardest moment?
+    watchOuts:
+      - Groups only write the happy ending; ask them to point to the line in the story where things went wrong, and fill in the setback box first.
+      - Groups judge a choice ("she should have stayed in school"); ask what that person could see and do at the time.
+    adaptation: >-
+      No printing: read one journey aloud to the whole room, fill in one card together on the board,
+      then give each group one more journey read aloud by a group member.
+  - title: Hear one real journey
+    duration: 25-35 min
+    guidance: |
+      If a guest is coming, a learner welcomes them and groups ask questions from the bank in the
+      learner content, at least one about a setback and one about who helped. Keep the guest to short
+      stories, not a speech, and stop any question about their documents or status. No guest: read
+      Deng's journey aloud and let groups ask the questions of the story instead.
+    keyPrompts:
+      - What was the first small step you took?
+      - Tell us about a time it nearly stopped. What did you do?
+      - What do you know now that you wish you had known at our age?
+    watchOuts:
+      - A learner asks the guest for a job, money or a contact; thank them, say that is not the purpose today, and follow up any real offer through the organisation afterwards.
+      - The guest's story turns to loss or violence; gently ask the next prepared question about what helped them move on, and check on any learner who has gone quiet.
+  - title: Find what keeps coming up
+    duration: 15-20 min
+    guidance: |
+      Make a four-column table on the board: routes open here, common setbacks, constraints, supports.
+      Each group adds from its cards and the guest. Then ask which items appear in three or more
+      journeys. Draw out the patterns: routes rarely run straight, the same few constraints recur, and
+      nearly every journey had a person or organisation that helped at the right moment.
+    keyPrompts:
+      - Which setback appears in more than one journey?
+      - Which supports could someone in this room find too?
+      - Which route had you not thought of before today?
+    watchOuts:
+      - The room decides that some routes are impossible for people like them; point to the journey where someone found a way round the same constraint, and add "a way round" to the table.
+  - title: Take what applies to you
+    duration: 10 min
+    guidance: |
+      Each learner writes three lines in their Pathways Journal beside their ambitions: one route from
+      today they had not counted as open, one setback they now expect and how they might respond, and
+      one kind of support to look for. Take two or three answers as examples, without asking anyone to
+      explain their circumstances.
+    keyPrompts:
+      - Which journey was closest to the one you want?
+      - What setback should you plan for now, before it happens?
+    watchOuts:
+      - Learners copy the guest's route exactly; ask what is different about their own ambitions and circumstances, and which part of the route would still fit.
+closing: >-
+  Say what the stories showed: pathways here bend, stop and restart, the same few constraints come up
+  again and again, and people who got through usually had help they had to ask for. Ask learners to
+  keep their three lines; they will use them when they choose a career focus next.
+learnerContent: |
+  **These six people are invented.** Their journeys are built from the kinds of routes young people
+  in places like Kakuma, Cox's Bazar, Uganda, Lebanon and Afghanistan really take.
+
+  **1. Amina, Kakuma, Kenya: a scholarship, at the second try**
+  Amina finished secondary school in the camp with good grades in English and biology but a weak
+  maths result. She applied for a university scholarship for refugee students and was turned down.
+  Her teacher told her the maths grade was the reason. She spent the next year teaching in a primary
+  school as a volunteer, and took a free online maths course on a shared phone in the evenings. She
+  reapplied with a stronger result, a reference from the head teacher and a personal statement about
+  teaching. She was accepted and now studies education in Nairobi. Getting a travel pass to attend the
+  interview took three visits to the office. *"The first no told me exactly what to fix."*
+
+  **2. Rahim, Cox's Bazar: a skills course that led to a role**
+  Rahim's schooling stopped at about grade 6. At 17 he joined a six-month solar maintenance course run
+  by an organisation at a learning centre in his block. The certificate is not recognised outside the
+  camp, which worried him. He kept a notebook of every repair he did. When the organisation needed a
+  volunteer technician, he showed the notebook and was chosen. He now trains two younger boys.
+  *"Write down what you can do. Nobody remembers it for you."*
+
+  **3. Grace, Nakivale and Kampala, Uganda: training, then a business that failed**
+  Grace took a two-year diploma in tailoring at a vocational institute, paid partly by a sponsor her
+  church found. She opened a small shop in Kampala, but the rent was more than she earned and she
+  closed it after eight months. She now works for an experienced tailor, saves part of her wages in a
+  savings group, and is learning how the tailor prices and finds customers. She plans to open again
+  near the market, sharing a space with a friend. *"Closing was not the end. It was my most expensive
+  lesson."*
+
+  **4. Yusuf, Lebanon: work first, study later**
+  Yusuf left school at 15 to work in a bakery because his family needed the income. Two years later he
+  joined an evening non-formal education programme and, at 19, passed the exam that let him return to
+  formal study. The bakery owner wrote him a reference for a job as a warehouse assistant, where he
+  learned to keep stock records on a computer. He now studies accounting part time. *"I thought
+  leaving school closed the door. It only made the road longer."*
+
+  **5. Farida, Afghanistan: studying when school closed**
+  When secondary school closed to girls, Farida kept studying English online with a group of friends,
+  sharing one data bundle. Her father agreed she could tutor younger girls at home, and the small
+  income paid for data. She applied to an online university programme that waives fees for students
+  who cannot pay, and is in her first year. Power cuts and the cost of data are still her biggest
+  problems, and she studies at night when the connection is better. *"Find the people who will study
+  with you. Alone I would have stopped."*
+
+  **6. Deng, Kakuma, Kenya: a business, a flood and a restart**
+  Deng started charging phones and selling airtime from a table outside his family's shelter. He
+  joined a youth business programme, pitched his idea and won a small grant for a solar panel and
+  stock. A year later floods destroyed most of his stock. He borrowed from his savings group to
+  restart, paid it back in five months, and now employs his cousin two days a week. He wants to add
+  phone repairs and is looking for someone to learn from. *"Keep a little money aside. Something
+  always goes wrong."*
+
+  **Journey card** (one per journey)
+
+  | | |
+  |---|---|
+  | Name and route (scholarship, training, work, business, a mix) | |
+  | The turning point | |
+  | Setbacks | |
+  | Constraints (things outside their control) | |
+  | Supports (people, organisations, money, information) | |
+  | What they would tell a younger learner | |
+  | One thing that could apply to me | |
+
+  **Question bank for a guest**
+  - What did you want to do when you were our age?
+  - What was the first small step you took?
+  - Tell us about a time it nearly stopped. What did you do?
+  - Who helped you most, and how did you find them?
+  - What did it cost, in money or time, and how did you manage it?
+  - What do you know now that you wish you had known at our age?
+
+  **For the educator: briefing a guest**
+  - Tell the guest who the learners are, that this is a conversation of about 30 minutes, and that
+    learners will ask about setbacks and help.
+  - Ask them to be honest about what went wrong, and not to promise jobs, places or money.
+  - Say they never have to answer a question about their documents, status or why they left, and that
+    you will stop any such question.
+  - Think about who learners will relate to: where groups are single-sex, a guest of the same gender
+    is often best. A mixed panel shows more routes.
+
+  **For the educator: safeguarding with guests and interviews**
+  - A guest is never alone with learners and does not take learners' contact details or photos. Any
+    later contact goes through you or the partner organisation.
+  - If learners ask someone about their pathway as homework, it must be a trusted adult they already
+    know, in a safe and public place, with that person's agreement. No recording, no names in notes,
+    and nothing about documents, status, money owed or why the person left. Learners can always
+    choose not to do it.
+agencyContribution:
+  indicators: [control-of-future-pathways]
+  how: >-
+    Seeing how people in similar circumstances found, lost and found again a route shows learners
+    which pathways are open in practice and what they can plan for, so their own choices rest on how
+    things work locally rather than on hope or rumour.
+principlesForegrounded: [builds-on-identities, authentic-challenges, safe-spaces]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      The journeys and the guest come from contexts like the learners' own, so the routes they study
+      are routes people like them have taken, not examples from somewhere else.
+  - principle: authentic-challenges
+    how: >-
+      Every journey includes real constraints, such as unrecognised certificates, travel passes, data
+      costs and rent, and the comparison asks how people got round them.
+  - principle: safe-spaces
+    how: >-
+      Nobody tells their own story, guests are briefed and never asked about status, and learner
+      interviews happen only with trusted adults under clear rules.
+competencyCodes: [FUS1, FPS1, FR1]
+competencyDevelopment:
+  - code: FUS1
+    how: >-
+      Learners set the routes and constraints in each journey against their own ambitions and
+      circumstances, and write which ones apply to them.
+  - code: FPS1
+    how: >-
+      Following journeys that changed direction after a rejection, a failed business or a closed
+      school shows learners what adapting a plan looks like, and asks them to plan for a setback.
+  - code: FR1
+    how: >-
+      The supports column and the guest's answers about who helped them identify the people,
+      organisations and information that make routes possible.
+objectiveIds: [pathways--o1]
+objectiveRoles:
+  - objectiveId: pathways--o1
+    how: >-
+      Comes after Types of pathways and before Exploring a career focus. It turns the categories into
+      real local journeys, so learners analyse contextual opportunities and constraints from more than
+      their own circumstances, and leave with three journal lines that shape the focus they choose next.
+relatedSlugs: [pathways-types-of-pathways, pathways-understanding-the-challenge, pathways-exploring-a-career-focus, se-guest-social-entrepreneur, se-case-study-when-plans-change, pathways-journal]
+sourceRefs:
+  - "Pathways course guide, 2025 onwards (objective 1 further details: 'Use case studies of different pathway journeys to spark discussion'; 'Invite guest speakers such as university advisors, employers, or entrepreneurs to share experiences'; 'Facilitate interviews with community members about their pathways')"
+  - "Written by Amala, December 2026, to fill a gap in the Pathways activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Pathways activity sequence. The course
+  guide suggests pathway case studies, guest speakers and community interviews, but no activity
+  supplied journeys or a safe way to hear them. The six journeys are invented and name no real
+  organisation; the guest briefing follows the hosting format in Meet a social entrepreneur.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The six journeys are invented and reproduce no third-party text."

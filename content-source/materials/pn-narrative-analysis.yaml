@@ -1,0 +1,234 @@
+id: pn-narrative-analysis
+slug: pn-narrative-analysis
+access: public
+type: activity
+title: "Narrative analysis: how one story shapes what people think and do"
+summary: >-
+  Each learner chooses one narrative they have met in real life and produces a short written, visual
+  or spoken analysis of its frame, techniques and effects, and of how their own experience shapes their reading.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. The work is individual, but the group session gives learners the worked example, a
+      peer check against the success criteria, and the chance to hear how someone else reads the same
+      kind of story.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. The mentor walks through the worked example, then does the peer check themselves,
+      asking for evidence for each claim. A mentor can push harder on the last part, how the learner's
+      own experience shapes their reading, which is the part learners most often skip.
+  - context: independent
+    how: >-
+      Workable, because the analysis is an individual product. A learner can follow the learner content
+      alone. What is lost is the peer check, where another reader shows them a reading they had not
+      seen, so ask them to swap analyses with one other learner, or read theirs to a trusted person and
+      ask "how would you read this story?", before they finalise.
+duration: "60-80 min facilitated, plus 1-2 hours independent time to draft and finalise"
+grouping: Individuals, then pairs for the peer check
+whatLearnersDo:
+  - Choose one narrative you have met in real life that says something about a group of people.
+  - Study the worked example and the success criteria.
+  - Draft your analysis in writing, as an annotated drawing or poster, or as a spoken recording.
+  - Check a partner's draft against the success criteria, and get yours checked.
+  - Finalise and hand in your analysis.
+materialsAndPreparation:
+  - "The five parts, success criteria, worked example and choice bank in the learner content. The worked example and the two choice-bank texts are invented by Amala. No printing is needed: read the worked example aloud and write the five parts on the board."
+  - "Each learner's row from the story lens table in [Stories that shape us](/materials/pn-stories-that-shape-us), if they did it. Many learners will choose the story they analysed there."
+  - "Models of analysis learners have already seen: the iceberg in [The iceberg of othering](/materials/pn-iceberg-of-othering) and any case studies the group used, such as [The danger of a single story](/materials/pn-danger-of-a-single-story)."
+  - "Optional: the [Provocation response](/materials/pn-provocation-response) task and rubric, if your programme wants a longer written format. The five parts below fit inside its headings."
+  - "[The ladder of feedback](/materials/el-ladder-of-feedback), for the peer check, or another feedback technique you know."
+  - "Paper and pens for written or visual analyses. A phone for a spoken recording is optional; a learner can also give the spoken version live to you."
+  - "Sensitivity: learners will choose stories about groups of people, and some will choose stories that hurt them. Make the choice rules clear: no narratives about a real, named private person, and nothing about armed groups, authorities, political parties or camp management that could put a learner at risk if the analysis were seen. A learner may analyse a story that harms a group they belong to, but must never be asked to."
+facilitationNotes: >-
+  The one thing to get right is the last part: how the learner's own experience shapes their reading.
+  Most learners can describe a story's frame; fewer can say why they noticed what they noticed, and
+  how someone with a different life would read it. That is the evidence for self-awareness and for
+  understanding others, so push for it in the peer check. Judge the analysis against the success
+  criteria, not the quality of the writing or drawing; a spoken or drawn analysis is as valid as a
+  written one. Short of time: skip the peer check and give learners the criteria as a self-check
+  (about 40 minutes facilitated).
+steps:
+  - title: Choose your narrative
+    duration: 10-15 min
+    guidance: |
+      Explain the task: one narrative, analysed in five parts, in a form each learner chooses. Read the
+      choice rules in the learner content aloud. Learners choose a narrative they have met in real life:
+      a film, a news story, an advert, a song, a proverb, a family saying or a community story. Learners
+      who cannot think of one choose from the choice bank. Check each choice quickly before learners
+      start drafting.
+    keyPrompts:
+      - Which story have you heard more than once that tells people what a group is like?
+      - Can you describe it clearly enough that someone who has never met it would understand?
+    watchOuts:
+      - A learner chooses a story that names a real private person or a political or armed group; help them choose another story with a similar shape, privately if needed.
+      - A learner chooses a whole film or book; ask them to pick one scene or one character, so the analysis has room to go deep.
+  - title: Walk through the worked example and the criteria
+    duration: 10-15 min
+    guidance: |
+      Read the worked example aloud, the "Call home" advert, one part at a time, and after each part ask
+      learners which success criterion it meets. Stop at part 5 and point out that the writer says how
+      their own life shapes what they noticed, and how someone else might read it differently. Say that
+      the example is short on purpose: about 300-500 words, a single poster, or a 3-minute recording is
+      enough.
+    keyPrompts:
+      - Where does the writer give evidence for what they say?
+      - How does the writer's own life change what they noticed in the advert?
+    watchOuts:
+      - Learners copy the worked example's points onto their own story; say that every story has a different frame, and ask them what is special about theirs.
+  - title: Draft your analysis
+    duration: 25-35 min
+    guidance: |
+      Learners draft the five parts in the form they chose. Circulate and ask for evidence: which words,
+      images or moments in the narrative show what they claim? Learners making a visual analysis draw
+      or describe the narrative in the middle of a page and write each part around it. Learners
+      recording a spoken version write five short notes first. They finish the draft in independent time
+      if needed.
+    keyPrompts:
+      - Which exact words or images show that frame?
+      - Who does this story leave out, and what could happen to them because of it?
+      - Why do you think you noticed that, when someone else might not?
+    watchOuts:
+      - Analyses summarise the story and stop; ask "so what does it make people think or do?" after every summary sentence.
+      - Learners write only about the harm, or only about the good; ask whether the narrative empowers anyone, and whether it leaves anyone out.
+    adaptation: >-
+      Low literacy: the spoken or visual form is the default, not a fallback. A learner can give the
+      spoken analysis live to you or a mentor, who notes the five parts as they speak.
+  - title: Check a partner's draft against the criteria
+    duration: 15-20 min
+    guidance: |
+      In pairs, each learner reads or plays their draft to their partner. The partner uses the ladder
+      of feedback: one clarifying question first, then a specific strength, then a concern, then a
+      suggestion. The concern must name one success criterion that is not yet met. Learners note the
+      feedback on their draft and decide what to change.
+    keyPrompts:
+      - Which success criterion is strongest in your partner's analysis?
+      - Which one is missing or thin, and what would make it stronger?
+    watchOuts:
+      - Partners only praise; ask each listener to name one criterion that is not yet met, and to show where in the draft.
+      - A partner disagrees with the reading of the story and argues; say that a different reading is useful evidence for part 5, and ask the writer to note it there.
+  - title: Finalise and hand in
+    duration: 5-10 min, plus independent time
+    guidance: |
+      Learners finish their analysis in independent time, using the feedback, and hand it in by a date
+      you set: on paper, as a photo of a poster, or as a recording. Remind them to write which narrative
+      they chose and where they met it. Grade it against the success criteria and give each learner one
+      strength and one next step in writing or by voice.
+    keyPrompts:
+      - What is the one change from your partner's feedback that will make the biggest difference?
+      - When will you finish it, and how will you hand it in?
+    watchOuts:
+      - Learners rewrite everything and run out of time; ask them to make the one change that meets a missing criterion first.
+closing: >-
+  Say what the analyses show: every learner has taken one story apart, found how it works on the people
+  who hear it, and thought about why they read it the way they do. That is a skill they can use on any
+  story from now on. Ask learners to keep their analysis, because the stories they make later in the
+  course can be checked with the same five parts.
+learnerContent: |
+  **Your task.** Choose one narrative and show how it shapes what people think and do. You can write
+  it (about 300-500 words), make an annotated drawing or poster, or record it (about 3 minutes).
+
+  **Choosing your narrative**
+  - Choose a narrative you have met in real life: a film, a news story, an advert, a song, a proverb, a
+    family saying or a community story. One scene or one character is enough.
+  - It should say something about a group of people.
+  - Do not choose a story about a real private person by name.
+  - Do not choose a story about armed groups, authorities, political parties or camp management.
+  - You can choose a story that is about a group you belong to. Nobody has to.
+
+  **The five parts**
+  1. **The narrative.** What is it, and where did you meet it? Describe it briefly.
+  2. **Frame and perspective.** What does it ask us to notice? Whose eyes do we see through? Who is silent?
+  3. **Techniques.** How does it do it? Look at word choice, images, repetition, archetypes (hero, victim, villain and so on), and what is left out.
+  4. **Effect.** Who does it empower, and who does it leave out or harm? What does it make people think, feel or do?
+  5. **My reading.** How does your own life shape what you noticed? How might someone with a different life read it?
+
+  **Success criteria**
+
+  | | Yes / not yet |
+  |---|---|
+  | I describe the narrative clearly enough for someone who has never met it. | |
+  | I name its frame and perspective, with evidence from the narrative. | |
+  | I name at least two techniques and show where they are used. | |
+  | I say who it empowers and who it leaves out, and what harm or misunderstanding it could cause. | |
+  | I explain how my own experience shapes my reading. | |
+  | I describe how someone with a different experience might read it. | |
+
+  **Worked example (the advert is invented): "Call home"**
+
+  1. *The narrative.* A phone-credit advert on a poster near the market. A young man in a smart shirt
+  holds up a phone. Behind him, his mother smiles in a doorway far away. The words say: "Be the son
+  they can count on. Call home with SwiftTalk."
+  2. *Frame and perspective.* It asks us to notice the son's duty to provide for his family. We see
+  through the eyes of the family who wait for his call. The mother does not speak. There are no
+  daughters.
+  3. *Techniques.* The smart shirt shows success. "Count on" repeats an idea every young man has heard.
+  The son is a hero who provides, and the family are waiting helpers. What is left out: daughters who
+  also send money, and young men who cannot.
+  4. *Effect.* It empowers young men who can send money; they feel proud. It leaves out daughters, and
+  it may make a young man without work feel he has failed his family. It makes people buy credit to
+  show they are good sons.
+  5. *My reading.* I noticed the missing daughters because my older sister supports our family, and
+  nobody talks about it. A young man under pressure to send money might read this advert as a warm
+  message, or as a hard one. A mother might read it as a picture of love.
+
+  **Choice bank** (both invented). Use one if you cannot think of a narrative of your own.
+
+  *A. A saying.* When a girl in our street does well at school, people say: "Clever is good, but a
+  clever girl finds no husband."
+
+  *B. A community story.* People on our block tell how the new family from the north arrived with
+  three goats, and within a month two of the neighbours' chickens had gone missing. "Since they came,"
+  people say, "you have to lock your door." Nobody ever saw the family take anything.
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction]
+  how: >-
+    Each learner chooses a narrative from their own life and works out for themselves how it shapes
+    people, including themselves, which turns the analysis the group practised into a skill they own
+    and can use on any story they meet.
+principlesForegrounded: [builds-on-identities, recognise-communicate-growth]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      Learners analyse a narrative they have met in their own life, in a form they choose, and the
+      last part asks them to say how their own experience shapes their reading.
+  - principle: recognise-communicate-growth
+    how: >-
+      The success criteria are shared before drafting, used in a peer check, and returned with one
+      strength and one next step, so learners can see what they can now do.
+competencyCodes: [APS1, FUS1, FUS2]
+competencyDevelopment:
+  - code: APS1
+    how: >-
+      Part 4 asks learners to name who a narrative leaves out and what harm or misunderstanding it
+      could cause, as in the worked example's young man without work.
+  - code: FUS1
+    how: >-
+      Part 5 asks learners to explain how their own experiences shape what they noticed in the
+      narrative and how they interpret it.
+  - code: FUS2
+    how: >-
+      Learners analyse whose perspective a story is told from, who is silent, and how someone with a
+      different life might read the same story.
+objectiveIds: [powerful-narratives--o1]
+objectiveRoles:
+  - objectiveId: powerful-narratives--o1
+    how: >-
+      Closes the work on how narratives influence thinking and behaviour, and is its assessed product.
+      Each learner applies frame, perspective, techniques and effect to one narrative they choose, and
+      says how their own experience shapes their reading. The analysis and the completed success
+      criteria are the evidence for APS1, FUS1 and FUS2.
+relatedSlugs: [pn-stories-that-shape-us, pn-provocation-response, pn-iceberg-of-othering, pn-iceberg-of-othering-text, pn-danger-of-a-single-story, pn-hair-love, el-ladder-of-feedback]
+sourceRefs:
+  - "Powerful Narratives course guide, 2025 onwards (objective 1 further details: 'Produce a short written or visual analysis showing how one narrative influences perception or behaviour')"
+  - "Powerful Narratives source pack, Assessed Task Template: Provocation Response (used as an optional longer format)"
+  - "Written by Amala, December 2026, to fill a gap in the Powerful Narratives activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026. The course guide asks for a short written or visual analysis of
+  one narrative, but the course had no product for it. The five parts, success criteria, worked
+  example and choice bank are Amala's own; the advert and both choice-bank texts are invented. The
+  Provocation response task from the source pack is offered as an optional longer format.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The worked example and choice-bank texts are invented and no third-party text is reproduced."

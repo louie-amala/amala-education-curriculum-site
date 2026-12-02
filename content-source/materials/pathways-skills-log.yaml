@@ -1,0 +1,197 @@
+id: pathways-skills-log
+slug: pathways-skills-log
+access: public
+type: activity
+title: "Skills log: targeted practice and progress check-ins"
+summary: >-
+  A running activity where learners do the practice their skill plan names, record it in a skills log,
+  get feedback on it, and review progress against their milestones every few weeks.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed: a set-up session, practice between sessions, and a short progress check-in every
+      3 or 4 weeks in stable pairs. Pair learners working on similar skills so they can practise and
+      give feedback to each other.
+  - context: one-to-one-mentoring
+    how: >-
+      Works very well. The mentor reads the log at each meeting, gives the feedback on one piece of
+      practice and asks about the next milestone. What is lost is a peer to practise with, so help the
+      learner find one outside the meeting.
+  - context: independent
+    how: >-
+      The practice and the log are learner-led by design. The progress check-ins work in pairs without
+      an educator. A learner alone keeps the log but must still find one person to give feedback on a
+      piece of practice before each milestone date; without that the log shows effort, not progress.
+duration: "30-40 min facilitated set-up; then 20-30 min facilitated progress check-ins every 3 or 4 weeks; plus 1-3 hours independent practice a week, as the learner's plan sets"
+grouping: Individuals, then stable pairs
+whatLearnersDo:
+  - Set up a skills log beside your skill development plan.
+  - Choose this fortnight's practice task for each goal and do it between sessions.
+  - Ask a mentor or peer for feedback on one piece of practice.
+  - At each check-in, compare your log with your milestones and adjust your plan.
+  - Choose one entry that shows progress and add it to your evidence log.
+materialsAndPreparation:
+  - "Learners' skill development plans from [Skill development plan](/materials/pathways-skill-development-plan), with goals and dated milestones."
+  - "The skills log, the practice task ideas, the feedback request and Tariq's example rows in the learner content, printed or copied into Pathways Journals."
+  - "[Seeking and using feedback](/materials/ail-seeking-and-using-feedback) if learners need help asking for specific feedback. A short version is in the learner content."
+  - "Learners' [evidence log](/materials/pathways-evidence-log), for the last step."
+  - "Know what practice is available to your learners: a study group, a course at your centre, volunteer tasks that use the skill. [to verify] Check costs and access before suggesting them."
+facilitationNotes: >-
+  The one thing to get right is that learners log what they can now do, not only what they did. "I
+  studied for 2 hours" shows effort; "I read the vaccination leaflet and wrote four sentences about
+  it" shows a skill moving. The second kind is what the milestone review and the portfolio need.
+  Keep each check-in short and the same every time, and use it to adjust plans honestly: a missed
+  milestone is a reason to change the plan, not to hide the log. Short of time at a check-in: skip the
+  pair talk, and have learners mark their milestones and write one change (about 10 minutes).
+steps:
+  - title: Set up the skills log
+    duration: 10-15 min
+    guidance: |
+      At the first session only, learners copy the skills log into their Pathways Journal next to their
+      plan. Read Tariq's example rows and point out the "what I can do now" column, which is the one
+      that matters most. Each learner fills in a first row from anything they have already done
+      towards a goal.
+    keyPrompts:
+      - What can you do now that you could not do a month ago?
+      - Where will you keep the log so it is there when you practise?
+    watchOuts:
+      - Learners fill only the "what I did" column; read Tariq's "what I can do now" entries aloud and ask them to write one like it.
+  - title: Choose this fortnight's practice
+    duration: 10 min
+    guidance: |
+      For each goal, learners choose one practice task for the next two weeks from the ideas in the
+      learner content or their own plan, with when and where they will do it. Tasks should be small and
+      produce something they can show. Pairs tell each other their tasks so someone else knows.
+    keyPrompts:
+      - What will you have to show at the end of this task?
+      - When in your week will you do it?
+    watchOuts:
+      - Tasks are too big ("finish the English book"); ask what one session of practice would look like.
+      - A learner has no time this fortnight because of work or family; agree the smallest task that keeps the habit going, and note it honestly in the log.
+  - title: Ask for feedback on one piece of practice
+    duration: 10 min in session, plus independent time
+    guidance: |
+      Each learner chooses one piece of practice to get feedback on before the next check-in, and
+      writes a specific feedback request using the frame in the learner content, or the approach in
+      [Seeking and using feedback](/materials/ail-seeking-and-using-feedback). They name the person.
+      At later check-ins, pairs give each other feedback on a piece brought in.
+    keyPrompts:
+      - What exactly do you want to know about this piece?
+      - Who knows enough about this skill to tell you honestly?
+    watchOuts:
+      - Requests are vague ("is it good?"); ask what part they are least sure about, and build the request around that.
+      - Learners ask only people who will praise them; ask who would tell them the truth.
+  - title: Review progress against your milestones
+    duration: 10-15 min at each check-in
+    guidance: |
+      Every 3 or 4 weeks, learners reread their log and mark each milestone met, partly met or not yet.
+      In pairs, they say what helped and what got in the way, then write one change to their plan: a new
+      date, a different resource, a smaller step or a harder goal. Take two or three changes as
+      examples.
+    keyPrompts:
+      - Which milestone did you meet, and what helped?
+      - What will you change so the next one happens?
+    watchOuts:
+      - A learner has missed every milestone and wants to give up; look at the log together for any progress at all, then make the next milestone smaller.
+      - A learner has met everything easily; ask them to move to their ambitious goal.
+  - title: Pick one entry as evidence
+    duration: 5 min at each check-in
+    guidance: |
+      Each learner chooses the log entry that best shows progress and adds it to their
+      [evidence log](/materials/pathways-evidence-log), with the piece of work if they have it. Say
+      that these entries are what they will draw on when they show growth in their portfolio or
+      answer "tell me about a time you learned something new" in an interview.
+    keyPrompts:
+      - Which entry would convince someone you are getting better at this?
+    watchOuts:
+      - Learners pick the entry with the most hours; ask which one shows a change in what they can do.
+closing: >-
+  Say that the log is proof of working at a skill over time, which applications and interviews ask
+  about. Remind learners of the next check-in date and what to bring: the log, one piece of practice
+  and the feedback they received on it.
+learnerContent: |
+  **My skills log**
+
+  | Date | Goal | What I practised, and how long | What I can do now | Feedback I got, and from whom | Next step |
+  |---|---|---|---|---|---|
+  | | | | | | |
+  | | | | | | |
+  | | | | | | |
+
+  **Example rows: Tariq** (Tariq is invented)
+
+  | Date | Goal | What I practised, and how long | What I can do now | Feedback I got, and from whom | Next step |
+  |---|---|---|---|---|---|
+  | 12 Jan | English | Read the hand-washing leaflet, 40 min | Understand most of it; 9 new words learned | Teacher: good, but check spelling of new words | Read the vaccination leaflet |
+  | 19 Jan | Records | Set up the football register, 30 min | Register with names and dates for 14 boys | Coach: add a column for who was late | Add the column |
+  | 2 Feb | English | Wrote a summary of the vaccination leaflet, 1 hour | Wrote 5 sentences with 6 mistakes | Study partner: sentences too long | Try shorter sentences next time |
+
+  **Ideas for practice tasks**
+  - Language: read one notice or leaflet and write three sentences about it; explain it aloud to
+    someone for one minute.
+  - Writing: write a short message, letter or summary and ask someone to check it.
+  - Numbers: keep a budget or stock list for a week; check a set of sums someone gives you.
+  - Digital: type a page, make a simple table, send a document by email if you have access.
+  - Speaking to people: run a short session in your group; answer two interview questions aloud.
+  - Record keeping: keep an attendance list or a log for a group you belong to.
+
+  **Asking for feedback**
+  "Could you look at [this piece] and tell me [one specific thing], for example [whether my
+  sentences are clear / whether I missed anything / what to do differently]? I am working towards
+  [my milestone]."
+
+  **Milestone check** (every 3 or 4 weeks)
+
+  | Milestone | Met, partly or not yet | What helped | What got in the way | What I will change |
+  |---|---|---|---|---|
+  | | | | | |
+agencyContribution:
+  indicators: [control-of-future-pathways, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners choose their practice, track what they can now do and change their own plan at each
+    check-in, so they steer how they build the skills a pathway asks for.
+principlesForegrounded: [feedback-and-data, lifeworthy-competencies]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      Each cycle combines the learner's own log, feedback on a real piece of practice and a milestone
+      check, and ends with a change to the plan.
+  - principle: lifeworthy-competencies
+    how: >-
+      The practice tasks use real material from learners' lives, such as leaflets, registers and
+      budgets, to build skills a pathway checks.
+competencyCodes: [FSL3, ASL1, FR2]
+competencyDevelopment:
+  - code: FSL3
+    how: >-
+      Regular, logged practice towards pathway skills over several weeks is continuous learning, and
+      the "what I can do now" column shows it.
+  - code: ASL1
+    how: >-
+      Learners ask for specific feedback on a piece of practice, record it, and act on it in their next
+      step.
+  - code: FR2
+    how: >-
+      Learners use study groups, materials, volunteer tasks and people around them as practice and
+      feedback, and change resources when one is not working.
+objectiveIds: [pathways--o2]
+objectiveRoles:
+  - objectiveId: pathways--o2
+    how: >-
+      The last step, running from the skill development plan for as long as the course lasts. Learners
+      engage in targeted practice over time, and the skills log and milestone checks are the evidence
+      for continuous learning (FSL3) and use of feedback (ASL1).
+relatedSlugs: [pathways-skill-development-plan, pathways-evidence-log, ail-seeking-and-using-feedback, ail-keeping-a-learning-journal, ail-finding-help-and-resources, pathways-journal]
+sourceRefs:
+  - "Pathways course guide, 2025 onwards (objective 2 further details: 'Encourage learners to document progress in a skills log or reflection journal'; 'Provide access to short courses, tutorials, or practice tasks linked to pathway-specific skills')"
+  - "Written by Amala, December 2026, to fill a gap in the Pathways activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Pathways activity sequence. The course
+  guide asks for a skills log and targeted practice; Agency in Learning has a learning journal and a
+  feedback activity, which this uses rather than repeats. The log, practice ideas and milestone check
+  are Amala's; Tariq is invented.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026, building on Amala's own Pathways and Agency in Learning materials. The example is invented."

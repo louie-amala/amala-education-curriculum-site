@@ -1,0 +1,138 @@
+id: dc-designing-survey-questions-input
+slug: dc-designing-survey-questions-input
+access: public
+type: resource
+title: "Survey questions input: weak and strong pairs, and the question types"
+summary: >-
+  The ready-made input for Designing good survey questions: five pairs of a weak survey question and
+  a stronger rewrite, each naming the fault, and a short guide to question types.
+facilitationContext:
+- group
+- independent
+primaryContext: group
+deliveryAdaptations:
+- context: group
+  how: >-
+    As designed. Read each weak question aloud and ask learners what is wrong before you show the
+    rewrite. Leave the list of faults visible for steps 3 and 4.
+- context: independent
+  how: >-
+    A learner reads the pairs, names each fault, then checks their own draft questions against the
+    list. What is lost is testing on a real reader, so ask them to try their questions on one person
+    before using them.
+educatorContent: |
+  This is the input for [Designing good survey questions](/materials/dc-designing-survey-questions).
+  Use the pairs as they are, or write pairs from your learners' own challenge with the same shape.
+
+  ## Five weak questions and their rewrites (fictional, from the learning centre survey)
+
+  | Weak question | What is wrong | Stronger rewrite |
+  |---|---|---|
+  | "Don't you agree the centre is great?" | **Leading**: it pushes towards one answer. | "How useful are the lessons to you? Not useful / A little useful / Quite useful / Very useful" |
+  | "Are the teachers friendly and the times convenient?" | **Double**: two questions in one. | Ask two questions: one about the teachers, one about the times. |
+  | "Do you come regularly?" | **Vague**: "regularly" means different things to different people. | "In the last four weeks, how many sessions did you come to? 0 / 1-2 / 3-5 / 6 or more" |
+  | "Why did you stop coming?" (asked to everyone) | **Assumes** something that is not true for everyone. | First ask "Do you still come at least once a week?" Only those who answer No get the "why" question. |
+  | "What does your family earn?" | **Not needed and sensitive**: it does not help answer the research question and could make people uncomfortable. | Leave it out. Only ask what you need to know. |
+
+  The faults to check every question against: leading, double, vague, assumes something, not needed or
+  too personal.
+
+  ## Question types (2 minutes)
+
+  - **Closed questions** (yes or no, or a choice of answers) give **numbers** you can count and
+  compare.
+  - **Scale questions** (for example, Not useful to Very useful) give numbers about how much people
+  feel something.
+  - **Open questions** ("What would make it easier to come?") give **reasons** in people's own words.
+  They take longer to analyse, so use only a few.
+
+  A good short survey usually has mostly closed questions and one or two open ones.
+
+  ## Videos (optional, need a screen)
+
+  The original Design Challenge assigned one video per learner. They are linked below. They are not
+  needed to run the session.
+learnerContent: |
+  **Check every question. Is it:**
+
+  - **Leading?** Does it push people to one answer?
+  - **Double?** Is it two questions in one?
+  - **Vague?** Could the words mean different things to different people?
+  - **Assuming?** Does it take something for granted that is not true for everyone?
+  - **Not needed or too personal?** Do you really need to ask it?
+
+  **Example**
+
+  - Weak: "Do you come regularly?"
+  - Stronger: "In the last four weeks, how many sessions did you come to? 0 / 1-2 / 3-5 / 6 or more"
+
+  **Question types**
+
+  - **Closed or scale questions** give numbers you can count.
+  - **Open questions** give reasons in people's own words. Use only one or two.
+links:
+- label: 7 tips for good survey questions (Elon University Poll, YouTube)
+  url: https://youtu.be/Iq_fhTuY1hw
+  note: Optional. One of the three videos the original activity assigned. Preview first.
+- label: Designing a Survey (Sage Video, YouTube)
+  url: https://youtu.be/mdVWbuffdNY
+  note: Optional.
+- label: >-
+    Designing a Questionnaire or Survey - statistics help (Dr Nic's Maths and Stats, YouTube)
+  url: https://youtu.be/FkX-t0Pgzzs
+  note: Optional.
+facilitationNotes: >-
+  This page exists so no educator has to invent weak and strong example questions. The five pairs
+  are the input, and the list of faults is the checklist learners use for the rest of the activity.
+agencyContribution:
+  indicators:
+  - contribution-to-community
+  how: >-
+    Writing questions that do not lead or pry is how learners make sure their community's real views
+    reach them, so the solutions they design rest on what people actually think.
+principlesForegrounded:
+- feedback-and-data
+- lifeworthy-competencies
+principleAlignment:
+- principle: feedback-and-data
+  how: >-
+    The pairs show how a badly worded question produces data that cannot be trusted, so learners see
+    good questions as the start of good evidence.
+- principle: lifeworthy-competencies
+  how: >-
+    Spotting a leading or double question is useful far beyond this project, including when learners
+    are on the receiving end of surveys and forms.
+competencyCodes:
+- FSI1
+- FTS3
+competencyDevelopment:
+- code: FSI1
+  how: >-
+    The pairs model designing a research tool that gathers information fairly and accurately.
+- code: FTS3
+  how: >-
+    Naming the fault in each weak question models judging the quality of information and how it was
+    collected.
+objectiveIds:
+- research-project--o2
+objectiveRoles:
+  - objectiveId: research-project--o2
+    how: >-
+      The worked examples for Designing good survey questions: five weak questions with stronger rewrites, each naming the fault, and a short guide to question types that learners check their own drafts against.
+relatedSlugs:
+- dc-designing-survey-questions
+sourceRefs:
+- >-
+  Design Challenge - Activity Guides/[60 min] Primary research - How to design good survey
+  questions_ - Activity Guide.docx
+provenanceNote: >-
+  Written for this site so the activity's "paired examples" are supplied rather than left to the
+  educator. The original activity guide assigned three videos, all linked here as options. The pairs
+  and the guide to question types are Amala's own. The learning centre example is fictional and was
+  written for this site. It is the same example across the Design Challenge inputs, so learners can
+  follow one piece of research from data to a plan.
+rights:
+  status: amala-own
+  basis: >-
+    The briefing, examples and learner page are Amala's own writing. The videos are linked, not
+    reproduced.

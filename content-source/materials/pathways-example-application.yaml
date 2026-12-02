@@ -1,0 +1,293 @@
+id: pathways-example-application
+slug: pathways-example-application
+access: public
+type: resource
+title: "Example application: one applicant's CV, letter, statement and portfolio"
+summary: >-
+  A worked set of application documents for one invented young person, a CV, a cover letter, a
+  personal statement and a portfolio, with a short peer-feedback checklist for each.
+facilitationContext:
+- group
+- one-to-one-mentoring
+- independent
+primaryContext: group
+deliveryAdaptations:
+- context: group
+  how: >-
+    As designed. Read or show the one document the session is about, ask what makes it work, then let
+    learners draft their own. Pairs use the matching checklist for feedback. Copy the document onto a
+    board or paper where there is no screen.
+- context: one-to-one-mentoring
+  how: >-
+    Read the example with the learner, then put it away before they draft, so they borrow the shape and
+    not the words. Use the checklist together on their draft.
+- context: independent
+  how: >-
+    A learner reads the example and the checklist, drafts their own, then checks it against the
+    checklist. What is lost is a second reader, so ask them to show the draft to one person before they
+    send it anywhere.
+educatorContent: |
+  This is the worked example for [Producing a CV](/materials/pathways-producing-a-cv),
+  [Producing cover letters](/materials/pathways-producing-cover-letters),
+  [Producing a personal statement](/materials/pathways-producing-a-personal-statement) and
+  [Producing a portfolio](/materials/pathways-producing-a-portfolio). All four documents belong to
+  **Sami**, an invented 19-year-old, so learners can see one person's experience told four ways. The
+  letter answers the traineeship advert and the statement answers the college advert in
+  [Example opportunities](/materials/pathways-example-opportunities).
+
+  Use them as they are, or swap in an example from your own context with the same shape. Conventions
+  differ by country and sector, so tell learners what is normal where they are applying. Present each
+  example as a model of quality, not a form to copy: the most common failure is a learner copying
+  Sami's sentences instead of telling their own experience.
+
+  ## 1. The CV
+
+  **The structure:** contact details; a two-line profile; skills; experience, newest first; education
+  and training; references.
+
+  > **Sami [family name]**
+  > [phone number] | [email address] | [town]
+  >
+  > **Profile**
+  > Reliable and patient. I run a weekly reading group for children and have helped run a family shop
+  > for four years. Looking for a traineeship in community health.
+  >
+  > **Skills**
+  > - Languages: [first language] (first language), [second language] (fluent), English (intermediate)
+  > - Explaining things clearly to children and older people
+  > - Handling money and keeping accurate records
+  > - Basic first aid (certificate, 2025)
+  >
+  > **Experience**
+  > *Volunteer reading group leader, community centre, 2025 to now*
+  > - Plan and run a one-hour reading session every Saturday for 8 to 12 children aged 6 to 10.
+  > - Started a sign-out notebook for borrowed books: 30 books lent this year, none lost.
+  >
+  > *Shop assistant, family shop, 2022 to now*
+  > - Serve customers, handle cash and keep the daily sales book.
+  > - Ran the shop alone for two weeks while the owner was away.
+  >
+  > **Education and training**
+  > - Ten-week course in community leadership, 2026: led a group project mapping where young people
+  >   in our area can study.
+  > - Basic first aid certificate, 2025
+  > - Lower secondary school, completed 2023
+  >
+  > **References**
+  > A teacher at the community centre, and the community centre coordinator. Details on request.
+
+  **What makes it work:** a reader sees what Sami offers in ten seconds; each experience line starts
+  with an action and says what happened, with a number where there is one; unpaid and family work
+  count; there is no photo, date of birth or anything the reader did not ask for.
+
+  **CV checklist for peer feedback**
+  1. Can you tell in ten seconds what this person offers?
+  2. Does each experience line start with an action and say what happened?
+  3. Is unpaid, family, community and programme work included?
+  4. Is there anything the reader does not need, or did not ask for?
+  5. Are the contact details, dates and spelling right?
+
+  ## 2. The cover letter (to the traineeship advert)
+
+  **The structure:** the role you are applying for and why; one short paragraph for each main thing
+  the advert asks for, with evidence; when you can start; a polite close.
+
+  > CHA-12 - Sami [family name]
+  >
+  > Dear Recruitment Team,
+  >
+  > I am applying for the Community Health Assistant Trainee role (CHA-12). I want to work in
+  > community health, and this traineeship would let me learn it from the start.
+  >
+  > Your advert asks for someone who is good with people. Every Saturday I run a reading group for up
+  > to twelve children. Some are shy and some cannot sit still, and I have learned to explain things
+  > calmly and in more than one way. I do the same with older customers in my family's shop, where I
+  > have served people for four years.
+  >
+  > You ask for someone careful with records. I keep the shop's daily sales book, and at the reading
+  > group I started a sign-out notebook: 30 books lent this year, none lost.
+  >
+  > You say a second local language is useful. I speak [first language] and [second language], and
+  > enough English to explain an appointment time clearly.
+  >
+  > I also hold a basic first aid certificate. I can work four days a week and start straight away.
+  > Thank you for reading my application. I would be glad to come to an interview.
+  >
+  > Yours faithfully,
+  > Sami [family name]
+
+  **What makes it work:** it follows the advert's instruction (reference number and name at the top);
+  every paragraph answers something the advert asked for; each claim has evidence; it fits on one page.
+
+  **Cover-letter checklist for peer feedback**
+  1. Did the writer follow every instruction in the advert?
+  2. Can you match each paragraph to something the advert asks for?
+  3. Is every strength backed by something the writer actually did?
+  4. Could this letter be sent to a different opportunity unchanged? (If yes, it is too generic.)
+  5. Is it one page or less, with no spelling mistakes?
+
+  ## 3. The personal statement (to the college advert, 400 words or fewer)
+
+  **The structure:** why this subject, shown through a moment; what you have done that prepares you;
+  why this course; what you will bring and where it leads.
+
+  > When a neighbour's child had a high fever last year, the nearest clinic was an hour away. The
+  > nurse who came to our street did more than treat him. She knelt down, explained to his mother what
+  > to watch for in the night, and came back the next morning. I want to be able to do what she did:
+  > look after someone's health and help their family understand what is happening.
+  >
+  > I have started building the skills already. Every Saturday I run a reading group for young
+  > children. I have learned to be patient, to notice when a child is struggling before they say so,
+  > and to explain the same thing in different ways. In my family's shop I have kept accurate records
+  > for four years, and I once ran it alone for two weeks. Last year I earned a basic first aid
+  > certificate, and on a community leadership course I led a group project mapping where young people
+  > in our area can study.
+  >
+  > I want to study at Hillview because the course includes placements in local clinics. I learn best
+  > by doing, and I want to learn from nurses who work in communities like mine.
+  >
+  > I will bring patience, reliability and three languages, which means I can talk with many families
+  > in their own language. After the certificate, I hope to work as a community nurse in my area and,
+  > one day, to train others.
+
+  **What makes it work:** the opening moment shows the motivation instead of stating it; every
+  experience is linked to nursing; it says why this course and not just any course; it is about 250
+  words, well inside the limit.
+
+  **Notice what it leaves out.** There is nothing about hardship, family history or anything Sami did
+  not choose to share. The statement is strong because it links real experience to the course, not
+  because it discloses anything painful. Say this to learners directly.
+
+  **Statement checklist for peer feedback**
+  1. Can you tell why the writer wants this opportunity, and where is that clearest?
+  2. Is each experience linked to what the opportunity needs, or does it just describe an event?
+  3. Does it say why this course or provider, not just any?
+  4. Is it within the word limit?
+  5. Is everything in it something the writer is comfortable a stranger reading?
+
+  ## 4. The portfolio (a paper folder of six pages)
+
+  1. **Cover page:** name, the pathway (community health) and a list of what is inside.
+  2. **First aid certificate:** a copy, with one line: "Shows I can respond calmly in an emergency."
+  3. **Reading group:** one session plan, a photo of the book sign-out notebook, and a short note from
+     the coordinator. Line: "Shows I plan, keep records and work with children."
+  4. **Leadership course project:** the map of study options the group made, with a line on Sami's
+     part: "I organised the interviews and drew the final map."
+  5. **The shop:** a short account of running the shop alone for two weeks, signed by the owner.
+     Line: "Shows I can be trusted with responsibility."
+  6. **Reflection page:** three strengths, each with the page that proves it.
+
+  **What Sami left out, and why:** school certificates (already on the CV); a drawing made for fun
+  (good, but it does not show anything a health provider needs); photos of the children at the
+  reading group (they did not agree to be in it, so their faces stay out).
+
+  **What makes it work:** six pages, not sixty; every piece has a line saying what it proves; it ends
+  with a page that tells the reader what to take away. It costs nothing and needs no device.
+learnerContent: |
+  **Sami is an invented applicant.** Use these as examples of the shape, then tell your own story.
+
+  **A strong CV**
+
+  - Starts with a two-line profile: who you are and what you are looking for.
+  - Each experience line starts with an action: "Plan and run...", "Started...", "Ran the shop alone
+    for two weeks."
+  - Unpaid, family and community work all count.
+  - Leave out anything the reader did not ask for.
+
+  **A strong cover letter**
+
+  - Says which role you want and why, in two sentences.
+  - Has one short paragraph for each thing the advert asks for, with something you actually did.
+  - Follows every instruction in the advert.
+
+  **A strong personal statement**
+
+  - Shows why you want this, often through one moment.
+  - Links each thing you have done to the opportunity.
+  - Says why this course or provider.
+  - You choose what to share. It does not need anything painful to be strong.
+
+  **A strong portfolio**
+
+  - A few pieces, each with one line saying what it proves.
+  - Leave out anything that does not help this reader, and any photo of someone who did not agree.
+
+  **Check your draft (for any document):**
+
+  - Did I follow every instruction?
+  - Is every strength backed by something I did?
+  - Could I send this somewhere else unchanged? If yes, make it more specific.
+  - Would I be comfortable with a stranger reading every line?
+facilitationNotes: |
+  This page exists so no educator has to invent an example CV, letter, statement or portfolio. The one
+  thing to get right: learners must borrow the shape, not the words. Show the example, draw out why it
+  works, then take it away while they draft. The statement deliberately contains nothing painful, so
+  use it to show that a strong application never depends on disclosure.
+agencyContribution:
+  indicators:
+  - control-of-future-pathways
+  how: >-
+    Seeing one ordinary person's shop work, volunteering and short courses turned into four strong
+    documents shows learners that their own experience is enough to put themselves forward for real
+    opportunities.
+principlesForegrounded:
+- recognise-communicate-growth
+- lifeworthy-competencies
+principleAlignment:
+- principle: recognise-communicate-growth
+  how: >-
+    The examples model turning informal experience into evidence a stranger can trust: an action, a
+    result, and a line saying what it proves.
+- principle: lifeworthy-competencies
+  how: >-
+    The checklists give learners a way to judge their own CV, letter and statement against a standard
+    they can reuse for every application after this course.
+competencyCodes:
+- FLC3
+- ASL1
+- FSL3
+competencyDevelopment:
+- code: FLC3
+  how: >-
+    The cover letter and statement model influential writing aimed at one reader: every paragraph
+    answers what that reader asked for.
+- code: ASL1
+  how: >-
+    The peer-feedback checklists give learners specific questions to ask of each other's drafts, so
+    feedback is something they can seek and use.
+- code: FSL3
+  how: >-
+    The portfolio shows a learner keeping and curating evidence of their learning over time, with a
+    reason beside each piece.
+objectiveIds:
+- pathways--o3
+- pathways--o5
+objectiveRoles:
+  - objectiveId: pathways--o3
+    how: >-
+      Supplies a worked CV, cover letter and personal statement for one invented applicant, with peer-feedback checklists, as models for the document-writing activities.
+  - objectiveId: pathways--o5
+    how: >-
+      Supplies the worked six-page portfolio and its checklist, showing learners what a curated portfolio looks like before they assemble their own.
+relatedSlugs:
+- pathways-producing-a-cv
+- pathways-producing-cover-letters
+- pathways-producing-a-personal-statement
+- pathways-producing-a-portfolio
+- pathways-example-opportunities
+- pathways-interview-examples
+sourceRefs:
+- "Pathways Programme - Activity Guides/[60 mins] Producing a CV - Activity Guide.docx"
+- "Pathways Programme - Activity Guides/Showcasing your strengths_ producing cover letters_.docx"
+- "Pathways Programme - Activity Guides/Showcasing your strengths_ producing a personal statement_.docx"
+- "Pathways Programme - Activity Guides/[120 mins] Showcasing your strengths_ producing a portfolio.docx"
+provenanceNote: >-
+  Written for this site so the four "showcasing your strengths" activities supply the example CV,
+  letter, statement and portfolio they ask the educator to show, instead of leaving them to be found.
+  The original guides relied on videos (Amala's own CV and cover-letter walkthroughs, and third-party
+  videos for statements and portfolios), which are linked from the activities. Sami and all four
+  documents are invented by Amala.
+rights:
+  status: amala-own
+  basis: >-
+    The applicant, documents and checklists are Amala's own writing.

@@ -1,0 +1,238 @@
+id: msc-investigating-a-system
+slug: msc-investigating-a-system
+access: public
+type: activity
+title: "Investigating a system or policy in your community"
+summary: >-
+  Groups choose one safe system or policy that affects their community, gather a few secondary and
+  primary sources, and present who it serves, who it disadvantages and where it is decided.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Groups of three or four share out the sources and the interviews between sessions,
+      and the gallery walk lets every group see several systems. Let groups choose different systems so
+      the room covers more ground.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well, and the mentor can judge the safety of the chosen system better than a group can.
+      The learner does the research between meetings and the mentor helps make sense of it. Replace the
+      gallery walk with the learner presenting their system brief to the mentor and one other person.
+  - context: independent
+    how: >-
+      A learner can follow the steps and worked example alone. What is lost is the safety check by
+      someone who knows the setting, so the learner must show their plan to an educator or trusted adult
+      before any interview, and the research stays secondary until they have.
+duration: "100-130 min facilitated across two sessions, plus 3-5 hours independent research between them"
+grouping: Groups of three or four, then whole group
+whatLearnersDo:
+  - Choose one system or policy that affects your community and check that it is safe to research.
+  - Start from your power map and decision map, and write the questions you want answered.
+  - Plan two or three secondary sources and two or three short interviews or observations.
+  - Gather the information between sessions, with consent, and record it.
+  - Make a one-page system brief and present who the system serves, who it disadvantages and where it is decided.
+materialsAndPreparation:
+  - "Learners' power maps from [Rights and power](/materials/ypar-rights-and-power) and decision maps from [Who decides here?](/materials/ypar-who-decides-here). If a group did not make them, they can start from the worked example's questions."
+  - "The safety test, research plan, system brief and worked example in the learner content, printed or copied into notebooks."
+  - "The six rules and consent script in [Research ethics input](/materials/dc-being-an-ethical-researcher-input), for step 3. Add any rules your own organisation has on research with under-18s."
+  - "Secondary sources learners can reach. Offline, this means notices, leaflets, posters, the rules or timetable of a service, and anything the learning centre holds. With connectivity, it can include agency or government web pages and news. The sources sheet in [Three sources to rank](/materials/evidence-log-and-source-evaluation-sources) shows a simple evidence log; use it or a notebook."
+  - "[Question ladder](/materials/question-ladder), or another technique you know, if groups struggle to write questions."
+  - "Sensitivity and safety: some systems are dangerous to research in a protection context, such as security, policing, documentation or legal status, armed groups, aid fraud or anything about named officials. Steer groups to systems where asking questions is ordinary and safe, such as water, schooling, health clinics, markets, transport, waste or youth services. Learners interview only people they already know or people in public roles who agree, in pairs, in public places, in daylight, with an adult aware. No names are written down and no one is recorded without agreement. If anything a learner hears suggests someone is at risk, they tell you, and you follow your safeguarding policy."
+facilitationNotes: >-
+  The one thing to get right is the choice of system. A system that is too big ("the economy") gives
+  learners nothing they can research in a week, and one that is too dangerous can put them at risk.
+  The best choice is something close and ordinary that clearly works better for some people than
+  others, and that is decided partly somewhere else. Push every group to find the connection to a
+  national or global decision; that is what turns a local complaint into an analysis of a system.
+  Short of time: drop the interviews, research from secondary sources and observation only, and
+  present in one short round (about 70 minutes facilitated plus 2 hours independent).
+steps:
+  - title: Choose a system and check it is safe
+    duration: 20-25 min
+    guidance: |
+      Groups look at their power maps and decision maps and list systems or policies that affect their
+      community: how water is shared, how school places are given, clinic hours, market fees. Read the
+      worked example. Each group picks one and runs the safety test in the learner content. Any group
+      that answers "yes" to a safety question chooses again. Approve each choice before groups move on.
+    keyPrompts:
+      - Which system on your maps works better for some people than for others?
+      - Could anyone be put at risk by you asking questions about this?
+      - Is part of this decided somewhere far away, by a government, an agency or a donor?
+    watchOuts:
+      - A group chooses something huge, like "unemployment"; ask which rule or service close to them is one piece of it, and research that.
+      - A group chooses something risky, such as the police or registration; say plainly that it fails the safety test, and help them find a safe system close to the same concern.
+  - title: Plan your questions and sources
+    duration: 20-25 min
+    guidance: |
+      Each group writes four or five questions on the research plan: how the system works, who decides,
+      who it serves, who it disadvantages, and what national or global decision sits behind it. Then
+      they list two or three secondary sources and two or three people to interview or places to
+      observe. Use the [Question ladder](/materials/question-ladder), or another technique you know,
+      if questions stay vague. Groups share out the tasks.
+    keyPrompts:
+      - What would you need to know to explain this system to someone who has never seen it?
+      - Who could tell you how it works from the inside? Who could tell you how it feels to be left out by it?
+      - Where could you find something written about it?
+    watchOuts:
+      - Every source is a person; ask what is written down about this system, even a notice or a timetable, because secondary sources show the official version.
+      - Questions are leading ("Don't you think the schedule is unfair?"); ask the group to rewrite them so someone who likes the system could answer honestly.
+  - title: Agree how you will ask
+    duration: 15 min
+    guidance: |
+      Read the six rules and the consent script from [Research ethics input](/materials/dc-being-an-ethical-researcher-input).
+      Each group checks every planned interview against them: who they will speak to, where, with whom,
+      and what they will say first. Pairs practise the consent script once on each other. Remind
+      groups that anyone can say no, and that a "no" is recorded as a "no", not argued with.
+    keyPrompts:
+      - What will you say before your first question?
+      - Is there a question on your list that could upset someone or put them at risk? What will you do with it?
+    watchOuts:
+      - Groups plan to interview officials or strangers alone; change the plan to people they know or public-facing staff, in pairs, in a public place.
+      - Learners plan to write down names "to remember who said what"; give each person a letter or number instead.
+  - title: Make sense of what you found
+    duration: 25-30 min
+    guidance: |
+      In the second session, groups lay out their notes and fill in the system brief together. Move
+      between groups and ask for the evidence behind each box: who said it, or where it was written.
+      Push hardest on the last box, the link to a national or global decision. Groups mark anything
+      they could not find out; a gap they can name is a finding.
+    keyPrompts:
+      - Who does this system serve well? How do you know?
+      - Who does it disadvantage, and is that the system's intention or a side effect?
+      - Which decision, made somewhere else, shapes how it works here?
+    watchOuts:
+      - The brief repeats one person's opinion as fact; ask whether a second source agreed, and if not, write "one person said".
+      - A group finds nothing beyond its own experience; ask what it observed and what the notice or timetable said, and accept a thinner brief with honest gaps.
+    adaptation: >-
+      Thin attendance: one returning member per group can fill in the brief from the group's notes, and others add to it at the gallery walk.
+  - title: Present your system brief
+    duration: 20-30 min
+    guidance: |
+      Put the briefs on the wall and run a [gallery walk](/materials/cf-gallery-walk): one person
+      stays with each brief to answer questions while the others visit. Then ask the whole group what
+      the systems have in common. Close by asking each group which part of its system it would most
+      want to change. Tell groups to keep the brief; it is the issue they will build strategies for.
+    keyPrompts:
+      - Which system surprised you most, and why?
+      - Did several systems disadvantage the same people?
+      - Which part of your system would you most want to change?
+    watchOuts:
+      - Visitors criticise the people who run a system, sometimes by name; bring it back to the rule or the decision, and remove any names of local staff from the briefs.
+closing: >-
+  Say what the briefs show: systems that look local are often shaped by decisions made far away, and
+  the same system can serve one group well and leave another out. Ask groups to keep their brief and
+  their notes. Their brief names the issue they will work on when they design and test strategies for
+  change, and the people they interviewed may become allies later.
+learnerContent: |
+  **The safety test.** If the answer to any of these is "yes", choose a different system.
+
+  - Could asking questions about this get you, your family or the people you ask into trouble with
+    authorities, armed groups or powerful people?
+  - Is it about police, security, documents, legal status or money that might be stolen?
+  - Would you have to ask about named people doing wrong?
+  - Would you have to go somewhere unsafe, alone or after dark?
+
+  **Worked example: the water days** (invented; not about a real place)
+
+  A group in Zone 3 noticed that many learners, mostly girls, missed English and maths on Tuesday
+  and Thursday mornings. Those are the mornings water is handed out.
+
+  *Their questions:* Who sets the water days and times? Who sets the class timetable? Who misses
+  class, and why? Has anyone asked for a change? What rules from outside the camp shape either
+  timetable?
+
+  *Their sources:* the water distribution timetable on the noticeboard; the learning centre timetable;
+  attendance totals for the two classes that the teacher agreed to share, with no names; short
+  interviews with four learners they knew, one teacher and one member of the water committee; one
+  morning observing the queue.
+
+  **Their system brief**
+
+  | | |
+  |---|---|
+  | The system | Water distribution in Zone 3, and how it fits with the learning centre timetable. |
+  | How it works | The water agency and camp management set two water mornings a week. The learning centre sets its timetable from the education agency's plan. Nobody has compared the two. |
+  | Who it serves well | Families with an adult at home on water mornings; learners in afternoon classes. |
+  | Who it disadvantages | Girls, who usually fetch water; families with no adult at home; learners in Tuesday and Thursday morning classes. Attendance on water mornings was about half of other days. |
+  | Where it is decided | Water times depend on the agency's funding, trucks and staff, which depend on donors far away and on international standards for how much water each person needs. The class timetable follows the education agency's plan. |
+  | What we could not find out | Whether the water times could move, and who would have to agree. |
+  | What we would most want to change | The clash between the two timetables. |
+
+  **Our research plan**
+
+  | | |
+  |---|---|
+  | Our system or policy | |
+  | Our questions (4 or 5) | |
+  | Secondary sources (2 or 3) | |
+  | People to interview or places to observe (2 or 3), and who will go | |
+  | What we will say first (consent) | |
+
+  **Our system brief**
+
+  | | |
+  |---|---|
+  | The system | |
+  | How it works | |
+  | Who it serves well | |
+  | Who it disadvantages | |
+  | Where it is decided (local, national, global) | |
+  | What we could not find out | |
+  | What we would most want to change | |
+
+  Nobody's name goes in your notes or your brief. Anyone you ask can say no.
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners find out for themselves how a system in their own community works and where it is
+    decided, so a problem they live with becomes something with causes, decision-makers and points
+    where it could change.
+principlesForegrounded: [authentic-challenges, responsible-action, safe-spaces]
+principleAlignment:
+  - principle: authentic-challenges
+    how: >-
+      Learners research a real system that affects their own community, using real notices,
+      timetables and conversations, and the brief becomes the issue they work on next.
+  - principle: responsible-action
+    how: >-
+      Interviews follow six ethics rules and a consent script, nobody's name is recorded, and a "no"
+      is respected.
+  - principle: safe-spaces
+    how: >-
+      The safety test rules out systems that could put learners at risk with authorities or armed
+      groups before any research starts, and the educator approves each choice.
+competencyCodes: [FSI1, FPS3, FUS2]
+competencyDevelopment:
+  - code: FSI1
+    how: >-
+      Groups plan and carry out primary research (interviews and observation) and secondary research
+      (notices, timetables, records) into a real system, and present what they found with its gaps.
+  - code: FPS3
+    how: >-
+      The system brief asks for the evidence behind who is served and who is disadvantaged, and for
+      the national or global decisions that shape the system locally.
+  - code: FUS2
+    how: >-
+      Interviewing people the system serves and people it leaves out shows learners how one system
+      affects different groups differently.
+objectiveIds: [making-societal-change--o1]
+objectiveRoles:
+  - objectiveId: making-societal-change--o1
+    how: >-
+      Closes the sequence after How change happened. It applies the power map and decision map to one
+      real system, and the system brief is the evidence of primary and secondary research (FSI1) and of
+      identifying the factors that shape outcomes (FPS3). The issue it names is the one groups build
+      strategies for next.
+relatedSlugs: [ypar-rights-and-power, ypar-who-decides-here, dc-being-an-ethical-researcher-input, evidence-log-and-source-evaluation-sources, question-ladder, cf-gallery-walk, msc-how-change-happened, msc-generating-strategies]
+sourceRefs:
+  - "Making Societal Change course guide, 2025 onwards (objective 1 further details: 'Primary or secondary research into a policy or system affecting learners' communities')"
+  - "Written by Amala, December 2026, to fill a gap in the Making Societal Change activity sequence"
+provenanceNote: >-
+  Written by Amala in December 2026, to fill a gap in the Making Societal Change activity sequence.
+  No activity had learners research a real system, so the core research evidence could not be
+  produced. The safety test, research plan, system brief and the invented water days example are
+  Amala's own; the ethics rules come from Amala's existing research ethics input.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The worked example is invented and no third-party text is reproduced."

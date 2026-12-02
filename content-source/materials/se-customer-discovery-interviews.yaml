@@ -176,7 +176,7 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o2
     how: >-
       The testing tool for this objective. Learners rewrite their interview questions to ask about past behaviour and real spending rather than opinions, practise on a too-polite customer, and plan how they will record interviews, so the answers test the concept instead of flattering it.
-relatedSlugs: [se-customers-and-beneficiaries, community-mapping-and-empathy-interviews, prototype-testing-with-users]
+relatedSlugs: [se-customers-and-beneficiaries, community-mapping-and-empathy-interviews, prototype-testing-with-users, se-who-will-pay]
 links:
   - label: "Rob Fitzpatrick - The Mom Test (book site)"
     url: https://www.momtestbook.com/

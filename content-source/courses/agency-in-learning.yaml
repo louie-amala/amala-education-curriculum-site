@@ -130,16 +130,7 @@ objectives:
             Learners map their constraints, obligations and context, and name how each will shape
             what they pursue. It comes after purpose and career focus so hopes are set first and then
             made realistic, rather than cut down before they are voiced.
-        - missing:
-            title: "Your learner profile: pulling it together"
-            need: >-
-              An activity where each learner gathers what the earlier activities produced (their
-              conditions for learning, strengths and areas to grow, purpose, career focus and
-              circumstances) into one learner profile, drawn, spoken or written, and ends with a
-              statement of what they want to grow in and why. A mentor or peer checks it with them. At
-              present the pieces sit in two different journals and nothing joins them, so the learner
-              profile named as this objective's evidence never exists as one artefact, and the last
-              "supported to" line is only met in fragments.
+        - activities: [ail-your-learner-profile]
           why: >-
             Learners need one clear picture of themselves to carry into goal setting. Without it,
             objective 2 starts from scattered notes rather than a considered starting point.
@@ -257,16 +248,7 @@ objectives:
             it and plan for a hard week. It comes after the plan and the help map so the step being
             scheduled is concrete and resourced, and it makes the plan fit real responsibilities
             without costing their wellbeing.
-        - missing:
-            title: "Step check-in: what I did, what got in the way, what next"
-            need: >-
-              A short routine run at the start of each session (in pairs or with a mentor) where
-              learners report the step they committed to, say honestly whether they took it and what
-              helped or got in the way, and set the next step in their protected slot. It could use the
-              action plan, the help map and the week plan from the three activities above. At present
-              every activity ends with a commitment but nothing follows it up, so the last "supported
-              to" line (deliberate action between sessions) and the "consistent steps taken" evidence
-              have no activity of their own.
+        - activities: [ail-step-check-ins]
           why: >-
             A plan only becomes deliberate action when someone asks about it next time. This routine
             turns three one-off activities into the habit the objective is about.
@@ -320,16 +302,7 @@ objectives:
             defending, sort it into keep, park and discard, and choose one action. It follows the
             journal because learners need some progress and work to ask about, and what they keep
             becomes evidence for the next step.
-        - missing:
-            title: "Keep, change or drop: adjusting your goals and plan"
-            need: >-
-              A mid-course activity where learners read their journal against their milestones, add
-              the feedback they kept, and decide for each goal whether to keep it, change the goal or
-              plan, or drop it and set another, with a reason drawn from the evidence. It could use the
-              journal, the action plan from objective 3 and the four tests from What makes a good
-              learning goal. At present no activity has learners change a goal or plan, so the third
-              "supported to" line (adapt when circumstances or evidence change) is unmet, and there is
-              no evidence for Adaptable thinking (FPS1).
+        - activities: [ail-keep-change-or-drop]
           why: >-
             Tracking and feedback only matter if they change what learners do. This step comes between
             them and the final reflection so learners have tried an adjusted plan before they judge
