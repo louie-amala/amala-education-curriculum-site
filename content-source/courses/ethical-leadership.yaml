@@ -179,6 +179,11 @@ objectives:
             Once the plan exists, learners judge how far the people in their project really share
             decisions, and plan to move one rung up. It turns the plan from something done for others
             into something done with them.
+        - activities: [el-sim-who-gets-heard]
+          why: >-
+            A simulation of a meeting run twice, first dominated by one voice and then fairly
+            facilitated. Learners feel what the ladder described, and leave with techniques for making
+            sure everyone in their project is heard.
         - activities: [el-functions-of-leadership]
           why: >-
             Builds the skills to lead the group work the plan now calls for, especially facilitating
@@ -188,6 +193,11 @@ objectives:
           why: >-
             The last preparation before the project runs. Learners plan the trust deposits their
             project depends on, so the people they lead feel respected and included from the start.
+        - activities: [el-sim-shared-pot]
+          why: >-
+            Just before the project runs, a short game shows why shared efforts fall apart when people
+            can take without giving, and what holds them together: a leader who goes first, openness,
+            and rules the group agrees for itself.
         - activities: [el-project-check-ins]
           why: >-
             Doing the project is most of this objective. Learners need a regular point to notice how
@@ -244,6 +254,10 @@ objectives:
             Moves from the individual to the group. The bystander effect shows a social force that stops
             good people acting, and the five safe ways to step in are the first strategies learners can
             teach to others.
+        - activities: [el-sim-same-sums]
+          why: >-
+            Learners feel the pull to fit in for themselves, and the difference one ally makes, before
+            analysing the wider forces behind unethical behaviour.
         - activities: [el-why-good-people-go-along]
           why: >-
             Learners need a wider picture of what drives behaviour before they plan how to change it, or
@@ -254,11 +268,21 @@ objectives:
             themselves into wrongdoing and practises a reply to each; the staircase shows how small steps
             grow and how a bright line stops them. Learners leave with things to say and do, not only a
             diagnosis.
+        - activities: [el-sim-festival-permits, el-sim-power-rounds]
+          why: >-
+            Two simulations let learners feel the forces from the inside: the festival permits game shows
+            bribes, bystander silence and how changing a system reduces corruption; the power rounds show
+            how power is used when others cannot refuse, and the anger it provokes. Use one or both.
         - activities: [el-empathy-and-perspective-taking]
           why: >-
             Turns the analysis towards real people. Learners practise seeing a situation from each
             person's position, which they need before trying to influence anyone, since influence that
             ignores how people feel is pressure, not leadership.
+        - activities: [el-sim-step-forward]
+          why: >-
+            An optional simulation that extends perspective-taking: playing invented characters on another
+            planet, learners see how where people start shapes how far they get, without anyone having to
+            place themselves.
         - activities: [el-leading-without-authority]
           why: >-
             Shows how people change others' behaviour with no power over them, through the four pillars
@@ -282,6 +306,11 @@ objectives:
           why: >-
             Learners rehearse what to say to a peer who pushes back, in threes with a coach. It comes
             before speaking to powerful people because answering a friend is the easier first rehearsal.
+        - activities: [el-sim-speak-up-scenes]
+          why: >-
+            Forum theatre takes the rehearsal further: the audience steps into a scene to change its
+            ending while other characters push back. It comes before speaking to powerful people and the
+            real workshop, so learners have tried several ways to influence before using them for real.
         - activities: [ypar-speaking-to-powerful-people]
           why: >-
             Practises influential communication: preparing a clear ask and holding to it under pushback.

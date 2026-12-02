@@ -1,0 +1,150 @@
+id: el-sim-power-rounds
+slug: el-sim-power-rounds
+access: public
+type: activity
+title: "The power rounds: dividing, refusing and taking"
+summary: >-
+  In pairs, learners play three short rounds with beans - one player divides, one can refuse, one can
+  take - swapping roles, then talk about how power felt to hold and to be under.
+facilitationContext: [group]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Designed for pairs within a group, so the room can compare how differently people used power. It
+      needs a group for the comparison and the debrief.
+duration: 45-60 min facilitated
+grouping: Pairs, then whole group
+whatLearnersDo:
+  - "In round 1, one player divides 10 beans between the pair, and the other must accept."
+  - "In round 2, the other player can refuse the split, and then both get nothing."
+  - "In round 3, after both earn beans, one player can take a share of the other's, and the other can destroy their own beans in response."
+  - "Swap roles so everyone holds power and is under it."
+  - "Discuss how it felt, and what rule you would want powerful people to follow."
+materialsAndPreparation:
+  - "20 beans, stones or bottle tops per pair, plus a small bank."
+  - "The round cards in the learner content, read aloud."
+  - "Set the game among invented characters: two traders on an imaginary island. Use counters with no value, never food or money."
+  - "Is anyone being asked to play their own life? The rounds are abstract, but being taken from can echo real experiences of extortion or abuse of power. Keep the island setting, rotate roles so nobody is always the one taken from, and let anyone sit out."
+  - "Optional: [Debrief a simulation in four passes](/materials/cf-debrief-a-simulation); [StarPower](/materials/starpower-simulation) explores the same theme at greater length."
+facilitationNotes: >-
+  The one thing to get right is the debrief of anger. In the third round, people who are taken from
+  often destroy their own beans rather than let the taker have them, even though it costs them. Research
+  on these games (Henrich and colleagues across 15 societies; Bosman and van Winden on the 'power to
+  take') shows people everywhere offer more than they must and punish unfair splits, and that anger at
+  being taken from drives destruction. That is the lesson: abuse of power provokes resistance that harms
+  everyone. Debrief the feelings kindly. Short of time: play rounds 2 and 3 only (about 30 minutes).
+steps:
+  - title: Set up the pairs and the island
+    duration: 5 min
+    guidance: |
+      Explain that everyone is a trader on an imaginary island. Pair learners up. Read the first round
+      card. Make clear that the beans have no value and that roles will swap.
+    keyPrompts:
+      - Ready to trade?
+    watchOuts:
+      - "Learners treat it as a joke with no stakes; that is fine at first, the feelings usually arrive by round 3."
+  - title: Round 1 - divide
+    duration: 5-10 min
+    guidance: |
+      One player in each pair gets 10 beans and divides them between the two players however they like.
+      The other must accept. Swap roles and repeat. Record the splits on the board (for example 5-5, 7-3)
+      without names.
+    keyPrompts:
+      - Why did you divide it that way?
+    watchOuts:
+      - "Pairs negotiate; remind them the divider decides alone in this round."
+  - title: Round 2 - divide or refuse
+    duration: 5-10 min
+    guidance: |
+      Same as round 1, but now the receiver can refuse. If they refuse, both get nothing. Swap roles and
+      repeat. Compare the splits with round 1: dividers usually become fairer when the other side can say no.
+    keyPrompts:
+      - Did anyone refuse? Why would you refuse beans, when refusing means getting nothing?
+    watchOuts:
+      - "A learner feels foolish for refusing; say that people in every society studied refuse unfair splits."
+  - title: Round 3 - take
+    duration: 10 min
+    guidance: |
+      Both players get 10 beans from the bank. One player announces how many of the other's beans they
+      will take. Before handing them over, the other player may throw any of their own beans back into the
+      bank, so there is less to take. Swap roles and repeat.
+    keyPrompts:
+      - How did it feel to have beans taken? Did you destroy any? Why?
+    watchOuts:
+      - "Feelings run high; pause the round, name the anger as the point of the game, and check everyone is all right."
+  - title: Talk about power
+    duration: 15 min
+    guidance: |
+      Bring everyone together. Ask how it felt to hold power and to be under it, and why people destroyed
+      their own beans. Then ask each learner to write one rule they would want a powerful person to
+      follow, and connect it to their own leadership.
+    keyPrompts:
+      - How did people use power when the other side could not refuse? When they could?
+      - What rule would you want a powerful person to follow?
+      - Where do you hold power over others?
+    watchOuts:
+      - "The discussion turns to real powerful people learners fear; acknowledge it, and bring it back to the power learners themselves hold."
+closing: >-
+  Say what the rounds showed: when people cannot refuse, power is easily used unfairly; when they can,
+  splits become fairer; and when power takes, people resist even at a cost to themselves. Ethical
+  leaders use power as if the other side could always say no.
+learnerContent: |
+  **The power rounds** (you are traders on an imaginary island)
+
+  - **Round 1 - divide.** One player divides 10 beans between you both. The other must accept. Then swap.
+  - **Round 2 - divide or refuse.** One player divides 10 beans. The other can accept, or refuse, and then both get nothing. Then swap.
+  - **Round 3 - take.** You both get 10 beans. One player says how many of the other's beans they will take. The other can throw some of their own beans back first, so there is less to take. Then swap.
+
+  **Think about it**
+  - How did it feel to hold power? To be under it?
+  - Why might someone throw away their own beans?
+  - One rule I would want a powerful person to follow:
+  - Where do I hold power over others?
+
+  You can sit out at any time without explaining.
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Feeling both sides of power helps learners decide how they will use the power they hold over others,
+    and recognise unfair power used on them.
+principlesForegrounded: [safe-spaces, responsible-action]
+principleAlignment:
+  - principle: safe-spaces
+    how: >-
+      The game is set on an imaginary island with valueless counters, roles rotate, and anyone can sit out.
+  - principle: responsible-action
+    how: >-
+      Each learner writes a rule for using power, which they apply to the power they hold.
+competencyCodes: [FUS2, FLC1, ALC3]
+competencyDevelopment:
+  - code: FUS2
+    how: >-
+      Learners see how people respond to fair and unfair uses of power, including anger and resistance.
+  - code: FLC1
+    how: >-
+      The rule for powerful people becomes part of learners' own principles for when they hold power.
+  - code: ALC3
+    how: >-
+      The take round shows how abuse of power escalates conflict, the first step in understanding how to
+      transform it.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Lets learners feel abuse of power and the resistance it provokes, a social factor behind unethical
+      behaviour and conflict.
+relatedSlugs: [starpower-simulation, el-leadership-styles, el-why-good-people-go-along, cf-debrief-a-simulation]
+links:
+  - label: "In Search of Homo Economicus: Behavioral Experiments in 15 Small-Scale Societies (Henrich et al., 2001)"
+    url: https://www.aeaweb.org/articles?id=10.1257%2Faer.91.2.73
+    note: "Cross-cultural evidence that people offer more than they must and refuse unfair splits. Checked live on 2 December 2026."
+sourceRefs:
+  - "Henrich et al. (2001), American Economic Review 91(2); Bosman and van Winden (2002), Economic Journal 112(476)"
+  - "Simulations research for the Ethical Leadership course, December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 from three standard experimental-economics games (dictator,
+  ultimatum, power-to-take). The mechanics are generic; the island setting, rounds and debrief are Amala's.
+rights:
+  status: amala-own
+  basis: "Written by Amala. The games are generic research mechanics; no third-party text is reproduced."

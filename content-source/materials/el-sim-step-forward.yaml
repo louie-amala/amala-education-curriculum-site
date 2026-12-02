@@ -1,0 +1,177 @@
+id: el-sim-step-forward
+slug: el-sim-step-forward
+access: public
+type: activity
+title: "One step forward on the planet Ilu: seeing who gets ahead"
+summary: >-
+  Each learner takes the role of an invented character on the planet Ilu and steps forward each time a
+  statement is true for that character, so the room sees how far apart people end up, and why.
+facilitationContext: [group]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Designed for 10 to 30 learners in a space where they can stand in a line and step forward. For
+      learners who cannot easily stand or step, everyone moves a counter along a line on paper instead.
+duration: 60 min facilitated
+grouping: Whole group, then pairs
+whatLearnersDo:
+  - "Take a secret character card from the planet Ilu, and imagine that character's life."
+  - "Stand in a line, and take a step forward each time a statement read aloud is true for your character."
+  - "Look around at where everyone ended up."
+  - "Guess each other's characters, and talk about why some got ahead and others did not."
+  - "Think about what a leader on Ilu would need to notice about the people they lead."
+materialsAndPreparation:
+  - "The character cards and statements in the learner content. Write each character on a slip of paper."
+  - "Space for everyone to stand in a line with room to step forward about 10 times. Without space, draw a line of 10 boxes for each learner on paper and use counters."
+  - "Is anyone being asked to play their own life? The common versions of this activity use learners' own identities, or roles like 'refugee' or 'migrant'. Both are excluded here, because they ask learners to perform their own displacement or poverty in front of others. Every character is an invented inhabitant of the planet Ilu. Never let learners play themselves, and never add a refugee, migrant or displaced character."
+  - "Optional: [Empathy and perspective-taking](/materials/el-empathy-and-perspective-taking) follows on naturally."
+facilitationNotes: >-
+  The one thing to get right is that learners play an invented character, never themselves. The
+  activity is adapted from 'Take a step forward' in the Council of Europe's Compass manual for human
+  rights education. Privilege walks that use participants' own lives have been criticised for exposing
+  the least privileged people in the room for the education of others; setting it on an invented planet
+  keeps the insight - that where people start shapes how far they get - without that cost. Short of
+  time: use eight statements and a shorter debrief (about 40 minutes).
+steps:
+  - title: Become a character
+    duration: 10 min
+    guidance: |
+      Hand each learner a secret character card. Ask them to imagine the character's life in silence:
+      where they live, what a normal day is like, what they hope for. Read a few prompts aloud slowly,
+      such as "What did you eat this morning? Who do you talk to when you are worried?"
+    keyPrompts:
+      - What is a normal day like for your character?
+    watchOuts:
+      - "Learners swap cards or show them; keep them secret until the end."
+  - title: Step forward
+    duration: 15 min
+    guidance: |
+      Learners stand in a line. Read each statement aloud. Anyone whose character could say "yes" takes
+      one step forward; the others stay where they are. Pause after each statement so learners can see
+      the spread growing. Do not comment.
+    keyPrompts:
+      - (At the end) Look around. Where are you? Where is everyone else?
+    watchOuts:
+      - "Learners argue about whether a statement fits; tell them to decide as their character would and move on."
+  - title: Notice where everyone ended up
+    duration: 10 min
+    guidance: |
+      While everyone stays in place, ask those at the front how it felt to move forward, and those at the
+      back how it felt to watch others move away. Then ask learners to guess some of the characters, and
+      reveal them.
+    keyPrompts:
+      - How did it feel to be at the front? At the back?
+      - Which characters do you think are at the front, and why?
+    watchOuts:
+      - "Learners at the back feel bad about the game; remind them these are characters on an invented planet, and ask what their character could still do."
+  - title: Talk about why
+    duration: 15 min
+    guidance: |
+      In pairs, then as a group, discuss why characters ended up where they did, which differences
+      came from the characters' choices and which from where they started, and what a leader on Ilu would
+      need to notice about the people they lead. Draw out that leaders who start at the front often do not
+      see the people at the back.
+    keyPrompts:
+      - Which differences came from choices, and which from where people started?
+      - What would a fair leader on Ilu need to notice?
+    watchOuts:
+      - "The discussion jumps to learners' own real situations; let it, if learners choose, but never ask anyone to say where they would stand in real life."
+  - title: Bring it back to your leadership
+    duration: 10 min
+    guidance: |
+      Ask each learner to write one group of people in their own project or community who might be
+      'at the back', and one thing a leader could do to make sure they are not left out.
+    keyPrompts:
+      - Who might be 'at the back' in your project? What will you do about it?
+    watchOuts:
+      - "Learners name individuals; ask them to describe groups or situations."
+closing: >-
+  Say what the activity showed: where people start shapes how far they can go, and leaders who start
+  near the front easily miss those at the back. Ethical leaders look for who is being left behind, and
+  design their projects so everyone can move forward.
+learnerContent: |
+  **One step forward on the planet Ilu**
+
+  You are a character on the planet Ilu. Keep your card secret. Step forward each time a statement is
+  true for your character. You play your character, never yourself, and you can step out at any time
+  without explaining.
+
+  **Characters**
+  - The daughter of Ilu's richest water trader
+  - A boy who herds the island's goats and has never been to school
+  - A teacher at the capital's best school
+  - A woman who sells fruit at the market and cares for three children alone
+  - The son of the planet's chief judge
+  - A young person who cannot walk, living in a village with no paths
+  - A university student whose family saved for years to send her
+  - A night guard at the palace who speaks a different language from most of Ilu
+  - A farmer whose crops failed in the drought
+  - A young doctor in the capital
+  - A girl whose family expects her to marry at fifteen
+  - The owner of Ilu's only radio station
+
+  **Statements: step forward if your character...**
+  1. Can read and write easily.
+  2. Has never gone to bed hungry.
+  3. Could see a doctor within a day if they were ill.
+  4. Is listened to when they speak at a village meeting.
+  5. Can choose who they marry.
+  6. Could borrow money from a bank.
+  7. Can travel anywhere on Ilu without asking permission.
+  8. Expects to be better off in five years.
+  9. Has a family member in an important job.
+  10. Could complain about an official without fear.
+
+  **Think about it**
+  - Who might be "at the back" in your own project or community?
+  - One thing a leader could do so they are not left out:
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners notice who is left behind in a community, and plan how their projects can include them.
+principlesForegrounded: [safe-spaces, builds-on-identities]
+principleAlignment:
+  - principle: safe-spaces
+    how: >-
+      Learners play invented characters on an imaginary planet, never themselves, and no displaced or
+      refugee characters are used.
+  - principle: builds-on-identities
+    how: >-
+      The final step lets learners bring the insight to their own communities, on their own terms and
+      without being asked to place themselves.
+competencyCodes: [FUS2, FLC2, AUS1]
+competencyDevelopment:
+  - code: FUS2
+    how: >-
+      Imagining a character's life and seeing how far they get builds understanding of how circumstances
+      shape what people can do.
+  - code: FLC2
+    how: >-
+      The last step asks learners to plan how their project will include those at the back.
+  - code: AUS1
+    how: >-
+      The debrief separates differences that come from choices from those that come from where people
+      start, which helps learners question assumptions about others.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Builds insight into what shapes other people's choices and chances, which learners need before
+      trying to influence them fairly.
+relatedSlugs: [el-empathy-and-perspective-taking, el-sim-power-rounds, el-community-engagement-spectrum, pb-identity-wheels]
+links:
+  - label: "Take a step forward (Compass, Council of Europe)"
+    url: https://www.coe.int/en/web/compass/take-a-step-forward
+    note: "The original activity this is adapted from. Compass permits reproduction for non-commercial educational purposes with the source quoted. It blocked automated checking on 2 December 2026 [to verify]."
+sourceRefs:
+  - "Council of Europe, Compass: Manual for Human Rights Education with Young People, 'Take a step forward'"
+  - "Simulations research for the Ethical Leadership course, December 2026"
+provenanceNote: >-
+  Adapted by Amala in December 2026 from 'Take a step forward' in the Council of Europe's Compass manual.
+  The planet Ilu, its characters and the statements are Amala's; refugee, migrant and self-identity
+  versions are deliberately excluded for safeguarding reasons.
+rights:
+  status: own-expression
+  holder: "Council of Europe (Compass, 'Take a step forward')"
+  basis: "The activity structure is credited to Compass, which permits non-commercial educational reproduction with the source quoted; the characters, statements and steps here are Amala's own."

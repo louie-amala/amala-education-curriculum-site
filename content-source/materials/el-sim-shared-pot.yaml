@@ -1,0 +1,165 @@
+id: el-sim-shared-pot
+slug: el-sim-shared-pot
+access: public
+type: activity
+title: "The shared pot: a game about free-riding, rules and leading by example"
+summary: >-
+  In secret, players put stones into a shared pot that is doubled and split equally. Over seven rounds
+  they discover free-riding, then what changes when a leader goes first and when the group can make a rule.
+facilitationContext: [group]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Designed for groups of 5 or 6 players; a larger class plays in several groups at once, each with a
+      learner as banker. It depends on a group, so it does not work one-to-one or alone.
+duration: 60-75 min facilitated
+grouping: Groups of 5-6, then whole group
+whatLearnersDo:
+  - "Get 10 stones each, and in each round secretly choose how many to put in the shared pot."
+  - "See the pot doubled and shared equally, whatever each person put in."
+  - "Notice what happens to the group when some people put in little."
+  - "Play rounds where a leader goes first, and rounds where the group can make a rule."
+  - "Connect the game to the projects and groups you lead."
+materialsAndPreparation:
+  - "For each group of 5-6: 10 stones, beans or bottle tops per player, an extra pile for the 'bank', a bowl or cloth for the pot, and a scoreboard drawn on paper or the floor."
+  - "The rules and scoreboard in the learner content."
+  - "Use counters with no value. Never use food, money or anything learners need, especially where rations are short."
+  - "Is anyone being asked to play their own life? No: it is a token game with no setting. It can still stir frustration with real people who do not pull their weight; keep the debrief about the game and about groups in general, not about named people."
+  - "Optional: [Debrief a simulation in four passes](/materials/cf-debrief-a-simulation)."
+facilitationNotes: >-
+  The one thing to get right is secrecy in the early rounds. Each player decides alone, hidden in a
+  closed hand, so free-riding can happen, and the group can feel it. This is a classic public goods game
+  from economics (Holt and Laury describe a classroom version). Research by Fehr and Gächter found that
+  cooperation tends to fall over rounds and recovers when people can hold free-riders to account; other
+  studies find a leader who contributes first lifts what others give. The game turns those findings into
+  something learners feel. Short of time: play rounds 1-3 and 6-7 only (about 40 minutes).
+steps:
+  - title: Explain the game and play rounds 1-3
+    duration: 15 min
+    guidance: |
+      Give each player 10 stones. In each round, every player secretly puts any number from 0 to 10 in a
+      closed hand, then all open their hands over the pot at once. The banker counts the pot, doubles it
+      from the bank, and shares it equally (spares stay in the bank). Players keep everything they did
+      not put in. Record each round's total on the scoreboard, not who gave what. The aim, say, is to end
+      with as many stones as you can.
+    keyPrompts:
+      - What would be best for the whole group? What would be best for you alone?
+    watchOuts:
+      - "Players get confused by the sharing; play round 1 slowly, counting aloud."
+  - title: Talk about what happened
+    duration: 10 min
+    guidance: |
+      After round 3, stop and ask what happened to the pot over the rounds. Usually it shrinks as
+      people notice that some put in little. Introduce the word free-rider: someone who takes the shared
+      benefit without contributing. Ask how it felt to give a lot when others did not.
+    keyPrompts:
+      - What happened to the pot? Why?
+      - How did it feel if you gave a lot and others gave little?
+    watchOuts:
+      - "Players accuse each other; keep the scoreboard anonymous and the talk about the pattern, not people."
+  - title: Play rounds 4-5 with a leader who goes first
+    duration: 10 min
+    guidance: |
+      Each group chooses a leader. Before the others decide, the leader puts their stones in openly, so
+      everyone sees. Then the others decide in secret as before. Compare the pot with rounds 1-3.
+    keyPrompts:
+      - Did the leader's choice change what you gave? Why?
+    watchOuts:
+      - "The leader gives little to win; that is a useful result, so ask the group what happened to trust."
+  - title: Play rounds 6-7 with a rule the group makes
+    duration: 10-15 min
+    guidance: |
+      Give each group three minutes to agree one rule to make the pot work, for example everyone shows
+      their hand, or anyone who gives less than 3 sits out of the next round. Groups must agree the rule
+      together and enforce it themselves. Play two rounds and compare.
+    keyPrompts:
+      - What rule did you choose? Was it fair? Did it work?
+    watchOuts:
+      - "A group chooses a harsh punishment; let it run, then ask in the debrief whether a rule can be effective and still unfair."
+  - title: Connect it to your groups
+    duration: 10-15 min
+    guidance: |
+      Bring everyone together. Ask where free-riding happens in real groups learners belong to, and in
+      their projects. Draw out the three things that helped: a leader who goes first, openness, and rules
+      the group made together. Link to [Money in the open](/materials/el-money-in-the-open) and
+      [Cultivating trust](/materials/el-cultivating-trust).
+    keyPrompts:
+      - Where do you see free-riding in real groups?
+      - What will you do in your project so everyone contributes?
+    watchOuts:
+      - "The discussion names real people who do not contribute; keep it to situations."
+closing: >-
+  Say what the game showed: shared efforts fall apart when people can take without giving, and three
+  things hold them together - a leader who goes first, openness about who contributes, and rules the
+  group agrees for itself. A leader's own example is the cheapest of the three.
+learnerContent: |
+  **The shared pot**
+
+  Everyone starts with 10 stones. In each round:
+  1. In secret, put any number from 0 to 10 in your closed hand.
+  2. Everyone opens their hands over the pot at the same time.
+  3. The banker counts the pot, doubles it, and shares it equally among all players.
+  4. You keep the stones you did not put in, plus your share.
+
+  - **Rounds 1-3:** everyone decides in secret.
+  - **Rounds 4-5:** a leader puts stones in first, openly. Then everyone else decides in secret.
+  - **Rounds 6-7:** your group agrees one rule to make the pot work, and you play by it.
+
+  **Scoreboard** (the pot total each round, not who gave what)
+
+  | Round | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+  |---|---|---|---|---|---|---|---|
+  | Stones in the pot | | | | | | | |
+
+  **Think about it**
+  - Where does free-riding happen in groups you belong to?
+  - What helped the pot most: the leader, openness, or the rule?
+  - What will you do in your project so everyone contributes?
+
+  You can step out of the game at any time without explaining.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners experience why shared efforts fail and what holds them together, so they can lead groups
+    and projects where everyone contributes.
+principlesForegrounded: [collaboration, safe-spaces]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      The game is about making a group effort work, and in the last rounds learners agree their own rule
+      together.
+  - principle: safe-spaces
+    how: >-
+      Counters have no value, the scoreboard records totals not individuals, and anyone can step out.
+competencyCodes: [ALC4, ALC2, FLC2]
+competencyDevelopment:
+  - code: ALC4
+    how: >-
+      The leader-first rounds let learners see how a leader's example changes what others contribute.
+  - code: ALC2
+    how: >-
+      Agreeing and enforcing a rule as a group is practice in collaborative decision-making.
+  - code: FLC2
+    how: >-
+      Learners feel how free-riding damages a group's trust, and what restores it.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Prepares learners to keep their project group contributing fairly, through example, openness and
+      agreed rules.
+relatedSlugs: [el-money-in-the-open, el-cultivating-trust, se-tragedy-of-the-commons, pb-evolution-of-trust, cf-debrief-a-simulation]
+links:
+  - label: "Classroom Games: Voluntary Provision of a Public Good (Holt and Laury, 1997, Journal of Economic Perspectives)"
+    url: https://www.aeaweb.org/articles?id=10.1257%2Fjep.11.4.209
+    note: "The classroom version of the public goods game. Checked live on 2 December 2026."
+sourceRefs:
+  - "Holt and Laury (1997), Journal of Economic Perspectives 11(4); Fehr and Gächter (2002), Nature 415"
+  - "Simulations research for the Ethical Leadership course, December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026. The public goods game is a standard, unowned mechanic from
+  experimental economics; the rounds, rules and debrief are Amala's.
+rights:
+  status: amala-own
+  basis: "Written by Amala. The public goods game is a generic research mechanic; no third-party text is reproduced."

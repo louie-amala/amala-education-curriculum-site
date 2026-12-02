@@ -1,0 +1,168 @@
+id: el-sim-speak-up-scenes
+slug: el-sim-speak-up-scenes
+access: public
+type: activity
+title: "Speak-up scenes: forum theatre where the audience changes the ending"
+summary: >-
+  A short scene shows someone failing to speak up. It is played again, and anyone in the audience can
+  stop it, take a character's place and try a different way to change what happens.
+facilitationContext: [group]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Designed for a group of 10 or more: four or five actors and an audience who step in. It needs
+      space to stand and move, and no materials or reading.
+duration: 75-90 min facilitated
+grouping: Whole group, with small groups preparing scenes
+whatLearnersDo:
+  - "Warm up with a quick game that gets everyone moving and speaking."
+  - "Watch a short scene in which someone stays silent when something is wrong."
+  - "Watch it again and shout 'stop' to step into a character's place and try a different way."
+  - "Discuss which attempts worked, which did not, and why."
+  - "Plan privately how you might use one of the ideas in your own life."
+materialsAndPreparation:
+  - "The four scenes in the learner content. Choose one or two. Before the session, brief four or five volunteer actors on their characters; they improvise the words."
+  - "Space for a small 'stage' with the audience in a half circle."
+  - "Optional: [Debrief a simulation in four passes](/materials/cf-debrief-a-simulation)."
+  - "Is anyone being asked to play their own life? Forum theatre traditionally builds scenes from participants' own experiences of oppression. Do not do that here. Use only the invented, everyday scenes provided (an exam, a team, a list, a group chat), and never stage scenes about displacement, police, armed groups or abuse. If a scene still lands close to someone's experience, swap it for another."
+  - "Sensitivity: actors playing the person who does wrong should 'step out of character' at the end, by saying their own name, so nobody carries the role."
+facilitationNotes: >-
+  The one thing to get right is that the audience acts, not just talks. When someone says "she should
+  have spoken to the teacher", invite them to come and do it. Trying it in front of a character who
+  pushes back teaches far more than advice does. This is Augusto Boal's forum theatre (Theatre of the
+  Oppressed): you are the facilitator Boal called the 'joker', who keeps the scene moving, asks the
+  audience what they saw, and protects the actors. Celebrate every attempt, including ones that fail.
+  Short of time: one scene, two or three interventions (about 45 minutes).
+steps:
+  - title: Warm up
+    duration: 10 min
+    guidance: |
+      Play a short game that gets everyone moving and using their voices, such as passing a clap
+      around the circle or walking the room and freezing on a signal. The aim is to lower the cost of
+      standing up in front of others. Explain that in this activity, anyone can stop a scene and change it.
+    keyPrompts:
+      - Are you ready to stop a scene if you see a better way?
+    watchOuts:
+      - "Some learners refuse to perform; tell them watching closely and suggesting ideas also counts, and nobody has to act."
+  - title: Show the scene
+    duration: 10 min
+    guidance: |
+      Your briefed actors play the scene once, all the way through, to its bad ending: the wrong thing
+      happens and nobody stops it. Keep it short, about three minutes. Then ask the audience what they
+      saw, who had power, and who could have done something.
+    keyPrompts:
+      - What happened? Who could have changed it?
+      - What stopped them?
+    watchOuts:
+      - "Actors overplay the person doing wrong into a cartoon; ask them beforehand to play someone ordinary and likeable, because that is what makes it hard."
+  - title: Replay and step in
+    duration: 30-35 min
+    guidance: |
+      The actors play the scene again. Anyone in the audience can shout "stop", take the place of the
+      character who stayed silent (never the person doing wrong), and try something different. The
+      other actors respond as their characters realistically would, including pushing back. After each
+      attempt, ask the audience what changed. Aim for four to six different attempts.
+    keyPrompts:
+      - What did they try? Did it work?
+      - Who else could step in, and how?
+    watchOuts:
+      - "Interventions are unrealistic magic fixes; ask the actors to respond as the real person would, so the audience sees what it actually takes."
+      - "Nobody stops the scene; stop it yourself at the key moment and ask, 'What could she do right now?'"
+    adaptation: >-
+      Very large group: run the scene in two smaller circles, with a facilitator or confident learner as joker in each.
+  - title: Debrief what worked
+    duration: 15 min
+    guidance: |
+      Bring everyone together. Ask actors to step out of character by saying their own names. List the
+      approaches that worked on the board: speaking privately, bringing an ally, asking a question,
+      distracting, going to someone with more power. Connect them to the five safe ways in
+      [Bystander or upstander](/materials/el-bystander-or-upstander).
+    keyPrompts:
+      - Which attempt changed the most? Why?
+      - What did it feel like to step into the scene?
+    watchOuts:
+      - "The debrief praises only the boldest confrontation; point out quieter attempts that worked, and that safety matters."
+  - title: Take one idea away
+    duration: 5-10 min
+    guidance: |
+      Ask learners to think privately of a situation in their own lives where one of the approaches
+      could help, and to write it down if they wish. Nobody shares this unless they want to.
+    keyPrompts:
+      - Which approach could you try in your own life?
+    watchOuts:
+      - "A learner describes a dangerous real situation; talk privately afterwards and follow your safeguarding policy if needed."
+closing: >-
+  Say what the scenes showed: there are many ways to change what happens, most of them are not
+  dramatic, and practising them makes them easier to use for real. People who have tried speaking up
+  once, even in a scene, are more likely to do it again.
+learnerContent: |
+  **Speak-up scenes**
+
+  You will see a short scene where something goes wrong and nobody stops it. Then it is played again,
+  and you can shout **"stop"**, take the place of the person who stayed silent, and try something
+  different. You do not have to act. Watching closely and suggesting ideas counts too. You can step out
+  at any time without explaining.
+
+  **Scene 1. The answers.** Three friends are revising the night before a test. One has a photo of the
+  answers and shares it. The fourth friend is uncomfortable but says nothing.
+
+  **Scene 2. The credit.** A team presents its project to a visitor. The team leader says "I" every
+  time, and never mentions the two members who did most of the work. They sit silently.
+
+  **Scene 3. The list.** A volunteer at a community event quietly adds her cousin's name to a list for
+  a free course, ahead of others. Another volunteer sees it and looks away.
+
+  **Scene 4. The group chat.** Friends in a group chat mock a classmate's clothes. One friend thinks it
+  is cruel, but sends a laughing face so as not to stand out.
+
+  **Ways people changed the ending:**
+
+  **One idea I might try:**
+agencyContribution:
+  indicators: [contribution-to-community, power-over-wellbeing-and-self-direction]
+  how: >-
+    Learners practise, in a safe scene, the actions that change what happens in their groups, so they
+    are more ready to act for real.
+principlesForegrounded: [safe-spaces, lifeworthy-competencies]
+principleAlignment:
+  - principle: safe-spaces
+    how: >-
+      Only invented everyday scenes are used, nobody has to act, and actors step out of their roles at
+      the end.
+  - principle: lifeworthy-competencies
+    how: >-
+      Speaking up in a way that works is practised, not just discussed, which is what makes it usable.
+competencyCodes: [FLC3, ALC4, FUS2]
+competencyDevelopment:
+  - code: FLC3
+    how: >-
+      Each intervention is a live attempt at influential communication against realistic pushback.
+  - code: ALC4
+    how: >-
+      Learners see, and try, ways one person can move a group towards the right choice.
+  - code: FUS2
+    how: >-
+      Actors and interveners must understand why each character acts as they do for the attempt to work.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Practice for positively influencing others: learners try ways to change what peers do in realistic
+      scenes, just before using influence for real.
+relatedSlugs: [el-bystander-or-upstander, el-reasons-and-responses, el-moral-courage, cf-debrief-a-simulation]
+links:
+  - label: "Augusto Boal (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Augusto_Boal
+    note: "Background on the founder of Theatre of the Oppressed and forum theatre. Checked live on 2 December 2026."
+sourceRefs:
+  - "Augusto Boal, Theatre of the Oppressed: forum theatre"
+  - "Simulations research for the Ethical Leadership course, December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026. The method is Augusto Boal's forum theatre, widely taught and
+  adapted; the scenes, steps and safeguarding rules are Amala's. Unlike traditional forum theatre, the
+  scenes are invented rather than drawn from participants' own experiences of oppression.
+rights:
+  status: own-expression
+  holder: "Augusto Boal (forum theatre, Theatre of the Oppressed)"
+  basis: "The method is credited; every scene and instruction on the page is Amala's."

@@ -1,0 +1,179 @@
+id: el-sim-who-gets-heard
+slug: el-sim-who-gets-heard
+access: public
+type: activity
+title: "Who gets heard? A fishbowl meeting run twice"
+summary: >-
+  A group holds a meeting in the middle of the room while others watch and record who speaks; one
+  powerful character dominates. Then the meeting is run again with fair facilitation, and the two are compared.
+facilitationContext: [group]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Designed for 16 or more: about 10 in the inner circle and the rest observing. With a smaller group,
+      use 6 in the circle and 2 or 3 observers.
+duration: 60-90 min facilitated
+grouping: Inner circle and observers, then whole group
+whatLearnersDo:
+  - "Take a role card for a meeting, or become an observer with a recording sheet."
+  - "Hold a meeting about how a youth club should spend a prize, while one character dominates."
+  - "Hear what the observers recorded: who spoke, for how long, and whose ideas were used."
+  - "Run the same meeting again, with fair facilitation, and compare."
+  - "Plan how you will make sure everyone is heard in your own project."
+materialsAndPreparation:
+  - "Role cards from the learner content, one per inner-circle player. Read them aloud privately to anyone who prefers not to read."
+  - "An observer sheet for each observer (in the learner content): a list of roles, with a tally mark each time someone speaks."
+  - "Chairs in an inner circle, with observers seated around the outside."
+  - "Is anyone being asked to play their own life? The topic is deliberately invented and harmless: spending a youth club prize. Do not swap it for a real community issue, and do not give anyone a role card that matches their real identity (for example, do not hand the 'newcomer' card to someone who recently arrived)."
+  - "Facilitation techniques for round 2: [Four ways a group can decide](/materials/ypar-forms-of-decision-making) and [Four functions of leadership](/materials/el-functions-of-leadership)."
+facilitationNotes: >-
+  The one thing to get right is the comparison. Round 1 shows how one confident or senior voice can
+  crowd everyone else out, even when nobody intends harm; round 2 shows that a facilitator with a few
+  simple techniques - a go-round, thinking time, small groups first, inviting the quiet - changes whose
+  ideas count. The fishbowl structure is adapted from a community-led child protection toolkit, which
+  used it to show how elite voices dominate community meetings; the topic and roles here are Amala's.
+  Short of time: run round 1 short and spend the time on round 2 (about 45 minutes).
+steps:
+  - title: Set up the fishbowl
+    duration: 10 min
+    guidance: |
+      Explain the scene: a youth club has won a prize of 100 beans (imaginary) and must decide how to
+      spend it. Hand out role cards to about ten learners in the inner circle, including the chair, the
+      club elder and a facilitator who has no special instructions yet. Give observers the sheet and
+      explain what to record. Roles are kept secret from the rest.
+    keyPrompts:
+      - Observers, what will you be watching for?
+    watchOuts:
+      - "The learner given the elder card is shy; let them swap, as the role needs someone willing to dominate."
+  - title: Run round 1
+    duration: 10-15 min
+    guidance: |
+      Let the meeting run for about ten minutes without interrupting. The elder character will speak
+      first and often, and push their idea. The facilitator does what feels natural. Stop when a
+      decision is reached or time runs out.
+    keyPrompts:
+      - (At the end) What did the group decide?
+    watchOuts:
+      - "The meeting turns into real argument; stop it and remind everyone these are role cards."
+  - title: Hear from the observers
+    duration: 10-15 min
+    guidance: |
+      Observers report their tallies: who spoke, how often, and whose ideas ended up in the decision.
+      Then ask inner-circle players how it felt, especially the quiet characters. Draw out that the
+      decision was the elder's idea, and that several good ideas were never heard.
+    keyPrompts:
+      - Whose ideas made it into the decision? Whose were never heard?
+      - How did it feel to have an idea and no chance to say it?
+    watchOuts:
+      - "The group blames the learner who played the elder; remind them they played the card well, and the point is the meeting's structure."
+  - title: Run round 2 with fair facilitation
+    duration: 15-20 min
+    guidance: |
+      Ask the room for techniques the facilitator could use to make sure everyone is heard: a go-round
+      where everyone speaks once before anyone speaks twice, a minute of silent thinking, talking in
+      pairs first, inviting quieter people by name, writing ideas on the floor. Give the facilitator
+      these techniques, and run the same meeting again with the same role cards. Observers record again.
+    keyPrompts:
+      - What will the facilitator do differently this time?
+    watchOuts:
+      - "The facilitator silences the elder entirely; point out that fair means everyone heard, including the elder."
+  - title: Compare and apply
+    duration: 10-15 min
+    guidance: |
+      Compare the two rounds' tallies and decisions. Ask which decision was better, and why. Each
+      learner then writes one technique they will use in their own project or group so that everyone is
+      heard.
+    keyPrompts:
+      - Which decision was better? Why?
+      - Which technique will you use in your project?
+    watchOuts:
+      - "Learners conclude elders should not speak; bring it back to the facilitator's job of making room for everyone."
+closing: >-
+  Say what the two meetings showed: without a plan, a few voices decide for everyone, and good ideas are
+  lost without anyone meaning harm. A facilitator with simple techniques changes whose ideas count. That
+  is what inclusive leadership looks like in practice.
+learnerContent: |
+  **Who gets heard?**
+
+  A youth club has won a prize of 100 beans. The members meet to decide how to spend it.
+
+  **Role cards** (keep yours secret)
+  - **The club elder:** You are older and respected. You want the prize spent on new football kit. Speak first and often. Interrupt if people take too long.
+  - **The chair:** You run the meeting, but you do not want to upset the elder.
+  - **The facilitator:** In round 1, run the meeting however feels natural. In round 2, use the techniques the group suggests.
+  - **The quiet member:** You think the money should pay for a study corner, but you only speak if someone asks you directly.
+  - **The newcomer:** You joined last month. You have an idea for a trip to the lake, but you are not sure you are allowed to speak.
+  - **The young member:** You are the youngest. You want art supplies. You give up if anyone interrupts you.
+  - **The organiser:** You think the club should save half the money. You speak clearly but only once.
+  - **The supporter:** You agree with whoever spoke last.
+  - **The joker:** You make jokes, but you also have a good idea: a small fund for members who cannot pay fees.
+  - **The doubter:** You ask "but how will we decide?" when things get confusing.
+
+  **Observer sheet**
+
+  | Role | Times spoken (round 1) | Idea used? | Times spoken (round 2) | Idea used? |
+  |---|---|---|---|---|
+  | Elder | | | | |
+  | Chair | | | | |
+  | Facilitator | | | | |
+  | Quiet member | | | | |
+  | Newcomer | | | | |
+  | Young member | | | | |
+  | Organiser | | | | |
+  | Supporter | | | | |
+  | Joker | | | | |
+  | Doubter | | | | |
+
+  **One technique I will use so everyone is heard:**
+
+  You can step out at any time without explaining.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see who is shut out of group decisions and gain techniques to make sure everyone in their
+    projects and groups is heard.
+principlesForegrounded: [collaboration, safe-spaces]
+principleAlignment:
+  - principle: collaboration
+    how: >-
+      The second round shows a fair process for deciding together, which learners then apply to their
+      own projects.
+  - principle: safe-spaces
+    how: >-
+      The topic is invented and harmless, and no learner is given a role that matches their real identity.
+competencyCodes: [ALC2, FLC2, FUS2]
+competencyDevelopment:
+  - code: ALC2
+    how: >-
+      Designing and running the fair second meeting is direct practice in facilitating collaborative
+      decision-making.
+  - code: FLC2
+    how: >-
+      Learners feel what it is like to be left out of a decision, and how fair facilitation brings
+      people in.
+  - code: FUS2
+    how: >-
+      The role cards and observer tallies show why some people stay silent in meetings.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Prepares learners to make inclusive decisions in their projects, which the objective names as
+      evidence for ALC2.
+relatedSlugs: [ypar-forms-of-decision-making, el-functions-of-leadership, el-community-engagement-spectrum, cf-track-who-speaks]
+links:
+  - label: "A Toolkit for Reflective Practice in Supporting Community-led Child Protection Processes, Section 2"
+    url: https://communityledcp.org/resources/category/3-section-2?download=22:toolkit-section-2
+    note: "The source of the fishbowl structure (its role play uses a different, more sensitive topic). Checked live on 2 December 2026."
+sourceRefs:
+  - "Community-led child protection toolkit, Section 2 (fishbowl role play)"
+  - "Simulations research for the Ethical Leadership course, December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026. The fishbowl structure is adapted from a community-led child
+  protection toolkit, credited above; the original's topics (child marriage, child labour) are replaced
+  with an invented, harmless one, and all roles and steps are Amala's.
+rights:
+  status: own-expression
+  holder: "Community-led child protection toolkit (fishbowl role-play structure)"
+  basis: "The structure is credited; the topic, role cards, steps and observer sheet are Amala's."

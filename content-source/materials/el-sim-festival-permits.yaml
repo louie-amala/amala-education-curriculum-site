@@ -1,0 +1,177 @@
+id: el-sim-festival-permits
+slug: el-sim-festival-permits
+access: public
+type: activity
+title: "The festival permits: a game about bribes, bystanders and fixing the system"
+summary: >-
+  On an imaginary island, stallholders need permits to sell at a festival, permit officers can take
+  bribes, and an inspector can catch them; after three rounds, the players change the system and play again.
+facilitationContext: [group]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Designed for 12 to 30 learners: about one permit officer for every seven players, one inspector,
+      and the rest stallholders. It depends on a crowd, so it does not work one-to-one or alone.
+duration: 75-90 min facilitated
+grouping: Whole group with roles, then small groups, then whole group
+whatLearnersDo:
+  - "Take a role on the island: stallholder, permit officer or inspector."
+  - "Try to sell at the festival, which needs a permit each round."
+  - "Decide whether to offer, accept, refuse or report a bribe, and whether to speak up if you see one."
+  - "After three rounds, agree a change to the system and play two more rounds."
+  - "Talk about what pushed people towards bribes, what stopped them, and what fixed the system."
+materialsAndPreparation:
+  - "Beans or stones: 8 per stallholder, plus a large 'island bank' pile and a bowl for the festival fund."
+  - "About 30 small paper slips marked P (permits), and one register sheet per permit officer (a list of who received a permit each round)."
+  - "Role slips: write 'permit officer' or 'inspector' on a few, 'stallholder' on the rest, and let learners draw them."
+  - "The rules in the learner content, read aloud, and a timer."
+  - "Is anyone being asked to play their own life? Bribery is real in many learners' lives, including around registration, aid and police. That is why the game is set at a festival on an imaginary island. Never move it to camp registration, aid distribution, policing or a real place. If learners raise real cases, acknowledge them, do not ask for names, and point out that reporting in real life can be dangerous and needs safe routes."
+  - "Optional: [Debrief a simulation in four passes](/materials/cf-debrief-a-simulation)."
+facilitationNotes: >-
+  The one thing to get right is the second half. Rounds 1-3 usually produce bribes, a few reports and a
+  lot of silence; that is the experience to debrief, not to prevent. Rounds 4-5 are where learners
+  change the system - a public queue, a report box, more permits, rotating officers - and see whether
+  corruption falls. The point for leaders is that corruption is not only a matter of bad individuals but
+  of systems that make it easy and hidden. Experimental economists have studied bribery with games like
+  this (for example Lambsdorff and Frank's 'corrupt reciprocity'); this version is Amala's. Short of time:
+  play two rounds before the change and one after (about 55 minutes).
+steps:
+  - title: Set up the island
+    duration: 10 min
+    guidance: |
+      Describe the imaginary island and its festival. Learners draw role slips. Give stallholders 8
+      beans each; officers start with none; the inspector gets the rules for checking. Read the rules
+      aloud and play one slow practice turn. Tell everyone the game is about choices, and that nobody
+      will be judged afterwards for the choices their role made.
+    keyPrompts:
+      - Does everyone know what their role can do?
+    watchOuts:
+      - "Learners are confused by the rules; play a practice turn with two stallholders in front of everyone."
+  - title: Play rounds 1-3
+    duration: 20 min
+    guidance: |
+      Run three rounds of about four minutes each. Officers issue up to two permits per round, in queue
+      order, for 1 bean to the festival fund, and write each in the register. Stallholders with a permit
+      earn 3 beans from the bank at the end of the round. Bribes, reports and inspections happen as the
+      rules say. Pay officers 1 bean each per round. Do not comment on what anyone does.
+    keyPrompts:
+      - (Between rounds, to the whole room) How is the festival going?
+    watchOuts:
+      - "Nobody offers a bribe; after round 2, whisper to one stallholder that they could try, and see what happens."
+      - "Play gets loud and physical; keep stallholders in a queue line and limit bribe offers to whispers."
+  - title: Pause and change the system
+    duration: 15 min
+    guidance: |
+      Stop the game. In small groups mixing roles, learners share what happened: who offered or took
+      bribes and why, who saw and said nothing, and why. Then each group proposes one change to the
+      festival's rules that would make bribes harder or reporting safer. The whole room chooses one or
+      two changes to try.
+    keyPrompts:
+      - What made bribes easy? What stopped people reporting?
+      - What one change to the system would make the biggest difference?
+    watchOuts:
+      - "Groups only propose harsher punishments; ask what would make bribes pointless or visible, not just risky."
+  - title: Play rounds 4-5 with the new rules
+    duration: 10 min
+    guidance: |
+      Play two more rounds with the chosen changes. Afterwards, compare: were there fewer bribes? More
+      reports? Did the festival fund grow? Ask whether the change made honest stallholders better off.
+    keyPrompts:
+      - What changed when the system changed?
+    watchOuts:
+      - "The change makes no difference; that is useful too, so ask why, and what might work better."
+  - title: Talk about it
+    duration: 15-20 min
+    guidance: |
+      Bring everyone together and step out of roles. Discuss what pushed people towards bribes (use the
+      excuses from [The excuse detector](/materials/el-excuse-detector) if learners have met them), how one
+      small bribe led to more ([The staircase](/materials/el-the-staircase)), why bystanders stayed silent,
+      and what fixed the system. Close by asking what this means for how learners run their own projects
+      and groups.
+    keyPrompts:
+      - Which excuses did you hear, or use, during the game?
+      - What would make your own project's system hard to cheat? (See [Money in the open](/materials/el-money-in-the-open).)
+    watchOuts:
+      - "Learners blame the players who took bribes; remind them those were roles, and ask what the system invited them to do."
+closing: >-
+  Say what the game showed: corruption grows where it is easy, hidden and unchallenged, and ordinary
+  people slip into it step by step. Changing the system - making things visible, making it safe to
+  report - often does more than punishing individuals. Leaders can design their own groups and projects
+  so the honest choice is also the easy one.
+learnerContent: |
+  **The festival permits** (an imaginary island)
+
+  The island holds a festival. To sell at a stall, you need a permit, and each permit lasts one round.
+
+  **Stallholders** start with 8 beans.
+  - Queue at a permit officer. A permit costs 1 bean, paid into the festival fund.
+  - With a permit, you earn 3 beans from the bank at the end of the round.
+  - You may secretly offer an officer extra beans to jump the queue.
+  - If you see a bribe, you may report it to the inspector.
+
+  **Permit officers** are paid 1 bean a round.
+  - Give out up to 2 permits a round, in queue order, and write each one in your register.
+  - If someone offers a bribe, you can accept it (and give them a permit), refuse it, or report it.
+
+  **The inspector**
+  - Each round, you may check one stallholder's permit against the officer's register, or check any
+    permit someone reports to you.
+  - A permit not in the register means a bribe. The bribe goes to the festival fund, the stallholder
+    loses the permit, and the officer loses their pay for the rest of the game.
+
+  **After round 3:** your group proposes one change to the festival's rules. Play two more rounds with
+  the changes the room chooses.
+
+  **Think about it**
+  - What made bribes easy? What stopped people reporting?
+  - What change made the most difference?
+  - How could I make my own project hard to cheat?
+
+  This is a game on an imaginary island. You can step out at any time without explaining.
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners experience how systems invite or prevent corruption, and design their own groups and
+    projects so the honest choice is the easy one.
+principlesForegrounded: [safe-spaces, responsible-action]
+principleAlignment:
+  - principle: safe-spaces
+    how: >-
+      The game is set on an imaginary island, never in the institutions learners depend on, and nobody is
+      judged for their role's choices.
+  - principle: responsible-action
+    how: >-
+      Learners change the system to make honesty easier, and apply the lesson to their own projects.
+competencyCodes: [FUS2, APS1, FPS3]
+competencyDevelopment:
+  - code: FUS2
+    how: >-
+      Learners see from the inside what pushes ordinary people to offer, take or ignore bribes.
+  - code: APS1
+    how: >-
+      Changing the rules mid-game, and seeing the effects, is practice in thinking about consequences of
+      a system design, including unintended ones.
+  - code: FPS3
+    how: >-
+      The debrief separates individual choices from the features of the system that encouraged them.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Lets learners feel the social and situational forces behind corruption and bystander silence, and
+      what a leader can change so others act more ethically.
+relatedSlugs: [el-excuse-detector, el-the-staircase, el-money-in-the-open, el-feedback-and-complaints, el-play-for-integrity, cf-debrief-a-simulation]
+links:
+  - label: "Corrupt reciprocity (Lambsdorff and Frank, 2011, International Review of Law and Economics)"
+    url: https://www.sciencedirect.com/science/article/abs/pii/S0144818811000226
+    note: "An example of how researchers study bribery with classroom games. It blocked automated checking on 2 December 2026 [to verify]."
+sourceRefs:
+  - "Experimental bribery games in economics (Abbink et al. 2002; Lambsdorff and Frank 2011)"
+  - "Simulations research for the Ethical Leadership course, December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026, drawing on the generic structure of experimental bribery games. The
+  island, roles, rules and debrief are Amala's.
+rights:
+  status: amala-own
+  basis: "Written by Amala. Research games are cited; their mechanics are generic and no third-party text is reproduced."

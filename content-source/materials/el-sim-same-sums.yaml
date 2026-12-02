@@ -1,0 +1,151 @@
+id: el-sim-same-sums
+slug: el-sim-same-sums
+access: public
+type: activity
+title: "Same sums, different answers: feeling the pull to fit in"
+summary: >-
+  Most learners get one sheet of easy sums and a few get a slightly different sheet; everyone calls
+  answers aloud, so a few hear the whole room disagree with them. Then the group explores what it felt like.
+facilitationContext: [group]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      Designed for 12 or more learners in one room. It does not work one-to-one or alone, because it
+      depends on hearing a group answer differently.
+duration: 45-60 min facilitated
+grouping: Whole group, then pairs
+whatLearnersDo:
+  - "Work out five easy sums on a sheet."
+  - "Call your answers aloud, one person at a time."
+  - "Find out that a few people had different sums, and hear how it felt to be the one who disagreed."
+  - "Try it again with an ally, and notice the difference."
+  - "Connect the feeling to times you went along with a group."
+materialsAndPreparation:
+  - "The two sheets in the learner content, copied by hand or printed: Sheet A for most learners, Sheet B for two or three. With no paper, whisper Sheet B's sums to the chosen learners and write Sheet A's on the board, then cover them."
+  - "Choose confident learners for Sheet B, sitting apart, and tell them nothing in advance. This is the only surprise, and you reveal it straight away."
+  - "Is anyone being asked to play their own life? No: the task is simple sums. But being the odd one out can echo exclusion some learners have lived through. Reveal the trick immediately after the round, thank the Sheet B learners publicly, and let anyone sit out."
+facilitationNotes: >-
+  The one thing to get right is honesty. Classic conformity studies (Solomon Asch, 1950s) used actors
+  who gave false answers on purpose. This version deceives nobody about anything that matters: the sums
+  are simply different, and you explain straight away. What it shows is the same: hearing everyone
+  disagree with you makes you doubt yourself, and having one ally makes standing firm much easier, as
+  Asch also found. Keep the reveal warm. Short of time: skip the second round with an ally and describe
+  it instead (about 30 minutes).
+steps:
+  - title: Do the sums
+    duration: 5 min
+    guidance: |
+      Hand out the sheets face down: Sheet A to most learners, Sheet B to two or three you have chosen,
+      seated apart. Ask everyone to work out the five sums silently and not show anyone.
+    keyPrompts:
+      - Are you sure of your answers?
+    watchOuts:
+      - "Learners compare sheets before the round; ask everyone to keep their sheet covered."
+  - title: Call the answers aloud
+    duration: 10 min
+    guidance: |
+      For each sum, go round the room and ask each learner to call out their answer. Arrange the order so
+      that the Sheet B learners answer after most of the room. Notice, but do not comment on, any Sheet B
+      learner who changes their answer to match the room. Then reveal at once that a few people had
+      different sums, and thank them.
+    keyPrompts:
+      - (To Sheet B learners, after the reveal) What went through your mind when everyone said something else?
+    watchOuts:
+      - "A Sheet B learner looks upset; reveal immediately, thank them by name, and say they did nothing wrong."
+  - title: Try it with an ally
+    duration: 10 min
+    guidance: |
+      Explain the second round openly: this time two people will share a different sheet and sit together.
+      Repeat with three new sums. Ask the pair afterwards how it felt this time. Draw out the finding:
+      one ally makes it much easier to say what you think.
+    keyPrompts:
+      - How was it different with someone who agreed with you?
+    watchOuts:
+      - "The second round feels like a game and nobody takes it seriously; that is fine, the point is the pair's report."
+  - title: Talk about fitting in
+    duration: 15-20 min
+    guidance: |
+      In pairs, learners share a time they went along with a group even though they thought differently,
+      and a time someone stood with them. Then discuss as a group what this means for leaders: people
+      often stay silent because they think they are alone, and a leader can be the first ally.
+    keyPrompts:
+      - When have you gone along with a group, even though you disagreed?
+      - How could a leader make it easier for people to disagree?
+    watchOuts:
+      - "Learners conclude that going along is always weak; point out that fitting in is human and that the leader's job is to make speaking up easier."
+closing: >-
+  Say what the activity showed: hearing everyone disagree with you makes you doubt even what you can
+  see, and one ally changes that. In groups, the first person to disagree makes it possible for others
+  to follow. A leader can choose to be that person, or to make room for them.
+learnerContent: |
+  **Sheet A (most learners)**
+  1. 6 + 7 =
+  2. 15 - 8 =
+  3. 4 x 3 =
+  4. 20 - 11 =
+  5. 9 + 9 =
+
+  **Sheet B (two or three learners)**
+  1. 6 + 8 =
+  2. 15 - 6 =
+  3. 4 x 4 =
+  4. 20 - 12 =
+  5. 9 + 8 =
+
+  **Second round (a pair shares Sheet D; everyone else has Sheet C)**
+  - Sheet C: 5 + 6 = ; 18 - 9 = ; 3 x 5 =
+  - Sheet D: 5 + 7 = ; 18 - 7 = ; 3 x 6 =
+
+  **Talk about it**
+  - A time I went along with a group, even though I thought differently:
+  - A time someone stood with me:
+  - How a leader could make it easier to disagree:
+
+  You can sit out of this activity at any time without explaining.
+agencyContribution:
+  indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
+  how: >-
+    Feeling the pull to fit in, and the strength an ally gives, helps learners hold to their own view
+    and make it easier for others to hold to theirs.
+principlesForegrounded: [safe-spaces, responsible-action]
+principleAlignment:
+  - principle: safe-spaces
+    how: >-
+      The demonstration uses no deception about anything that matters, the reveal is immediate, and
+      anyone can sit out.
+  - principle: responsible-action
+    how: >-
+      Learners consider their responsibility as a possible first ally for someone who disagrees with the
+      group.
+competencyCodes: [FUS1, FUS2, ALC4]
+competencyDevelopment:
+  - code: FUS1
+    how: >-
+      Learners notice their own pull to match the group, and when they have gone along before.
+  - code: FUS2
+    how: >-
+      Hearing the Sheet B learners describe their doubt is direct insight into why others stay silent.
+  - code: ALC4
+    how: >-
+      The ally round shows how one person's stance makes it easier for others to act.
+objectiveIds: [ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Lets learners feel one of the social forces behind unethical behaviour, pressure to fit in, before
+      they plan how to help others resist it.
+relatedSlugs: [el-why-good-people-go-along, el-bystander-or-upstander, el-sim-speak-up-scenes, cf-debrief-a-simulation]
+links:
+  - label: "Asch conformity experiments (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Asch_conformity_experiments
+    note: "Background on the original studies, including the effect of a single ally. Checked live on 2 December 2026."
+sourceRefs:
+  - "Solomon Asch, conformity experiments (1950s); UNODC E4J Integrity and Ethics Module 6, exercise on conformity"
+  - "Simulations research for the Ethical Leadership course, December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 as a transparent alternative to staging Asch's conformity experiment,
+  which relied on actors deceiving participants. The sums and steps are Amala's.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026. The original research is cited; no third-party material is reproduced."
