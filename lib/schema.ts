@@ -54,6 +54,63 @@ export const ProficiencyLevelSchema = z.object({
 export const ProficiencyScaleSchema = z.object({
   progressionAxes: z.string(),
   levels: z.array(ProficiencyLevelSchema),
+  // What counts as evidence when awarding a level, for any competency.
+  evidenceGuidance: z
+    .object({ intro: z.string(), sources: z.array(z.object({ label: z.string(), detail: z.string() })) })
+    .optional(),
+});
+
+export const ProficiencyLevelIdSchema = ProficiencyLevelSchema.shape.id;
+
+// ---- Competency scales ---------------------------------------------------------------------------
+// The shared proficiency scale rewritten in one competency's language, so an assessor judges against
+// the competency's goal directly. Same five levels; content-source/competency-scales/<code>.yaml.
+export const CompetencyScaleSchema = z.object({
+  code: z.string(), // competency code, validated in validateGraph()
+  intro: z.string().optional(),
+  terms: z.array(z.object({ term: z.string(), meaning: z.string() })).default([]),
+  levels: z
+    .array(
+      z.object({
+        id: ProficiencyLevelIdSchema,
+        descriptor: z.string(),
+        lookFor: z.array(z.string()).default([]),
+      }),
+    )
+    .length(5),
+  // What tips a judgement up or down between adjacent levels.
+  watchOut: z.array(z.object({ title: z.string(), detail: z.string() })).default([]),
+});
+
+// ---- Assessment case studies ---------------------------------------------------------------------
+// An invented learner, the evidence an assessor has gathered, and - kept apart - the assessor's
+// judgement. The split lets trainers hand out the case without the judgement.
+export const EvidenceSourceSchema = z.enum(["observed", "work", "conversation", "others"]);
+
+export const CaseStudySchema = z.object({
+  slug: z.string(),
+  competencyCode: z.string(), // validated in validateGraph()
+  title: z.string(),
+  status: z.enum(["draft", "moderated"]).default("draft"),
+  learner: z.object({
+    name: z.string(),
+    age: z.number().int(),
+    place: z.string(),
+    programme: z.string(),
+    about: z.string(),
+  }),
+  context: z.string(),
+  evidence: z
+    .array(z.object({ source: EvidenceSourceSchema, heading: z.string(), detail: z.string() }))
+    .min(2),
+  judgement: z.object({
+    level: ProficiencyLevelIdSchema,
+    decision: z.string(),
+    evidenceShows: z.array(z.string()).min(1),
+    notNextLevel: z.string().optional(), // absent at Expert
+    watchOut: z.string(),
+    nextStep: z.string(),
+  }),
 });
 
 // ---- Foundations ----
@@ -1085,6 +1142,9 @@ export type Area = z.infer<typeof AreaSchema>;
 export type Competency = z.infer<typeof CompetencySchema>;
 export type ProficiencyLevel = z.infer<typeof ProficiencyLevelSchema>;
 export type ProficiencyScale = z.infer<typeof ProficiencyScaleSchema>;
+export type CompetencyScale = z.infer<typeof CompetencyScaleSchema>;
+export type CaseStudy = z.infer<typeof CaseStudySchema>;
+export type EvidenceSource = z.infer<typeof EvidenceSourceSchema>;
 export type Principle = z.infer<typeof PrincipleSchema>;
 export type Agency = z.infer<typeof AgencySchema>;
 export type Objective = z.infer<typeof ObjectiveSchema>;

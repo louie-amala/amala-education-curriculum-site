@@ -7,6 +7,8 @@ import { MaterialCard } from "@/components/MaterialCard";
 import {
   competencies,
   getArea,
+  getCaseStudiesForCompetency,
+  getCompetencyScale,
   getCompetencyByCode,
   getCompetencyModulesForCode,
   getEvidenceForCompetency,
@@ -16,6 +18,7 @@ import {
   proficiencyScale,
 } from "@/lib/content";
 import { areaStyle, creditBadge } from "@/lib/ui";
+import { CompetencyScaleSection } from "@/components/CompetencyScaleSection";
 
 export function generateStaticParams() {
   return competencies.map((c) => ({ code: c.code.toLowerCase() }));
@@ -37,6 +40,8 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
   const evidence = getEvidenceForCompetency(comp.code);
   const materials = getMaterialsForCompetencyCode(comp.code);
   const competencyModulesForComp = getCompetencyModulesForCode(comp.code);
+  const scale = getCompetencyScale(comp.code);
+  const cases = getCaseStudiesForCompetency(comp.code);
 
   return (
     <main className="mx-auto max-w-4xl px-6 py-12">
@@ -55,33 +60,42 @@ export default async function CompetencyPage({ params }: { params: Promise<{ cod
         </p>
       )}
 
-      {/* Proficiency scale, read through this competency's goal */}
-      <section className="mt-10">
-        <h2 className="font-heading text-xl font-semibold text-dark-navy">Proficiency scale</h2>
-        <p className="mt-1 text-sm text-ink-soft">
-          One shared, cumulative rubric read against the goal above. Progression:{" "}
-          {proficiencyScale.progressionAxes}.
-        </p>
-        <ol className="mt-4 space-y-3">
-          {proficiencyScale.levels.map((lvl) => (
-            <li
-              key={lvl.id}
-              className={`rounded-lg border-l-4 p-4 ${
-                lvl.creditAwarded ? "border-olive bg-olive/5" : "border-cool-grey/40 bg-cool-grey/5"
-              }`}
-            >
-              <div className="flex items-center justify-between">
-                <span className="font-heading font-semibold text-dark-navy">{lvl.title}</span>
-                <span className="text-xs text-ink-soft">
-                  GPA {lvl.gpa}
-                  {lvl.creditAwarded ? " · credit" : ""}
-                </span>
-              </div>
-              <p className="mt-1 text-sm text-dark-navy/90">{lvl.genericDescriptor}</p>
-            </li>
-          ))}
-        </ol>
-      </section>
+      {/* Proficiency scale: rewritten in this competency's language where authored, else generic */}
+      {scale ? (
+        <CompetencyScaleSection
+          scale={scale}
+          generic={proficiencyScale}
+          cases={cases}
+          code={comp.code}
+        />
+      ) : (
+        <section className="mt-10">
+          <h2 className="font-heading text-xl font-semibold text-dark-navy">Proficiency scale</h2>
+          <p className="mt-1 text-sm text-ink-soft">
+            One shared, cumulative rubric read against the goal above. Progression:{" "}
+            {proficiencyScale.progressionAxes}.
+          </p>
+          <ol className="mt-4 space-y-3">
+            {proficiencyScale.levels.map((lvl) => (
+              <li
+                key={lvl.id}
+                className={`rounded-lg border-l-4 p-4 ${
+                  lvl.creditAwarded ? "border-olive bg-olive/5" : "border-cool-grey/40 bg-cool-grey/5"
+                }`}
+              >
+                <div className="flex items-center justify-between">
+                  <span className="font-heading font-semibold text-dark-navy">{lvl.title}</span>
+                  <span className="text-xs text-ink-soft">
+                    GPA {lvl.gpa}
+                    {lvl.creditAwarded ? " · credit" : ""}
+                  </span>
+                </div>
+                <p className="mt-1 text-sm text-dark-navy/90">{lvl.genericDescriptor}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
 
       {/* Reverse web: where learners develop and demonstrate this competency */}
       <section className="mt-10">

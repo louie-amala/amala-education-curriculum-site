@@ -5,8 +5,8 @@ levels:
   title: No Level Awarded
   gpa: 0.0
   creditAwarded: false
-  genericDescriptor: Does not have a rationale for what they would do to achieve the goal described by
-    the competency in at least one scenario.
+  genericDescriptor: No evidence yet of a rationale for what they would do to achieve the goal described
+    by the competency.
 - id: theorist
   title: Theorist
   gpa: 2.0
@@ -34,3 +34,26 @@ levels:
     a clear rationale for their actions. Has identified strengths, weaknesses and improvements across
     two or more scenarios, supported with evidence, and has implemented improvements demonstrating growth
     over time.
+evidenceGuidance:
+  intro: >-
+    To award a level, the assessor must have evidence that the learner has done what that level
+    describes. The evidence can come from any mix of sources below, and is usually strongest when two
+    or more of them point the same way. What counts is what the learner did and can explain, not how
+    polished the product looks.
+  sources:
+    - label: Seeing the learner in action
+      detail: >-
+        Watching the learner do the work: running an interview, measuring, facilitating, presenting,
+        responding to questions.
+    - label: Reviewing their work
+      detail: >-
+        Notes, plans, tallies, photos, drafts, recordings, reports, journals: anything the learner
+        produced along the way, not only the final piece.
+    - label: Talking with the learner
+      detail: >-
+        Asking them to explain what they did, why, and what they would change. Spoken evidence counts
+        as fully as written evidence, in any language.
+    - label: Hearing from others
+      detail: >-
+        Accounts from mentors, other educators, peers or community members. These support a judgement,
+        but should be checked against at least one other source before a level rests on them.

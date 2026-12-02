@@ -1,0 +1,105 @@
+# FSI1 Investigate real-world issues: the shared proficiency scale rewritten in this competency's
+# language. Same five levels and credit line as framework/proficiency-scale.yaml. Pilot: if this
+# reads well, the other competencies follow the same pattern.
+code: FSI1
+intro: >-
+  The scale below is the shared Amala proficiency scale, rewritten around this competency's goal: to
+  research a challenge affecting people or the planet, first-hand and through what others already
+  know, until it points to something someone could do. Each level adds to the one before.
+terms:
+  - term: A challenge affecting people or the planet
+    meaning: >-
+      A real problem in a real place, such as water running out, girls leaving school, or young people
+      dropping out of training. Not a topic in general ("the environment") but something that happens to
+      someone, somewhere.
+  - term: Primary research
+    meaning: >-
+      Finding things out first-hand: interviewing people affected, asking a group the same questions,
+      observing and counting, measuring, mapping, photographing.
+  - term: Secondary research
+    meaning: >-
+      Using what someone else has already found: reports, records, official figures, articles, a radio
+      programme, or a knowledgeable person explaining what is already known.
+  - term: An actionable insight
+    meaning: >-
+      A finding specific enough to point to something someone could do. "Water is a problem" is a
+      description. "Two of the three taps run dry after 2pm because pumping stops at 1pm, so families
+      could be told to collect before 1" is an actionable insight.
+  - term: An investigation
+    meaning: >-
+      One piece of research into one challenge, from question to findings. The scale calls this a
+      scenario. Expert needs two or more.
+levels:
+  # Written positively: each level says what the evidence shows, never what the learner lacks.
+  # The gaps between levels live in watchOut, for assessors.
+  - id: none
+    descriptor: >-
+      No evidence yet of how the learner would research a challenge affecting people or the planet.
+    lookFor:
+      - The learner names a challenge they care about, or shares their view of it.
+      - They talk about why the challenge matters, or how it affects people they know.
+      - When asked how they would find out more, they describe the challenge itself.
+  - id: theorist
+    descriptor: >-
+      Can explain how they would research a challenge: a clear question, at least one primary and one
+      secondary way of finding out, and why those choices would lead to something useful.
+    lookFor:
+      - A question about a specific challenge in a specific place.
+      - A plan naming who they would talk to or what they would observe, and what existing information they would use.
+      - 'A reason for those choices: "I will ask the mothers because they collect the water, and check the pumping schedule to see if it matches."'
+  - id: practitioner
+    descriptor: >-
+      Has carried out primary and secondary research into a challenge, and can explain why they chose
+      those methods and sources.
+    lookFor:
+      - 'Signs the research happened: interview notes, tallies, photos, records gathered, or the learner telling you clearly who they spoke to and what they found.'
+      - Both primary and secondary research, even if one is small.
+      - The learner can say why they chose those people, questions or sources.
+      - 'A summary of what they found: "Girls told me they leave because of cost, marriage and work at home."'
+  - id: reflective
+    descriptor: >-
+      Has used their primary and secondary research to reach at least one actionable insight, and can
+      show where in their evidence it came from. Can identify strengths in how they researched, what
+      they would improve, and why, pointing to specifics from the investigation.
+    lookFor:
+      - 'An insight that is specific, comes from their own research, and points to an action.'
+      - 'They can trace it back: "Six of the nine vendors…", "my tally showed it peaked on Thursdays…"'
+      - 'Reflection on how they researched: which method showed what the other did, whose voices they would add next time, how they would word a question differently.'
+      - 'A specific change they would make, linked to something that happened in their research.'
+  - id: expert
+    descriptor: >-
+      Has reached actionable insights from primary and secondary research in two or more
+      investigations. Reflects on their method across them with evidence, and has carried an
+      improvement from one investigation into the next, and can show the difference it made.
+    lookFor:
+      - Two or more investigations, each reaching an actionable insight.
+      - An improvement named after the first investigation and put into practice in the second.
+      - 'The learner can show what the improvement changed: "This time I measured as well as asking, and that is what showed the leak."'
+      - Reflection on how their method could grow further.
+watchOut:
+  - title: The topic is not the competency.
+    detail: >-
+      A learner who cares deeply about a problem and speaks about it powerfully may still have no idea
+      how to investigate it. Judge the approach to finding out, not the passion or the importance of the
+      topic.
+  - title: A plan is not an attempt.
+    detail: >-
+      A detailed, often-revised plan is Theorist until research actually happens. The credit line at
+      Practitioner needs an attempt.
+  - title: Gathering is not insight.
+    detail: >-
+      Lots of interviews and moving stories can look finished. If the learner ends with a description
+      of the problem everyone already knew, they are a Practitioner, however much research they did.
+  - title: Reflection on method, not on the topic.
+    detail: >-
+      "I learnt that girls face many challenges" is about the topic. Reflective Practitioner needs the
+      learner to reflect on how they researched: whose voices were missing, what one method showed that
+      another did not.
+  - title: Two projects are not Expert.
+    detail: >-
+      Expert needs an improvement carried from one investigation into the next and shown to make a
+      difference. Two good investigations done the same way are Reflective Practitioner.
+  - title: Testing the idea is a different competency.
+    detail: >-
+      FSI1 ends at the actionable insight. Do not hold a learner back because they have not yet tried
+      out their suggestion: that is FSI3, Pilot sustainable solutions.

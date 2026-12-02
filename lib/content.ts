@@ -3,6 +3,8 @@ import { join } from "node:path";
 import { parse } from "yaml";
 import { PROTECTED_DOWNLOADS, PROTECTED_PAGES, STAFF_DOWNLOADS, STAFF_PAGES } from "./protected-paths.generated";
 import {
+  CaseStudySchema,
+  CompetencyScaleSchema,
   AREA_TAG_IDS,
   AgencySchema,
   AreaSchema,
@@ -20,7 +22,9 @@ import {
   UNPUBLISHABLE_RIGHTS_STATUSES,
   type Agency,
   type Area,
+  type CaseStudy,
   type Competency,
+  type CompetencyScale,
   type Course,
   type EducatorModule,
   type FacilitationMaterial,
@@ -577,10 +581,61 @@ function todayISO(): string {
   return new Date().toISOString().slice(0, 10);
 }
 
+function loadCompetencyScales(): CompetencyScale[] {
+  if (!existsSync(join(ROOT, "competency-scales"))) return [];
+  return listYaml("competency-scales").map((f) =>
+    parseWith(CompetencyScaleSchema, `competency-scales/${f}`, readYaml("competency-scales", f)),
+  );
+}
+
+function loadCaseStudies(): CaseStudy[] {
+  if (!existsSync(join(ROOT, "case-studies"))) return [];
+  return listYaml("case-studies").map((f) =>
+    parseWith(CaseStudySchema, `case-studies/${f}`, readYaml("case-studies", f)),
+  );
+}
+
+export const competencyScales: CompetencyScale[] = loadCompetencyScales();
+export const caseStudies: CaseStudy[] = loadCaseStudies();
+
+const LEVEL_ORDER = ["none", "theorist", "practitioner", "reflective", "expert"] as const;
+
+export function getCompetencyScale(code: string): CompetencyScale | undefined {
+  return competencyScales.find((s) => s.code === code);
+}
+
+// Case studies for a competency, in level order so the set reads as a ladder for trainers. The
+// competency page shows them without their level.
+export function getCaseStudiesForCompetency(code: string): CaseStudy[] {
+  return caseStudies
+    .filter((c) => c.competencyCode === code)
+    .sort((a, b) => LEVEL_ORDER.indexOf(a.judgement.level) - LEVEL_ORDER.indexOf(b.judgement.level));
+}
+
+export function getCaseStudy(code: string, slug: string): CaseStudy | undefined {
+  return caseStudies.find((c) => c.competencyCode === code && c.slug === slug);
+}
+
 export function validateGraph(): ValidationReport {
   const errors: string[] = [];
   const warnings: string[] = [];
   const validPrincipleIds = new Set(principles.map((p) => p.id));
+
+  for (const sc of competencyScales) {
+    if (!competencyByCode.has(sc.code)) errors.push(`Competency scale "${sc.code}" names no known competency.`);
+    const ids = sc.levels.map((l) => l.id).join(",");
+    if (ids !== LEVEL_ORDER.join(","))
+      errors.push(`Competency scale "${sc.code}" levels must be ${LEVEL_ORDER.join(", ")} in order; got ${ids}.`);
+  }
+  const caseSlugs = new Set<string>();
+  for (const cs of caseStudies) {
+    if (!competencyByCode.has(cs.competencyCode))
+      errors.push(`Case study "${cs.slug}" names unknown competency "${cs.competencyCode}".`);
+    if (caseSlugs.has(cs.slug)) errors.push(`Duplicate case study slug "${cs.slug}".`);
+    caseSlugs.add(cs.slug);
+    if (cs.judgement.level !== "expert" && !cs.judgement.notNextLevel)
+      errors.push(`Case study "${cs.slug}" needs judgement.notNextLevel (only Expert may omit it).`);
+  }
 
   for (const course of courses) {
     course.objectives.forEach((obj, i) => {

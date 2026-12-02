@@ -1,0 +1,127 @@
+# FLC1 Ethical actions: the shared proficiency scale rewritten in this competency's language. Same
+# five levels and credit line as framework/proficiency-scale.yaml. Follows the FSI1 pilot pattern.
+code: FLC1
+intro: >-
+  The scale below is the shared Amala proficiency scale, rewritten around this competency's goal: to
+  take actions for positive change that are guided by the learner's own moral principles, including
+  when doing the right thing costs something. Each level adds to the one before. The scale judges how
+  the learner connects principle to action, not which principles they hold.
+terms:
+  - term: A moral principle
+    meaning: >-
+      A rule the learner chooses to live and lead by, with a reason behind it: "A story belongs to the
+      person who lived it, so I will not share it without asking." A single value word ("honesty") is a
+      starting point; a principle says what the learner will do and why.
+  - term: An ethical choice
+    meaning: >-
+      A moment where the learner has more than one option and the options affect people differently:
+      who is asked, who is named, who is paid, who could be put at risk, who gets a say. Often the
+      easier or more popular option and the principled one pull apart.
+  - term: Ethical implications
+    meaning: >-
+      The ways an action could help or harm the people it touches, especially those with least power:
+      consent, privacy, safety, fairness, honesty, and respect for people's cultures and stories.
+  - term: An action guided by a principle
+    meaning: >-
+      Something the learner actually did in their own life, project or community, where they can name
+      the principle that shaped it and show how it changed what they did. A dilemma card, role-play or
+      "what would you do?" discussion rehearses this; it is not yet the action.
+  - term: A scenario
+    meaning: >-
+      One real situation or project in which the learner faced ethical choices: running interviews,
+      leading a group, building an enterprise, telling someone's story. Expert needs two or more.
+levels:
+  # Written positively: each level says what the evidence shows, never what the learner lacks.
+  # The gaps between levels live in watchOut, for assessors.
+  - id: none
+    descriptor: >-
+      No evidence yet of a rationale linking the learner's own moral principles to an action they
+      would take.
+    lookFor:
+      - The learner names values that matter to them, or people they admire for their values.
+      - They talk about right and wrong in situations they have seen, often about what others should do.
+      - When asked what they would do in a dilemma, they describe the situation or how it makes them feel.
+  - id: theorist
+    descriptor: >-
+      Can name at least one moral principle of their own, with a reason, and explain how it would guide
+      what they do in a specific situation, including the ethical implications for the people involved.
+    lookFor:
+      - 'A principle stated as an action with a reason: "I will check with people before I use their words, because…"'
+      - A specific situation, real or planned, where the principle would apply.
+      - 'The options weighed: who each choice would help or harm, and why they would choose one.'
+      - Use of a tool such as the five lenses, or another way of testing a choice, to reach a decision.
+  - id: practitioner
+    descriptor: >-
+      Has taken at least one action in a real situation that was guided by their moral principles, and
+      can explain clearly which principle shaped it and why they acted as they did.
+    lookFor:
+      - 'Signs the action happened: a consent record, a changed plan, a decision recorded in meeting notes, or others describing what the learner did.'
+      - 'The learner can point to the moment of choice: "I could have…, but I…"'
+      - The principle they name matches what they actually did.
+      - 'A reason for the action that comes from their principle, not only from a rule: "The form said to get consent, and I also asked again later, because people change their minds."'
+  - id: reflective
+    descriptor: >-
+      Has carried a principled action through in a real situation, including when it was inconvenient
+      or costly, and can show what it made possible for the people involved. Can identify strengths in
+      how they handled the ethical choices, what they would do differently, and why, pointing to
+      specifics from the situation.
+    lookFor:
+      - 'The action held when it cost something: a strong quote left out, a cheaper option turned down, a friend refused a favour.'
+      - 'Evidence of what it enabled: people felt safe to take part, trust grew, someone was protected or treated fairly.'
+      - 'Reflection on how they acted, not only on why ethics matter: "I asked for consent in front of her husband. Next time I will ask privately."'
+      - A specific change they would make, linked to something that happened.
+  - id: expert
+    descriptor: >-
+      Has carried principled actions through in two or more real situations. Reflects on how they
+      handled the ethical choices across them with evidence, and has carried an improvement from one
+      situation into the next, and can show the difference it made.
+    lookFor:
+      - Two or more situations, each with a principled action carried through.
+      - An improvement named after the first situation and put into practice in the second.
+      - 'The learner can show what the improvement changed: "This time we agreed the rules together, and the people most at risk were the ones who suggested how to protect themselves."'
+      - Reflection on how their principles or their way of applying them are still growing.
+watchOut:
+  - title: A good person is not yet the evidence.
+    detail: >-
+      A learner can be widely liked, trusted and known for fairness and still have no evidence for this
+      competency. Judge what they did in a specific situation and how they explain it, not their
+      reputation or character. Accounts from others support a judgement; they do not replace it.
+  - title: Values talk is not action.
+    detail: >-
+      A beautiful values poster, a strong speech against corruption, or a well-reasoned dilemma card is
+      Theorist evidence. The credit line at Practitioner needs an action the learner actually took in a
+      real situation.
+  - title: Following a rule is not the same as acting on a principle.
+    detail: >-
+      Getting consent because the form required it is a good start. Practitioner needs the learner to
+      explain the action in terms of their own principle. Look for the moment the learner went beyond,
+      or against, the easy option because of what they believe.
+  - title: An attempt is not yet carried through.
+    detail: >-
+      A learner who meant well but let the principle slip when it became inconvenient is a
+      Practitioner. Reflective Practitioner needs the action to have held, and the learner to show what
+      it made possible for the people involved.
+  - title: Reflection on how they acted, not on ethics in general.
+    detail: >-
+      "I learnt that honesty is important" is about ethics. Reflective Practitioner needs the learner to
+      reflect on how they handled the choice: who they consulted, when they asked, whose safety they
+      overlooked, what they would do differently.
+  - title: Two good decisions are not Expert.
+    detail: >-
+      Expert needs an improvement carried from one situation into the next and shown to make a
+      difference. Two principled actions handled the same way are Reflective Practitioner.
+  - title: Do not judge the learner's principles against your own.
+    detail: >-
+      Learners draw on different faiths, cultures and traditions. Judge whether the principle is clear,
+      reasoned and actually guides the action, and whether the learner weighed the effect on others.
+      The limit is harm: a principle used to justify harming or excluding people is not evidence of
+      this competency, and may be a safeguarding matter.
+  - title: Learners do not have to share private dilemmas.
+    detail: >-
+      Evidence can come from course projects, research, enterprise or group work. Never require a
+      learner to disclose a personal or family situation to reach a level.
+  - title: Neighbouring competencies.
+    detail: >-
+      FLC1 judges the ethical decisions. Bringing a group together is FLC2, and persuading people is
+      FLC3. Do not hold a learner back because their project did not succeed, if the principled action
+      was carried through.
