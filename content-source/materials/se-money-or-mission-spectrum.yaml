@@ -147,6 +147,21 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o2
     how: >-
       Tests the revenue side of the concept. Learners place real enterprises on a money-making to problem-solving line, then place their own idea honestly and adjust how it will sustain itself.
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      Step 3 can turn into a debate about whether profit is wrong, especially where people depend on
+      aid. Treat the view that charging people in hardship is wrong as a fair position, and keep
+      bringing the discussion back to specific enterprises on the line.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Where learners place their idea in Step 4 is their first thinking. Have them note it, and return
+      to the line after testing to place it again and say what moved it and why.
+  - slug: cf-wait-time
+    why: >-
+      "Are the most impactful enterprises always at the problem-solving end?" needs thinking time.
+      Wait several seconds after asking, and again after the first answer, before you add your own
+      view.
 relatedSlugs: [social-enterprise-triple-bottom-line, se-social-enterprise-revenue-models, se-charity-business-or-social-enterprise, se-charity-business-or-social-enterprise-cards, se-costs-pricing-and-break-even, concept-note-and-refinement]
 sourceRefs:
   - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (Part 4: Money-Making vs Problem-Solving)"

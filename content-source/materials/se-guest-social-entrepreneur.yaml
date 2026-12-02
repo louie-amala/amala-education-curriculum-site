@@ -151,6 +151,22 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o2
     how: >-
       Develops learners' analysis of existing social enterprises and their business models, through a live conversation with a local social entrepreneur about starting, earning and setbacks.
+educatorMoves:
+  - slug: cf-plan-your-questions
+    why: >-
+      Step 1 is learners planning their questions. Check each team has a money and a setback question,
+      model one follow-up, and agree who asks what, so the conversation is not left to whoever speaks
+      first.
+  - slug: cf-contextualise-materials
+    why: >-
+      The guest is the material. Choose someone close to learners' own situation, such as an Amala
+      alumnus or a refugee-led enterprise, and brief them on who the learners are, so the stories
+      connect to what learners could do.
+  - slug: mentor-open-doors
+    why: >-
+      Step 3 asks whether the guest could help later. Help learners add the guest to their ecosystem
+      map and showcase list, and route any follow-up through you, so the meeting can lead to a mentor
+      or a pitch guest.
 relatedSlugs:
   - se-founder-stories-and-talks
   - se-video-library

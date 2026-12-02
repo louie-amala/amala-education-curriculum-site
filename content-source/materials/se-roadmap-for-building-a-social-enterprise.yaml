@@ -172,6 +172,22 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o2
     how: >-
       Gives teams a process to follow. Groups compare published guides to starting a social enterprise and make their own visual roadmap for their context, which they keep and use as they develop their concept.
+educatorMoves:
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Step 1 records what learners think the first step is, and Step 5 returns to it. Write those
+      first answers where everyone can see them, then ask what changed and which guide or founder
+      changed it.
+  - slug: cf-gallery-walk
+    why: >-
+      Step 5 displays the roadmaps. Run it as a gallery walk with one question to answer, such as
+      which step another group included that yours left out, rather than another round of
+      presentations.
+  - slug: cf-contextualise-materials
+    why: >-
+      The Start Your Social Enterprise guide is written for the UK. Ask groups in Step 2 to note which
+      steps would not work where they live, and in Step 4 to add at least one step from their own
+      context.
 relatedSlugs: [se-start-your-social-enterprise-guide, se-legal-requirements-research, se-social-enterprise-profile, se-social-lean-canvas, prototype-testing-with-users]
 links:
   - label: "6 Social Entrepreneurship Examples and How to Set Up a Social Enterprise (Futurize)"

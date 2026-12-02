@@ -182,6 +182,21 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o1
     how: >-
       Adds a lens to the research in this objective. Learners test whether overuse or neglect of a shared resource helps explain the problem they are researching, and leave with new questions to investigate.
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      After the shared stock game, end the rounds clearly, then take facts (how many items were left),
+      feelings, evaluation and application in that order. Dealing with feelings first matters if the
+      game got competitive and someone was called greedy.
+  - slug: cf-charged-discussions
+    why: >-
+      Water points, firewood and grazing land can be real sources of tension between groups. In Steps
+      3 and 4, keep the discussion on how the system works and steer away from blaming neighbours or
+      particular communities.
+  - slug: cf-no-hands-up
+    why: >-
+      Step 1 asks whose fault it was that the pond emptied. Give thinking time, then choose several
+      learners to answer, so the room gets past the first answer of one greedy family.
 relatedSlugs: [fishbanks-simulation, systems-thinking-iceberg-model, iceberg-model, stakeholder-community-mapping, wicked-problems, leverage-points]
 links:
   - label: "What is the tragedy of the commons? Nicholas Amendolare (TED-Ed)"

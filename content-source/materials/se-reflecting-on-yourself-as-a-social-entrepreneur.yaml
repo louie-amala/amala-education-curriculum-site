@@ -182,6 +182,21 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o2
     how: >-
       The personal side of developing a concept. Learners set their strengths and areas to grow against the traits of successful social entrepreneurs, plan actions for both, and connect with one founder's journey.
+educatorMoves:
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      In Step 2 some learners will write nothing. Sit with them and ask what people come to them for
+      help with: translating, caring for family, running a stall. Help them name those as strengths.
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      The activity depends on evidence, not claims. When a learner writes "I am a good communicator",
+      ask when they last did it, so each strength and growth area is backed by something they actually
+      did.
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      The closing collects one action from each learner to return at the start of Part 4. Check those
+      actions then, and follow up early with anyone who has not started, rather than waiting for the
+      course reflection.
 relatedSlugs: [se-social-enterprise-profile, se-founder-stories-and-talks, pip-strengths-and-growth-reflection, developing-set-and-pursue-goals, se-course-reflection-and-evidence]
 sourceRefs:
   - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (1.3 Reflecting on Yourself as a Social Entrepreneur; Founders as Role Models: Reflection Activity)"

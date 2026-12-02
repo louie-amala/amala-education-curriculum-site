@@ -184,6 +184,22 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o1
     how: >-
       Opens this objective. Learners list the problems in communities they belong to, sort them by the SDGs and as simple, complicated or complex, and choose which to learn more about, giving the class a shared starting map of challenges.
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Learners may name problems they live with, such as violence, hunger or lack of documents. Before
+      Step 1, say problems can be written in general terms and nobody has to say which ones affect
+      them.
+  - slug: cf-examples-non-examples
+    why: >-
+      Step 4 sorts problems as simple, complicated or complex. Give the event-planning and school
+      dropout examples side by side, then check where groups put the tricky notes: a pile marked
+      simple shows they are imagining fixes that have not worked.
+  - slug: cf-think-pair-share
+    why: >-
+      The activity moves from writing alone to a group brainstorm. Protect the full solo time in Step
+      1 so every learner brings their own communities and problems before the group's loudest ideas
+      fill the sheet.
 relatedSlugs: [wicked-problems, dc-brainstorm-rules, se-identifying-a-focus, pip-challenges-brainstorm, systems-thinking-iceberg-model]
 links:
   - label: "The 17 Goals (United Nations)"

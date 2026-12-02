@@ -163,6 +163,22 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o3
     how: >-
       Develops identifying and engaging supporters, partners and investors. Teams send a real outreach message with a small ask, hold a short meeting if someone replies, and invite their audience to the showcase.
+educatorMoves:
+  - slug: mentor-open-doors
+    why: >-
+      This activity has learners send a real message to a real supporter. Help each team choose the
+      smallest useful ask and agree who sends it and when, so the outreach happens after the session
+      and replies get recorded.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In Step 2 another team suggests one improvement and you check every message. Keep your feedback
+      to one specific change, such as cutting to one ask or removing personal details, so the team
+      revises it themselves.
+  - slug: mentor-build-evidence-habit
+    why: >-
+      Replies, offers and showcase attendance are evidence for attracting support and expanding
+      networks. Set up a simple log at the close so teams record every reply, including a no, as it
+      comes in.
 relatedSlugs:
   - dc-build-partnerships
   - se-finding-a-mentor

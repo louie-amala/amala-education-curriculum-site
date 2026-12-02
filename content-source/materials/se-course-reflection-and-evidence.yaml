@@ -188,6 +188,27 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o3
     how: >-
       Closes the course after the pitch. Performances such as the pitch get the short written reflection they need to be evaluated, and learners plan what they will do next with their idea.
+educatorMoves:
+  - slug: as-competency-reflection
+    why: >-
+      Step 4 asks learners to name the competency each piece shows, suggest a level and say why.
+      Circulate with the level descriptions and ask them to point to the words their work matches, so
+      the reflection gives you evidence in their own words.
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      Performances like the interviews and the pitch cannot be evaluated without a short reflection.
+      Give the three-part sentence starters in Step 4 so learners turn each performance into something
+      a mentor can grade.
+  - slug: as-portfolios-and-rubrics
+    why: >-
+      Learners self-assess against Theorist to Expert Practitioner here. Use the scale as a
+      self-assessment tool rather than a verdict, and have them add their chosen pieces to their
+      portfolio in Step 5 while the details are fresh.
+  - slug: mentor-pathways-conversations
+    why: >-
+      Step 5 asks for a next step beyond the course. Treat it as the start of a pathways conversation:
+      push for one concrete step in the next three months, and book a follow-up with each learner's
+      mentor.
 relatedSlugs: [as-competency-reflection, mentor-reflection-into-evidence, pathways-producing-a-portfolio, se-reflecting-on-yourself-as-a-social-entrepreneur, se-course-introduction, final-showcase-pitch]
 sourceRefs:
   - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (5.5 Course Reflection)"

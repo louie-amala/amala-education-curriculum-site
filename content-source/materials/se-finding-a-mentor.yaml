@@ -169,6 +169,21 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o3
     how: >-
       Builds the support side of this objective. Learners name the help they need now, choose someone they can actually reach, and draft a specific ask, the first step in getting others to invest time or advice in their idea.
+educatorMoves:
+  - slug: mentor-open-doors
+    why: >-
+      The whole activity is about helping learners act on a real opportunity. Help each team pick
+      someone they can actually reach and agree when the message goes and when they report back, so
+      the plan becomes a sent message.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      Every draft comes to you in Step 4 before it is sent. Give one specific, forward-looking change,
+      such as cutting to five sentences with one clear ask, rather than rewriting the message for
+      them.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      In Step 3 teams often want help with everything or ask you who to contact. Ask which single need
+      would move the project most in two weeks, and let them choose the person themselves.
 relatedSlugs: [se-mapping-the-local-ecosystem, stakeholder-community-mapping, dc-build-partnerships, dc-expert-interview-preparation, se-research-ethics-and-risk-check, final-showcase-pitch]
 sourceRefs:
   - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (Part 3: Identifying potential mentors)"

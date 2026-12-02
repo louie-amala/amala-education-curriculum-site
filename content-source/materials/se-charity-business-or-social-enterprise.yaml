@@ -152,6 +152,22 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o2
     how: >-
       Opens this objective by defining the target. Learners sort organisations into charity, NGO, business and social enterprise, argue over borderline cards, and agree the three or four test questions that their own concept will later have to pass.
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      The card sort is an examples and non-examples task, and the borderline cards do the work. Listen
+      to where groups place the 1%-to-charity business and the charity shop: those placements show
+      whether they are using money and purpose or just how kind an organisation sounds.
+  - slug: cf-contextualise-materials
+    why: >-
+      Swap some ready-made cards for organisations learners walk past every day, keeping at least
+      three borderline ones. Step 4 then has learners add their own community's organisations, so the
+      test questions get used on places they know.
+  - slug: cf-no-hands-up
+    why: >-
+      In Step 3, ask what questions groups kept asking, give a few seconds of thinking time, then
+      choose who answers. The test questions should come from several groups, not from the one learner
+      who sorted most of their set.
 relatedSlugs: [se-charity-business-or-social-enterprise-cards, social-enterprise-triple-bottom-line, se-social-enterprise-revenue-models, se-case-study-fair-for-you, se-case-study-green-hope-harvest]
 provenanceNote: >-
   Authored November 2026 to cover the Social Entrepreneurship guide's supportedTo item "distinguish

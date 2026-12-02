@@ -166,6 +166,21 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o3
     how: >-
       The partners, supporters and influencers on the map become the people a team might pitch to or work with. Step 4, on gaps, energy and partners, identifies who to convince.
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Draw the worked example in Step 1 and read the line labels aloud, so learners see what a good
+      map looks like before they start. Point back to it when a group's lines have no words in Step 3.
+  - slug: cf-gallery-walk
+    why: >-
+      Step 4 compares maps. Put them on the wall and have groups walk round looking for gaps and
+      missing connections before the discussion, which is faster than each group explaining its map in
+      turn.
+  - slug: mentor-open-doors
+    why: >-
+      The step 4 close asks each learner to circle one or two actors who might help later. Ask how
+      they could reach each one, so the map becomes their first contact list for mentors and Pitch Day
+      guests.
 relatedSlugs: [se-kenya-social-enterprise-landscape, se-mena-social-enterprise-landscape, stakeholder-community-mapping, se-finding-a-mentor, dc-build-partnerships, se-legal-requirements-research]
 sourceRefs:
   - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (1.5 Mapping the Local Social Entrepreneurship Landscape/Ecosystem)"

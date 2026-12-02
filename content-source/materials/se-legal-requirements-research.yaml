@@ -178,6 +178,22 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o2
     how: >-
       Builds the practical, legal part of this objective. Learners research the registration steps, fees and barriers where they live, including for refugees, and write a short guide for other young founders as the output.
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Rules on who may register or own a business are often different for refugees, and some learners
+      cannot register in their own name. Say this plainly in Step 1, keep the focus on what is
+      possible now, and end on one thing each learner can do.
+  - slug: cf-contextualise-materials
+    why: >-
+      The legal forms page shows general patterns and some sources are from other countries. Find one
+      local official or partner source before the session, and have groups mark anything unconfirmed
+      "[to check]" for you to take to a partner organisation.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The one-page guide in Step 4 is evidence for finding support (FR1). Look for sources named on
+      each answer, a dated page and a useful list of organisations, rather than how confident the
+      advice sounds.
 relatedSlugs: [se-legal-forms-and-registration, se-kenya-social-enterprise-landscape, se-mena-social-enterprise-landscape, se-start-your-social-enterprise-guide, se-roadmap-for-building-a-social-enterprise, se-case-study-scholascope]
 sourceRefs:
   - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (1.6 Legal Requirements and Process)"

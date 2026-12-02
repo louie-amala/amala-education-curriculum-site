@@ -177,6 +177,17 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o1
     how: >-
       Closes the problem-finding part of this objective. Learners classify and score their shortlist, commit to one problem with a written reason, and form teams around shared focuses, which sets the challenge the team will research together.
+educatorMoves:
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      In Step 4 you circulate while learners narrow a large problem. Ask "which people, in which
+      place?" and "who would you interview first?" instead of narrowing it for them, so the focus
+      stays theirs.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Some learners will choose a problem they live with and work on it for eight weeks. Let them
+      choose freely, then check in quietly with anyone whose focus is very close to home, and know
+      where to refer them if needed.
 relatedSlugs: [se-local-problems-brainstorm, community-mapping-and-empathy-interviews, evidence-log-and-source-evaluation, rp-choosing-a-research-question, wicked-problems, iceberg-model]
 sourceRefs:
   - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (2.8 Identifying a Focus)"

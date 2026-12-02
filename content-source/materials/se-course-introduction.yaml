@@ -184,6 +184,22 @@ objectiveRoles:
   - objectiveId: social-entrepreneurship--o1
     how: >-
       The opening session, before work on this objective begins. Learners hear that the course ends in a pitch but they need no idea yet, meet the competencies and evidence, talk about problems they have tried to solve, and start the notebook their research will go into.
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      Step 5 is a norm-setting step. Keep pushing for observable agreements, pass the pen between
+      learners, and make sure one agreement covers privacy about families and communities, because the
+      course sends learners to research their own communities.
+  - slug: cf-think-pair-share
+    why: >-
+      Step 4 already runs pairs before the group. Give a minute of silent thinking on the three
+      questions first, then have each pair report what their partner said, so quieter learners are
+      heard without being put on the spot.
+  - slug: cf-trauma-sensitive
+    why: >-
+      The question about a problem learners have tried to solve can bring up displacement or loss. Say
+      before the pair talk that small examples count and anyone can pass, and know where you would
+      refer someone who needs more support.
 relatedSlugs: [cf-co-create-norms, se-charity-business-or-social-enterprise, se-reflecting-on-yourself-as-a-social-entrepreneur, se-course-reflection-and-evidence, final-showcase-pitch]
 sourceRefs:
   - "Amala Changemaker Course Planner - Social Entrepreneurship - 2025 (1.0 Course Introduction Session)"
