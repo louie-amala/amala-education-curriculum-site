@@ -40,6 +40,122 @@ objectives:
       - Build their understanding of primary and secondary research methods.
       - Conduct research to identify contributing factors to the chosen challenge.
       - Communicate findings clearly to peers and wider audiences.
+    activitySequence:
+      rationale: >-
+        The sequence moves from many problems to one, and then from one problem to a shared, evidenced
+        understanding of it. Learners first list and sort the problems they know, then look for them in
+        written sources and in what people say, and only then choose a focus and form teams. Once a team
+        has its problem, it digs into causes, sources, existing solutions and structured primary research.
+        Synthesis comes last: personas, insights and a problem statement turn the pile of research into
+        something a solution can be built on, and the report shares it. Choosing a focus sits in the
+        middle because learners cannot choose well before they have looked, and cannot research deeply
+        before they have chosen.
+      steps:
+        - activities: [se-course-introduction]
+          why: >-
+            Runs in the first session, before any research. Learners hear that the course ends in a pitch
+            but that they need no idea yet, and they start the notebook every later step writes into.
+        - activities: [se-local-problems-brainstorm]
+          why: >-
+            Opens the objective with what learners already know. Sorting problems by the Sustainable
+            Development Goals and as simple, complicated or complex gives the group a working definition
+            of a social or environmental challenge, and a shared list to research.
+        - activities: [dc-secondary-research-methods]
+          why: >-
+            Learners look for the problems on their list in written sources. It comes before fieldwork
+            because it is the safer, lighter first look, and it shows them what is already known before
+            they ask people.
+        - activities: [community-mapping-and-empathy-interviews]
+          why: >-
+            The primary-research heart of the objective. It opens with the group's ethics and safety
+            checklist, so no one goes out until consent and risk are agreed. The empathy walks and
+            conversations show learners which problems matter most to the people who live with them.
+        - activities: [se-identifying-a-focus]
+          why: >-
+            Now learners have looked in sources and listened to people, they can score their shortlist
+            and commit to one problem with a reason. Teams form here around shared focuses, so everything
+            after this point is team research on one challenge.
+        - activities: [dc-what-is-impact]
+          why: >-
+            With a focus chosen, each team names the change it wants to see. This keeps the research
+            pointed at what a solution would need to change, rather than collecting facts for their own
+            sake.
+        - missing:
+            title: "Below the surface: causes, effects and who is involved"
+            need: >-
+              An activity where teams draw a first iceberg, a problem tree and a map of who is involved in
+              their chosen problem, then mark what they know and what they still need to find out. The
+              bank has the tools (Iceberg model, Problem tree, Stakeholder and community mapping) and the
+              Systems thinking and the iceberg model and Leverage points concepts, but they are typed as
+              tools, so no activity on this page puts them in the sequence. Without it, the fourth
+              "supported to" line (contributing factors) has no structured start, and the research report
+              asks learners to "update" a systems map and iceberg they never drew.
+          why: >-
+            Teams need a first picture of causes and players before they research further, so their
+            sources and interviews test real guesses rather than wander.
+        - activities: [se-tragedy-of-the-commons]
+          why: >-
+            An optional lens on causes. It works best straight after the first iceberg, when teams can
+            test whether overuse or neglect of a shared resource explains part of their problem, and leave
+            with new questions to research.
+        - activities: [evidence-log-and-source-evaluation]
+          why: >-
+            The desk research for the chosen problem. Learners learn the CRAAP test and keep a running log
+            alongside everything that follows, which becomes the source list the report cites. It builds
+            on the first look at sources earlier, now with judging credibility as the focus.
+        - activities: [dc-exploring-existing-solutions]
+          why: >-
+            Part of understanding the problem is knowing what is already being done about it and what is
+            missing. Teams report on one solution each, which also gives the primary research better
+            questions to ask.
+        - missing:
+            title: "Plan and run interviews and a short survey"
+            need: >-
+              An activity where teams plan structured interviews and design a short survey for their
+              chosen problem, carry them out within the places and people agreed in the ethics check, and
+              turn the answers into simple counts and patterns. The bank already has Preparing for expert
+              interviews, Designing good survey questions and Analysing research: qualitative and
+              quantitative data, but all three are linked only to the Research Project course; the
+              Changemaker unit plan uses them here. Without it, the third and fourth "supported to" lines
+              (primary research methods, research into contributing factors) rest on the open empathy
+              conversations alone, and there is no survey data for the pattern and data competencies
+              (FTS3, APS3, ATS1).
+          why: >-
+            The empathy work found the problem; this research tests what the team now thinks causes it. It
+            has to come after the iceberg and the desk research, so the questions are informed.
+        - activities: [dc-creating-personas]
+          why: >-
+            Synthesis starts with people. Teams turn their interviews into evidence-based personas, so the
+            insights that follow are about real needs rather than the team's assumptions.
+        - activities: [dc-creating-insight-statements]
+          why: >-
+            Teams learn the difference between an observation and an insight and draft evidenced insight
+            statements. They need the personas and the full data first, and they need this skill before
+            the report asks them to move from theme to insight.
+        - activities: [dc-defining-the-problem]
+          why: >-
+            The insights become one focused problem statement, sharpened with the 5 whys. It comes just
+            before the report so the report has a clear headline, and it gives objective 2 a clear target.
+        - activities: [challenge-research-report-and-presentation]
+          why: >-
+            Closes the objective. Teams update their iceberg and map with what they found, and share a
+            sourced report or presentation with peers or community members. The questions collected at
+            the end feed straight into idea generation in objective 2.
+        - activities: [se-course-reflection-and-evidence]
+          why: >-
+            Runs at the end of the course, not the end of this objective. Learners look back at their
+            interviews, notes and report and link each piece to a competency and level, with a reason.
+      outside:
+        - activity: dc-intro-mental-health
+          why: >-
+            Opens a design challenge on one fixed topic, mental health and wellbeing. In this course
+            learners choose their own problem, so it does not fit the general sequence. Use it only when a
+            team's chosen focus is mental health, straight after choosing a focus.
+        - activity: dc-context-mental-health
+          why: >-
+            Secondary research on the same fixed topic. Like the introduction above, it only fits a team
+            whose chosen focus is mental health, where it can replace the first part of the evidence log
+            work.
     furtherDetails:            # raw seeds → future concepts/tools/activities (NOT yet authored materials)
       concepts:
         - Case studies of "wicked problems" to introduce complexity thinking.
@@ -67,6 +183,119 @@ objectives:
       - Generate and prioritise initial ideas using tools such as an effort/impact matrix.
       - Explore basic business concepts like revenue, cost, and profit.
       - Test ideas for effectiveness with potential users and refine based on feedback.
+    activitySequence:
+      rationale: >-
+        The sequence has two halves with the research of objective 1 between them. The first half builds
+        a clear picture of what a social enterprise is: learners define the target, study real
+        enterprises and a real founder, look at themselves, and map who is already working locally. The
+        second half starts once teams have a researched problem. They reframe it as questions, generate
+        and prioritise ideas, work out who pays and whether the numbers add up, check the logic and the
+        rules, then test the idea with real people and write it up as a concept note. Definition comes
+        before ideas so teams know what their concept has to pass. Testing comes before the concept note
+        so the note reports evidence, not hopes.
+      steps:
+        - activities: [se-charity-business-or-social-enterprise]
+          why: >-
+            Opens the objective by defining the target. Arguing over borderline cards gives learners the
+            three or four test questions their own concept will have to pass later.
+        - missing:
+            title: "Profile a real social enterprise: how it earns and what it changes"
+            need: >-
+              An activity where learners work through one or two social enterprises from the case studies
+              (for example Kakuma soap, Peace's eco briquettes, Sitti or Aarong) and name how each earns
+              money, who pays, who benefits and what it changes, using the eight revenue models. The bank
+              has the Social enterprise profile tool, which the Changemaker unit plan runs as a two-hour
+              session, the case studies and the How social enterprises earn concept, but the profile is
+              typed as a tool, so no activity on this page has learners analyse a business model. Without
+              it, the first "supported to" line rests on one guest conversation.
+          why: >-
+            Once learners can tell a social enterprise from a charity or a business, they need to see how
+            real ones actually work and earn, before they meet a founder and ask better questions.
+        - activities: [se-guest-social-entrepreneur]
+          why: >-
+            The profiles give learners the vocabulary to question a real founder about starting, earning
+            and setbacks. The conversation brings the case studies to life and adds what written cases
+            leave out.
+        - activities: [se-reflecting-on-yourself-as-a-social-entrepreneur]
+          why: >-
+            Having met founders on paper and in person, learners set their own strengths and areas to grow
+            against the traits they saw. It comes here so the comparison has real people behind it.
+        - activities: [se-roadmap-for-building-a-social-enterprise]
+          why: >-
+            Gives teams the process they will follow for the rest of the course. They keep the roadmap and
+            can see, at each later step, where they are on it.
+        - activities: [se-mapping-the-local-ecosystem]
+          why: >-
+            Closes the first half by showing what already exists locally, so teams can later position
+            their idea instead of duplicating someone else's. The names on the map are also early
+            candidates for mentors and showcase guests. Objective 1's research runs after this step.
+        - activities: [dc-introduction-to-design-thinking]
+          why: >-
+            Opens the second half. Teams now have a researched problem, and mapping the design thinking
+            cycle onto it shows them that research is done and that ideas, prototypes and tests come next.
+        - activities: [dc-stories-of-change, dc-share-inspiring-stories]
+          why: >-
+            The hinge into ideation. Run one or both: Stories of change has learners read how others
+            created change on a similar problem; Sharing inspiring stories draws on what learners found
+            during their own research. Either way the group moves into ideas with hope and a wider sense
+            of what is possible.
+        - activities: [dc-exploring-existing-solutions]
+          why: >-
+            Teams compare existing solutions to spot common features and gaps their own concept could
+            fill. If they ran this in objective 1, repeat only the final compare-and-harvest step.
+        - activities: [dc-how-might-we-questions]
+          why: >-
+            Turns the research insights into one or two open questions. This makes ideas start from the
+            problem rather than from a favourite solution, and gives the brainstorm its prompt.
+        - activities: [dc-brainstorm-rules]
+          why: >-
+            A short set-up for the brainstorm. Agreeing the rules just before ideas are generated widens
+            the range of options teams will choose from.
+        - activities: [idea-generation-and-prioritisation]
+          why: >-
+            The main ideas session. Teams generate a long list from their question, sort it on the effort
+            and impact matrix, apply the safe-to-fail check and end with a justified shortlist.
+        - activities: [se-money-or-mission-spectrum]
+          why: >-
+            With a shortlist in hand, teams place their own idea honestly on the line from money-making to
+            problem-solving and decide how it will sustain itself. This sets up the questions about who
+            pays that come next.
+        - missing:
+            title: "Who pays, and does it add up? Customers, costs and price"
+            need: >-
+              An activity where teams name who pays and who benefits, choose a revenue model, interview
+              possible customers about what they do now, list their costs with real local prices, set a
+              price and work out break-even, then put it all on one canvas. The bank has every input (the
+              tools Customers and beneficiaries, Customer interviews, Costs, price and break-even and the
+              Social Lean Canvas, plus the How social enterprises earn concept), and the Changemaker unit
+              plan runs them as four sessions, but all are typed as tools, so no activity on this page
+              covers it. Without it, the fourth "supported to" line (revenue, cost and profit) is unmet,
+              and the concept note's business model canvas step has nothing to draw on.
+          why: >-
+            An idea is not an enterprise until someone will pay for it and the numbers work. Teams need
+            this before they test, so the pilot tests a paying offer, not just a good deed.
+        - activities: [dc-theory-of-change]
+          why: >-
+            Checks the other side of the concept: that its activities really lead to the change it claims.
+            It follows the money work so both the revenue and the impact logic are clear before testing.
+        - activities: [se-legal-requirements-research]
+          why: >-
+            Before anything is sold or tested with the public, teams find out what the rules allow where
+            they live, including for refugees. This decides how far a pilot can safely go.
+        - activities: [prototype-testing-with-users]
+          why: >-
+            The piloting phase, where the idea first meets real users. It needs everything before it: a
+            prioritised idea, a paying offer, a clear impact chain and known legal limits. The testing log
+            is the evidence base for the concept note.
+        - activities: [concept-note-and-refinement]
+          why: >-
+            Consolidates the objective. Teams take stock of what testing changed and write the concept
+            note and statement, including how the enterprise is ethical and how it is paid for. It is the
+            foundation for the pitch work in objective 3.
+        - activities: [se-course-reflection-and-evidence]
+          why: >-
+            Runs at the end of the course. Learners gather the canvas, costing and testing evidence as
+            products and explain each against the competency it shows.
     furtherDetails:
       concepts: []
       activities:
@@ -95,6 +324,73 @@ objectives:
       - Identify and engage potential supporters, partners, or investors.
       - Practise persuasive communication tailored to different audiences.
       - Reflect on feedback and adapt their approach to strengthen support.
+    activitySequence:
+      rationale: >-
+        The sequence moves from who to convince, to what to ask them for, to the evidence and documents
+        that back the ask, to the pitch itself. Learners first work out who could help and what their
+        project lacks, then make real contact early so the showcase audience is invited in good time. The
+        evidence and the business plan come before the pitch deck because a pitch is built from them.
+        Practice rounds come before the showcase so every pitch has met feedback and changed at least
+        once. The showcase and its follow-up close the objective, and the reflection looks back on it.
+      steps:
+        - activities: [se-mapping-the-local-ecosystem]
+          why: >-
+            Teams return to the ecosystem map they drew in objective 2 and add to it. The partners,
+            supporters and influencers on it become the people they might pitch to or work with.
+        - activities: [se-finding-a-mentor]
+          why: >-
+            From the map, each team chooses someone it can actually reach and asks for advice. It comes
+            early so the mentor can help with everything after it. The Changemaker unit plan runs it during
+            objective 1's research, which works just as well.
+        - activities: [dc-build-partnerships]
+          why: >-
+            Teams name what their project lacks and who could provide it. This turns names on the map into
+            the partners they will need to convince.
+        - activities: [dc-fundraising]
+          why: >-
+            The invest side of the same question: realistic sources of money and support, and a short
+            honest case for backing the project. Teams need to know what they are asking for before they
+            write to anyone.
+        - missing:
+            title: "Build the evidence and a simple business plan"
+            need: >-
+              An activity where teams gather what their pilot showed into a small evidence base (what they
+              measured, what changed, what surprised them) and write a simple business plan from their
+              concept note and costing. The bank has the tools Measuring impact simply and A simple
+              business plan, and the Changemaker unit plan runs the business plan as a session, but both
+              are typed as tools, so no activity on this page covers them. Without it, the second "supported
+              to" line (an evidence base for effectiveness) has no activity, and the pitch deck activity
+              asks learners to build from a business plan they never wrote.
+          why: >-
+            Supporters want proof and a plan. Teams need both before they make a real ask, and the pitch
+            deck is built from them.
+        - activities: [se-reaching-out-to-supporters]
+          why: >-
+            With an ask and some evidence, teams send one real message, hold a short meeting if someone
+            replies, and send the showcase invitations. It comes before the pitch work because invitations
+            need to go out at least two weeks ahead.
+        - activities: [dc-delivering-effective-presentations]
+          why: >-
+            Builds the general presenting skills first: structure for a known audience, clear visuals and
+            rehearsed delivery. The pitch deck that follows applies them to a pitch.
+        - activities: [pitch-deck-and-concept-brief]
+          why: >-
+            Teams dissect a real pitch, then pull their concept note, business plan and evidence into one
+            storyline and produce a pitch deck, a one-page brief and an elevator pitch, each with a clear
+            ask. The short brief and elevator pitch give versions for different audiences.
+        - activities: [simulated-pitch-and-feedback]
+          why: >-
+            Practice rounds with peers and mentors, changing something after every round. It needs a
+            finished draft deck, and it is where learners show they can adapt to feedback before the real
+            audience.
+        - activities: [final-showcase-pitch]
+          why: >-
+            Closes the objective. Teams pitch to the invited audience with a clear ask, and taking up
+            offers of support afterwards is the evidence that others will invest in or adopt the concept.
+        - activities: [se-course-reflection-and-evidence]
+          why: >-
+            Closes the course straight after the showcase. Learners write the reflection the pitch needs to
+            be evaluated, look at the feedback they got, and plan what they will do next with their idea.
     furtherDetails:
       concepts: []
       activities:
