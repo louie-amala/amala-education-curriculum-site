@@ -19,6 +19,46 @@ context: >-
   neighbourhood leave free vocational training courses early. In term 3 (Research Project), he
   investigated why rooftop water tanks in his building run out before the weekly supply day.
 evidence:
+  - source: observed
+    heading: Khaled's observation notes, terms 1 and 3
+    detail: >-
+      Khaled adds a dated note to each learner's page whenever he sees or hears something related to
+      investigating real-world issues. Before the end-of-year assessment he read back through Omar's
+      notes from both investigations.
+    log:
+      - when: "Term 1, week 2, plan"
+        note: >-
+          Interviews with friends who left the training course: "they will be honest with me".
+      - when: "Term 1, week 4, interview questions"
+        note: >-
+          Question 3: "Was it because of money?"
+      - when: "Term 1, week 6, findings"
+        note: >-
+          Transport allowance paid monthly, so trainees run out of money by week two. Suggests
+          weekly payment in advance.
+      - when: "Term 1, week 7, reflection"
+        note: >-
+          Named both weaknesses himself: friends only, and a leading question. "So of course they
+          said yes."
+      - when: "Term 3, week 1, plan"
+        note: >-
+          Section headed "From last time": test the questions first, and measure as well as ask.
+      - when: "Term 3, week 2, question test (sat in)"
+        note: >-
+          Crossed out "Do you use too much water?" after the first try. "It makes people defend
+          themselves."
+      - when: "Term 3, week 3, households"
+        note: >-
+          Six households across two buildings, different floors and sizes, not his closest
+          neighbours. Marked a stick for tank levels.
+      - when: "Term 3, week 5, readings"
+        note: >-
+          Spotted levels dropping overnight in four tanks. Went up to the roof and photographed the
+          float valves.
+      - when: "Term 3, week 8, showcase"
+        note: >-
+          Put both investigations side by side without prompting. Named what is still weak: six
+          households, one season.
   - source: work
     heading: "Term 1 report: vocational training dropouts"
     detail: >-

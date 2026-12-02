@@ -20,6 +20,39 @@ context: >-
   his leg in a crash there. His educator, Ruth, is building a picture of how he investigates
   real-world issues.
 evidence:
+  - source: observed
+    heading: Ruth's observation notes, weeks 1 to 4
+    detail: >-
+      Ruth adds a dated line to each learner's page whenever she sees or hears something related to
+      investigating real-world issues. She read back through Mugisha's page before deciding where he
+      is.
+    log:
+      - when: "Week 1, problem tree"
+        note: >-
+          Put "police corruption" at the root straight away. His group agreed without discussing it.
+      - when: "Week 2, community walk"
+        note: >-
+          At the boda stage, counted riders without helmets out loud as they passed: 9 of 11, then
+          stopped. A real first-hand count. Point him back to it.
+      - when: "Week 3, planning sheet"
+        note: >-
+          Question: "Why are bodas so dangerous?" Methods: "Ask people. Google." Why-this-way box
+          empty.
+      - when: "Week 3, after session"
+        note: >-
+          Asked if he could "just use what I know", because he lives next to the stage.
+      - when: "Week 4, check-in"
+        note: >-
+          Says he already knows the answer: "they don't follow the rules, the police don't care".
+          Could not name a statistic or where to find one.
+      - when: "Week 4, group discussion"
+        note: >-
+          Brought two quieter learners in by asking about their own streets. Group ended with a list
+          of problems, nothing to check.
+      - when: "Week 4, mentor note"
+        note: >-
+          Patrick says he wants to interview the stage chairman. Asked him: Patrick's idea, and he
+          is not sure what he would ask.
   - source: work
     heading: Inquiry planning sheet (week 3)
     detail: >-
@@ -75,5 +108,6 @@ judgement:
     other competencies, such as facilitating discussion. They are not evidence of an approach to
     investigating.
   nextStep: >-
-    Pick one thing you are not sure about at the stage, for example how many riders own a helmet. Write
-    down who could tell you and what you would ask them.
+    In week 2 you counted 9 of 11 riders without helmets. Start from that: pick one thing you are not
+    sure about at the stage, such as why riders go without helmets. Write down who could tell you, what
+    you would ask them, and what you could count or look up to check.

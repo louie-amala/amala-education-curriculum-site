@@ -19,6 +19,39 @@ context: >-
   small children, become sick and listless on the hottest afternoons. Her educator, Lina, is assessing
   how she investigates real-world issues at the end of the first half of the course, week 6.
 evidence:
+  - source: observed
+    heading: Lina's observation notes, weeks 1 to 6
+    detail: >-
+      Lina keeps a dated note for each learner, mostly from voice notes and the group chat, whenever
+      she sees or hears something related to investigating real-world issues. She read back through
+      Hiba's notes before the week 6 assessment.
+    log:
+      - when: "Week 1, voice note"
+        note: >-
+          Sent a photo of the clinic outreach worker's thermometer: "Can I borrow this?" Already
+          thinking about measuring.
+      - when: "Week 2, question drafts"
+        note: >-
+          Three versions, from "the heat in the camp" down to which caravans get hottest in the
+          afternoon.
+      - when: "Week 3, plan"
+        note: >-
+          Readings at 2pm in five caravans, six mothers, the clinic nurse, the camp shelter
+          guidance. A reason for each.
+      - when: "Week 4, voice note"
+        note: >-
+          Explained 2pm: when her brother is worst, and the same time each day makes the caravans
+          fair to compare. Readings and mothers are "measuring different things".
+      - when: "Week 4, group chat"
+        note: >-
+          A peer wrote that shade cloth "keeps the heat in". Hiba asked: "How do you know? I will
+          measure it."
+      - when: "Week 5, voice note"
+        note: >-
+          Eid, then her mother was ill. No free afternoons. Thermometer lent out to a peer.
+      - when: "Week 6, progress check"
+        note: >-
+          One reading, 39°C, inside her own caravan. No interviews or other caravans yet.
   - source: work
     heading: Investigation plan, submitted as photos of her notebook (week 3)
     detail: >-
