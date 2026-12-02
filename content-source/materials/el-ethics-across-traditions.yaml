@@ -65,6 +65,27 @@ educatorContent: |
     Haudenosaunee principle often cited as "seventh generation thinking" asks how a decision will
     affect people seven generations from now.
 
+  ## Traditions close to where Amala works
+
+  These describe how communities in Amala's settings, and the countries learners come from,
+  traditionally reach fair decisions. Ask learners whether they know them, and how they work today.
+
+  - **Utu** (East Africa). The Swahili word for humanity or humaneness, close in meaning to Ubuntu:
+    a person of utu treats others with dignity and generosity.
+  - **Xeer** (Somali communities). A customary system in which elders act as mediators and settle
+    disputes by agreement, drawing on custom and on Islamic law.
+  - **Jirga** (Afghanistan and Pashtun communities). An assembly that settles disputes and makes
+    decisions by consensus.
+  - **Sulh** (Arab and Muslim communities, including Jordan and Syria). Reconciliation: a process,
+    often led by respected elders, that repairs relationships after harm. The Qur'an says that
+    reconciliation is best.
+  - **Musyawarah** (Malaysia and Indonesia). Deliberation until a group reaches agreement together,
+    rather than a vote that leaves a losing side.
+
+  Every one of these has strengths and limits. Several have traditionally left out women and young
+  people from the deciding group. That is worth discussing openly: learners can draw on a tradition
+  and still ask who it includes.
+
   ## What to draw out
 
   The traditions agree on more than learners expect: care for others, honesty, justice, humility,
@@ -93,11 +114,17 @@ learnerContent: |
   | Hindu ethics | Do your *dharma*, your right duty, without seeking personal gain. |
   | Christian ethics | Whoever wants to be great must be the servant of all. |
   | Indigenous traditions | Think about how a decision affects people seven generations from now. |
+  | Utu (East Africa) | Treat every person with dignity and generosity, because we share one humanity. |
+  | Xeer (Somali communities) | Elders help people settle disputes by agreement. |
+  | Jirga (Afghanistan) | A gathering decides together, by consensus. |
+  | Sulh (Arab and Muslim communities) | Repair relationships after harm; reconciliation is best. |
+  | Musyawarah (Malaysia) | Talk until the group agrees, so nobody is left on a losing side. |
 
   **Think about it**
   - What does your family, faith or community teach about what a good leader does?
   - Which idea in the table is closest to what you were taught? Which is new to you?
   - Is there an idea here you would like to add to your own principles?
+  - Who does your community's way of deciding include? Who does it leave out?
 agencyContribution:
   indicators: [power-over-wellbeing-and-self-direction, contribution-to-community]
   how: >-
@@ -128,7 +155,7 @@ objectiveRoles:
     how: >-
       Supplies the "examples of moral principles from different cultures, philosophies and leaders"
       the objective asks learners to explore, which the source planners did not provide.
-relatedSlugs: [el-ethical-decision-making, el-personal-leadership-philosophy, el-values-elimination]
+relatedSlugs: [el-ethical-decision-making, el-personal-leadership-philosophy, el-values-elimination, el-examples-by-context, el-case-abdul-sattar-edhi, el-case-hawa-abdi]
 links:
   - label: "Ubuntu philosophy (Wikipedia)"
     url: https://en.wikipedia.org/wiki/Ubuntu_philosophy
@@ -142,7 +169,8 @@ provenanceNote: >-
   Written by Amala in December 2026 to fill a gap: the course objective calls for moral principles
   from different cultures, and neither the 2019 nor the 2025 planner supplies any beyond Western
   philosophy and business writing. The summaries describe public traditions in Amala's words. The
-  Confucius line is a common English rendering of Analects 15.24.
+  Confucius line is a common English rendering of Analects 15.24. The section on traditions close to Amala's settings (utu, xeer,
+  jirga, sulh, musyawarah) was added in December 2026 to cover the contexts Amala works in.
 rights:
   status: amala-own
   basis: "Written by Amala. The traditions described are public; the summaries are Amala's own words."

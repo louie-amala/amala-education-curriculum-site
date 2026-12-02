@@ -1,0 +1,125 @@
+id: el-case-sakena-yacoobi
+slug: el-case-sakena-yacoobi
+access: public
+type: case-study
+title: "Case study: Sakena Yacoobi and learning that communities protected (Afghanistan)"
+summary: >-
+  How an Afghan educator trained women teachers and, when girls' schools were closed in the 1990s,
+  supported home schools that communities themselves hosted and protected.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of Sakena Yacoobi and the Afghan Institute of Learning."
+  - "Discuss why community trust and ownership mattered to the schools."
+  - "Weigh the risks she, the teachers and the families faced, and who decided to take them."
+  - "Consider what ethical leadership means when the people you serve carry the risk."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Sensitivity: for learners in Afghanistan today, or Afghan learners in Pakistan, Malaysia or elsewhere, this is not history. Girls' secondary education has been banned again since 2021. Do not present the story as a suggestion to run secret schools, and do not ask learners whether they or their families are doing so. Keep the discussion on the principles: community ownership, and who decides to take a risk. If you teach in Afghanistan, check with your organisation before using this case at all."
+facilitationNotes: >-
+  The ethical heart of this case is consent and ownership. The home schools worked because
+  families and communities asked for them, hosted them and protected them; the risk was theirs,
+  and so was the decision. A leader who puts others at risk without their informed choice is not
+  acting ethically, however good the cause. That is the question to protect in discussion, and it
+  matters more than admiration for courage.
+educatorContent: |
+  ## Where it fits
+
+  Use with [From doing for to doing with](/materials/el-community-engagement-spectrum),
+  [Moral courage](/materials/el-moral-courage) or
+  [An ethical action plan](/materials/el-ethical-action-plan) (its risk row). It is closest to Afghan
+  learners anywhere. Read the sensitivity note before using it with anyone currently in Afghanistan.
+
+  ## The facts this story rests on
+
+  Checked against public biographical sources in December 2026: Yacoobi, born in Herat, studied in the
+  United States and returned to the region in 1990, working with Afghan refugees in Pakistan and
+  writing Dari-language teacher training guides; in 1995 she founded the Afghan Institute of
+  Learning to train women teachers and support children's education and health; after the Taliban
+  closed girls' schools in the 1990s, the institute supported 80 underground home schools for about
+  3,000 girls; after 2001 it opened learning centres for women; she received the WISE Prize for
+  Education in 2015.
+learnerContent: |
+  **Sakena Yacoobi and learning that communities protected**
+
+  Sakena Yacoobi grew up in Herat and studied abroad. In 1990 she came back to the region and began
+  working with Afghan refugees in Pakistan, training women to become teachers and writing training
+  guides in Dari. In 1995 she started the Afghan Institute of Learning.
+
+  In the 1990s, girls' schools in Afghanistan were closed. Many girls could no longer learn. The
+  institute supported around 80 small schools in homes, where about 3,000 girls kept learning. These
+  schools did not work because one leader was brave. They worked because families and communities
+  asked for them, opened their homes, chose teachers they trusted, and kept them safe. The risk
+  belonged to everyone involved, and so did the decision to take it.
+
+  After 2001, the institute opened learning centres for women, and later clinics and legal advice.
+  Yacoobi has said that education is what lets people make their own choices.
+
+  **Talk about it**
+  1. Why did the schools depend on the trust of families and communities?
+  2. Who carried the risk? Who should decide whether a risk is worth taking?
+  3. When is it wrong for a leader to ask others to take a risk for a cause?
+  4. Think of a project you might lead. Who would carry its risks, and how would you make sure they
+     chose freely?
+agencyContribution:
+  indicators: [contribution-to-community, control-of-future-pathways]
+  how: >-
+    Learners consider how communities can protect learning, and what it means to lead fairly when
+    others carry the risk.
+principlesForegrounded: [responsible-action, builds-on-identities]
+principleAlignment:
+  - principle: responsible-action
+    how: >-
+      The questions put consent and the distribution of risk at the centre, so learners see that a
+      good cause does not justify putting others in danger without their choice.
+  - principle: builds-on-identities
+    how: >-
+      An Afghan woman educator gives Afghan learners a model from their own history of protecting
+      learning.
+competencyCodes: [FLC1, ALC2]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      Learners decide when it is right to ask others to take a risk, which tests their moral
+      principles at a hard point.
+  - code: ALC2
+    how: >-
+      The schools depended on communities deciding together to host them; learners see why such
+      decisions must be shared.
+objectiveIds: [ethical-leadership--o1, ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o1
+    how: >-
+      Tests learners' principles against a real case where good intentions and risk to others collide.
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      A real example of a project carried out with communities, where shared ownership and consent
+      made it possible.
+relatedSlugs: [el-community-engagement-spectrum, el-moral-courage, el-ethical-action-plan, el-examples-by-context]
+links:
+  - label: "Sakena Yacoobi (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Sakena_Yacoobi
+    note: "Background for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public biographical sources on Sakena Yacoobi, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to give the Ethical Leadership course examples for Afghan
+  learners, with the safety framing required by MATERIALS_STANDARD §7.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."

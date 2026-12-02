@@ -1,0 +1,126 @@
+id: el-case-cynthia-maung
+slug: el-case-cynthia-maung
+access: public
+type: case-study
+title: "Case study: Dr Cynthia Maung and the clinic on the border (Myanmar and Thailand)"
+summary: >-
+  How a Karen doctor who fled Myanmar in 1988 started a makeshift clinic in Mae Sot, Thailand, and
+  built it into a hospital, school and training centre run for and by her community.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of Dr Cynthia Maung and the Mae Tao Clinic."
+  - "Discuss how she built the capacity of her own community rather than only treating it."
+  - "Connect her care for people with no papers to the ethics of care."
+  - "Plan how you could build skills in others in your own project."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Sensitivity: learners from Myanmar (Karen, Karenni, Chin, Rohingya and others), in Thailand, Malaysia, Cox's Bazar or elsewhere, may have fled themselves. The story mentions 1988 but stays on the clinic. Do not ask learners to compare their own flight. For Rohingya learners, keep the focus on the clinic, and avoid discussion of which groups were persecuted by whom."
+facilitationNotes: >-
+  The point to protect is that Maung did not stay the only expert. The clinic trains health
+  workers from the communities it serves and runs a school, so the skills stay with the community.
+  That is ethical leadership as building leaders, and it connects directly to the delegation
+  material. Keep politics out: this is a story about care and capacity.
+educatorContent: |
+  ## Where it fits
+
+  Use with [Delegating and building leaders](/materials/el-delegating-and-building-leaders),
+  [Empathy and perspective-taking](/materials/el-empathy-and-perspective-taking) or the care lens in
+  [Making an ethical decision](/materials/el-ethical-decision-making). It is closest to learners in
+  Thailand, and to learners from Myanmar in Malaysia and Cox's Bazar.
+
+  ## The facts this story rests on
+
+  Checked against public biographical sources in December 2026: Maung, a Karen doctor born in
+  Rangoon in 1959, fled to Thailand in 1988 during the military crackdown on the pro-democracy
+  movement; she set up a makeshift clinic in Mae Sot to treat injured refugees, which treated about
+  2,000 people that year; the Mae Tao Clinic has since provided free healthcare to displaced people and
+  migrant workers from Myanmar, trains health workers, and runs a school (the Children's Development
+  Center); she received the Ramon Magsaysay Award for community leadership in 2002.
+learnerContent: |
+  **Dr Cynthia Maung and the clinic on the border**
+
+  Cynthia Maung is a Karen doctor from Myanmar. In 1988, after soldiers crushed protests across the
+  country, she was among many people who crossed the border into Thailand. In the town of Mae Sot she
+  set up a makeshift clinic to treat people who had been injured. In that first year it treated about
+  2,000 people.
+
+  She could have treated patients and nothing more. Instead, the clinic grew into something the
+  community could run. It gives free healthcare to people from Myanmar, many of them migrant workers
+  with few other places to go. It trains health workers from the same
+  communities, so that people can care for each other in places no doctor reaches. It runs a school
+  for children who would otherwise have none.
+
+  In 2002 Dr Cynthia received a major Asian award for community leadership. The clinic is still
+  known by many simply as "Dr Cynthia's clinic".
+
+  **Talk about it**
+  1. Who did the clinic serve? Why might those people have had nowhere else to go?
+  2. Why do you think the clinic trains health workers instead of only hiring doctors?
+  3. Which ethical lens does her work show most clearly: consequences, duties, character, care or fairness?
+  4. In your own project, what skills could you pass on so the work continues without you?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see a displaced community build its own health and education services, and plan how
+    they could build skills in theirs.
+principlesForegrounded: [builds-on-identities, lifeworthy-competencies]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      A Karen woman leader from Myanmar, working on the Thai border, gives learners from Myanmar and
+      in Thailand a model from their own region.
+  - principle: lifeworthy-competencies
+    how: >-
+      The story centres on training people from the community, the same skill learners plan to use in
+      their own projects.
+competencyCodes: [ALC1, FLC2]
+competencyDevelopment:
+  - code: ALC1
+    how: >-
+      The clinic's training of community health workers is a clear example of empowering others to
+      lead, which learners apply to their own project.
+  - code: FLC2
+    how: >-
+      Serving people without papers, whom others turn away, is care that creates belonging.
+objectiveIds: [ethical-leadership--o2, ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      A real example of a community project advanced through ethical practice: free care, open to
+      everyone, run by the community.
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Shows a leader who equipped others to care and lead, which is the heart of positively
+      influencing others.
+relatedSlugs: [el-delegating-and-building-leaders, el-empathy-and-perspective-taking, el-ethical-decision-making, el-examples-by-context]
+links:
+  - label: "Cynthia Maung (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Cynthia_Maung
+    note: "Background for educators. Checked live on 2 December 2026."
+  - label: "Mae Tao Clinic (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Mae_Tao_Clinic
+    note: "Background for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public biographical sources on Cynthia Maung and the Mae Tao Clinic, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to give the Ethical Leadership course examples from Thailand
+  and Myanmar.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."

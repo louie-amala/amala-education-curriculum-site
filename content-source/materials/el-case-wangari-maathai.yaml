@@ -1,0 +1,137 @@
+id: el-case-wangari-maathai
+slug: el-case-wangari-maathai
+access: public
+type: case-study
+title: "Case study: Wangari Maathai and the women who planted trees (Kenya)"
+summary: >-
+  How a Kenyan scientist built a movement by paying rural women to grow trees, then stood against
+  a government plan to build on a Nairobi park, and what it cost her.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of Wangari Maathai and the Green Belt Movement."
+  - "Decide where her work sat on the spectrum from doing for to doing with."
+  - "Discuss what her moral courage cost her, and how she protected the movement."
+  - "Compare her situation with your own, including the risks you would face."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Sensitivity: the story includes police violence against protesters. Learners who are refugees in Kenya, or elsewhere, may face far greater risk than a citizen in speaking out; the last question asks them to think about that honestly. Never suggest they should take the same risks."
+facilitationNotes: >-
+  Use this case to show two things together: leading with a community (the women grew the trees
+  and were paid for them) and moral courage under pressure. The point to protect in discussion is
+  that Maathai chose her methods - letters, the courts, the media, international partners - and
+  that her position as a well-known Kenyan citizen shaped what she could risk. Learners with less
+  protection should choose differently, and that is not a lesser choice.
+educatorContent: |
+  ## Where it fits
+
+  Use with [From doing for to doing with](/materials/el-community-engagement-spectrum),
+  [Moral courage](/materials/el-moral-courage) or
+  [Leading without authority](/materials/el-leading-without-authority). It is especially close to
+  learners in Nairobi, Kakuma and anywhere in East Africa, and to anyone working on the environment,
+  such as the Cox's Bazar Research Project's greening challenge.
+
+  ## The facts this story rests on
+
+  Checked against public biographical sources in December 2026: Maathai founded the Green Belt
+  Movement in 1977 after rural women raised concerns about the environment; women grew seedlings from
+  native seeds and were paid a small amount for each one planted; in 1989 she opposed a planned
+  60-storey tower in Nairobi's Uhuru Park, was publicly mocked by politicians, and foreign investors
+  withdrew in January 1990; in 1992 she and other hunger strikers were knocked unconscious when police
+  cleared their protest; in 2004 she became the first African woman to win the Nobel Peace Prize. She
+  died in 2011.
+learnerContent: |
+  **Wangari Maathai and the women who planted trees**
+
+  Wangari Maathai was a Kenyan scientist, the first woman in Nairobi to hold several senior posts at
+  the university. In the 1970s, rural women told her their problems: firewood was running out,
+  streams were drying up, and there was less food. Maathai saw that all of these came back to the
+  loss of trees.
+
+  In 1977 she started what became the Green Belt Movement. She did not plant the trees for the women.
+  She asked women to collect seeds of local trees, grow seedlings near their homes, and plant them,
+  and the movement paid them a small amount for every seedling that grew. Over the years, women
+  across Kenya planted trees, and the idea spread to other African countries.
+
+  In 1989 Maathai heard that the government planned a 60-storey tower in Uhuru Park, one of Nairobi's
+  few green public spaces. She wrote letters to newspapers, ministers and the investors, and went to
+  court. Politicians called her "a crazy woman" in Parliament. The government forced the movement out
+  of its office. But the letters and the news coverage worked: in January 1990 the investors pulled
+  out and the tower was never built.
+
+  It did not end there. In 1992, during a peaceful hunger strike for the release of political
+  prisoners, police beat Maathai unconscious. She kept going. In 2004 she became the first African
+  woman to win the Nobel Peace Prize.
+
+  **Talk about it**
+  1. Did Maathai do things for the women, or with them? What is the difference?
+  2. What did her courage cost her? What did she do to protect the movement?
+  3. She chose letters, courts and the media rather than violence. Why might that have worked?
+  4. Your situation may be very different from a famous Kenyan citizen's. What risks would you face
+     in speaking out, and what safer ways could you use to act on your principles?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see a community take control of its own environment, and think realistically about how
+    they could act on a problem in theirs.
+principlesForegrounded: [builds-on-identities, safe-spaces]
+principleAlignment:
+  - principle: builds-on-identities
+    how: >-
+      An African leader, working with rural women, gives learners in East Africa a model close to home
+      rather than a distant one.
+  - principle: safe-spaces
+    how: >-
+      The last question asks learners to weigh their own risks honestly, and the material says plainly
+      that they should not copy risks they cannot afford.
+competencyCodes: [FLC1, ALC4]
+competencyDevelopment:
+  - code: FLC1
+    how: >-
+      Learners analyse how Maathai acted on her principles under pressure, and what made her actions
+      ethical as well as brave.
+  - code: ALC4
+    how: >-
+      The movement grew because women were inspired and paid to take part; learners discuss what
+      motivated so many people to act.
+objectiveIds: [ethical-leadership--o2, ethical-leadership--o3]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      A real example of advancing a community project with ethical practice: the movement worked with
+      women rather than for them.
+  - objectiveId: ethical-leadership--o3
+    how: >-
+      Shows a leader who influenced thousands of others to act, and the soft-power methods she used.
+relatedSlugs: [el-community-engagement-spectrum, el-moral-courage, el-leading-without-authority, el-examples-by-context]
+links:
+  - label: "Wangari Maathai (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Wangar%C4%A9_Maathai
+    note: "Background for educators. Checked live on 2 December 2026."
+  - label: "The Green Belt Movement"
+    url: https://www.greenbeltmovement.org/
+    note: "The movement's own site. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public biographical sources on Wangari Maathai, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to give the Ethical Leadership course examples from the
+  contexts Amala works in. The 2025 planner's case studies were mostly Western or global
+  celebrities.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."

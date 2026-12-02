@@ -1,0 +1,126 @@
+id: el-case-fazle-hasan-abed
+slug: el-case-fazle-hasan-abed
+access: public
+type: case-study
+title: "Case study: Fazle Hasan Abed and BRAC, learning from what does not work (Bangladesh)"
+summary: >-
+  How a Bangladeshi executive sold his flat to fund relief for returning refugees in 1972, then
+  changed course when relief alone was not enough, and built BRAC by checking what actually
+  worked.
+facilitationContext: [group, one-to-one-mentoring, independent]
+primaryContext: group
+deliveryAdaptations:
+  - context: group
+    how: >-
+      As designed. Read the story aloud (about 4 minutes) or hand out the learner page, then take the
+      questions in small groups and compare in the whole room.
+  - context: one-to-one-mentoring
+    how: >-
+      Works well. Read it together and spend most of the time on the last question, which connects the
+      story to the learner's own leadership.
+  - context: independent
+    how: >-
+      A learner can read the story and write answers alone. What is lost is hearing others disagree, so
+      ask them to share their answer to the last question with one person.
+duration: 30-45 min facilitated
+grouping: Whole group for the reading, then small groups, then whole group
+whatLearnersDo:
+  - "Hear the story of Fazle Hasan Abed and the start of BRAC."
+  - "Discuss why he moved from handing out relief to long-term work with villages."
+  - "Consider why BRAC set up its own unit to check whether its work was working."
+  - "Plan how you will check whether your own project is helping."
+materialsAndPreparation:
+  - "The story and questions in the learner content, printed or read aloud."
+  - "Sensitivity: this is a good case for Cox's Bazar, where BRAC is widely known. Present it as a story about learning and listening, and keep Bangladeshi politics out of the discussion."
+facilitationNotes: >-
+  The point to protect is that changing course is ethical, not a failure. Abed started with
+  relief, saw it did not change people's lives, and moved to longer-term work with villages; BRAC
+  built a research and evaluation unit to tell it what was working. That is the monitoring part of
+  an ethical action plan, done at scale. Learners can do the same thing on a small scale with
+  their weekly reflection.
+educatorContent: |
+  ## Where it fits
+
+  Use with [An ethical action plan](/materials/el-ethical-action-plan),
+  [The weekly leadership reflection](/materials/el-weekly-leadership-reflection) or
+  [When leaders get it wrong](/materials/el-leaders-and-mistakes). It is closest to learners in
+  Bangladesh, including the host community and Rohingya learners in Cox's Bazar.
+
+  ## The facts this story rests on
+
+  Checked against public biographical sources in December 2026: Abed (1936-2019) was working for Shell
+  when the 1970 cyclone killed some 300,000 people, and with friends set up a relief organisation;
+  after the 1971 war he sold his flat in London and used the money to start BRAC in 1972, to help
+  refugees returning from India; until the mid-1970s BRAC moved from relief to wider village
+  development; it set up a Research and Evaluation Division to evaluate its activities and decide its
+  direction; in 1977 it created Village Organisations for landless people, small farmers and women;
+  in 1985 it started non-formal primary schools, one-room schools with one teacher, for children left
+  out of the formal system. BRAC became one of the largest development organisations in the world.
+learnerContent: |
+  **Fazle Hasan Abed and BRAC**
+
+  In 1970 Fazle Hasan Abed had a comfortable job with an oil company. Then a cyclone killed around
+  300,000 people on the coast of what is now Bangladesh. He said that after that, the comforts of his
+  life no longer mattered to him. With friends, he started helping the survivors.
+
+  After the war of 1971, refugees who had fled to India came home to find little left. Abed sold his
+  flat in London and used the money to start BRAC in 1972, giving relief to returning families.
+
+  He soon saw that relief was not enough: when the food ran out, people were no poorer or richer than
+  before. So BRAC changed course, working with villages over the long term on farming, health,
+  literacy and skills, and setting up groups run by landless people and women themselves. It also set
+  up its own team to research and check its work, so it would know what was really helping and stop
+  what was not. In 1985 it opened small one-room schools for children the government schools had left
+  out. BRAC grew into one of the largest organisations of its kind in the world.
+
+  **Talk about it**
+  1. Why did Abed decide that relief alone was not enough?
+  2. Was changing course a failure or a strength? Why?
+  3. Why would an organisation pay people to check whether its own work is working?
+  4. How will you find out whether your project is really helping, and what will you do if it is not?
+agencyContribution:
+  indicators: [contribution-to-community]
+  how: >-
+    Learners see how checking honestly what works lets a project serve its community better, and
+    plan to do the same.
+principlesForegrounded: [feedback-and-data, builds-on-identities]
+principleAlignment:
+  - principle: feedback-and-data
+    how: >-
+      BRAC's research and evaluation unit is a clear example of using evidence to change direction,
+      which learners apply to their own project.
+  - principle: builds-on-identities
+    how: >-
+      A Bangladeshi leader and organisation, widely known in Cox's Bazar, gives learners there a local
+      model.
+competencyCodes: [FSL1, FSL2]
+competencyDevelopment:
+  - code: FSL1
+    how: >-
+      Learners see an organisation reflecting honestly on what was not working, and plan how they will
+      reflect on their own project.
+  - code: FSL2
+    how: >-
+      The case shows a goal pursued over decades, with the plan changed as evidence came in.
+objectiveIds: [ethical-leadership--o2]
+objectiveRoles:
+  - objectiveId: ethical-leadership--o2
+    how: >-
+      Shows monitoring and reflecting on a project's outcomes, and changing course, which is the last
+      part of the objective.
+relatedSlugs: [el-ethical-action-plan, el-weekly-leadership-reflection, el-leaders-and-mistakes, el-examples-by-context]
+links:
+  - label: "Fazle Hasan Abed (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Fazle_Hasan_Abed
+    note: "Background for educators. Checked live on 2 December 2026."
+  - label: "BRAC (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/BRAC_(organisation)
+    note: "Background for educators. Checked live on 2 December 2026."
+sourceRefs:
+  - "Public sources on Fazle Hasan Abed and BRAC, checked December 2026"
+provenanceNote: >-
+  Written by Amala in December 2026 to give the Ethical Leadership course examples from
+  Bangladesh.
+rights:
+  status: amala-own
+  basis: "Written by Amala in December 2026 from public biographical sources. Facts about a real person are retold in Amala's own words; no third-party text is reproduced."
