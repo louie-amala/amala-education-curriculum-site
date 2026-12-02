@@ -1,0 +1,496 @@
+# Course Design and Facilitation Guide for Ethical Leadership.
+# HOURS-BASED: 60 facilitated + 40 independent. The 10 weeks x (6h + 4h) shape is one example schedule,
+# in deliveryApproach. The sequence follows each objective's activitySequence in
+# content-source/courses/ethical-leadership.yaml, interleaved so the project starts early (by about hour
+# 20) and runs in independent time while learners study influence. Evidence base and gap analysis:
+# docs/ethical-leadership-further-materials.md.
+id: ethical-leadership-guide
+slug: ethical-leadership-guide
+access: public
+title: "Ethical Leadership: Course Design and Facilitation Guide"
+programmeSlug: gsd
+componentTitle: Ethical Leadership
+courseSlug: ethical-leadership
+summary: >-
+  Everything an educator needs to plan and run Ethical Leadership: a briefing on the ideas behind the
+  course and what the evidence says about teaching them, then a suggested 100-hour sequence (60 hours
+  with a facilitator, 40 hours of independent work) in which learners write and test their own moral
+  principles, lead a real project in line with them, and help other people act more ethically. Every
+  block links to the material that runs it.
+totalFacilitatedHours: 60
+totalIndependentHours: 40
+briefing: |-
+  ## What this course is for
+
+  Ethical Leadership helps learners act with integrity and help others do the same. It has three
+  objectives, and learners work on all three at once:
+
+  1. **Write and test their own moral principles**, drawn from their values, their traditions and
+     other people's lives, and tested against hard cases.
+  2. **Lead a real personal or community project** in line with those principles, and watch how
+     acting on them shapes what happens.
+  3. **Help other people act more ethically**, by understanding why good people go wrong and by
+     using influence, trust, coaching and example.
+
+  The course is built around one question learners keep asking themselves: *to what extent did I lead
+  people, a group or a project ethically this week?* They answer it every week in a short log, and the
+  answers become the evidence for their final reflection.
+
+  ## Ideas you need before you teach it
+
+  You do not need to be an expert in philosophy. You need to be comfortable with these ideas, each of
+  which has a material or glossary entry you can read first.
+
+  **Ethics, dilemmas and temptations.** Most hard choices learners face are not right against wrong
+  (a temptation, where you know what is right) but right against right (a dilemma, where both sides
+  protect something good: honesty and loyalty, fairness and family). Naming which one it is changes
+  the conversation. See [Making an ethical decision](/materials/el-ethical-decision-making) and
+  [Family favour cards](/materials/el-family-favour-cards).
+
+  **Five lenses, one decision.** People and traditions judge actions by their consequences, by duties
+  and rights, by character, by care for relationships, and by fairness. No lens is always right; a
+  real dilemma is one where they disagree, and the leader has to choose and explain. Every tradition
+  asks these questions in its own words; see
+  [Ethics across traditions](/materials/el-ethics-across-traditions).
+
+  **Doing right and helping others do right.** The best-studied account of ethical leadership (Brown
+  and Treviño) has two halves. An ethical leader is a *moral person*, who acts with integrity, and a
+  *moral manager*, who makes ethics visible, talks about it, and rewards it in others. Learners usually
+  arrive thinking only about the first half. The third objective is the second half.
+
+  **Why good people go wrong.** People rarely decide to be bad. They are pushed by pressure to fit in,
+  by authority, by rewards, by small steps that grow, and by excuses that let them feel it is fine.
+  Psychologists call the excuses *moral disengagement* (Bandura). Naming these forces lets learners
+  catch them in themselves and answer them in others. See
+  [Why good people go along](/materials/el-why-good-people-go-along),
+  [The excuse detector](/materials/el-excuse-detector) and [The staircase](/materials/el-the-staircase).
+  Two things not to teach as fact: the Stanford Prison Experiment (the guards were coached) and "remind
+  people of morals and they cheat less" (it did not replicate). Obedience research stands in a revised
+  form: people obey authorities they identify with and whose cause they believe in, not blindly.
+
+  **Moral courage, safely.** Courage means acting on a principle when it costs something. In the places
+  Amala works, speaking out can bring real harm, so the course teaches safe ways to act: speaking
+  privately, finding allies, asking someone with more power to help. A learner who stays silent to stay
+  safe is never to be judged. See [Moral courage](/materials/el-moral-courage).
+
+  **Influence without authority.** Most learners have no formal power. They lead through trust,
+  shared purpose and example. See
+  [Leading without authority](/materials/el-leading-without-authority) and
+  [Cultivating trust](/materials/el-cultivating-trust).
+
+  **An ethical project is ethical in its details.** A good goal is not enough. Who is involved and
+  consulted, who benefits, how money is handled, how people can complain, and how the vulnerable are
+  protected decide whether a project helps or harms. The course gives learners a check for each:
+  [From doing for to doing with](/materials/el-community-engagement-spectrum),
+  [Does my project divide or connect?](/materials/el-divide-or-connect),
+  [Money in the open](/materials/el-money-in-the-open),
+  [Feedback and complaints](/materials/el-feedback-and-complaints) and
+  [Keeping people safe](/materials/el-keeping-people-safe).
+
+  ## What the evidence says about teaching it
+
+  - **Discussion is the right approach.** The largest synthesis to date (92 trials, nearly 13,000
+    students in 20 countries, published in 2026) found that ethics teaching built on discussion
+    improved how learners notice, reason about and care about ethical issues. Lectures and reading on
+    their own did not.
+  - **Better reasoning does not guarantee better behaviour.** The same research could not show that
+    reasoning gains turn into action. So this course does two more things: it makes learners
+    **rehearse** what they will say and do (see [Reasons and responses](/materials/el-reasons-and-responses)),
+    and it keeps a **real project** at the centre, where principles meet practice.
+  - **Learners learn ethics from leaders they watch.** Ethical leadership spreads mainly by example.
+    How you run the room - fairness in who speaks, honesty about your own mistakes, keeping your
+    promises - teaches more than any slide.
+
+  ## How to run it
+
+  - **Discussion first, every session.** Use the same rhythm for every dilemma or case: think alone,
+    talk in pairs, discuss in a small group, each person gives a reason, then the group responds. It
+    builds a habit, and quieter learners always get a turn. See
+    [Think, pair, share](/materials/cf-think-pair-share).
+  - **Rehearse, do not only discuss.** When learners decide what is right, ask them to say aloud what
+    they would actually say or do, and practise it with someone pushing back.
+  - **Start the project early and keep it going.** Learners choose and plan their project in Part 2,
+    by about hour 20, and carry it out in their independent hours from then on. Come back to it in
+    every part: "how does this change what you will do in your project?"
+  - **Use their world.** Use the local cases, dilemmas and traditions for your context; see
+    [Examples by context](/materials/el-examples-by-context). Better still, use dilemmas and leaders
+    learners bring themselves.
+  - **Model it.** Admit your own mistakes, explain your decisions, share the reasons for rules, and ask
+    for feedback on your facilitation. Learners are watching for whether you do what the course says.
+
+  ## Keeping it safe
+
+  - **Know your safeguarding policy and focal person before the course starts.** Several activities
+    can lead to disclosures, and learner projects may involve children. Every project completes
+    [Keeping people safe](/materials/el-keeping-people-safe) before it starts.
+  - **Nobody plays their own life.** Cases and dilemmas are invented or placed away from what learners
+    fled. Read every case's sensitivity note before using it; some, such as the Mohib Ullah case in
+    Cox's Bazar, need your partner organisation's agreement first.
+  - **No one has to disclose.** Reflections on mistakes and values stay private unless a learner
+    chooses to share. Learners describe situations, never name real people.
+  - **Speaking up has real risks.** Never set a task that asks a learner to challenge someone who could
+    harm them. Offer a safe option in every courage, advocacy or influence activity.
+deliveryApproach: |-
+  **Build your own schedule from the hours.** The blocks below are in teaching order. Fit them into the
+  weeks you have. Three shapes that work:
+
+  - **10 weeks** (how the course has been run): 6 hours with a facilitator and 4 hours of independent work each week. Roughly: weeks 1-3 for Part 1, week 4 for Part 2, weeks 5-6 for Part 3, weeks 7-9 for Part 4, week 10 for Part 5. The project runs in independent time from week 4 to week 9.
+  - **15 weeks**: 4 hours with a facilitator and about 3 hours independent each week. Suits learners who are working, studying or caring for family.
+  - **Alongside another course**: if learners are also doing Social Entrepreneurship, a Personal Interest Project or the Research Project, their project here can be the same one, seen through an ethical lens.
+
+  Whatever the shape, keep these four things:
+
+  - **The project starts by about hour 20.** Learners need several weeks of real leadership to reflect on. Do not move the project planning later to fit in more content.
+  - **The weekly log runs from week 1.** It takes 10-15 minutes a week and is the raw evidence for the final reflection.
+  - **Influence comes after understanding.** Learners study why people go wrong (Part 3) before they plan how to influence them (Part 4).
+  - **Rehearsal before the real attempt.** The peer workshop or campaign in Part 4 comes straight after the rehearsal activities.
+
+  **Who leads shifts across the course.** In Part 1 you lead and model the discussion rhythm. In Parts 2 and 3 the work is shared: you teach each tool and learners apply it to their own project and lives. In Parts 4 and 5 learners lead: they run a real workshop or campaign with peers, and you coach.
+
+  **Where you are running it.** Use the local cases, dilemma cards and traditions for your setting, listed in [Examples by context](/materials/el-examples-by-context). Connectivity is not needed: every material runs with paper and voices, and videos are optional.
+assessmentNote: |-
+  The course has one significant product: the **final reflection, Ethical Leadership in Action**, written, recorded or creative, in which learners show how their principles guided real actions and how they have grown. Educators judge it against the proficiency scales for **Ethical actions (FLC1)** and **Self-reflection (FSL1)**, using the reflection together with the evidence gathered across the course: the two dated drafts of the personal leadership philosophy, the weekly leadership log, the ethical action plan and project checks, and the peer workshop or campaign record. The project and the peer workshop also give evidence for the other competencies the objectives name, such as Set and pursue goals (FSL2), Fostering connection and belonging (FLC2), Influential communication (FLC3) and Empowering others to lead (ALC1).
+phases:
+  - title: "Part 1: Who I am as an ethical leader"
+    objectiveId: ethical-leadership--o1
+    lead: facilitator-led
+    summary: >-
+      Learners find their values, see how other people and traditions turn values into principles, draft
+      their own, and test them against dilemmas, slides, costs and mistakes.
+    blocks:
+      - title: "Welcome: what this course is, group agreements, and the weekly log"
+        kind: orientation
+        facilitatedHours: 1.5
+        independentHours: 0.5
+        description: >-
+          Introduce the three objectives and the course question (to what extent did I lead ethically
+          this week?). Agree group norms together, including that nobody has to share anything personal
+          and that we describe situations, not name people. Introduce the weekly leadership log and
+          explain that it becomes evidence. Use [Co-create the norms](/materials/cf-co-create-norms) and
+          [The weekly leadership reflection](/materials/el-weekly-leadership-reflection).
+        independentTask: Write the first weekly log entry about one moment of leading this week.
+      - title: Values elimination
+        kind: activity
+        materialSlug: el-values-elimination
+        facilitatedHours: 1.25
+        independentHours: 0.5
+        independentTask: Ask one family member which values they hope you will keep, and note how their answer compares with your three.
+      - title: Principles in other people's lives
+        kind: activity
+        materialSlug: el-principles-in-other-lives
+        facilitatedHours: 1.5
+        independentHours: 1
+        independentTask: >-
+          Read Ethics across traditions, then ask an elder or faith leader what their tradition says a
+          good leader does. Note one idea you want in your own principles.
+      - title: Leaders from our regions (case studies)
+        kind: activity
+        facilitatedHours: 1.5
+        independentHours: 1
+        description: >-
+          Choose two real-leader case studies for your context from
+          [Examples by context](/materials/el-examples-by-context). Read each aloud and run its questions
+          with the discussion rhythm, focusing on the principles each leader acted on. Good pairs for a
+          first session: [Hawa Abdi](/materials/el-case-hawa-abdi) and
+          [Abdul Sattar Edhi](/materials/el-case-abdul-sattar-edhi).
+        independentTask: Find out about a leader from your own community whose principles you admire, and note what they did.
+      - title: Writing principles together
+        kind: activity
+        materialSlug: ypar-principles-and-practices
+        facilitatedHours: 1.5
+        independentHours: 0
+      - title: "Your personal leadership philosophy, sitting 1: draft and first test"
+        kind: activity
+        materialSlug: el-personal-leadership-philosophy
+        facilitatedHours: 1.5
+        independentHours: 1
+        independentTask: Finish your first draft and date it.
+      - title: Making an ethical decision
+        kind: activity
+        materialSlug: el-ethical-decision-making
+        facilitatedHours: 2
+        independentHours: 1
+        independentTask: Write the personal ethical dilemma reflection (300-500 words, or a recording).
+      - title: Dilemma rounds
+        kind: activity
+        materialSlug: el-dilemma-rounds
+        facilitatedHours: 1.75
+        independentHours: 0
+        flexNote: >-
+          Use the local dilemma cards for your setting alongside the general cards, so learners test
+          their principles in situations they recognise.
+      - title: The staircase
+        kind: activity
+        materialSlug: el-the-staircase
+        facilitatedHours: 1.25
+        independentHours: 0.5
+        independentTask: Share your bright line with one person you trust.
+      - title: Moral courage
+        kind: activity
+        materialSlug: el-moral-courage
+        facilitatedHours: 1.25
+        independentHours: 1
+        independentTask: Write the moral courage case study about a leader from history, your community or your family.
+      - title: Reasons and responses
+        kind: activity
+        materialSlug: el-reasons-and-responses
+        facilitatedHours: 1.5
+        independentHours: 0.5
+        independentTask: Practise your response once more, aloud, with someone you trust.
+      - title: When leaders get it wrong
+        kind: activity
+        materialSlug: el-leaders-and-mistakes
+        facilitatedHours: 1.25
+        independentHours: 0
+      - title: "Ethics circle: dilemmas you bring"
+        kind: practice
+        facilitatedHours: 1.5
+        independentHours: 0.5
+        description: >-
+          Learners bring real dilemmas from their own lives (changing names and details) and the group
+          works through two or three with the discussion rhythm: think alone, pairs, small group, each
+          person gives a reason, then the group responds. Close with the five lenses: which decided it?
+          This is the discussion-based practice the evidence supports most strongly; repeat it whenever
+          time allows.
+        independentTask: Write down one dilemma you are facing or have faced, to bring next time (changing names and details).
+
+  - title: "Part 2: Starting an ethical project"
+    objectiveId: ethical-leadership--o2
+    lead: shared
+    summary: >-
+      Learners see that they can lead without a title, choose a real project, plan it with ethics built
+      into every part, and check it for harm before it starts. The project then runs in their
+      independent time for the rest of the course.
+    blocks:
+      - title: Leading without authority
+        kind: activity
+        materialSlug: el-leading-without-authority
+        facilitatedHours: 1
+        independentHours: 1
+        independentTask: Try one idea from leading without authority in your own life and write or record a short report.
+      - title: An ethical action plan
+        kind: activity
+        materialSlug: el-ethical-action-plan
+        facilitatedHours: 2
+        independentHours: 2
+        independentTask: >-
+          Talk to at least two people your project will affect, and revise your plan using what they
+          say.
+      - title: From doing for to doing with
+        kind: activity
+        materialSlug: el-community-engagement-spectrum
+        facilitatedHours: 1.5
+        independentHours: 0
+      - title: Does my project divide or connect?
+        kind: activity
+        materialSlug: el-divide-or-connect
+        facilitatedHours: 1.25
+        independentHours: 0
+      - title: Keeping people safe in our project
+        kind: assessment
+        materialSlug: el-keeping-people-safe
+        facilitatedHours: 1
+        independentHours: 0
+        flexNote: >-
+          Review every team's check before its project starts, and do not let a project with children
+          or vulnerable adults go ahead until the check is complete.
+      - title: Money in the open
+        kind: activity
+        materialSlug: el-money-in-the-open
+        facilitatedHours: 1.25
+        independentHours: 0
+        flexNote: Essential for any project that handles money or goods; for others, shorten to the conflict-of-interest rule (about 30 minutes).
+      - title: Feedback and complaints for your project
+        kind: activity
+        materialSlug: el-feedback-and-complaints
+        facilitatedHours: 1.25
+        independentHours: 0
+      - title: Project launch with your team
+        kind: practice
+        facilitatedHours: 1.5
+        independentHours: 1
+        description: >-
+          Teams (or individual learners) bring together everything from Part 2: the action plan, the
+          engagement level, the divide-or-connect changes, the safety check, money rules and feedback
+          routes. Each team agrees its first three actions, who does them and by when, and reads its
+          money and safety rules aloud. Coach each team for at least ten minutes.
+        independentTask: Take the first action in your project and log it.
+
+  - title: "Part 3: Why people do right and wrong"
+    objectiveId: ethical-leadership--o3
+    lead: shared
+    summary: >-
+      While their projects run, learners study the forces that stop good people acting and push them
+      into wrongdoing, and practise seeing situations from other people's positions.
+    blocks:
+      - title: Weekly leadership log (every week of the course)
+        kind: practice
+        facilitatedHours: 0
+        independentHours: 2
+        materialSlug: el-weekly-leadership-reflection
+        independentTask: Write one entry a week about a moment you led, the principle involved, and what you would change.
+      - title: "Carrying out the project (independent time, Parts 3 and 4)"
+        kind: practice
+        facilitatedHours: 1
+        independentHours: 10
+        description: >-
+          Learners carry out their projects in their independent hours from now until Part 5. Hold a
+          short check-in with each team in class time (about 1 hour across the period): what have you
+          done, which principle has been tested, what will you change? Revisit the plan's ethical checks.
+        independentTask: Carry out the project, keep the weekly log, and bring one question to each check-in.
+      - title: Bystander or upstander
+        kind: activity
+        materialSlug: el-bystander-or-upstander
+        facilitatedHours: 1.5
+        independentHours: 0.5
+        independentTask: For one week, notice a moment when people stood by or stepped in, and note what made the difference.
+      - title: Why good people go along
+        kind: activity
+        materialSlug: el-why-good-people-go-along
+        facilitatedHours: 1.5
+        independentHours: 0
+      - title: The excuse detector
+        kind: activity
+        materialSlug: el-excuse-detector
+        facilitatedHours: 1.25
+        independentHours: 0.5
+        independentTask: Listen for the eight excuses during the week, and note one you heard and one you used.
+      - title: Empathy and perspective-taking
+        kind: activity
+        materialSlug: el-empathy-and-perspective-taking
+        facilitatedHours: 2
+        independentHours: 1.5
+        independentTask: The week of listening practice, one conversation a day.
+      - title: Leaders who changed how others behave (case studies)
+        kind: activity
+        facilitatedHours: 1
+        independentHours: 0.5
+        description: >-
+          Two case studies about influence: [Muzoon Almellehan](/materials/el-case-muzoon-almellehan),
+          who persuaded families with respect, and [Bogaletch Gebre](/materials/el-case-bogaletch-gebre),
+          who earned trust before asking for change. Ask which forces each leader had to work against.
+        independentTask: Note one change you would like people around you to make, and what is holding them back.
+      - title: "Ethics circle: what the forces look like here"
+        kind: practice
+        facilitatedHours: 1
+        independentHours: 0
+        description: >-
+          Learners bring a situation from their week in which one of the forces (fitting in, authority,
+          rewards, small steps, excuses) was at work, changing names and details. Discuss two with the
+          discussion rhythm and ask the leader's question: what could someone change so the right
+          choice becomes easier?
+      - title: Project check-in
+        kind: practice
+        facilitatedHours: 1
+        independentHours: 0
+        description: >-
+          Teams share progress in pairs using the ladder of feedback. Each learner names one principle
+          their project has tested, and one thing they will change.
+
+  - title: "Part 4: Helping others lead ethically"
+    objectiveId: ethical-leadership--o3
+    lead: learner-led
+    summary: >-
+      Learners build trust, practise coaching, facilitating and delegating, rehearse persuasion, then run a
+      real workshop, campaign or peer-mentoring pair that encourages peers to take one ethical action.
+    blocks:
+      - title: Cultivating trust
+        kind: activity
+        materialSlug: el-cultivating-trust
+        facilitatedHours: 1.25
+        independentHours: 0.5
+        independentTask: Make the three trust deposits you planned, and log what happened.
+      - title: The ladder of feedback
+        kind: activity
+        materialSlug: el-ladder-of-feedback
+        facilitatedHours: 0.75
+        independentHours: 0
+      - title: Four functions of leadership
+        kind: activity
+        materialSlug: el-functions-of-leadership
+        facilitatedHours: 3.75
+        independentHours: 1
+        independentTask: Prepare to facilitate a short discussion, using the planning questions.
+        flexNote: Runs well across two or three sessions - explore the functions in one, then practise facilitating and collaborating.
+      - title: Delegating and building leaders
+        kind: activity
+        materialSlug: el-delegating-and-building-leaders
+        facilitatedHours: 1.5
+        independentHours: 0.5
+        independentTask: Delegate one task in your project, using the checklist, and log how it went.
+      - title: Leaders who built other leaders (case studies)
+        kind: activity
+        facilitatedHours: 0.75
+        independentHours: 0.5
+        description: >-
+          [Cynthia Maung](/materials/el-case-cynthia-maung) trained health workers from her own community;
+          [Sudan's Emergency Response Rooms](/materials/el-case-sudan-emergency-response-rooms) shared
+          leadership across a whole network. Ask what each did so the work would continue without one
+          leader.
+        independentTask: Read the case study not used in class and note one idea for your own project.
+      - title: Speaking to powerful people
+        kind: activity
+        materialSlug: ypar-speaking-to-powerful-people
+        facilitatedHours: 1.5
+        independentHours: 0
+      - title: "Influencing peers: plan, rehearse and run a workshop or campaign"
+        kind: activity
+        materialSlug: el-influencing-peers-workshop-or-campaign
+        facilitatedHours: 2.75
+        independentHours: 3
+        independentTask: Prepare materials, invite peers, and run the workshop, campaign or mentoring pair.
+      - title: Reflecting on influence
+        kind: activity
+        materialSlug: el-reflecting-on-influence
+        facilitatedHours: 1
+        independentHours: 1
+        independentTask: Ask two participants what they took from the workshop or campaign, and note their answers.
+      - title: Project check-in
+        kind: practice
+        facilitatedHours: 1
+        independentHours: 0
+        description: >-
+          A final check-in before the reflection: what happened in the project, what the weekly log shows,
+          and which moments are the strongest evidence of acting on principles.
+
+  - title: "Part 5: Looking back and showing growth"
+    objectiveId: ethical-leadership--o1
+    lead: learner-led
+    summary: >-
+      Learners revise and defend their leadership philosophy, produce the final reflection, and close the
+      course by naming what they will carry forward.
+    blocks:
+      - title: "Your personal leadership philosophy, sitting 2: revise and defend"
+        kind: activity
+        materialSlug: el-personal-leadership-philosophy
+        facilitatedHours: 1.5
+        independentHours: 1
+        independentTask: Finish and date your revised philosophy.
+      - title: "Final reflection: ethical leadership in action"
+        kind: assessment
+        materialSlug: el-final-reflection
+        facilitatedHours: 1.5
+        independentHours: 5
+        independentTask: Produce your final reflection in the format you chose, using your weekly log, philosophy drafts and project records.
+      - title: Sharing our projects
+        kind: consolidation
+        facilitatedHours: 1.5
+        independentHours: 1
+        description: >-
+          Each team or learner shares their project in five minutes: what they set out to do, what
+          happened, which principle was tested hardest, and what they would do differently. Invite people
+          the projects served if it is safe and they wish to come. Listeners give feedback using the
+          ladder of feedback.
+        independentTask: Prepare a five-minute account of your project, with one moment that tested your principles.
+      - title: Closing the course
+        kind: consolidation
+        facilitatedHours: 1
+        independentHours: 0
+        description: >-
+          Revisit the three objectives and the course question together. Each learner names one thing
+          they will carry forward and one person they will support. Gather feedback on the course with a
+          simple plus and change round, and model the course by saying what you will change as a result.
+sourceNotes:
+  - "Sequence follows each objective's activitySequence in content-source/courses/ethical-leadership.yaml, interleaved so the project starts early."
+  - "Evidence and gap analysis: docs/ethical-leadership-further-materials.md (December 2026)."
+  - "Source planners: Amala GSD Course Planner - Ethical Leadership - 2025; Amala Course Planner - Ethical (Community) Leadership, 2019; Amala GSD Student Workbook - Ethical Leadership (2025)."

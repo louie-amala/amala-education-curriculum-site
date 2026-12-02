@@ -123,6 +123,15 @@ export default async function UnitPage({ params }: { params: Promise<{ slug: str
           </section>
         )}
 
+        {/* The educator briefing - concepts, evidence and approach - that makes this a course design and
+            facilitation guide rather than only a sequence. Read before the plan, so it comes first. */}
+        {u.briefing && (
+          <section id="briefing" className="mt-8 rounded-2xl border border-teal/25 bg-white p-6 shadow-sm">
+            <p className={`${eyebrow} text-teal-ink`}>Before you teach: a briefing for educators</p>
+            <div className="mt-3 text-[15px] leading-relaxed text-[#3C4655]"><Prose text={u.briefing} gloss /></div>
+          </section>
+        )}
+
         {u.deliveryApproach && (
           <section className="mt-8 rounded-2xl border border-navy/15 bg-navy/[0.04] p-6">
             <p className={`${eyebrow} text-navy`}>How this unit hands over control</p>

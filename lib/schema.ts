@@ -1026,6 +1026,11 @@ export const UnitSchema = z.object({
   // A short note on the delivery approach for the whole unit, e.g. how it deliberately hands over
   // control from facilitator-led to learner-led (and the cautions in doing so).
   deliveryApproach: z.string().nullable().optional(),
+  // The educator briefing that turns a unit plan into a Course Design and Facilitation Guide: what
+  // the course is for, the ideas an educator needs to understand before teaching it, what the
+  // evidence says about how learners learn it, and how to run it safely. Markdown-lite, rendered
+  // with <Prose> ahead of the delivery approach and the sequence. One per course, written once.
+  briefing: z.string().nullable().optional(),
   // How the anchor competency is assessed in this unit (educator judgement against the proficiency
   // scale, using evidence gathered across the activities). Rendered on the unit page and facilitator doc.
   assessmentNote: z.string().nullable().optional(),

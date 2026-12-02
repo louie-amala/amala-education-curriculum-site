@@ -123,7 +123,9 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {coursePlans.length > 0 && (
         <section className="mt-6 rounded-lg border border-orange/30 bg-orange/[0.05] px-5 py-4">
           <h2 className="text-sm font-semibold text-dark-navy">
-            Ready-made unit plan{coursePlans.length > 1 ? "s" : ""}
+            {coursePlans.some((u) => u.briefing)
+              ? `Course design and facilitation guide${coursePlans.length > 1 ? "s" : ""}`
+              : `Ready-made unit plan${coursePlans.length > 1 ? "s" : ""}`}
           </h2>
           <ul className="mt-2 space-y-2">
             {coursePlans.map((u) => {
