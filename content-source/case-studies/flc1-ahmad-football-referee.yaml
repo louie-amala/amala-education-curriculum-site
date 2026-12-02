@@ -17,6 +17,38 @@ context: >-
   the end of the first unit, Ahmad's educator, Rania, is assessing whether he can take actions guided
   by his own moral principles.
 evidence:
+  - source: observed
+    heading: Rania's observation notes, weeks 1 to 6
+    detail: >-
+      Rania keeps a page for each learner and adds a line whenever she sees or hears something
+      related to ethical actions. Before the assessment she read back through Ahmad's page.
+    log:
+      - when: "Week 1, values circle"
+        note: >-
+          Named honesty and respect first. Asked why: "every good person knows".
+      - when: "Week 2, break"
+        note: >-
+          Told two younger learners off for copying homework: "It is haram to cheat." Did not say
+          what they should do instead.
+      - when: "Week 2, dilemma cards"
+        note: >-
+          Strong on the corruption card, mostly about politicians. Asked what he would do as the
+          shopkeeper: "give it back, obviously".
+      - when: "Week 3, community centre"
+        note: >-
+          Coordinator says Ahmad refused to referee his cousin's match last month, "so it would look
+          fair". Ask him about this.
+      - when: "Week 4, one-to-one"
+        note: >-
+          Asked about the cousin's match. He said he "didn't feel like it" that day. Could not give
+          a reason beyond that.
+      - when: "Week 5, values worksheet"
+        note: >-
+          Same five words. "A good man must have these" in every why box.
+      - when: "Week 6, group task"
+        note: >-
+          Counted out pens one each between groups without being asked. Asked why: "so no one
+          complains".
   - source: work
     heading: Values worksheet
     detail: >-
@@ -59,8 +91,10 @@ judgement:
     said the answer was obvious. He has not yet described a choice where the options pulled apart.
   watchOut: >-
     The coordinator's praise and Ahmad's confidence make it tempting to award a level on character.
-    Reputation is not evidence of this competency. His refereeing could become strong evidence later,
-    but only once he can explain the principle behind a hard call.
+    Reputation is not evidence of this competency. The cousin's match in Rania's notes is a good example:
+    it looks like a principled action, but when she asked, Ahmad gave no principle behind it. Her notes
+    did their job by sending her to check. His refereeing could become strong evidence later, but only
+    once he can explain the principle behind a hard call.
   nextStep: >-
     Think of one refereeing decision that someone was angry about. Write down, or tell Rania: what were
     your options, who would each one affect, and what rule of your own made you choose? Then turn

@@ -26,34 +26,40 @@ terms:
       Something the learner actually did in their own life, project or community, where they can name
       the principle that shaped it and show how it changed what they did. A dilemma card, role-play or
       "what would you do?" discussion rehearses this; it is not yet the action.
+  - term: Enabling positive change
+    meaning: >-
+      What the action made possible for the people it touched: someone was protected, treated fairly or
+      given a real say; people felt safe to take part; trust grew. This is how an assessor tells an
+      attempt (Practitioner) from an achievement (Reflective Practitioner).
   - term: A scenario
     meaning: >-
       One real situation or project in which the learner faced ethical choices: running interviews,
       leading a group, building an enterprise, telling someone's story. Expert needs two or more.
 levels:
-  # Written positively: each level says what the evidence shows, never what the learner lacks.
-  # The gaps between levels live in watchOut, for assessors.
+  # Each descriptor follows the shared scale sentence by sentence, with this competency's goal in place
+  # of "the goal described by the competency". Examples go in lookFor, not in the descriptor.
+  # Written positively; the gaps between levels live in watchOut, for assessors.
   - id: none
     descriptor: >-
-      No evidence yet of a rationale linking the learner's own moral principles to an action they
-      would take.
+      No evidence yet of a rationale for how they would take actions guided by their personal moral
+      principles that enable positive change.
     lookFor:
       - The learner names values that matter to them, or people they admire for their values.
       - They talk about right and wrong in situations they have seen, often about what others should do.
       - When asked what they would do in a dilemma, they describe the situation or how it makes them feel.
   - id: theorist
     descriptor: >-
-      Can name at least one moral principle of their own, with a reason, and explain how it would guide
-      what they do in a specific situation, including the ethical implications for the people involved.
+      Has a rationale for how they would take an action guided by their personal moral principles that
+      enables positive change, in at least one scenario.
     lookFor:
       - 'A principle stated as an action with a reason: "I will check with people before I use their words, because…"'
       - A specific situation, real or planned, where the principle would apply.
       - 'The options weighed: who each choice would help or harm, and why they would choose one.'
-      - Use of a tool such as the five lenses, or another way of testing a choice, to reach a decision.
+      - A dilemma card, role-play or plan worked through with a tool such as the five lenses.
   - id: practitioner
     descriptor: >-
-      Has taken at least one action in a real situation that was guided by their moral principles, and
-      can explain clearly which principle shaped it and why they acted as they did.
+      Has attempted to take an action guided by their personal moral principles that enables positive
+      change, in at least one scenario, and has a clear rationale for their actions.
     lookFor:
       - 'Signs the action happened: a consent record, a changed plan, a decision recorded in meeting notes, or others describing what the learner did.'
       - 'The learner can point to the moment of choice: "I could have…, but I…"'
@@ -61,30 +67,35 @@ levels:
       - 'A reason for the action that comes from their principle, not only from a rule: "The form said to get consent, and I also asked again later, because people change their minds."'
   - id: reflective
     descriptor: >-
-      Has carried a principled action through in a real situation, including when it was inconvenient
-      or costly, and can show what it made possible for the people involved. Can identify strengths in
-      how they handled the ethical choices, what they would do differently, and why, pointing to
-      specifics from the situation.
+      Has taken an action guided by their personal moral principles that enabled positive change, in at
+      least one scenario, and has a clear rationale for their actions. Has identified strengths,
+      weaknesses and improvements they would make in how they acted on their principles in at least one
+      scenario, supporting their claims with evidence.
     lookFor:
-      - 'The action held when it cost something: a strong quote left out, a cheaper option turned down, a friend refused a favour.'
-      - 'Evidence of what it enabled: people felt safe to take part, trust grew, someone was protected or treated fairly.'
+      - 'They stayed with the principle when it cost something: a strong quote left out, a cheaper option turned down, a friend refused a favour.'
+      - 'Evidence of the positive change: people felt safe to take part, trust grew, someone was protected or treated fairly.'
+      - 'A clear rationale: they can name the principle behind each action and explain why it led them to act as they did.'
+      - 'Strengths they can name in how they acted, with evidence: "Playing the recording back to each woman meant they trusted me more, and the second interviews went deeper."'
       - 'Reflection on how they acted, not only on why ethics matter: "I asked for consent in front of her husband. Next time I will ask privately."'
-      - A specific change they would make, linked to something that happened.
+      - A specific improvement, linked to something that happened.
   - id: expert
     descriptor: >-
-      Has carried principled actions through in two or more real situations. Reflects on how they
-      handled the ethical choices across them with evidence, and has carried an improvement from one
-      situation into the next, and can show the difference it made.
+      Has taken actions guided by their personal moral principles that enabled positive change, in two
+      or more scenarios, and has a clear rationale for their actions. Has identified strengths,
+      weaknesses and improvements across two or more scenarios, supported with evidence, and has
+      implemented improvements demonstrating growth over time.
     lookFor:
-      - Two or more situations, each with a principled action carried through.
-      - An improvement named after the first situation and put into practice in the second.
+      - Two or more scenarios, each with a principled action that enabled positive change.
+      - A clear rationale for their actions in each scenario, tied to their principles.
+      - Strengths, weaknesses and improvements identified in each scenario, with evidence.
+      - An improvement named after the first scenario and put into practice in the second.
       - 'The learner can show what the improvement changed: "This time we agreed the rules together, and the people most at risk were the ones who suggested how to protect themselves."'
-      - Reflection on how their principles or their way of applying them are still growing.
+      - Reflection on how their principles, or the way they apply them, are still growing.
 watchOut:
   - title: A good person is not yet the evidence.
     detail: >-
       A learner can be widely liked, trusted and known for fairness and still have no evidence for this
-      competency. Judge what they did in a specific situation and how they explain it, not their
+      competency. Judge what they did in a specific scenario and how they explain it, not their
       reputation or character. Accounts from others support a judgement; they do not replace it.
   - title: Values talk is not action.
     detail: >-
@@ -96,20 +107,20 @@ watchOut:
       Getting consent because the form required it is a good start. Practitioner needs the learner to
       explain the action in terms of their own principle. Look for the moment the learner went beyond,
       or against, the easy option because of what they believe.
-  - title: An attempt is not yet carried through.
+  - title: An attempt is not yet an achievement.
     detail: >-
-      A learner who meant well but let the principle slip when it became inconvenient is a
-      Practitioner. Reflective Practitioner needs the action to have held, and the learner to show what
-      it made possible for the people involved.
+      A learner who acted on a principle at first but dropped it when it became inconvenient, or who
+      cannot show what the action made possible, is a Practitioner. Reflective Practitioner needs the
+      learner to have stayed with the principle to the end and to show the positive change it enabled.
   - title: Reflection on how they acted, not on ethics in general.
     detail: >-
       "I learnt that honesty is important" is about ethics. Reflective Practitioner needs the learner to
-      reflect on how they handled the choice: who they consulted, when they asked, whose safety they
-      overlooked, what they would do differently.
+      reflect on how they acted on their principles: who they consulted, when they asked, whose safety
+      they overlooked, what they would do differently.
   - title: Two good decisions are not Expert.
     detail: >-
-      Expert needs an improvement carried from one situation into the next and shown to make a
-      difference. Two principled actions handled the same way are Reflective Practitioner.
+      Expert needs an improvement taken from one scenario into the next and shown to make a difference.
+      Two principled actions handled the same way are Reflective Practitioner.
   - title: Do not judge the learner's principles against your own.
     detail: >-
       Learners draw on different faiths, cultures and traditions. Judge whether the principle is clear,
@@ -123,5 +134,5 @@ watchOut:
   - title: Neighbouring competencies.
     detail: >-
       FLC1 judges the ethical decisions. Bringing a group together is FLC2, and persuading people is
-      FLC3. Do not hold a learner back because their project did not succeed, if the principled action
-      was carried through.
+      FLC3. The positive change is what the principled action made possible for the people involved, not
+      whether the wider project succeeded.

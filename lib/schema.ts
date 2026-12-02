@@ -101,7 +101,16 @@ export const CaseStudySchema = z.object({
   }),
   context: z.string(),
   evidence: z
-    .array(z.object({ source: EvidenceSourceSchema, heading: z.string(), detail: z.string() }))
+    .array(
+      z.object({
+        source: EvidenceSourceSchema,
+        heading: z.string(),
+        detail: z.string(),
+        // An educator's running notes: short, dated micro-observations jotted whenever they saw the
+        // learner do something related to the competency, reviewed together at assessment time.
+        log: z.array(z.object({ when: z.string(), note: z.string() })).default([]),
+      }),
+    )
     .min(2),
   judgement: z.object({
     level: ProficiencyLevelIdSchema,

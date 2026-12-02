@@ -91,6 +91,16 @@ export default async function CaseStudyPage({
                 <span className="font-heading text-sm font-semibold text-dark-navy">{e.heading}</span>
               </div>
               <p className="mt-2 text-sm leading-relaxed text-dark-navy/90">{e.detail}</p>
+              {e.log.length > 0 && (
+                <ol className="mt-3 divide-y divide-cool-grey/15 rounded-md border border-cool-grey/20 bg-paper">
+                  {e.log.map((entry, i) => (
+                    <li key={i} className="grid gap-1 px-3 py-2 sm:grid-cols-[8.5rem_1fr] sm:gap-3">
+                      <span className="text-xs font-semibold text-ink-soft">{entry.when}</span>
+                      <span className="text-sm leading-relaxed text-dark-navy/90">{entry.note}</span>
+                    </li>
+                  ))}
+                </ol>
+              )}
             </li>
           ))}
         </ol>

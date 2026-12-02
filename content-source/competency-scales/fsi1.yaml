@@ -30,27 +30,30 @@ terms:
       One piece of research into one challenge, from question to findings. The scale calls this a
       scenario. Expert needs two or more.
 levels:
-  # Written positively: each level says what the evidence shows, never what the learner lacks.
-  # The gaps between levels live in watchOut, for assessors.
+  # Each descriptor follows the shared scale sentence by sentence, with this competency's goal in place
+  # of "the goal described by the competency". Examples go in lookFor, not in the descriptor.
+  # Written positively; the gaps between levels live in watchOut, for assessors.
   - id: none
     descriptor: >-
-      No evidence yet of how the learner would research a challenge affecting people or the planet.
+      No evidence yet of a rationale for how they would conduct primary and secondary research into a
+      challenge affecting people and the planet to develop actionable insights.
     lookFor:
       - The learner names a challenge they care about, or shares their view of it.
       - They talk about why the challenge matters, or how it affects people they know.
       - When asked how they would find out more, they describe the challenge itself.
   - id: theorist
     descriptor: >-
-      Can explain how they would research a challenge: a clear question, at least one primary and one
-      secondary way of finding out, and why those choices would lead to something useful.
+      Has a rationale for how they would conduct primary and secondary research into a challenge
+      affecting people and the planet to develop actionable insights, in at least one scenario.
     lookFor:
       - A question about a specific challenge in a specific place.
       - A plan naming who they would talk to or what they would observe, and what existing information they would use.
       - 'A reason for those choices: "I will ask the mothers because they collect the water, and check the pumping schedule to see if it matches."'
   - id: practitioner
     descriptor: >-
-      Has carried out primary and secondary research into a challenge, and can explain why they chose
-      those methods and sources.
+      Has attempted to conduct primary and secondary research into a challenge affecting people and
+      the planet to develop actionable insights, in at least one scenario, and has a clear rationale
+      for their actions.
     lookFor:
       - 'Signs the research happened: interview notes, tallies, photos, records gathered, or the learner telling you clearly who they spoke to and what they found.'
       - Both primary and secondary research, even if one is small.
@@ -58,21 +61,27 @@ levels:
       - 'A summary of what they found: "Girls told me they leave because of cost, marriage and work at home."'
   - id: reflective
     descriptor: >-
-      Has used their primary and secondary research to reach at least one actionable insight, and can
-      show where in their evidence it came from. Can identify strengths in how they researched, what
-      they would improve, and why, pointing to specifics from the investigation.
+      Has conducted primary and secondary research into a challenge affecting people and the planet
+      and developed actionable insights, in at least one scenario, and has a clear rationale for their
+      actions. Has identified strengths, weaknesses and improvements they would make in their approach
+      in at least one scenario, supporting their claims with evidence.
     lookFor:
       - 'An insight that is specific, comes from their own research, and points to an action.'
       - 'They can trace it back: "Six of the nine vendors…", "my tally showed it peaked on Thursdays…"'
+      - 'A clear rationale: they can explain why they chose each method and source, and why those choices suited the challenge.'
+      - 'Strengths they can name in their approach, with evidence: "Counting the crates as well as asking is what showed the spoilage was worst on Thursdays."'
       - 'Reflection on how they researched: which method showed what the other did, whose voices they would add next time, how they would word a question differently.'
       - 'A specific change they would make, linked to something that happened in their research.'
   - id: expert
     descriptor: >-
-      Has reached actionable insights from primary and secondary research in two or more
-      investigations. Reflects on their method across them with evidence, and has carried an
-      improvement from one investigation into the next, and can show the difference it made.
+      Has conducted primary and secondary research into challenges affecting people and the planet and
+      developed actionable insights, in two or more scenarios, and has a clear rationale for their
+      actions. Has identified strengths, weaknesses and improvements across two or more scenarios,
+      supported with evidence, and has implemented improvements demonstrating growth over time.
     lookFor:
       - Two or more investigations, each reaching an actionable insight.
+      - A clear rationale for their methods and sources in each investigation.
+      - Strengths, weaknesses and improvements identified in each investigation, with evidence.
       - An improvement named after the first investigation and put into practice in the second.
       - 'The learner can show what the improvement changed: "This time I measured as well as asking, and that is what showed the leak."'
       - Reflection on how their method could grow further.
@@ -97,7 +106,7 @@ watchOut:
       another did not.
   - title: Two projects are not Expert.
     detail: >-
-      Expert needs an improvement carried from one investigation into the next and shown to make a
+      Expert needs an improvement taken from one investigation into the next and shown to make a
       difference. Two good investigations done the same way are Reflective Practitioner.
   - title: Testing the idea is a different competency.
     detail: >-

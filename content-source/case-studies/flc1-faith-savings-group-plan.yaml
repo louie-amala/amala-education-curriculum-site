@@ -17,6 +17,39 @@ context: >-
   against dilemmas, then plan a project to lead. Faith's educator, Peter, is assessing FLC1 at
   mid-course, before the projects begin.
 evidence:
+  - source: observed
+    heading: Peter's observation notes, weeks 1 to 6
+    detail: >-
+      Peter adds a dated line to each learner's page whenever he sees or hears something related to
+      ethical actions. He read back through Faith's page before the mid-course assessment.
+    log:
+      - when: "Week 1, values elimination"
+        note: >-
+          Down to fairness and family. Kept fairness: "family is why I care about fairness". Wrote
+          that down unprompted.
+      - when: "Week 2, ethics across traditions"
+        note: >-
+          Linked the Ubuntu reading to her mother's savings group: money went missing and "nobody
+          asked, because they were ashamed".
+      - when: "Week 3, leadership philosophy draft 1"
+        note: >-
+          Four value words, no reasons. Asked for an example of each; said she would think about it.
+      - when: "Week 4, draft 2"
+        note: >-
+          Every principle now has a reason and an example. The shared-money principle comes from the
+          week 2 story.
+      - when: "Week 4, dilemma cards"
+        note: >-
+          Saw fairness and care pulling apart. Changed her answer when a peer said refusing in
+          public would shame the cousin.
+      - when: "Week 5, project planning"
+        note: >-
+          Listed three choices she expects to face. Wrote "not my aunt" as chair, crossed it out
+          twice, then kept it.
+      - when: "Week 6, check-in"
+        note: >-
+          First group meeting set for week 8. Asked if any of this had happened for real yet: "Not
+          yet."
   - source: work
     heading: Personal leadership philosophy (second draft)
     detail: >-
@@ -73,4 +106,4 @@ judgement:
     Her project is likely to produce that evidence within weeks.
   nextStep: >-
     Start the group. Keep a page in your notebook for each of the three choices in your plan: what
-    actually happened, what you did, and whether your principle held.
+    actually happened, what you did, and whether you stayed with your principle.
