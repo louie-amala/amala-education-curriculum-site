@@ -18,6 +18,7 @@ import {
   getObjectiveById,
   getPrinciple,
   materials, getUnitForMaterial } from "@/lib/content";
+import { getUsedIn } from "@/lib/usage";
 import { CONTEXT_HINT, CONTEXT_LABEL, downloadRoleMeta, tagMeta, typeMeta, rightsMeta} from "@/lib/ui";
 
 export function generateStaticParams() {
@@ -50,6 +51,17 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
   const servedCourses = [...objectivesByCourse.values()].map((os) => os.sort((a, b) => a.index - b.index));
   // The component workbook that holds this activity's printable worksheet, so the worksheet callout
   // links straight to it instead of only saying it exists.
+  // Where this material is used: the activities (and other materials) that link to it. Shown on
+  // every non-activity page so a case study, tool or resource is never an island.
+  const usedInAll = m.type === "activity" ? null : getUsedIn(m);
+  // Non-activity materials that link here and are already in this page's own related list would show
+  // twice; activities always show, because "used in" is the point of the panel.
+  const usedIn = usedInAll && {
+    activities: usedInAll.activities,
+    others: usedInAll.others.filter((o) => !m.relatedSlugs.includes(o.slug)),
+  };
+  // A case study is read before it is taught: its story leads the page, ahead of the educator notes.
+  const storyFirst = m.type === "case-study" && !!m.learnerContent;
   const workbook = getUnitForMaterial(m.slug)?.downloads.find((d) => /workbook|voice book/i.test(d.label));
 
   // Plan glossary marking in reading order so each term links once per page.
@@ -132,6 +144,42 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
 
       <PrintButton />
 
+      {/* Used in - the activities that use this material, so a case study, tool or resource shows where
+          it fits in a session. Computed from relatedSlugs, worksheets and inline links (lib/usage.ts). */}
+      {usedIn && (usedIn.activities.length > 0 || usedIn.others.length > 0) && (
+        <section data-print-hide className="mt-6 rounded-xl border-l-4 border-navy border-y border-r border-cool-grey/20 bg-navy/[0.04] p-5">
+          <p className="text-xs font-semibold uppercase tracking-widest text-navy">
+            {usedIn.activities.length > 0 ? "Used in these activities" : "Used with these materials"}
+          </p>
+          {usedIn.activities.length > 0 && (
+            <ul className="mt-3 space-y-2">
+              {usedIn.activities.map((a) => (
+                <li key={a.slug}>
+                  <Link href={`/materials/${a.slug}`} className="font-medium text-navy hover:underline">
+                    {a.title}
+                  </Link>
+                  {a.duration && <span className="ml-2 text-xs text-ink-soft">{a.duration}</span>}
+                </li>
+              ))}
+            </ul>
+          )}
+          {usedIn.others.length > 0 && (
+            <p className="mt-3 text-sm text-ink-soft">
+              {usedIn.activities.length > 0 ? "Also used with: " : ""}
+              {usedIn.others.map((o, i) => (
+                <span key={o.slug}>
+                  {i > 0 && " · "}
+                  <Link href={`/materials/${o.slug}`} className="text-navy hover:underline">
+                    {o.title}
+                  </Link>
+                  <span className="text-ink-soft"> ({typeMeta(o.type).label.toLowerCase()})</span>
+                </span>
+              ))}
+            </p>
+          )}
+        </section>
+      )}
+
       {/* Student worksheet - the learner-facing sheet for this activity, surfaced prominently */}
       {m.worksheet &&
         (() => {
@@ -180,7 +228,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
             resources.length === 0
               ? "Tools for this activity"
               : tools.length === 0
-                ? "Resources for this activity"
+                ? `Resources for this ${t.label.toLowerCase()}`
                 : "Resources and tools for this activity";
           return (
             <section className="mt-6 rounded-xl border-l-4 border-teal border-y border-r border-cool-grey/20 bg-teal/5 p-5">
@@ -266,12 +314,25 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
         </section>
       )}
 
+      {/* The case itself, for a case study: the story leads, so the reader meets it before the notes on
+          how to teach it. Other types keep learner content in its usual place further down. */}
+      {storyFirst && (
+        <section className="mt-8">
+          <h2 className="font-heading text-xl font-semibold text-dark-navy">The case</h2>
+          <div className="mt-3 rounded-lg border-l-4 border-olive bg-olive/[0.06] p-6 text-[1.05rem] leading-relaxed">
+            <Prose text={m.learnerContent!} />
+          </div>
+        </section>
+      )}
+
       {/* Understand it - the educator-facing explanation of what this is and how it works, lifted to
           lead so a facilitator understands the material before the running detail and, lower down, the
           curriculum mapping. See MATERIALS_STANDARD.md §11 (reading order). */}
       {m.educatorContent && (
         <section className="mt-8">
-          <h2 className="font-heading text-xl font-semibold text-dark-navy">For educators</h2>
+          <h2 className="font-heading text-xl font-semibold text-dark-navy">
+            {storyFirst ? "Notes for educators" : "For educators"}
+          </h2>
           <div className="mt-3 rounded-lg border border-cool-grey/20 bg-white p-5">
             <Prose text={m.educatorContent} />
           </div>
@@ -528,7 +589,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
       )}
 
       {/* Fallback content faces (concepts, tools, resources, case studies) */}
-      {m.learnerContent && (
+      {m.learnerContent && !storyFirst && (
         <section className="mt-10">
           <h2 className="font-heading text-xl font-semibold text-dark-navy">For learners</h2>
           <div className="mt-3 rounded-lg border-l-4 border-aqua bg-aqua/5 p-5">
@@ -549,7 +610,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
               Serves course objectives
             </p>
             <p className="mt-1 text-sm text-dark-navy/70">
-              The course objectives this {t.label.toLowerCase()} helps learners work towards.
+              The course objectives this {t.label.toLowerCase()}{" "}helps learners work towards.
             </p>
             <ul className="mt-3 space-y-4">
               {servedCourses.map((os) => (
@@ -604,7 +665,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
               Principles in the learning design
             </p>
             <p className="mt-1 text-sm text-dark-navy/70">
-              How the design of this {t.label.toLowerCase()} puts Amala&rsquo;s principles into practice.
+              How the design of this {t.label.toLowerCase()}{" "}puts Amala&rsquo;s principles into practice.
             </p>
             <ul className="mt-3 space-y-3">
               {(m.principleAlignment.length > 0
@@ -635,7 +696,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
               Develop and demonstrate proficiency in
             </p>
             <p className="mt-1 text-sm text-dark-navy/70">
-              How this {t.label.toLowerCase()} gives learners the chance to build proficiency, and to
+              How this {t.label.toLowerCase()}{" "}gives learners the chance to build proficiency, and to
               show it.
             </p>
             <ul className="mt-3 space-y-3">
