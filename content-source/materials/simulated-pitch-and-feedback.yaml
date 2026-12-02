@@ -204,6 +204,20 @@ competencyDevelopment:
       problem matters and what the ask would make possible. Whether a mentor says the ask is
       something they could say yes to is the clearest evidence available here.
 objectiveIds: [social-entrepreneurship--o3]
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Step 1 builds a shared list of what a strong pitch contains in learners' own words. Keep it on
+      display and refer listeners to it in every round, so feedback is against a shared standard.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      The Step 5 checkpoint with a facilitator or mentor is short. Give one or two specific,
+      forward-looking points tied to the ask or the evidence, and leave the group clear what to change
+      before the next round.
+  - slug: as-observe-authentic-performance
+    why: >-
+      Pitching to fresh listeners and to invited mentors is a live performance. Note what you see in
+      Steps 4 to 6, and keep the feedback forms, since they show the pitch improving over the rounds.
 relatedSlugs: [ pitch-deck-and-concept-brief, final-showcase-pitch]
 sourceRefs: [planner-new.txt, social-entrepreneurship.yaml]
 provenanceNote: >-

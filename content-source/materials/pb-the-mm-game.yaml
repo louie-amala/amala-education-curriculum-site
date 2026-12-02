@@ -139,6 +139,16 @@ competencyDevelopment:
       Asking the weaker party how it felt, before revealing the alternative, puts the stronger party
       in contact with an experience they did not have.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      Arm-wrestling is close physical contact, and the activity pairs unequal strength on purpose.
+      Decide before the session whether pairs need to be same-gender and who should sit out, and give
+      them an observer role.
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Step 3 asks the weaker party how losing felt before you reveal the cooperative solution in step
+      4. Keep that order, so feelings are heard before the analysis of trust and assumption.
 relatedSlugs: [pb-battle-for-orange, pb-chair-simulation, pb-apple-arguments, pb-power-imbalances]
 rights:
   status: own-expression

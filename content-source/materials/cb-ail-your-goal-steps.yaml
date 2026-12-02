@@ -310,6 +310,20 @@ competencyDevelopment:
     they can do this week with what they have, which is direct practice in self-reflection.
 objectiveIds:
 - agency-in-learning--o2
+educatorMoves:
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      Each learner commits to a first step they will take this week, and partners will ask about it.
+      Open the next session with that question, so anyone who did not manage it gets help to resize
+      the step.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      When a learner cannot find a small enough first rung, ask what they could do tomorrow with what
+      they already have, instead of choosing the step for them.
+  - slug: cf-communicate-quality
+    why: >-
+      Show your own three-rung ladder with a truly small first step before learners draw theirs.
+      Seeing one that is real and near helps them avoid a first step that is really the whole goal.
 relatedSlugs:
 - cb-ail-setting-your-goals
 - cb-ail-what-makes-a-good-goal

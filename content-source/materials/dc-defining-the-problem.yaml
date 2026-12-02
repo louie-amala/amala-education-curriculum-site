@@ -153,6 +153,20 @@ competencyDevelopment:
 objectiveIds:
 - research-project--o1
 - social-entrepreneurship--o1
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      In step 1, set a vague problem statement next to a focused one and let learners name the
+      difference in their own words. Their list becomes the success criteria they use when they draft
+      and give feedback.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In the step 4 breakout groups, ask peers to give one specific, forward-looking suggestion per
+      statement, not a general judgement, so each learner leaves knowing exactly what to rewrite.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      The closing asks how statements changed from first draft to now. Ask learners to keep the first
+      draft, so they can put the two side by side and say what the 5 whys and feedback changed.
 relatedSlugs:
 - dc-creating-insight-statements
 - dc-how-might-we-questions

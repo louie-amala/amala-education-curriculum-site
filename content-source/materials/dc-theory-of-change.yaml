@@ -146,6 +146,16 @@ competencyDevelopment:
 objectiveIds:
 - social-entrepreneurship--o2
 - ethical-leadership--o2
+educatorMoves:
+  - slug: cf-gallery-walk
+    why: >-
+      For step 3, post each group's chain on the wall and have other groups walk it backwards, adding
+      notes where a link looks weak. Every group gets challenge from several readers in one round.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      When a group jumps from activity straight to impact, ask what has to change in people first,
+      rather than filling in the missing step. They are more likely to spot the next weak link on
+      their own.
 relatedSlugs:
 - dc-what-is-impact
 - business-model-canvas-concept-note

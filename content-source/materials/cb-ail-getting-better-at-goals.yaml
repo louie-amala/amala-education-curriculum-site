@@ -241,6 +241,19 @@ objectiveRoles:
       Opens and closes the look at growth in setting and pursuing goals: learners mark the
       growth path in the first phase and again in the final phase, and the distance between
       the two marks is how they recognise their progress.
+educatorMoves:
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Learners mark where they are on the growth path now and look again at the end of the course.
+      Keep the first marks safe in the workbook, and at the end ask what moved and why.
+  - slug: cf-learning-intentions-success-criteria
+    why: >-
+      The growth path shows learners where they are going and what the next step looks like. Say each
+      level in plain words with an example, so learners can place themselves honestly.
+  - slug: as-competency-reflection
+    why: >-
+      When learners mark where they are and name a next step, ask one or two to say why they chose
+      that level. Their spoken reasons are early evidence in their own words.
 relatedSlugs:
 - cb-ail-exploring-our-objectives
 - cb-ail-reflecting-on-your-growth

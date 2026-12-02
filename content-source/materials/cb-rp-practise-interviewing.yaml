@@ -253,6 +253,22 @@ competencyDevelopment:
 - code: FTS3
   how: Learners practise capturing data accurately at the moment it is given, which is what makes it usable later.
 objectiveIds: [research-project--o2]
+educatorMoves:
+  - slug: as-observe-authentic-performance
+    why: >-
+      Step 2 has each learner handle a refusal, a short answer and a long story. Walk between pairs
+      and note who stays calm and thanks the person, as this is first-hand evidence of how they will
+      interview in the camp.
+  - slug: cf-debrief-a-simulation
+    why: >-
+      After the difficult-partner rounds, have partners drop the roles out loud, then ask what
+      happened, how it felt to be refused, and what they will do next time, before you move on to the
+      readiness check.
+  - slug: cf-quick-checks
+    why: >-
+      Before pairs leave the readiness step, ask each pair one spoken question, such as what they say
+      if someone says no. Their answers tell you which pairs are ready to go and which need another
+      rehearsal.
 relatedSlugs: [cb-rp-design-our-questions, cb-rp-asking-permission, cb-rp-go-and-gather, cb-rp-ready-to-gather, cb-rp-safeguarding-and-protection]
 provenanceNote: >-
   Authored activity for the Learning Bridge+ (Cox's Bazar) Research Project edition (August 2026). Added

@@ -171,6 +171,16 @@ objectiveRoles:
     how: >-
       Gives learners practical ways to equip and involve others, through coaching and facilitation,
       which is evidence for ALC1.
+educatorMoves:
+  - slug: as-observe-authentic-performance
+    why: >-
+      The facilitating rounds in Step 3 and the real class decision in Step 4 are live leadership.
+      Note who stays outside the decision when facilitating and who joins as an equal when
+      collaborating.
+  - slug: cf-track-who-speaks
+    why: >-
+      During the collaboration round in Step 4, have one learner map who speaks. When you stop the
+      groups, the map shows whether the leader collaborated as an equal or took over.
 relatedSlugs: [el-ladder-of-feedback, el-leadership-styles, el-delegating-and-building-leaders, pip-mentor-check-ins, ypar-forms-of-decision-making, dc-delivering-effective-presentations, el-community-engagement-spectrum]
 links:
   - label: "What is facilitative leadership? (Program on Negotiation, Harvard Law School)"

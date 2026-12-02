@@ -169,6 +169,22 @@ competencyDevelopment:
       The step where the adults name which decisions are not the group's is an ethical practice
       learners can see and copy: being clear about the limits of the power you are offering.
 objectiveIds: [peacebuilding--o3]
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      Step 5 ends with the group writing down how it will decide. Keep the agreement in observable
+      terms and put it beside the group's other agreements, so anyone can point at it when a decision
+      goes another way.
+  - slug: cf-track-who-speaks
+    why: >-
+      Deciding by whoever speaks loudest is the problem this session addresses. In Step 5, notice or
+      map who speaks while the group chooses its form, and say what you saw before the agreement is
+      written.
+  - slug: cf-examples-non-examples
+    why: >-
+      Step 3 asks groups to place their own decisions into the four forms. Pay attention to the ones
+      they argue over, since that is where the difference between representative and majority, or
+      majority and consensus, becomes clear.
 relatedSlugs:
   - ypar-forms-of-decision-making
   - ypar-decision-making-in-practice

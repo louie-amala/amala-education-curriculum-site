@@ -167,6 +167,19 @@ objectiveRoles:
       Sets up how the research group will work together. After building, each team discusses
       how its decisions actually got made and whose ideas went unheard, then writes two or
       three ground rules from what happened, which go into the group's agreements.
+educatorMoves:
+  - slug: cf-track-who-speaks
+    why: >-
+      During the Step 2 planning, note who talks, who is talked over and who points but stays silent.
+      Your notes are what make the Step 4 team discussion specific rather than polite.
+  - slug: cf-debrief-a-simulation
+    why: >-
+      The measuring is over in ninety seconds. In Step 4, start with what happened in each team and
+      how it felt, then evaluate the roles, before Step 5 turns them into ground rules.
+  - slug: cf-co-create-norms
+    why: >-
+      Step 5 has teams write two or three ground rules based on what just happened. Collect them into
+      one agreed list in observable terms and keep it where you can point at it.
 relatedSlugs:
   - ypar-agreeing-how-we-decide
   - ypar-forms-of-decision-making

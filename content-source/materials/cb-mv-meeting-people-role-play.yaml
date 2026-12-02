@@ -191,6 +191,20 @@ competencyDevelopment:
     real time.
 objectiveIds:
 - efi-my-voice--o2
+educatorMoves:
+  - slug: as-observe-authentic-performance
+    why: >-
+      Learners act out first meetings with rotating partners. Move round and note who can greet,
+      introduce themselves and introduce a friend without prompting, since that is the real skill the
+      unit builds.
+  - slug: cf-trauma-sensitive
+    why: >-
+      'Where are you from' is part of every meeting and can open painful memories. Agree that any true
+      answer is fine, including the camp or a block, and let learners skip the question.
+  - slug: cf-communicate-quality
+    why: >-
+      Your modelled meeting with a volunteer shows the whole shape before learners try. Act it twice,
+      slowly, so learners hear what a complete meeting sounds like.
 relatedSlugs:
 - cb-mv-i-am-sentences
 - cb-mv-classroom-language-and-warm-ups

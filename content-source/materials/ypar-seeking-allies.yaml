@@ -207,6 +207,20 @@ competencyDevelopment:
       The what column is an inventory of what the project needs and who holds it, which is resource
       identification applied to people rather than materials.
 objectiveIds: [research-project--o4, making-societal-change--o3]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Step 3 debriefs the lobbying game. Have everyone drop their assigned cause first, then go
+      through what happened and how being pressured felt, before asking whether pressure, bargains or
+      flattery are acceptable.
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      The closing fixes a weekly five-minute review of the ally map. Keep it on the timetable, and
+      step in as soon as a group stops approaching people or the map goes unchanged for two weeks.
+  - slug: mentor-open-doors
+    why: >-
+      Step 5 asks why each ally should care in their own terms. Help groups use your own contacts and
+      knowledge of local organisations to find willing allies they had not thought to ask.
 relatedSlugs:
   - ypar-speaking-to-powerful-people
   - ypar-first-meeting-with-a-decision-maker

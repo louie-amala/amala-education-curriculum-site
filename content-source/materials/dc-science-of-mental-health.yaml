@@ -154,6 +154,15 @@ competencyDevelopment:
     cohort's later research into the challenge.
 objectiveIds:
 - research-project--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Learners with their own experience may hear the science as being about them. Keep the framing on
+      how wellbeing works, avoid any hint of diagnosis, and make clear where to get support.
+  - slug: cf-quick-checks
+    why: >-
+      After step 3, ask a hinge question everyone answers at once, such as whether wellbeing is fixed
+      or can change. If many still say fixed, revisit the shared picture before step 4.
 relatedSlugs:
 - dc-global-concerns-mental-health
 sourceRefs:

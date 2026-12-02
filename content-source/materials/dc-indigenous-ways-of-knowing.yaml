@@ -149,6 +149,16 @@ competencyDevelopment:
     activity turns on.
 objectiveIds:
 - research-project--o1
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      Step 3 is for sharing and curiosity, not debate about which view of wellness is right. Set that
+      up before groups start and step in if the talk tips into ranking traditions.
+  - slug: cf-contextualise-materials
+    why: >-
+      Choose the holistic model in step 1 from a tradition close to your learners where you can, or
+      invite learners to bring one from their own community, so step 4 connects to wellbeing where
+      they live.
 relatedSlugs:
 - dc-faith-and-mental-health
 - dc-intro-mental-health

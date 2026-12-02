@@ -187,6 +187,21 @@ competencyDevelopment:
     outcome.
 objectiveIds:
 - pathways--o5
+educatorMoves:
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      Step 2 asks learners to note why each piece belongs. Use prompts such as 'what does this show
+      you can do?' so each note links the piece to a skill rather than describing what it is.
+  - slug: as-portfolios-and-rubrics
+    why: >-
+      Give learners a simple checklist for a strong portfolio before they build in step 3, and have
+      them self-assess against it before the step 5 pair review, so the criteria shape the work rather
+      than only judge it.
+  - slug: mentor-build-evidence-habit
+    why: >-
+      The portfolio is only as strong as what learners saved along the way. After this activity, agree
+      with each learner a simple routine for photographing and filing new work, so the portfolio keeps
+      growing.
 relatedSlugs:
 - video-building-a-portfolio
 - pathways-producing-a-cv

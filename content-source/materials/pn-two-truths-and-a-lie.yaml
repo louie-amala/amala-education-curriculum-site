@@ -96,6 +96,15 @@ competencyDevelopment:
       The activity makes visible how quickly and thinly we form judgements about other people, sharpening
       learners' sense of what actually drives those judgements.
 objectiveIds: [powerful-narratives--o1]
+educatorMoves:
+  - slug: cf-plan-your-questions
+    why: >-
+      The lesson is in the reasons for each guess. Prepare one or two follow-up questions, such as
+      what made that seem like the lie, so you draw out the assumptions every round in Step 2.
+  - slug: cf-track-who-speaks
+    why: >-
+      In whole-group rounds the same few guess first. Notice or map who gives reasons, and invite the
+      others before the reveal, so everyone's assumptions are part of Step 3.
 relatedSlugs: [pn-dont-put-people-in-boxes, pn-stereotypes-concept-map, pn-the-house-burgle-and-buy]
 sourceRefs: ["Amala Course Planner - Powerful Narratives - 2025 (Weeks 4-5: Two truths and a lie)", "ONLINE Powerful Narratives Course Planner (Week 5)"]
 provenanceNote: >-

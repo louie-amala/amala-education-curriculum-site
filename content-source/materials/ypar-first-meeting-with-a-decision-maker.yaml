@@ -218,6 +218,20 @@ competencyDevelopment:
       The agenda is built so the visitor is included rather than presented at, and the named-role
       structure means the meeting is carried by the whole group rather than its most confident members.
 objectiveIds: [research-project--o4]
+educatorMoves:
+  - slug: cf-wait-time
+    why: >-
+      In Step 6, when the meeting hits an awkward silence, wait at least a few seconds before stepping
+      in. Someone in the group usually fills it, and the meeting stays theirs.
+  - slug: as-observe-authentic-performance
+    why: >-
+      The meeting with a real visitor is an authentic performance of communication and collaboration.
+      Take notes on what named learners do in their part of the agenda, and use them in the review and
+      as evidence.
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Step 5 rehearses the visit with you playing the visitor going wrong. After each run, come out of
+      role and ask what happened and who should have stepped in, before rehearsing again.
 relatedSlugs:
   - ypar-speaking-to-powerful-people
   - ypar-seeking-allies

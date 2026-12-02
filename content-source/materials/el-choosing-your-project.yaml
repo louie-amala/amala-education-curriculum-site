@@ -234,6 +234,15 @@ objectiveRoles:
       Is where each learner identifies the personal or community project they will lead or contribute
       to. It follows Leading without authority and gives the theory of change and the ethical action
       plan a project to work on.
+educatorMoves:
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      When a learner's project fails the size test in Step 4, ask what they could change in the weeks
+      the course runs, with people they already know, rather than shrinking it for them.
+  - slug: cf-contextualise-materials
+    why: >-
+      Step 1 uses three leaders' stories. Where you can, add or swap one from your learners' own
+      community or country, so starting small and close to home feels possible here.
 relatedSlugs: [stakeholder-community-mapping, el-leading-without-authority, el-personal-leadership-philosophy, el-values-elimination, el-ladder-of-feedback, el-ethical-action-plan, dc-theory-of-change, el-case-wangari-maathai, el-case-hawa-abdi, el-case-cynthia-maung, el-examples-by-context]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (objective 2 activity ideas: leading a small group activity, community campaign or school initiative)"

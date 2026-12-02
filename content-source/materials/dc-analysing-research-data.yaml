@@ -157,6 +157,16 @@ competencyDevelopment:
     data into something a team can analyse.
 objectiveIds:
 - research-project--o3
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      In step 1, give teams a mixed list of items from their challenge, such as counts, quotes and
+      observations, and have them sort them into qualitative and quantitative. The items they argue
+      over show what still needs clearing up.
+  - slug: cf-communicate-quality
+    why: >-
+      Step 4 asks teams to write statements that combine numbers and themes. Show one model statement
+      that does both before they start, so they can see what a good combined finding looks like.
 relatedSlugs:
 - dc-creating-insight-statements
 - dc-designing-survey-questions

@@ -138,6 +138,16 @@ competencyDevelopment:
     action.
 objectiveIds:
 - social-entrepreneurship--o2
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      Step 3 turns the rules into the group's own working agreement. Have groups write each rule as
+      something people will see happen, and put the list where you can point to it during the
+      brainstorm.
+  - slug: cf-track-who-speaks
+    why: >-
+      "Build on the ideas of others" and "one conversation at a time" are hard to see. During the
+      brainstorm that follows, map who speaks and who builds on whom, then show the group the pattern.
 relatedSlugs:
 - dc-how-might-we-questions
 - idea-generation-and-prioritisation

@@ -170,6 +170,16 @@ objectiveRoles:
     how: >-
       Explores a social and psychological factor behind unethical behaviour - gradual escalation and
       soft language - and how a leader can interrupt it.
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      Corruption is close to home for many learners. In Steps 1 and 2, keep your own view out as
+      instructed, let the room disagree about each step, and steer the talk back to Sam's story if it
+      turns to accusing real people.
+  - slug: cf-contextualise-materials
+    why: >-
+      Step 4 asks for soft words in learners' own languages. Collect them on the board and use them
+      when you retell Sam's story, so the staircase sounds like something that happens here.
 relatedSlugs: [el-why-good-people-go-along, el-excuse-detector, el-family-favour-cards, el-money-in-the-open, el-case-floribert-bwana-chui, el-reasons-and-responses]
 links:
   - label: "Youth Integrity Survey, Asia Pacific (Transparency International, 2014)"

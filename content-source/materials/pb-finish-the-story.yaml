@@ -177,6 +177,16 @@ competencyDevelopment:
       The story is de-escalation compressed into one exchange, and the analysis is of exactly which
       words did it.
 objectiveIds: [peacebuilding--o3]
+educatorMoves:
+  - slug: cf-first-and-second-thinking
+    why: >-
+      The endings groups write in step 2 are their first thinking, and part 2 of the story is the
+      input. In step 4, ask what the father did that their endings did not, and what that changes in
+      how they see the confrontation.
+  - slug: cf-wait-time
+    why: >-
+      After reading part 2 in step 3, say nothing for a few seconds. Let the gap between the group's
+      endings and what actually happened sit before you ask the first question.
 relatedSlugs: [pb-emotions-in-conflict, pb-the-mm-game, pb-respect-and-humiliation]
 rights:
   status: amala-own

@@ -134,6 +134,19 @@ downloads:
       complete when you revisit later in the programme. This is the growth-path handout the steps
       refer to.
 objectiveIds: []
+educatorMoves:
+  - slug: as-portfolios-and-rubrics
+    why: >-
+      The growth path in step 2 comes from the proficiency scale. Use it as a self-assessment tool
+      learners keep, and make clear this placement is not the assessment and nothing is graded.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Step 3's placement is the first reading. Note when you will revisit it, and when you do, ask
+      learners to compare and explain what moved them.
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      Step 3 asks for a real example where possible. Help learners connect a specific goal they
+      pursued to the level they chose, so the example can later serve as evidence for this competency.
 relatedSlugs: []
 sourceRefs:
 - framework/proficiency-scale.yaml

@@ -199,6 +199,17 @@ objectiveRoles:
   - objectiveId: research-project--o4
     how: >-
       Opens the reflection strand of communicating findings to an audience. The starting mark on the growth path is what learners look back on in Share our findings, and look back, when they reflect on how they have grown as researchers.
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Step 1 shows good research in pictures. Use real examples, such as a neighbour being asked
+      politely or a record page with drawings, so learners can see the standard and are not only told
+      it.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      The place each learner chooses on the path in step 2 is their first thinking about themselves as
+      a researcher. Keep it safe in the research book so the last session can compare it with where
+      they are then.
 relatedSlugs: [cb-rp-set-up-research-book, cb-rp-researcher-growth-path]
 provenanceNote: >-
   Authored activity for the Learning Bridge+ (Cox's Bazar) Research Project edition. Introduces the

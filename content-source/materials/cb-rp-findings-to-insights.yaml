@@ -290,6 +290,19 @@ competencyDevelopment:
 - code: FPS3
   how: Asking what could be done and why surfaces the contributing factors behind the challenge, backed by evidence.
 objectiveIds: [research-project--o3]
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      The evidence-or-opinion step is a sort. Read out draft statements, some backed by the evidence
+      log and some not, and have the group decide each, so they learn to keep the two apart.
+  - slug: as-question-for-proficiency
+    why: >-
+      As groups draft insights, ask what does this mean, why does it matter and how do you know.
+      Follow up on the answer, so you see who can reason from evidence and who is repeating a finding.
+  - slug: cf-wait-time
+    why: >-
+      Moving from a finding to what it means is hard thinking. After each of the three questions to a
+      group, wait, and resist answering for them.
 relatedSlugs: [cb-rp-our-insights, cb-rp-sort-and-theme, cb-rp-checking-our-sources]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) Research Project edition. The analytical heart of the

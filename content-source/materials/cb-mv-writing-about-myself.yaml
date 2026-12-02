@@ -187,6 +187,19 @@ competencyDevelopment:
     what matters to them, and what they want to keep and show.
 objectiveIds:
 - efi-my-voice--o2
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Writing a place or family word can touch loss. Offer lighter words like a colour or food, and
+      treat a learner who draws and says a word instead of writing as fully taking part.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      Learners copy words and some complete one sentence. Look at each page next to what they say in
+      the paired step, since copying neatly and understanding the words are different things.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      The partner offers one kind word. Model a specific one, such as naming a letter they formed
+      well, and add your own next step for each learner as you circulate.
 relatedSlugs:
 - cb-mv-writing-my-name
 - cb-mv-i-am-sentences

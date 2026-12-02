@@ -148,6 +148,21 @@ competencyDevelopment:
       work and judge what shows it best, which is reflective self-assessment.
 objectiveIds:
   - pip--o5
+educatorMoves:
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The artefact is the piece of work that can evidence Amala competencies. Look at it against clear
+      criteria, and for team artefacts check each person's contribution, so a polished product does
+      not stand in for the learner.
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      In Step 2, ask each learner what their chosen piece shows about what they can do. Naming the
+      skill now makes the artefact usable as competency evidence, not only as a PIP submission.
+  - slug: cf-communicate-quality
+    why: >-
+      Many learners assume the artefact must be a written report. Show two or three past artefacts in
+      different forms (a video, an exhibition, a workshop plan) so they see the range of what good
+      looks like.
 relatedSlugs:
   - pip-preparing-your-presentation
   - pip-preparing-your-reflection

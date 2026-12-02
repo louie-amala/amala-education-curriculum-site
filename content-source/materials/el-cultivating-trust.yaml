@@ -163,6 +163,15 @@ objectiveRoles:
     how: >-
       Shows learners that influence over others' behaviour rests on trust, and plans the actions that
       earn it.
+educatorMoves:
+  - slug: cf-think-pair-share
+    why: >-
+      In Step 1, give learners quiet time to write their reasons alone before pairs share and build a
+      definition together, so every learner brings their own view to the pair.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Keep the pair definitions from Step 1. At the close, ask learners to look at theirs again after
+      the five faces and the irritation sort, and say what they would now change and why.
 relatedSlugs: [el-leaders-and-mistakes, el-leading-without-authority, el-delegating-and-building-leaders, ypar-trust-building-games, el-case-abdul-sattar-edhi, el-case-hawa-abdi, el-money-in-the-open, el-feedback-and-complaints]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (6.1 'Cultivating trust')"

@@ -150,6 +150,17 @@ competencyDevelopment:
       Learners see what happens when a decision is made on the wrong evidence, and what changes when
       the relevant evidence finally arrives.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      The sexual orientation and disability layers in step 2 can bring out strong views or open
+      prejudice. Decide beforehand how you will respond, keep the group on what they used to decide,
+      and do not take sides on the candidates.
+  - slug: cf-think-pair-share
+    why: >-
+      Step 4 asks individually first, then in small groups. Protect a minute of solo writing about
+      which stereotypes each learner used before groups talk, so honest answers are not replaced by
+      the group's safer ones.
 relatedSlugs: [pb-identity-bags, pb-brown-eyes-blue-eyes, pn-stereotypes-concept-map, pb-colour-groups]
 rights:
   status: linked-not-reproduced

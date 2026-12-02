@@ -130,6 +130,21 @@ competencyDevelopment:
       Reading a dozen roads in silence gives learners an unusually direct sense of how different the
       routes into the same room have been.
 objectiveIds: [peacebuilding--o3]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Roads into the classroom often run through displacement and loss. Say that learners choose what
+      to mark, draw your own road with something small and ordinary on it, and let anyone leave a
+      sheet face down in step 3.
+  - slug: cf-gallery-walk
+    why: >-
+      Step 3 is a near-silent gallery walk. Keep it to about ten minutes, and in the closing ask what
+      people noticed about the roads as a set, not about any one person's road.
+  - slug: mentor-respond-to-disclosure
+    why: >-
+      A road may show something serious, such as harm that is still happening. If you see or hear it,
+      speak with the learner privately and calmly afterwards, do not probe, and follow your reporting
+      route.
 relatedSlugs: [pb-one-minute-name-story, pb-class-agreements, pb-identity-wheels]
 rights:
   status: amala-own

@@ -355,6 +355,20 @@ competencyDevelopment:
     than concluding they cannot do it.
 objectiveIds:
 - agency-in-learning--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Remembering something that was hard can bring back painful times in Myanmar or the camp. Offer
+      everyday examples, like cooking or a game, and make clear no one has to say what made it hard.
+  - slug: cf-think-pair-share
+    why: >-
+      Learners draw their memory alone, then name what helped in same-gender pairs. Keep the drawing
+      time quiet, so each learner has their own story before anyone speaks.
+  - slug: cf-examples-non-examples
+    why: >-
+      After the opening contrast, say a few more statements aloud and have learners show with a
+      gesture whether each is 'I cannot' or 'I cannot yet'. The ones they hesitate on show who has the
+      idea.
 relatedSlugs:
 - cb-ail-strengths-and-areas-to-grow
 - cb-ail-how-you-learn-best

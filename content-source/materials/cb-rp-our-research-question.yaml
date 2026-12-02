@@ -293,6 +293,17 @@ competencyDevelopment:
 - code: FPS3
   how: The sub-questions target the contributing factors - what a bare slope does in rain and heat, what roots and trees do for the soil.
 objectiveIds: [research-project--o1]
+educatorMoves:
+  - slug: cf-plan-your-questions
+    why: >-
+      Step 1 unpacks what "without trees" and "grow back" look like. Decide your three or four
+      unpacking questions before the session, short and pictorial, so the talk stays on the question
+      and does not drift into a definition.
+  - slug: cf-examples-non-examples
+    why: >-
+      In step 3, put picture cards of things we want to find out on the floor and have the group sort
+      them into asking and looking here or the source pack. Where they place the tricky cards shows
+      whether primary and secondary has landed.
 relatedSlugs: [cb-rp-our-question-page, cb-rp-community-mapping, cb-rp-what-we-already-know]
 provenanceNote: >-
   Authored framing activity for the Learning Bridge+ (Cox's Bazar) Research Project edition, from the

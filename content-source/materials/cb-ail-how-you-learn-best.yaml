@@ -274,6 +274,21 @@ competencyDevelopment:
     themselves as a learner, the self-knowledge every meaningful goal later rests on.
 objectiveIds:
 - agency-in-learning--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Asking who helps a learner, and recalling a hard learning memory, can touch lost family or
+      schooling cut short. Accept no one as a full answer and never ask for the story behind a hard
+      memory.
+  - slug: cf-think-pair-share
+    why: >-
+      Learners mark their patterns alone on the picture-clock, then say one condition to a same-gender
+      partner. Hold the quiet marking time, so learners describe themselves rather than copying a
+      partner.
+  - slug: cf-wait-time
+    why: >-
+      Saying a learning condition aloud is hard for beginners. After each spoken prompt, wait several
+      seconds before choosing someone or rephrasing, so slower thinkers can find their words.
 relatedSlugs:
 - cb-ail-strengths-and-areas-to-grow
 - cb-ail-growth-mindset

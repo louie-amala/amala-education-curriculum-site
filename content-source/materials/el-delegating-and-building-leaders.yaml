@@ -160,6 +160,15 @@ objectiveRoles:
     how: >-
       Develops the objective's emphasis on equipping others to lead. Learners plan how to pass on skills
       and responsibility, which is evidence for ALC1.
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Step 3 debriefs the building challenge. Hear how leaders and team members felt before you ask
+      what made the hand-over work, or frustrated builders will keep arguing about the structure.
+  - slug: as-observe-authentic-performance
+    why: >-
+      In Step 2, watch how each leader explains the design without touching it: whether they check
+      understanding and let people try. This is direct evidence of how they lead under pressure.
 relatedSlugs: [el-functions-of-leadership, el-cultivating-trust, el-leadership-styles, el-case-cynthia-maung, el-case-sudan-emergency-response-rooms, el-case-mohib-ullah, el-keeping-people-safe]
 links:
   - label: "8 Ways Leaders Delegate Successfully (Harvard Business Review)"

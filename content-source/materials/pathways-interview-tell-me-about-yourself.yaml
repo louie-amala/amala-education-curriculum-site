@@ -155,6 +155,15 @@ competencyDevelopment:
     activity taught them, is self-reflection put to a concrete purpose; the journal entries evidence it.
 objectiveIds:
 - pathways--o3
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      The past part of past-present-future may include displacement or loss. Make it clear in Step 1
+      that learners choose which part of their past to tell, and a short, factual line is enough.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When groups react to answers in Step 3, make sure each speaker leaves with one specific change
+      to try next time, such as linking the future part to the opportunity.
 relatedSlugs:
 - video-answering-tell-me-about-yourself
 - pathways-interview-star-method

@@ -160,6 +160,16 @@ competencyDevelopment:
       The weighted vote puts learners in the position of holding disproportionate power over a
       decision that affects others, and asks what they did with it.
 objectiveIds: [peacebuilding--o1, peacebuilding--o2]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      After the weighted vote in step 5, ask what happened before asking why. Let groups say how it
+      felt to hold half a cracker or forty, then move to what the vote shows about who decides.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Being given almost no food in front of others may be close to real experience for some learners.
+      Keep the distribution brief, watch the group with least, and share all the food out fairly
+      before anyone leaves.
 relatedSlugs: [pb-tower-of-arzenia, pb-wealth-allocation-game, pillars-of-positive-peace, pb-power-imbalances]
 rights:
   status: own-expression

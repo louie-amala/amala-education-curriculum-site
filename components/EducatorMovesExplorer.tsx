@@ -10,6 +10,8 @@ export interface ExplorerMove {
   // The context-specific note for the bucket this move is shown under (falls back to summary).
   how: string | null;
   purposes: { id: string; label: string }[];
+  // How many activities name this move in their educatorMoves.
+  activityCount: number;
 }
 
 export interface ExplorerBucket {
@@ -106,6 +108,11 @@ export function EducatorMovesExplorer({
                       </span>
                       <h3 className="mt-2 font-heading font-semibold text-dark-navy">{m.title}</h3>
                       <p className="mt-1 text-sm text-ink-soft">{m.how ?? m.summary}</p>
+                      {m.activityCount > 0 && (
+                        <p className="mt-2 text-xs font-medium text-terracotta-ink">
+                          Helps in {m.activityCount} {m.activityCount === 1 ? "activity" : "activities"}
+                        </p>
+                      )}
                       {m.purposes.length > 0 && (
                         <div className="mt-3 flex flex-wrap gap-1.5">
                           {m.purposes.map((p) => (

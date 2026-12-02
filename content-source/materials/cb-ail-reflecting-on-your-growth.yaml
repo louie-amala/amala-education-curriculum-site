@@ -294,6 +294,19 @@ competencyDevelopment:
     thinking learners used to keep going when circumstances shifted, which in the camps is a constant reality.
 objectiveIds:
 - agency-in-learning--o4
+educatorMoves:
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      As learners turn through their workbook, ask them to point to one page and say what it shows
+      they can now do. Spoken answers to that prompt turn the pictures into evidence.
+  - slug: as-competency-reflection
+    why: >-
+      When learners name one way they have grown, ask them to show the page that proves it and say
+      why. Record their words; for learners who cannot write, the spoken reflection is the evidence.
+  - slug: cf-check-in-and-check-out
+    why: >-
+      This is an ending. Close with a short round where each learner says or shows one word for how
+      they feel about their growth, so you notice anyone leaving low or unsettled.
 relatedSlugs:
 - cb-ail-keeping-a-learning-journal
 - cb-ail-seeking-and-using-feedback

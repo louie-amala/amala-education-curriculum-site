@@ -155,6 +155,16 @@ competencyDevelopment:
     take.
 objectiveIds:
 - research-project--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Global figures on mental health can land close to home. Keep the step 3 comparison with their
+      own context general, make clear no one has to share personal experience, and say where support
+      is available.
+  - slug: cf-quick-checks
+    why: >-
+      After step 2, show one source and ask everyone at once how far they would trust it and why. The
+      answers tell you whether credibility checking has landed before groups pool their notes.
 relatedSlugs:
 - dc-intro-mental-health
 - dc-context-mental-health

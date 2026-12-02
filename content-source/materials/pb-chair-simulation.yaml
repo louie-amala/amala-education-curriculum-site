@@ -132,6 +132,16 @@ competencyDevelopment:
       The conflict in round one disappears in round two without anyone resolving it, which is a vivid
       demonstration that changing conditions can dissolve a conflict.
 objectiveIds: [peacebuilding--o2]
+educatorMoves:
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      Musical chairs invites barging. Before the session, decide who should not take part physically
+      and give them the music role, set the chairs in a line, and consider your group's norms about
+      close contact between genders.
+  - slug: cf-debrief-a-simulation
+    why: >-
+      In step 3, ask what was different and how each round felt before asking which round is more like
+      the world. Feelings come up fast here, especially for whoever was left standing.
 relatedSlugs: [pb-the-mm-game, pb-wealth-allocation-game, pb-sharing-the-earths-resources]
 rights:
   status: own-expression

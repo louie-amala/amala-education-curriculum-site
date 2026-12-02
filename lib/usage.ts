@@ -21,6 +21,7 @@ function build(): Map<string, FacilitationMaterial[]> {
   };
   for (const m of materials) {
     for (const s of m.relatedSlugs) add(s, m);
+    for (const e of m.educatorMoves) add(e.slug, m);
     if (m.worksheet?.slug) add(m.worksheet.slug, m);
     const text = JSON.stringify(m);
     for (const match of text.matchAll(/\/materials\/([a-z0-9-]+)/g)) add(match[1], m);
@@ -52,4 +53,19 @@ export function getUsedIn(m: FacilitationMaterial): {
     activities: sorted.filter((x) => x.type === "activity"),
     others: sorted.filter((x) => x.type !== "activity"),
   };
+}
+
+// The activities that name this educator move in their educatorMoves, each with why the move helps
+// there. Same edition rule as getUsedIn: a generic move page does not list edition-only activities.
+export function getActivitiesForMove(
+  move: FacilitationMaterial,
+): { activity: FacilitationMaterial; why: string }[] {
+  if (move.type !== "educator-move") return [];
+  const out: { activity: FacilitationMaterial; why: string }[] = [];
+  for (const a of materials) {
+    if (a.edition && a.edition !== move.edition) continue;
+    const link = a.educatorMoves.find((e) => e.slug === move.slug);
+    if (link) out.push({ activity: a, why: link.why });
+  }
+  return out.sort((x, y) => x.activity.title.localeCompare(y.activity.title));
 }

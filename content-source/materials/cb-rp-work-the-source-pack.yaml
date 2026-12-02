@@ -298,6 +298,22 @@ objectiveRoles:
   - objectiveId: research-project--o2
     how: >-
       Carries the secondary research in planning and conducting ethical research. After the educator models reading one source aloud, pairs read at their own level, pull out what helps the question, and start the evidence log that later feeds Checking our sources.
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      When you read Source B aloud in step 1, also write one model evidence log entry with the group:
+      what we found and where it came from. Pairs then have a clear picture of a good entry before
+      they start their own.
+  - slug: cf-quick-checks
+    why: >-
+      After the modelled reading, say two statements, one the source supports and one it does not, and
+      have everyone show with a hand signal which is which. You find out who can read for the question
+      before pairs go off alone.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The evidence log started in step 3 runs all course. Look through each learner's first entries
+      soon after, checking they name the source, and follow up early with anyone whose entries are
+      just copied lines.
 relatedSlugs: [cb-rp-secondary-source-pack, cb-rp-source-pack-evidence-log]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) Research Project edition. The reading activity that

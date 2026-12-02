@@ -118,6 +118,15 @@ downloads:
       Pages 2 and 3: the sound cards (p/b, t/d, k/g are shaded together) and letter tiles for building
       words. The pack is one file for all of Unit 1; print only the pages you need.
 objectiveIds: [efi-my-voice--o1]
+educatorMoves:
+  - slug: cf-quick-checks
+    why: >-
+      In Step 3, the whole-class point-to-the-picture for pen and Ben is a hinge moment. If many
+      learners point wrongly, go back to the hand-on-throat check before pairs test each other.
+  - slug: cf-contextualise-materials
+    why: >-
+      Find out which voiced and voiceless pairs your learners' Home Languages merge, and give those
+      pairs extra minimal-pair time. Invite learners to offer Home Language words that use each sound.
 relatedSlugs: [efi-phonics-table, efi-phonics-table-student, efi-phonics-progression, efi-mv-alphabet-and-first-sounds, efi-mv-words-about-me]
 sourceRefs: ["Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1 phonics focus + §10c Part 2"]
 provenanceNote: >-

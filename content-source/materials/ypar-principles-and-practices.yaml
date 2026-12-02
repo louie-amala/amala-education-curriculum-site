@@ -235,6 +235,19 @@ competencyDevelopment:
       will still live there, the community that will be read about, and requires learners to reason from
       it rather than about it.
 objectiveIds: [research-project--o2, ethical-leadership--o1]
+educatorMoves:
+  - slug: cf-gallery-walk
+    why: >-
+      Step 3 is a silent gallery walk with coloured pens. Keep it silent so the quietest learners put
+      their challenges in writing and every group's sheet is questioned without a confrontation.
+  - slug: cf-charged-discussions
+    why: >-
+      The Step 5 dilemmas set two of the group's own principles against each other. Do not offer
+      resolutions; steer the fishbowl so the group sees it must choose and decides how it will.
+  - slug: cf-think-pair-share
+    why: >-
+      In Step 5 each learner writes privately on their dilemma before joining others with the same
+      one. Protect that writing time so they arrive with a view of their own.
 relatedSlugs:
   - ypar-who-is-my-community
   - ypar-seeking-allies

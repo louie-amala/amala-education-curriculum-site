@@ -183,6 +183,15 @@ competencyDevelopment:
 objectiveIds:
 - pathways--o1
 - pathways--o4
+educatorMoves:
+  - slug: mentor-open-doors
+    why: >-
+      Step 5 runs the strategy for real and logs actual opportunities. In mentoring, ask which ones
+      the learner followed up and help them apply to one, so the list turns into action.
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      Each learner sets a checking routine in step 3. Ask about it at regular check-ins and notice
+      early if it has lapsed, before opportunities close unseen.
 relatedSlugs:
 - pathways-types-of-pathways
 - pathways-opportunity-database

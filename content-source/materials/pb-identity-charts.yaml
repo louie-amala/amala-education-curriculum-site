@@ -170,6 +170,17 @@ competencyDevelopment:
       Tracing why the bear's grip on his identity weakened as he moved through the factory is causal
       analysis of a system's effect on a person, in miniature.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Building an identity chart in step 1 can surface displacement, lost places or contested names.
+      Say that learners choose what goes on the chart, and keep the step 3 question about what has
+      changed optional to share.
+  - slug: cf-think-pair-share
+    why: >-
+      The three questions in step 3 run in pairs, then the group. Give a minute of silent thought
+      before each pair talks, so learners answer from their own chart rather than the first idea
+      spoken.
 relatedSlugs: [pb-identity-wheels, pb-identity-bags, pb-identities-in-your-community, pn-iceberg-of-othering]
 links:
   - label: "Identity Charts"

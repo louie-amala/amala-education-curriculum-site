@@ -173,6 +173,21 @@ competencyDevelopment:
       Each learner has to justify a series of design choices to a room, briefly and with reasons, which
       is a low-risk rehearsal of arguing for a decision.
 objectiveIds: [pip--o1]
+educatorMoves:
+  - slug: cf-gallery-walk
+    why: >-
+      Step 5 reads the wall of heroes as a group portrait. Give learners time to walk the wall and
+      note what recurs in the tool belts before you ask the group what it shows.
+  - slug: cf-plan-your-questions
+    why: >-
+      The explaining in Step 4 is the activity. Prepare the follow-up you will use for each hero, such
+      as what that is for and why the hero needs it here, so you keep a minute each on reasons, not
+      drawing.
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      The closing asks which tool-belt item each learner already has. Prompt them to name where they
+      use it now, at home or in their community, and keep the answers to revisit near the end of the
+      project.
 relatedSlugs:
   - ypar-web-of-concerns
   - ypar-tallest-tower

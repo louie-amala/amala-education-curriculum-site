@@ -346,6 +346,20 @@ competencyDevelopment:
     is spoken rather than written.
 objectiveIds:
 - agency-in-learning--o4
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      The opening contrasts a vague and a specific ask aloud. Give two or three more spoken examples
+      and let learners say which they could answer well, so they hear what a good ask sounds like
+      before choosing their own.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When partners answer each other's one thing, model a short, specific answer with one next step.
+      Learners then have useful advice to sort into keep, wait and leave.
+  - slug: cf-co-create-norms
+    why: >-
+      Before the pair work, agree two or three simple rules for giving advice, such as kind, about the
+      one thing asked, and no laughing. Point to them, using pictures, if a pair slips.
 relatedSlugs:
 - cb-ail-reflecting-on-your-growth
 - cb-ail-keeping-a-learning-journal

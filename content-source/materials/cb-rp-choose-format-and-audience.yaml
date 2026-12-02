@@ -291,6 +291,20 @@ competencyDevelopment:
 - code: FPS1
   how: Matching the format to the purpose and the audience, rather than defaulting to one output, is adaptable thinking.
 objectiveIds: [research-project--o4]
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      Learners argue for different audiences, and naming a camp committee or families can stir strong
+      views about who has power. Keep it to reasons, and steer away from blaming any group.
+  - slug: cf-contextualise-materials
+    why: >-
+      The formats you show must work in an oral, visual setting. Bring examples learners will
+      recognise, such as a spoken talk with pictures or a short role-play, rather than written
+      reports.
+  - slug: cf-design-backward
+    why: >-
+      Planning what the output says and shows starts from the message and the audience. Help teams
+      decide what the audience must understand first, then mark each part against the evidence log.
 relatedSlugs: [cb-rp-our-plan, cb-rp-build-our-output, cb-rp-build-our-output-sheet]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) Research Project edition, Phase 5 "Communicate

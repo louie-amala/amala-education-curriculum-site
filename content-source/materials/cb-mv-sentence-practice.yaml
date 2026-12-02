@@ -240,6 +240,20 @@ competencyDevelopment:
     naming, again and again until it is sure, who they are, where they are from, and what matters to them.
 objectiveIds:
 - efi-my-voice--o2
+educatorMoves:
+  - slug: cf-quick-checks
+    why: >-
+      In the am, is, are step the group fills the gap aloud. Switch to a quick show-of-fingers (one
+      for am, two for is, three for are) so you see every learner's answer, not just the loudest
+      voices.
+  - slug: cf-trauma-sensitive
+    why: >-
+      The pair questions and the find-someone-who mingle ask where learners are from. Give everyday
+      options for each item and let learners choose lighter answers or pass without explaining.
+  - slug: as-observe-authentic-performance
+    why: >-
+      During the ask-and-answer pairs and the mingle, listen for whole-sentence answers to real
+      questions. Note who uses am, is and are correctly when they are not thinking about grammar.
 relatedSlugs:
 - cb-mv-i-am-sentences
 - cb-mv-meeting-people-role-play

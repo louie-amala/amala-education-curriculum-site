@@ -268,6 +268,22 @@ competencyDevelopment:
 - code: FSL1
   how: Rehearsing, taking feedback, and naming the one thing they most want understood asks learners to reflect on their own message.
 objectiveIds: [research-project--o4]
+educatorMoves:
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When teams show their first version to another team, coach the feedback to two questions: can a
+      non-expert follow it, and is each claim backed by evidence. Each comment should end with one
+      change to make.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The output is the course's main product. Look at it against the criteria the team knows (clear
+      to a non-expert, evidence for each claim, limits shown), and pair it with how each learner
+      explains their part.
+  - slug: as-question-for-proficiency
+    why: >-
+      While teams rehearse answering audience questions, ask your own follow-ups: how do you know
+      that, and what does your evidence not show. Their answers show who understands the findings and
+      who has learned a script.
 relatedSlugs: [cb-rp-build-our-output-sheet, cb-rp-choose-format-and-audience, cb-rp-our-plan]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) Research Project edition, Phase 5 "Communicate

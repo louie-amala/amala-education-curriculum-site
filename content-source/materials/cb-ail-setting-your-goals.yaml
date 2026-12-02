@@ -247,6 +247,20 @@ competencyDevelopment:
     reflect on where they are now and what they want, which develops self-reflection.
 objectiveIds:
 - agency-in-learning--o2
+educatorMoves:
+  - slug: cf-contextualise-materials
+    why: >-
+      Example goals must fit life in the camp: speaking at a block meeting, helping a sibling read,
+      counting money at the market. Prepare spoken examples that learners will recognise before they
+      choose from their profile.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In the same-gender pair step, partners ask how you would know you had reached it and can you
+      reach it soon. Model those two questions and one suggestion, so the feedback sharpens the goal.
+  - slug: cf-wait-time
+    why: >-
+      When you circulate and ask what a learner would like to be able to do and why, wait. Choosing a
+      goal of your own may be new, and the silence gives them room to find it.
 relatedSlugs:
 - cb-ail-what-makes-a-good-goal
 - cb-ail-your-goal-steps

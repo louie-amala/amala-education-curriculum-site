@@ -160,6 +160,16 @@ competencyDevelopment:
 objectiveIds:
 - social-entrepreneurship--o1
 - social-entrepreneurship--o2
+educatorMoves:
+  - slug: cf-contextualise-materials
+    why: >-
+      In step 1 you assign each group a solution. Choose at least some from settings like your
+      learners' own, such as camps or low-resource communities, so the gaps they find are relevant to
+      their project.
+  - slug: cf-plan-your-questions
+    why: >-
+      Step 4 needs talk to move from admiring solutions to ideas for their own project. Plan the two
+      or three questions you will use to steer that conversation before groups reach it.
 relatedSlugs:
 - dc-stories-of-change
 - dc-how-might-we-questions

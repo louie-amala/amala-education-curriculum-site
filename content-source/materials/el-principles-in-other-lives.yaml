@@ -210,6 +210,20 @@ objectiveRoles:
       Gives learners examples of moral principles from different cultures, philosophies and leaders
       before they write their own, and shows them that thoughtful people disagree on real questions.
       It sits between finding their values and writing principles as a group.
+educatorMoves:
+  - slug: cf-contextualise-materials
+    why: >-
+      Step 1 starts from what learners' own families and faiths teach. Keep those sayings on the board
+      through the session, so the traditions table is compared against them, not placed above them.
+  - slug: cf-examples-non-examples
+    why: >-
+      Before groups fill in principle cards in Step 3, give a short mixed list of descriptions such as
+      "She was brave and kind" and real principles to sort. It shows the difference before groups need
+      it.
+  - slug: cf-charged-discussions
+    why: >-
+      Step 4 works through tensions between traditions, which can touch faith. Frame it as
+      understanding why people differ, and steer without saying which tradition is right.
 relatedSlugs: [el-ethics-across-traditions, el-case-abdul-sattar-edhi, el-case-hawa-abdi, el-case-sakena-yacoobi, el-case-maggy-barankitse, el-case-bogaletch-gebre, el-case-wangari-maathai, el-case-fazle-hasan-abed, el-case-valentino-achak-deng, el-examples-by-context, el-values-elimination, el-personal-leadership-philosophy]
 sourceRefs:
   - "Ethical Leadership course guide, 2025 onwards (objective 1 further details: 'Case study analysis of leaders who demonstrated strong or weak moral principles'; 'Group discussions comparing cultural perspectives on ethics and leadership')"

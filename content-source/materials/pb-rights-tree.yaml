@@ -151,6 +151,17 @@ competencyDevelopment:
       The closing questions send learners back to real cases to test whether the rights they listed
       were present there.
 objectiveIds: [peacebuilding--o1, peacebuilding--o2]
+educatorMoves:
+  - slug: cf-gallery-walk
+    why: >-
+      Instead of step 3 presentations, post the trees and let groups walk them, with one member
+      staying to explain. Visitors can still ask why an item is a root rather than a fruit, in much
+      less time.
+  - slug: as-question-for-proficiency
+    why: >-
+      During step 3, ask each group why one item is a root and not a fruit, then follow up on the
+      answer. Their reasoning shows whether they understand conditions as distinct from rights better
+      than the drawing does.
 relatedSlugs: [pillars-of-positive-peace, pb-four-kinds-of-peace, problem-tree, pb-land-of-harmonia]
 rights:
   status: amala-own

@@ -224,6 +224,24 @@ competencyDevelopment:
       prototype, and the log of what each round of testing changed in it, are the evidence; other
       projects will not develop this competency here.
 objectiveIds: [social-entrepreneurship--o2, peacebuilding--o2]
+educatorMoves:
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      In Step 1 groups plan tests far too big. Rather than shrinking the test for them, ask what
+      single part they could try this week with what they already have, and let them cut it down.
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      Testing runs independently across several weeks. Read each group's testing log at every
+      check-in, and act as soon as a group has stopped testing or is collecting opinions instead of
+      evidence.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      The Step 5 peer feedback rounds recur through the phase. Keep feedback tied to what the log
+      shows and end each round with one concrete thing the group will change before its next test.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The testing log is a record of real decisions made from evidence. Look at it as assessable work,
+      alongside asking each group to explain the test that changed their thinking most.
 relatedSlugs: [ idea-generation-and-prioritisation, concept-note-and-refinement]
 sourceRefs: [planner-new.txt, social-entrepreneurship.yaml]
 provenanceNote: >-

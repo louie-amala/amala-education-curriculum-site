@@ -162,6 +162,20 @@ objectiveRoles:
     how: >-
       Develops the objective. Learners build insight into what influences others' behaviour and how a
       decision lands for them, which the course names as evidence for FUS2.
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Step 1 asks for a time learners felt misunderstood, and a partner retells it as "I". Suggest a
+      low-stakes story, and let learners choose what to share before anyone retells it.
+  - slug: cf-debrief-a-simulation
+    why: >-
+      In Step 4, learners take the positions of people on the dilemma card. In Step 5, have them leave
+      those positions and say how it felt before they discuss what it did to the decision.
+  - slug: cf-listen-to-support-a-partner
+    why: >-
+      The listening habits in Step 3 overlap with pausing, paraphrasing and clarifying questions. Use
+      these yourself when you take answers in Step 5, so learners see the habits used by the person
+      leading.
 relatedSlugs: [el-dilemma-cards, el-ethical-decision-making, community-mapping-and-empathy-interviews, cf-listen-to-support-a-partner, conflict-resolution-or-transformation, el-local-dilemma-cards, el-case-muzoon-almellehan, el-case-hanan-al-hroub, el-divide-or-connect]
 links:
   - label: "Use active listening to coach others (Center for Creative Leadership)"

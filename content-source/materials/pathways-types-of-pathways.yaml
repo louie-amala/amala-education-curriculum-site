@@ -150,6 +150,16 @@ competencyDevelopment:
     learners to think flexibly about their options rather than fixing on a single expected path.
 objectiveIds:
 - pathways--o1
+educatorMoves:
+  - slug: cf-no-hands-up
+    why: >-
+      Step 1 asks the group to name the pathways they already know. Wait a few seconds, then choose
+      who answers, so you hear from beyond the two or three learners who will say university first.
+  - slug: cf-contextualise-materials
+    why: >-
+      The categories table in step 2 needs local examples to feel like real options. Before the
+      session, add opportunities genuinely open to your cohort, given their location, documents and
+      languages, and let learners add their own.
 relatedSlugs:
 - pathways-strategy-for-identifying-opportunities
 - pathways-exploring-a-career-focus

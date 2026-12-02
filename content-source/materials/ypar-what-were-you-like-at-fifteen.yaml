@@ -214,6 +214,21 @@ competencyDevelopment:
       Answering the same questions about themselves, to somebody outside their own generation, asks
       learners to describe their own present in terms they do not usually use.
 objectiveIds: [living-peacefully--o2]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      For adults and young people here, fifteen may involve displacement or loss. Say before Step 3
+      that each person chooses what to share, and that the partner's story is reported in Step 4 only
+      with their agreement.
+  - slug: cf-listen-to-support-a-partner
+    why: >-
+      In Step 3 the listener asks for ten minutes while the other talks. Brief pairs to pause,
+      paraphrase and ask clarifying questions, so adults do not take over the young person's turn.
+  - slug: mentor-respond-to-disclosure
+    why: >-
+      Personal stories in the paired interviews can bring a serious disclosure from either generation.
+      Respond calmly, do not probe, do not promise secrecy, and report through your safeguarding
+      policy.
 relatedSlugs:
   - ypar-how-adults-see-young-people
   - ypar-ladder-of-participation

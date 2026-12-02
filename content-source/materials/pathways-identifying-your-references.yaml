@@ -170,6 +170,15 @@ competencyDevelopment:
 objectiveIds:
 - pathways--o3
 - pathways--o4
+educatorMoves:
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      In Steps 1 and 2, widen the pool by asking about people who have seen the learner work outside
+      class: a community leader, an employer in informal work, a volunteer coordinator.
+  - slug: mentor-anecdote-log
+    why: >-
+      You may be one of the references learners choose. Keep brief notes of telling moments now, so
+      any reference you write later can speak specifically about what they can do.
 relatedSlugs:
 - video-choosing-references
 - pathways-networking-and-personal-pitch

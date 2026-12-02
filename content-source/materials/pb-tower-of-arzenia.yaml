@@ -192,6 +192,22 @@ competencyDevelopment:
       The question of whether their own actions in role were right, asked of people who enjoyed the
       role, is ethical reflection with something at stake.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Steps 4 to 6 end the roles, deal with feelings, then analyse by role. Do not rush the feelings
+      pass: the game manufactures real anger in five minutes, and analysis before it is heard restarts
+      the argument.
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      Jailing and tower-knocking produce real frustration quickly. State the no-contact rule before
+      roles are given, decide how jailing works without touch, and stop the game at the first sign of
+      physical contact.
+  - slug: cf-trauma-sensitive
+    why: >-
+      A government and police force that favour one ethnic group may mirror what some learners have
+      lived. Allocate roles with care, watch faces during the game, and give anyone who needs it a
+      quiet word afterwards.
 relatedSlugs: [pillars-of-positive-peace, pb-wealth-allocation-game, pb-sharing-the-earths-resources, cf-debrief-a-simulation]
 rights:
   status: own-expression

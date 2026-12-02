@@ -210,6 +210,15 @@ competencyDevelopment:
     named once.
 objectiveIds:
 - agency-in-learning--o4
+educatorMoves:
+  - slug: mentor-build-evidence-habit
+    why: >-
+      The agreed marking moment at the end of each session is the habit this activity sets up. Keep it
+      in every session afterwards, so the workbook fills itself as a record of progress.
+  - slug: cf-communicate-quality
+    why: >-
+      Show your own one drawing and one word before learners make their first mark, so they see that a
+      small, simple mark is good enough and no one waits to make something perfect.
 relatedSlugs:
 - cb-ail-seeking-and-using-feedback
 - cb-ail-reflecting-on-your-growth

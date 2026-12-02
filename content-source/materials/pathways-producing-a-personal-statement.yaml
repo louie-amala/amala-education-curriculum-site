@@ -165,6 +165,21 @@ competencyDevelopment:
     spot, is direct practice in assessing and using feedback to improve an outcome.
 objectiveIds:
 - pathways--o3
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Learners are drawing on their own story, which for many includes displacement or loss. Say
+      plainly in step 2 that a strong statement never needs painful detail, and that they decide how
+      much of themselves to share.
+  - slug: mentor-respond-to-disclosure
+    why: >-
+      Reading drafts in the step 3 one-to-one feedback, you may meet something serious a learner has
+      written about their life. Respond calmly, do not probe or promise secrecy, and follow your
+      reporting route.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In step 3, show the learner where the motivation is clear and where the link to the opportunity
+      drops, and name one change to make next, rather than giving a general verdict on the statement.
 relatedSlugs:
 - video-writing-a-personal-statement
 - pathways-producing-a-cv

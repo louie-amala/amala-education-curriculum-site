@@ -147,6 +147,17 @@ competencyDevelopment:
     others' motivations, needs and circumstances.
 objectiveIds:
 - social-entrepreneurship--o2
+educatorMoves:
+  - slug: cf-contextualise-materials
+    why: >-
+      Each learner gets a different story in step 1. Include stories from settings and communities
+      like your learners' own where you can, so the lessons in step 4 feel usable rather than far
+      away.
+  - slug: cf-plan-your-questions
+    why: >-
+      Step 2 asks learners to move from the events of a story to lessons for design. Plan two or three
+      prompts in advance, such as what helped or what they would do differently, to push past
+      retelling.
 relatedSlugs:
 - dc-share-inspiring-stories
 - dc-exploring-existing-solutions

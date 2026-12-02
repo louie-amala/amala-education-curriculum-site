@@ -151,6 +151,21 @@ competencyDevelopment:
     develops self-reflection.
 objectiveIds:
 - "agency-in-learning--o4"
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      The opening contrasts a vague request with a specific one. Show two or three real requests, from
+      weak to strong, and let learners say what makes the strong one easier to answer before they
+      write their own.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When pairs exchange work, the giver answers the request. Coach givers to be specific and end
+      with one next step, so the receiver has something worth sorting into keep, park and discard.
+  - slug: cf-plan-your-questions
+    why: >-
+      Plan the circulating questions for the drafting step, such as what are you trying to do here and
+      where are you unsure, so you help learners sharpen their own request instead of writing it for
+      them.
 relatedSlugs:
 - "ail-reflecting-on-your-growth"
 - "ail-keeping-a-learning-journal"

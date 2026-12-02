@@ -155,6 +155,16 @@ competencyDevelopment:
     the data it returns, which is source evaluation applied to their own research.
 objectiveIds:
 - research-project--o2
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Step 1 uses weak and strong question pairs. Mix them up and have learners sort them, naming the
+      fault in each weak one, so the faults list is theirs before they stress-test their own drafts in
+      step 3.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When a group gets its step 4 cold-reader test back, help them turn each hesitation into a
+      specific rewrite. Feedback that names what to change next is what makes the test worth doing.
 relatedSlugs:
 - dc-secondary-research-methods
 - dc-expert-interview-preparation

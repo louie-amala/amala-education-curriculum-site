@@ -161,6 +161,20 @@ competencyDevelopment:
 objectiveIds:
   - pip--o1
   - pip--o3
+educatorMoves:
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      Step 3 depends on written mentor feedback. Make each comment specific and forward-looking,
+      especially on whether the intended outcome fits the time, and end with one clear thing to
+      revise.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      While learners draft the six fields in Step 2, some will stall on the intended outcome. Ask what
+      they want to be different by the end and how they would know, rather than writing it for them.
+  - slug: cf-communicate-quality
+    why: >-
+      Before Step 2, show one strong and one weak sample plan side by side, especially an outcome that
+      is too vague or too large, and let learners say what makes the stronger one work.
 relatedSlugs:
   - pip-introduction-to-students
   - pip-strengths-and-growth-reflection

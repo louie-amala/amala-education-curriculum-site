@@ -143,6 +143,12 @@ competencyDevelopment:
       The assumptions that surface are usually cultural, and naming them in a low-stakes setting is
       the groundwork for addressing bias where the stakes are higher.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Objects that represent something important can carry loss or family stories. When setting the
+      bags in step 1, remind learners to choose only what they are happy for a stranger to interpret,
+      and allow fewer objects.
 relatedSlugs: [pb-identity-wheels, pb-identity-charts, pb-choose-your-engineer]
 rights:
   status: own-expression

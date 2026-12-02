@@ -220,6 +220,17 @@ competencyDevelopment:
       The analysis pass requires learners to name the structural features of the meeting, not the
       personalities in it, as the cause of the outcome.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Step 4 ends the roles and step 5 runs the four passes. Take facts and feelings fully before
+      analysing the negotiation, so Liper's anger at the floor is heard before anyone judges how they
+      negotiated.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Being made to sit on the floor and talked down to can echo real humiliation for displaced
+      learners. Own the inequality as your decision during the feelings pass, and check in quietly
+      with Liper players afterwards.
 relatedSlugs: [pb-jah-and-kay, pb-battle-for-orange, pb-power-imbalances, cf-debrief-a-simulation]
 rights:
   status: own-expression

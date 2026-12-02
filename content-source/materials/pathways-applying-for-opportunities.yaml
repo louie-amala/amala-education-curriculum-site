@@ -157,6 +157,15 @@ competencyDevelopment:
 objectiveIds:
 - pathways--o1
 - pathways--o2
+educatorMoves:
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      Step 4 ends with a "ready by" date for a real opportunity. Keep a list of these dates and check
+      in with each learner before them, not after the deadline has passed.
+  - slug: cf-contextualise-materials
+    why: >-
+      Choose opportunity types in Step 2 that your learners can really access, and talk about the
+      documents displaced learners may lack, so the checklist fits their situation.
 relatedSlugs:
 - video-completing-applications
 - pathways-applying-student-choice

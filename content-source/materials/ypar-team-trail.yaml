@@ -162,6 +162,15 @@ objectiveRoles:
       that other people's wrong steps got everyone across, and the final step asks the group
       to agree how wrong guesses will be treated in the project, adding it to the group's
       agreements.
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      In Step 4 take two answers on how it felt and move on, then go to how information travelled
+      without speech, and finish with Step 5's application to research mistakes.
+  - slug: cf-plan-your-questions
+    why: >-
+      The debrief should land on how a group learns from mistakes, not on teamwork in general. Prepare
+      the key questions in advance, such as whose mistake taught the most, so you steer there.
 relatedSlugs:
   - ypar-trust-walk
   - ypar-tallest-tower

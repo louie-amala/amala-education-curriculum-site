@@ -157,6 +157,17 @@ competencyDevelopment:
     before harder questions develops the learners' ability to understand and work with other people.
 objectiveIds:
 - research-project--o2
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Before step 3, show a generic question set and one that makes an expert teach, side by side.
+      Learners can then see what a good question looks like, and use it to cut and order their own set
+      in step 4.
+  - slug: mentor-open-doors
+    why: >-
+      Step 2 moves from types of expert to named, reachable people. Help groups make the actual
+      approach, such as using your own contacts or drafting a polite request, so the interview really
+      happens.
 relatedSlugs:
 - question-ladder
 - dc-designing-survey-questions

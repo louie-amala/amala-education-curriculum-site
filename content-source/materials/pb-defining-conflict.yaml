@@ -189,6 +189,17 @@ downloads:
       The curfew disagreement filled in, to model the level of detail - especially the other party's
       needs, not what they said.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-first-and-second-thinking
+    why: >-
+      The two feelings check-ins on the card are a first and second thinking pair. In step 4, ask what
+      changed and why, so learners notice that working out the other party's needs shifted how they
+      feel.
+  - slug: cf-think-pair-share
+    why: >-
+      Step 5 moves from each learner's card to pairs drafting a definition, then the whole group. Give
+      everyone a moment to reread their own card first, so each pair brings two real examples to the
+      definition.
 relatedSlugs: [pb-peace-spiral, pb-apple-arguments, pb-battle-for-orange, needs-fears-mapping]
 rights:
   status: amala-own

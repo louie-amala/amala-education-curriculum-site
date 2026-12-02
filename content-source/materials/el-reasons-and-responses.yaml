@@ -176,6 +176,15 @@ objectiveRoles:
   - objectiveId: ethical-leadership--o1
     how: >-
       Helps learners apply their moral principles to a real scenario by preparing to act on them.
+educatorMoves:
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In Step 4, the coach's feedback should give the speaker one specific thing to change before they
+      try again, such as answering the hardest reason first, not a general comment on how it went.
+  - slug: cf-debrief-a-simulation
+    why: >-
+      When a rehearsal in Step 4 gets heated, have the speaker and the person pushing back step out of
+      role and say how it felt before the coach gives feedback.
 relatedSlugs: [el-excuse-detector, el-family-favour-cards, el-moral-courage, el-local-dilemma-cards, el-ladder-of-feedback]
 links:
   - label: "Integrity and Ethics Module 7: Strategies for Ethical Action (UNODC Education for Justice)"

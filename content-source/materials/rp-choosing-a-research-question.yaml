@@ -151,6 +151,21 @@ competencyDevelopment:
     the factors behind a real-world challenge.
 objectiveIds:
 - research-project--o1
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Step 1 contrasts a topic, a question and a researchable question. Give a mixed set about the
+      shared challenge and have groups sort them, so the boundary is clear before they write their
+      own.
+  - slug: as-question-for-proficiency
+    why: >-
+      In Step 4 each group stress-tests its question aloud. Ask what evidence would answer it and why
+      it matters, and follow up on their answer, so you see whether they understand what makes it
+      researchable.
+  - slug: cf-wait-time
+    why: >-
+      In the Step 2 question-storm, wait after the first obvious questions about causes. The angles on
+      who is affected and what already works tend to come after a pause.
 relatedSlugs:
 - rp-planning-your-research
 - dc-defining-the-problem

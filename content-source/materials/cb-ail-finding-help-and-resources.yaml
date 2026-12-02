@@ -320,6 +320,20 @@ competencyDevelopment:
     in identifying and mobilising resources.
 objectiveIds:
 - agency-in-learning--o3
+educatorMoves:
+  - slug: cf-contextualise-materials
+    why: >-
+      The people-pictures and resource types need to match the camp: facility workers, neighbours,
+      imams, volunteers, learning centres. Check the set with local staff before the session, so every
+      picture is someone a learner could actually reach.
+  - slug: cf-think-pair-share
+    why: >-
+      Learners map their helpers alone before pooling in same-gender pairs. Protect the quiet mapping,
+      then let partners add helpers, so each learner has their own ideas before hearing others.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      When a learner says no one could help, do not name people for them. Ask who in their block has
+      done something similar, so they practise finding help themselves.
 relatedSlugs:
 - cb-ail-making-an-action-plan
 - cb-ail-managing-time-and-priorities

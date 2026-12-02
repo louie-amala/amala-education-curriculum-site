@@ -246,6 +246,20 @@ competencyDevelopment:
       Hearing what it was like to be got wrong, from people in the room, is a much more precise account
       of the cost of stereotyping than any general statement of it.
 objectiveIds: [powerful-narratives--o1, living-peacefully--o2]
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      In Step 4 the group examines its own list of what men and women are like, and gender roles may
+      be contested at home. Ask questions rather than supplying the criticism, and steer without
+      taking sides.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Step 5 closes on personal experience of being judged or restricted. Make sharing a choice, keep
+      it at a level the group can hold, and know where to refer anyone who is affected.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Step 1 records what learners think a stereotype is before any definition. Return to those
+      answers at the close and ask what has changed after examining their own lists.
 relatedSlugs:
   - ypar-stereotype-threat
   - pn-stereotypes-concept-map

@@ -120,6 +120,12 @@ downloads:
       Pages 4 and 8: picture cards for vocabulary prompts, and the sentence frames as a safety net.
       The pack is one file for all of Unit 1; print only the pages you need.
 objectiveIds: [efi-my-voice--o2]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      The introduction is repeated three times and includes where learners are from. Let them choose
+      what to include, such as a language or a like instead of a place, so no one has to repeat
+      something painful.
 relatedSlugs: [efi-mv-introduce-yourself, efi-mv-vocabulary-recycling-games, efi-mv-role-play-meeting-people]
 sourceRefs: ["Nation's Four Strands (fluency development); the 4/3/2 technique; LLL Course Guide Unit 1 speaking outcomes"]
 provenanceNote: >-

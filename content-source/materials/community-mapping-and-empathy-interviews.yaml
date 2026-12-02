@@ -192,6 +192,21 @@ objectiveIds:
 - research-project--o1
 - research-project--o2
 - peacebuilding--o3
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      Step 1 asks the class to agree its own rules for ethical research. Write them as things you
+      could see someone do, such as asking before taking notes, and keep them where you can point to
+      them before fieldwork.
+  - slug: as-observe-authentic-performance
+    why: >-
+      The empathy walk and interviews in step 3 happen out in the community. Where you can go along
+      for part of it, watch how learners approach people, as this shows their stance far better than
+      their write-up.
+  - slug: cf-gallery-walk
+    why: >-
+      For the closing, put the ecosystem maps on the walls and let learners walk round before anyone
+      speaks. Everyone sees every map, and the surprises and overlaps across maps are easier to spot.
 relatedSlugs:
 - stakeholder-community-mapping
 - iceberg-model

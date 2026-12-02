@@ -166,6 +166,21 @@ competencyDevelopment:
     in leveraging networks and relationships well, rather than treating contacts as one-off asks.
 objectiveIds:
 - pathways--o4
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Before learners draft in step 2, say one strong pitch aloud and one weak one, and let the group
+      name the difference. They then draft against a shared sense of a good 30 to 45 second pitch.
+  - slug: as-observe-authentic-performance
+    why: >-
+      Step 3 is a live performance: each learner delivers their pitch to a small group. Circulate and
+      watch a few deliveries closely, noting how they introduce themselves and what they offer, as
+      evidence of communication in a realistic setting.
+  - slug: mentor-open-doors
+    why: >-
+      Step 4 asks each learner to plan one real piece of outreach. Follow it up in mentoring: help
+      them make the contact, refine the message and report back, so the plan becomes an actual
+      connection.
 relatedSlugs:
 - pathways-strategy-for-identifying-opportunities
 sourceRefs:

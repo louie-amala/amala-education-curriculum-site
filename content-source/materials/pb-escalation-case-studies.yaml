@@ -171,6 +171,22 @@ downloads:
       ask of every case, and a nine-box landscape storyboard for writing a conflict that descends from
       stage 1 to stage 9.
 objectiveIds: [peacebuilding--o1, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-quick-checks
+    why: >-
+      Step 1 works as a hinge question: ask the difference between adjacent stages before the cases.
+      If most of the group cannot separate them, reteach before staging, since everything after
+      depends on it.
+  - slug: as-question-for-proficiency
+    why: >-
+      In step 2, ask every pair why not the stage above and why not the stage below. Their
+      justification shows whether they can apply the model, which a correct stage number alone does
+      not.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The step 4 storyboard is a product to evaluate. Check that each step down is caused by someone's
+      decision and that adjacent stages are distinct, and read it alongside what the learner said in
+      step 2.
 relatedSlugs: [glasls-conflict-escalation, pb-categorising-violence, pb-defining-conflict, pb-battle-for-orange]
 rights:
   status: amala-own

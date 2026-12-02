@@ -154,6 +154,15 @@ competencyDevelopment:
       Round 4 hands two learners unaccountable power and asks them to use it in public, which is
       ethical action with an audience.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Step 5 takes feelings first, before the model. Say the game is over, hear how the rounds felt,
+      especially for those silenced in round 3, then use the quotations you recorded for the analysis.
+  - slug: cf-track-who-speaks
+    why: >-
+      While you stay silent during the rounds, map who speaks and who decides in each one. Showing
+      that map in the debrief makes visible how voice narrowed as the coins did.
 relatedSlugs: [pb-sharing-the-earths-resources, pb-tower-of-arzenia, pb-power-imbalances, cf-debrief-a-simulation]
 links:
   - label: "Wealth Inequality Game"

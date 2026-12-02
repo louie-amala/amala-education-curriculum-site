@@ -129,6 +129,17 @@ competencyDevelopment:
 objectiveIds:
 - social-entrepreneurship--o2
 - peacebuilding--o2
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Step 1 contrasts strong and weak "How Might We" questions. Let learners name what makes the
+      strong ones work, then use their test of open, focused, no hidden solution when they sharpen in
+      step 3.
+  - slug: cf-gallery-walk
+    why: >-
+      Before step 3, have groups post their questions and walk round. Others add a note where a
+      question hides a solution or is too broad, which gives each group a fresh read before they
+      choose.
 relatedSlugs:
 - dc-creating-insight-statements
 - dc-brainstorm-rules

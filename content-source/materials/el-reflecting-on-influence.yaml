@@ -170,6 +170,16 @@ objectiveRoles:
       Closes the work on influencing others: learners reflect on the successes and challenges of their
       real attempt to influence peers' behaviour. The reflection table sits alongside the workshop or
       campaign record as evidence.
+educatorMoves:
+  - slug: as-question-for-proficiency
+    why: >-
+      In Step 3, when a learner says a strategy worked, ask why, then ask which barrier it answered.
+      Follow-up questions show whether they understand influence or are just reporting what happened.
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      The individual reflection in Step 3 can become evidence of influencing others. Ask learners to
+      connect what peers said and did to the skill it shows, and to keep it with their weekly
+      reflection.
 relatedSlugs: [el-influencing-peers-workshop-or-campaign, el-ladder-of-feedback, el-why-good-people-go-along, el-weekly-leadership-reflection, el-final-reflection]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (objective 3 'supported to': reflect on successes and challenges in influencing others' behaviour)"

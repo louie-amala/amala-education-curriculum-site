@@ -162,6 +162,19 @@ competencyDevelopment:
       alone. How they defend or discard an idea on those grounds shows whether the principle is
       being applied or recited.
 objectiveIds: [social-entrepreneurship--o2, peacebuilding--o2]
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      Before the brainstorm in Step 2, have groups agree the rules, such as no judging and one idea
+      per note, and write them up. Point at them when someone shoots an idea down.
+  - slug: as-question-for-proficiency
+    why: >-
+      In Step 5, ask each group why they chose their shortlist over the other ideas, then follow up on
+      the criteria. It shows whether they are judging against the criteria or defending a favourite.
+  - slug: cf-gallery-walk
+    why: >-
+      Put each group's effort and impact matrix on the wall before the closing share-out. Groups see
+      each other's reasoning and can borrow or challenge ideas before testing.
 relatedSlugs: [effort-impact-matrix, leverage-points, prototype-testing-with-users]
 sourceRefs: [planner-new.txt, social-entrepreneurship.yaml]
 provenanceNote: >-

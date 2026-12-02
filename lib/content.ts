@@ -848,6 +848,22 @@ export function validateGraph(): ValidationReport {
         warnings.push(`Material "${m.slug}" links unresolved related material "${rel}".`);
       }
     }
+    {
+      const seen = new Set<string>();
+      for (const em of m.educatorMoves) {
+        const target = materials.find((x) => x.slug === em.slug);
+        if (m.type !== "activity") {
+          errors.push(`Material "${m.slug}" lists educatorMoves but is not an activity.`);
+          break;
+        }
+        if (!target) errors.push(`Activity "${m.slug}" links unresolved educator move "${em.slug}".`);
+        else if (target.type !== "educator-move")
+          errors.push(`Activity "${m.slug}" lists "${em.slug}" in educatorMoves, but it is a ${target.type}.`);
+        if (seen.has(em.slug)) errors.push(`Activity "${m.slug}" lists educator move "${em.slug}" twice.`);
+        seen.add(em.slug);
+        if (/[\u2013\u2014]/.test(em.why)) errors.push(`Activity "${m.slug}": educatorMoves why for "${em.slug}" has an em/en dash.`);
+      }
+    }
     if (m.type === "tools-approaches" && !m.toolsFacet) {
       warnings.push(`Tools material "${m.slug}" has no toolsFacet.`);
     }

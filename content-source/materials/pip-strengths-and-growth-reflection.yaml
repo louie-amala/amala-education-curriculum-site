@@ -168,6 +168,20 @@ competencyDevelopment:
       continuous-learning agenda, which the PIP then acts on.
 objectiveIds:
   - pip--o1
+educatorMoves:
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      In Step 2 many learners leave out skills from home, work or community. Prompt them with
+      examples, such as caring for siblings or translating for neighbours, so the strengths column
+      reflects their whole life.
+  - slug: cf-think-pair-share
+    why: >-
+      Learners write individually before the Step 4 group talk. Protect the solo time, and let them
+      share as much or as little as they choose before each writes their concluding project ideas.
+  - slug: mentor-pathways-conversations
+    why: >-
+      The growth areas in Step 3 often point to where a learner wants to go next. Note them and return
+      to them in the first mentor check-in, so the PIP connects to their own future.
 relatedSlugs:
   - pip-introduction-to-students
   - pip-challenges-brainstorm

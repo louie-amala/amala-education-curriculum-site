@@ -160,6 +160,20 @@ objectiveRoles:
   - objectiveId: research-project--o2
     how: >-
       Prepares the systematic record-keeping in planning and conducting ethical research. Learners set up the book where every interview, observation and source note will be kept, agree when it gets used, and learn that a mark or drawing is a full entry.
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Make your own research book first and show each page as you build it. Seeing a real page of
+      drawings and symbols tells learners what a good page looks like better than any description, and
+      that neat writing is not the point.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      The first-thoughts page in step 3 is the first thinking the course comes back to. Date it and
+      tell learners they will look at it again at the end to see what changed.
+  - slug: mentor-build-evidence-habit
+    why: >-
+      This session sets the habit for the whole course. Agree a small routine now, such as adding one
+      drawing or symbol to the book at the end of every session, so the evidence builds up as they go.
 relatedSlugs: [cb-rp-meet-our-challenge, cb-rp-research-book-cover, cb-rp-my-first-thoughts]
 provenanceNote: >-
   Authored orientation activity for the Learning Bridge+ (Cox's Bazar) Research Project edition. Sets up

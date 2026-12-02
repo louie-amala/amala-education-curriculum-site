@@ -159,6 +159,17 @@ competencyDevelopment:
       The conclusion that the role requires ongoing development rather than arrival is a direct
       argument for continuous learning.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Steps 1 and 2 are an examples and non-examples sort. Spend the time on the contested items, such
+      as peacekeeping forces or a teacher imposing beliefs, since where groups place them shows the
+      criterion they are using.
+  - slug: cf-contextualise-materials
+    why: >-
+      Step 4 allows a figure closer to home instead of Mandela. Choose an imperfect peacebuilder your
+      learners will recognise from their own region or community, so the point that nobody holds every
+      quality feels closer.
 relatedSlugs: [spheres-of-peacebuilding, three-track-leadership, pillars-of-positive-peace, pb-dilemmas-in-peacebuilding]
 rights:
   status: amala-own

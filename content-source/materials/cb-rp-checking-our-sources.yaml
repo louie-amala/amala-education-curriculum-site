@@ -282,6 +282,20 @@ competencyDevelopment:
 - code: FPS3
   how: Asking whether a source might be mistaken or have a reason to shape the story surfaces the factors that make evidence stronger or weaker.
 objectiveIds: [research-project--o3]
+educatorMoves:
+  - slug: cf-plan-your-questions
+    why: >-
+      The three checks become questions you ask about each source on the line. Plan simple, short
+      versions in advance, such as who said it and how do they know, so pairs can use the same words.
+  - slug: cf-examples-non-examples
+    why: >-
+      Placing sources on the trust line is a sort. Include one or two tricky sources, such as a
+      confident opinion or an interested seller, and listen to where pairs disagree to see how they
+      judge trust.
+  - slug: cf-no-hands-up
+    why: >-
+      When pairs say why they placed a source where they did, choose which pairs explain rather than
+      taking volunteers, so you hear the reasoning of the whole room.
 relatedSlugs: [cb-rp-secondary-source-pack, cb-rp-can-we-trust-it, cb-rp-source-pack-evidence-log, cb-rp-sort-and-theme]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) Research Project edition. The source-evaluation

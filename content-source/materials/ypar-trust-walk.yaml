@@ -204,6 +204,17 @@ objectiveRoles:
       before interviews or a presentation, it shows how quickly vague instructions fail, and
       the debrief lists the kinds of instruction that worked, which learners carry into how
       they explain their research to an audience.
+educatorMoves:
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      Walkers move with eyes closed. Before announcing it, decide whether it suits this group, clear
+      and walk the space yourself, offer the safety watcher role, and keep gender-safe pairings where
+      needed.
+  - slug: cf-plan-your-questions
+    why: >-
+      Step 4 debriefs the instructions, not the feelings. Prepare the questions for walkers and
+      instructors in advance, such as which exact words helped, so the useful instructions get onto
+      the board.
 relatedSlugs:
   - ypar-tallest-tower
   - ypar-team-trail

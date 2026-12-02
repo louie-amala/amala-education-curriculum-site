@@ -347,6 +347,19 @@ competencyDevelopment:
     discounted, develops the self-awareness of seeing themselves more accurately than from inside alone.
 objectiveIds:
 - agency-in-learning--o1
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      Before learners hear what the group sees in them, agree simple rules: only strengths, specific
+      and true, no teasing. Point back to them if any comment turns into criticism.
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      When learners mark strengths, prompt beyond the classroom: caring for siblings, managing
+      rations, helping neighbours. Many strengths are built at home and in the block, and need naming.
+  - slug: cf-track-who-speaks
+    why: >-
+      Watch each group in the peer step so every learner hears strengths named, not just the confident
+      or popular ones. Join a group where a quiet learner is being passed over.
 relatedSlugs:
 - cb-ail-growth-mindset
 - cb-ail-how-you-learn-best

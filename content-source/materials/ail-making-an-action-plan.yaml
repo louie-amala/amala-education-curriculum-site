@@ -157,6 +157,19 @@ competencyDevelopment:
     blockers in advance is direct practice in managing time and priorities to sustain progress.
 objectiveIds:
 - "agency-in-learning--o3"
+educatorMoves:
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In the partner sense-check, coach partners to name one specific thing about the first step and
+      its by-when, and one change to try, rather than saying it looks fine.
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      Each learner leaves with a first step and a by-when. Note them, and ask about that step at the
+      next session, so a learner who stalls is noticed in a week, not at the end of term.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      When a learner cannot see how to order their steps or what the first one is, ask what has to
+      happen before what, instead of ordering the steps for them.
 relatedSlugs:
 - "ail-setting-your-goals"
 - "ail-managing-time-and-priorities"

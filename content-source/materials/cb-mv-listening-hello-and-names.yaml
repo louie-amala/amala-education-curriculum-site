@@ -186,6 +186,16 @@ competencyDevelopment:
     the receptive side - the ear - that makes exchange possible and that speaking and reading later grow from.
 objectiveIds:
 - efi-my-voice--o1
+educatorMoves:
+  - slug: cf-quick-checks
+    why: >-
+      Every step uses actions instead of speaking: point, stand, gesture. Watch the whole room each
+      time you call a word, and you will see at once who understands and who is following a neighbour.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Learners hear their names and words like family and country. Use the everyday words first, let
+      learners skip a name or picture, and keep the routine the same each time, so listening feels
+      safe.
 relatedSlugs:
 - cb-mv-alphabet-and-first-sounds
 - cb-mv-classroom-language-and-warm-ups

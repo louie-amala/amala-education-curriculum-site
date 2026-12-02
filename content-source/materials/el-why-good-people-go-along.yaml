@@ -217,6 +217,15 @@ objectiveRoles:
       beyond fear and the bystander effect, so the strategies learners plan later answer the real
       causes. The leader's question list is used again when learners design their peer workshop or
       campaign.
+educatorMoves:
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Step 1 has learners stand on a side of "People who do wrong things are bad people." At the
+      close, read the statement again and ask who would now stand somewhere different, and why.
+  - slug: cf-gallery-walk
+    why: >-
+      In Step 4, instead of each group reporting its cases aloud, post the case analyses on the wall
+      for a short walk, then ask the leader's question with everyone's work in view.
 relatedSlugs: [el-moral-courage, el-bystander-or-upstander, el-dilemma-cards, el-local-dilemma-cards, el-examples-by-context, el-empathy-and-perspective-taking, el-influencing-peers-workshop-or-campaign, conflict-resolution-or-transformation]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (objective 3 'supported to': analyse what influences ethical or unethical behaviour in individuals and groups)"

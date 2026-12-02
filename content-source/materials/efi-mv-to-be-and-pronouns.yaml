@@ -118,6 +118,16 @@ competencyDevelopment:
     The sentences learners build are statements of their own identity, so the grammar work doubles as
     putting who they are into words.
 objectiveIds: [efi-my-voice--o2]
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Give pairs a mix of correct and incorrect sentences such as "She are my friend" and "They are in
+      class" to sort. Which ones they place wrongly shows exactly where the am, is, are matching is
+      still shaky.
+  - slug: cf-no-hands-up
+    why: >-
+      In Step 2, when you ask the group to swap a name for a pronoun, pause, then choose who answers.
+      This keeps every learner working the pattern, not only the confident few.
 relatedSlugs: [efi-unit1-grammar-exercises, efi-grammar-progression, efi-mv-key-vocabulary-and-frames, efi-mv-introduce-yourself, efi-mv-writing-about-myself]
 sourceRefs: ["Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1 Grammar focus + §10d"]
 provenanceNote: >-

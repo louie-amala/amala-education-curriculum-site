@@ -155,6 +155,22 @@ competencyDevelopment:
     practice in identifying and mobilising resources.
 objectiveIds:
 - agency-in-learning--o3
+educatorMoves:
+  - slug: cf-think-pair-share
+    why: >-
+      Learners map resources alone before pooling in pairs. Protect that quiet mapping time, then let
+      the pair harvest add to each map, so every learner arrives at the pooling with their own ideas
+      to build on.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      When a learner says there is no one who could help, resist naming contacts for them. Ask who has
+      done something similar or where they might look, so they practise finding help rather than being
+      supplied it.
+  - slug: cf-wait-time
+    why: >-
+      In the final step learners draft and say aloud how they would ask for help, which is where many
+      freeze. After you ask what they would actually say, wait, and let them find their own first
+      line.
 relatedSlugs:
 - ail-making-an-action-plan
 - ail-seeking-and-using-feedback

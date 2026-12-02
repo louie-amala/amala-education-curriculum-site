@@ -149,6 +149,20 @@ competencyDevelopment:
     audience rather than restating the research.
 objectiveIds:
 - research-project--o4
+educatorMoves:
+  - slug: cf-gallery-walk
+    why: >-
+      Instead of the closing hold-up, put the posters on the wall and have learners walk past and say
+      or write each poster's message in a few words. It is a glance test at scale.
+  - slug: cf-communicate-quality
+    why: >-
+      Before Step 3, show one cluttered poster and one that lands in seconds, and let learners say
+      why. They need to see ruthless selection before they will apply it to their own findings.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The poster is the lower-literacy route to the same objective as the written report. Judge it
+      against the same criteria (one clear message, backed by evidence), not on drawing skill or
+      polish.
 relatedSlugs:
 - rp-writing-a-research-report
 - dc-delivering-effective-presentations

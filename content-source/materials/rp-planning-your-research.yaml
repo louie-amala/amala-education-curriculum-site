@@ -177,6 +177,20 @@ downloads:
       The landscape plan page alone.
 objectiveIds:
 - "research-project--o2"
+educatorMoves:
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      In Step 2 learners often pick a method they like and work backwards. Ask what exactly they need
+      to find out and how that method would tell them, rather than suggesting a better method
+      yourself.
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      The plan sets who, what and by when. Check progress against those timescales at each session,
+      and step in early when a learner has not yet reached the people or sources they listed.
+  - slug: cf-think-pair-share
+    why: >-
+      Learners draft alone before the Step 5 comparison. Protect that solo time so each has a plan of
+      their own for peers to test, rather than copying the first plan shared.
 relatedSlugs:
 - "rp-choosing-a-research-question"
 - "dc-secondary-research-methods"

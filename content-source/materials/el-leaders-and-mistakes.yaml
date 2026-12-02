@@ -175,6 +175,15 @@ objectiveRoles:
     how: >-
       Gives learners a way to respond when something goes wrong in the project they are leading,
       which is part of monitoring how their principles affect outcomes.
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Before learners write their own in Step 4, give pairs a mix of real apologies and apologies with
+      a hidden excuse to sort. It sharpens what the partner listens for.
+  - slug: cf-contextualise-materials
+    why: >-
+      "The trip money" works best when the setting is familiar. Adapt Joseph's role and the money to a
+      group your learners know, such as a savings group, club or learning centre.
 relatedSlugs: [el-cultivating-trust, el-ethical-decision-making, el-weekly-leadership-reflection, el-case-fazle-hasan-abed, el-feedback-and-complaints]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (2.3 'Leaders and Fallibility'; 3.3 independent Task 1 on apology)"

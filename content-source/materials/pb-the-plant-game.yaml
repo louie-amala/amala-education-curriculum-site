@@ -123,6 +123,16 @@ competencyDevelopment:
       The activity opens the argument that a group's range of perspectives is a practical asset,
       which is the premise the intercultural work in this course rests on.
 objectiveIds: [peacebuilding--o3]
+educatorMoves:
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      Linked arms and letting yourself fall demand trust and contact. Decide before the session
+      whether this suits your group, check who should not take part, and make sure learners let go
+      gently rather than throwing themselves.
+  - slug: cf-wait-time
+    why: >-
+      After the circle goes down in step 3, wait before asking anything, then give silence after each
+      of the two debrief questions. The pause lets learners connect the fall to diversity themselves.
 relatedSlugs: [pb-colour-groups, pb-class-agreements, pb-identity-wheels]
 rights:
   status: own-expression

@@ -164,6 +164,17 @@ competencyDevelopment:
       The closing question about creating conditions that transform negative emotions is conflict
       transformation applied at the emotional rather than the structural level.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Step 1 asks learners to describe a time they were angry. Let them choose a low-stakes example,
+      keep the pair sharing optional, and watch for anyone whose anger connects to violence they have
+      experienced.
+  - slug: cf-think-pair-share
+    why: >-
+      Step 1 already runs solo writing, then pairs, then the group. Hold the solo time firmly so the
+      step 2 question about anger and resolution draws on learners' real examples, not general
+      opinions.
 relatedSlugs: [pb-looking-at-inner-conflicts, pb-transforming-inner-conflicts, glasls-conflict-escalation, pb-finish-the-story]
 rights:
   status: amala-own

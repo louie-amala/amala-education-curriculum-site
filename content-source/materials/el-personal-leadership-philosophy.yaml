@@ -185,6 +185,19 @@ objectiveRoles:
     how: >-
       Carries the objective from start to finish. Learners draft, test and refine their own moral
       principles, and the dated drafts can be submitted as evidence for FLC1 and FSL1.
+educatorMoves:
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Learners keep a dated first draft and revise it in Step 5. Ask them to set the two side by side
+      and say which principle changed and what experience changed it.
+  - slug: as-competency-showcase
+    why: >-
+      The practice leadership interview in Step 5 is a chance for learners to defend their principles
+      live. Ask follow-up questions that make them give a real example, not a rehearsed line.
+  - slug: mentor-build-evidence-habit
+    why: >-
+      Make dating each draft, and noting what tested it, a routine from Step 4 onwards. By the end of
+      the course the drafts are ready evidence for the objective on moral principles.
 relatedSlugs: [el-values-elimination, el-ethics-across-traditions, el-ladder-of-feedback, el-dilemma-cards, el-final-reflection, el-examples-by-context, el-case-valentino-achak-deng, el-the-staircase]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (1.4 manifesto; Part 10 'Sharing personal leadership philosophy and key learning')"

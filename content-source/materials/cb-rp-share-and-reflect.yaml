@@ -288,6 +288,20 @@ objectiveRoles:
   - objectiveId: research-project--o4
     how: >-
       Closes communicating findings and actionable insights to an audience. Learners present to their chosen audience and answer questions, then reflect on their research process with the growth path and the How I have grown page. This session is the end assessment point.
+educatorMoves:
+  - slug: as-question-for-proficiency
+    why: >-
+      In step 2, help the audience ask gentle follow-ups such as how they know or what they are still
+      unsure of. A learner pointing back to their evidence tells you more about their research than
+      the output does.
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      As learners turn through their research book in step 3, ask them to choose one page and say what
+      it shows they can now do. Record their spoken answer next to the page so it becomes evidence.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Step 4 brings back the growth path from the first session. Have each learner place themselves
+      again beside their first placement and say aloud what changed and what helped.
 relatedSlugs: [cb-rp-researcher-growth-path, cb-rp-what-good-research-looks-like, cb-rp-how-i-have-grown, cb-rp-meet-our-challenge, cb-rp-set-up-research-book]
 provenanceNote: >-
   Authored consolidation activity that closes the Learning Bridge+ (Cox's Bazar) Research Project edition.

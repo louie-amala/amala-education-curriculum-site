@@ -181,6 +181,17 @@ competencyDevelopment:
       The off-diagonal quadrants are exactly the situations where personal interest and ethical action
       diverge, which is where ethical action is actually tested.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Before learners write in step 1, give a few short examples and non-examples of inner conflict,
+      such as an argument with a friend against deciding whether to object to a joke, so everyone
+      writes the right kind.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Inner conflict cards often carry shame. Keep them anonymous, discuss the ends of the line in
+      step 2 rather than single cards, and let learners write about a lower-stakes conflict if they
+      prefer.
 relatedSlugs: [pb-transforming-inner-conflicts, pb-peace-spiral, pb-emotions-in-conflict]
 rights:
   status: amala-own

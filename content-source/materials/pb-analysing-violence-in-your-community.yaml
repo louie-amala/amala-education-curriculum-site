@@ -182,6 +182,21 @@ competencyDevelopment:
       Deciding what is safe to ask, of whom, and how to stop, is ethical judgement exercised outside
       the classroom without supervision.
 objectiveIds: [peacebuilding--o1, peacebuilding--o2]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Learners choose a violence in their own community and interview neighbours about it. Agree that
+      they can pick a less personal example, and give clear routes to support if the work stirs up
+      their own experience.
+  - slug: mentor-respond-to-disclosure
+    why: >-
+      The step 3 interviews may lead community members, or learners themselves, to disclose harm.
+      Rehearse with learners what to say and when to stop, and be ready yourself to listen, not
+      investigate, and report.
+  - slug: as-question-for-proficiency
+    why: >-
+      Step 5 invites questions on each report. Ask follow-ups that make the learner justify how they
+      know a cause is real, so you assess their analysis rather than a well-presented summary.
 relatedSlugs: [pb-consolidating-analysis-tools, needs-fears-mapping, conflict-systems-mapping, problem-tree, pb-identities-in-your-community]
 rights:
   status: amala-own

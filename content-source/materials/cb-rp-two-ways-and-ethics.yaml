@@ -246,6 +246,17 @@ competencyDevelopment:
 - code: FLC1
   how: Asking consent, protecting names, and risking no one is ethical action put into practice at the heart of the research.
 objectiveIds: [research-project--o2]
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      For step 2, act out several short requests, some fair and some not, such as asking without
+      explaining or not accepting a no. Learners say which are fair and why, which shows you whether
+      the rules make sense to them.
+  - slug: as-observe-authentic-performance
+    why: >-
+      Listen to each pair saying the consent request in step 3 in their own language. Note who can say
+      it easily and who leaves out letting the person say no, before anyone goes out to ask a real
+      neighbour.
 relatedSlugs: [cb-rp-asking-permission, cb-rp-design-our-questions, cb-rp-go-and-gather, cb-rp-work-the-source-pack, cb-rp-our-community-map]
 provenanceNote: >-
   Authored activity for the Learning Bridge+ (Cox's Bazar) Research Project edition. Introduces primary

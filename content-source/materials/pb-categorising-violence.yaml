@@ -173,6 +173,21 @@ competencyDevelopment:
       The reflection asks what the learner now notices that they did not before, which is awareness of
       their own perception rather than of the topic.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Writing examples of violence can trigger learners who have lived it. Decide before step 2
+      whether they use personal examples, the prepared case bank or a free choice, say which before
+      anyone writes, and allow the quiet in step 3.
+  - slug: cf-gallery-walk
+    why: >-
+      Step 3 is already a silent walk among the slips. Use the same format for the category schemes in
+      step 4: post them and let groups read each other's before comparing with Galtung.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Learners' own categories in step 4 are their first thinking, and Galtung's three forms in step 5
+      are the input. Ask directly what changed in how they see violence and which examples they would
+      now place differently.
 relatedSlugs: [galtungs-violence-triangle, pb-examples-of-violence, pb-land-of-harmonia, systems-thinking-iceberg-model]
 rights:
   status: amala-own

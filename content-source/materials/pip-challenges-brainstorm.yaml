@@ -169,6 +169,20 @@ competencyDevelopment:
       choice.
 objectiveIds:
   - pip--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      The personal column can bring up money, health, displacement and family safety. Tell learners
+      before Step 2 that they choose what they write and what they share in the group comparison, and
+      know where to refer anyone who needs more.
+  - slug: cf-think-pair-share
+    why: >-
+      The shape is already solo brainstorm, then group comparison. Protect the full solo time in Step
+      2 so each learner has their own list before they borrow from others in Step 3.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      In Step 4 some learners will ask you which challenge to pick. Hand the choice back with a
+      question about what matters to them and what is the right size, rather than choosing for them.
 relatedSlugs:
   - pip-introduction-to-students
   - pip-strengths-and-growth-reflection

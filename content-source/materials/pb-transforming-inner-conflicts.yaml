@@ -184,6 +184,21 @@ downloads:
       opposites are not next to each other, and a private one-page plan for a conflict the learner is
       facing now. Nobody else sees the plan.
 objectiveIds: [peacebuilding--o2]
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      The step 1 sort works like examples and non-examples on a continuum. Ask groups to justify the
+      statements they argue over, since those placements show how they understand a peaceful response.
+  - slug: cf-check-in-and-check-out
+    why: >-
+      The step 4 action plan is private and about a live difficulty. Close with the one-word check-out
+      the activity suggests, and notice anyone whose word suggests they are leaving with something
+      heavy.
+  - slug: mentor-coach-through-challenges
+    why: >-
+      Some learners will write a live conflict that affects their wellbeing. If one raises it later in
+      mentoring, coach them through their own action plan rather than solving it, and refer on if it
+      needs more.
 relatedSlugs: [pb-looking-at-inner-conflicts, pb-emotions-in-conflict, ail-growth-mindset, pb-chair-simulation]
 rights:
   status: amala-own

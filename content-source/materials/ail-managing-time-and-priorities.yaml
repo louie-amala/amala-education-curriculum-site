@@ -141,6 +141,20 @@ competencyDevelopment:
     intention to deliberate progress.
 objectiveIds:
 - "agency-in-learning--o3"
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Mapping a real week can expose heavy caring, work or family pressure. Keep the maps private
+      unless learners choose to share, and treat a nearly full week as information, not failure.
+  - slug: mentor-wellbeing-check-ins
+    why: >-
+      The plan for a hard week is about protecting wellbeing. Fold one question about how the week
+      actually went into later check-ins, so a learner who keeps dropping their slot is noticed early.
+  - slug: cf-think-pair-share
+    why: >-
+      Learners map and choose a slot alone, then check it with a partner. Keep the pair talk short and
+      focused on whether the slot is realistic, after each person has thought it through for
+      themselves.
 relatedSlugs:
 - "ail-making-an-action-plan"
 - "ail-setting-your-goals"

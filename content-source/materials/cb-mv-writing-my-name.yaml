@@ -192,6 +192,17 @@ competencyDevelopment:
     very start of turning known sounds and words into marks on a page.
 objectiveIds:
 - efi-my-voice--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Holding a pencil for the first time as a young adult can bring shame about missed schooling.
+      Keep the room calm, praise effort, and let each learner trace at their own pace without
+      comparison.
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      Teaching the grip can tempt you to guide a learner's hand. Decide before the session whether
+      that is acceptable for this group, and model on your own hand or use a same-gender helper
+      instead.
 relatedSlugs:
 - cb-mv-alphabet-and-first-sounds
 - cb-mv-words-about-me

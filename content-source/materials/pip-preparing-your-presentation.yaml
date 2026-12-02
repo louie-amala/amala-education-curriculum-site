@@ -148,6 +148,21 @@ competencyDevelopment:
       using feedback, with the improvement between run-throughs as evidence.
 objectiveIds:
   - pip--o5
+educatorMoves:
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      The Step 3 rehearsal frame asks for one strong thing and one thing to improve. Model it first on
+      a volunteer so peer feedback is specific and leaves the presenter knowing what to change before
+      the event.
+  - slug: as-observe-authentic-performance
+    why: >-
+      The culminating presentation to a real audience is a live performance of communication. Plan to
+      observe it as competency evidence and note specifics, rather than relying on the slides
+      afterwards.
+  - slug: as-question-for-proficiency
+    why: >-
+      Learners must leave time for questions. Rehearse a round of probing questions in Step 3, and at
+      the event ask follow-ups that check they understand their project beyond the prepared script.
 relatedSlugs:
   - pip-preparing-your-artefact
   - pip-preparing-your-reflection

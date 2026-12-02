@@ -217,6 +217,15 @@ objectiveRoles:
       Is where learners plan actions for their project that align with their personal moral
       principles. It follows the theory of change and takes learners through the Ethical action plan
       tool; the dated plan and check grid are evidence for FLC1, ALC2 and FSL2.
+educatorMoves:
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The principle check grid in Step 4 shows how a learner tests each action, not only the plan as a
+      whole. Look at it alongside the plan, and keep both for the objective evidence.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When you read plans in Step 4 or join the swap in Step 5, name the one action that strains a
+      principle and ask what the learner will change, rather than commenting on the whole plan.
 relatedSlugs: [el-ethical-action-plan, el-community-engagement-spectrum, ypar-forms-of-decision-making, el-personal-leadership-philosophy, dc-theory-of-change, el-choosing-your-project, el-ladder-of-feedback, el-project-check-ins, stakeholder-community-mapping]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (Part 9 'Strategic Action Planning for Ethical Leaders')"

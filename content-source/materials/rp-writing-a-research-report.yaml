@@ -152,6 +152,20 @@ downloads:
       The same four headings with no prompts.
 objectiveIds:
 - "research-project--o4"
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Step 1 shows a short worked example. Show one report section that is a diary of what was done
+      and one that states a finding with evidence, and let learners name the difference.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In Step 3 the partner reads as a stranger and notes where they got lost. Ask readers to say what
+      would fix each point, so the writer leaves with clear next steps for the redraft.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The report is assessable evidence of research skill. Check each claim against the learner's
+      evidence log, and ask them about their insight, so the written polish does not stand in for
+      their understanding.
 relatedSlugs:
 - "rp-making-a-research-poster"
 - "dc-delivering-effective-presentations"

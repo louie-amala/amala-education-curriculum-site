@@ -198,6 +198,21 @@ objectiveRoles:
   - objectiveId: research-project--o1
     how: >-
       Opens framing a real-world challenge into a researchable focus. The before-and-now story gives the group a shared starting picture of the challenge, and the wonder-wall begins to surface what learners already know and want to find out.
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      The hills before and now can bring up landslides and lost shelters. Keep the talk on the trees
+      and the land, let anyone just look and listen, and know who you would refer a learner to if the
+      story touches something raw.
+  - slug: cf-wait-time
+    why: >-
+      In step 1, after you show the picture or tell the story, stay quiet for longer than feels
+      natural. Learners who are slower to put a reaction into words then get to say what they notice.
+  - slug: cf-think-pair-share
+    why: >-
+      Step 2 asks each pair for one thing they wonder. Give a moment of silent thinking first, then
+      the pair talk, then gather aloud, so every learner has a wondering ready before the group hears
+      any.
 relatedSlugs: [cb-rp-set-up-research-book, cb-rp-my-first-thoughts]
 provenanceNote: >-
   Authored orientation activity for the Learning Bridge+ (Cox's Bazar) Research Project edition. Opens

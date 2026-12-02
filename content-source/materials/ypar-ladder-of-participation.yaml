@@ -226,6 +226,19 @@ competencyDevelopment:
       The output is a goal with a named rung, a date and specific transfers of decision-making, and it
       is reviewed against evidence later, which is the full goal cycle applied collectively.
 objectiveIds: [making-societal-change--o2, ethical-leadership--o2]
+educatorMoves:
+  - slug: as-question-for-proficiency
+    why: >-
+      In Step 3 each cluster on a rung must name a decision and who made it. Follow up on every claim
+      until it is backed by a specific example, so the placement rests on evidence.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Step 1 builds a definition of genuine involvement before the ladder appears. Come back to it
+      after Step 2 and ask what the ladder added or changed.
+  - slug: cf-co-create-norms
+    why: >-
+      The Step 5 plan names which decision transfers, to whom, by when and what the adults stop doing.
+      Put it on the wall in those observable terms so the group can point at it, including at you.
 relatedSlugs:
   - ypar-how-adults-see-young-people
   - ypar-who-decides-here

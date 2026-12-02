@@ -130,6 +130,19 @@ competencyDevelopment:
     pursuing goals over time, closing the loop from progress back to a new objective.
 objectiveIds:
 - agency-in-learning--o4
+educatorMoves:
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      Learners lay out goals, journal entries and work. Ask them to point to one piece and say what it
+      shows about how they have grown, so the reflection turns a pile of work into evidence.
+  - slug: as-competency-reflection
+    why: >-
+      When learners name one clear way they have grown, ask them to tie it to the competency it shows
+      and the evidence behind it. That gives you their account in their own words for later judgement.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      If learners kept their early goals or self-ratings, put them beside today's view and ask what
+      changed and why. The difference between the two is the growth they are trying to name.
 relatedSlugs:
 - ail-keeping-a-learning-journal
 - ail-seeking-and-using-feedback

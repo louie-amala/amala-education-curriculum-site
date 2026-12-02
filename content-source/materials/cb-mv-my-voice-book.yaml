@@ -218,6 +218,21 @@ competencyDevelopment:
     someone whose learning is visibly growing.
 objectiveIds:
 - efi-my-voice--o1
+educatorMoves:
+  - slug: mentor-build-evidence-habit
+    why: >-
+      The routine for adding a picture-word is repeated all unit. Keep it the same each time and give
+      a few minutes for it every session, so the book becomes a growing record of each learner's
+      English.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Picture-words come from learners' own lives, and some words touch loss. When choosing a word
+      together, suggest everyday things and never ask a learner to draw a person or place that is
+      gone.
+  - slug: cf-communicate-quality
+    why: >-
+      Show your own book first, with your name, its first sound and a couple of picture-words, so
+      learners can see what a good page looks like before they start theirs.
 relatedSlugs:
 - cb-mv-alphabet-and-first-sounds
 - cb-mv-words-about-me

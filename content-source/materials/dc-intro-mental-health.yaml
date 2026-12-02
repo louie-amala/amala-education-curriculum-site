@@ -153,6 +153,21 @@ competencyDevelopment:
 objectiveIds:
 - research-project--o1
 - social-entrepreneurship--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Some learners will have personal experience of mental ill health. Keep step 4 general rather
+      than personal, offer real choice to pass, and tell the group where support is available before
+      you close.
+  - slug: cf-co-create-norms
+    why: >-
+      Step 1 sets ground rules before any discussion. Build them with the group, including passing
+      without explanation and keeping what is shared in the room, and display them for the rest of the
+      challenge.
+  - slug: cf-check-in-and-check-out
+    why: >-
+      Close with a short check-out, such as one word for how they are leaving. It tells you who might
+      be carrying something after a session on mental health, so you can follow up quietly.
 relatedSlugs:
 - dc-global-concerns-mental-health
 sourceRefs:

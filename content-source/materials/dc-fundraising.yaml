@@ -150,6 +150,20 @@ competencyDevelopment:
     support and investment; the pitch each learner leaves with is the early evidence.
 objectiveIds:
 - social-entrepreneurship--o3
+educatorMoves:
+  - slug: cf-contextualise-materials
+    why: >-
+      The step 1 input should show fundraising that fits your learners' setting, such as in-kind
+      support or community groups, not only large donors. Adapt the examples so step 4's realism check
+      makes sense.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When learners draft their case in step 3, give each one specific next step, such as naming what
+      the money buys, so the case is ready to use with a real backer.
+  - slug: mentor-open-doors
+    why: >-
+      The closing asks for one source each learner will approach first. Help them work out how to make
+      that first contact and when, so the plan becomes an action.
 relatedSlugs:
 - dc-build-partnerships
 - pitch-deck-and-concept-brief

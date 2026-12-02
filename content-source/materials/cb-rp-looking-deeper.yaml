@@ -248,6 +248,20 @@ competencyDevelopment:
 - code: ATS1
   how: Learners analyse and interpret their evidence through a structured critical lens rather than taking it at face value.
 objectiveIds: [research-project--o3]
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      The power and beliefs areas name families who cut wood, agencies and camp leaders. Keep the talk
+      general, steer away from blaming any group or person, and keep it about understanding, not who
+      is at fault.
+  - slug: cf-trauma-sensitive
+    why: >-
+      In the third area learners sort who is hurt, including families on bare slopes. Keep examples
+      general, never ask learners to speak from their own losses, and step back if someone goes quiet.
+  - slug: cf-gallery-walk
+    why: >-
+      In the stand-back step the group looks at all three areas together. Have learners walk past each
+      area in turn and note one thing they see, before the whole-group talk.
 relatedSlugs: [cb-rp-looking-deeper-page, cb-rp-root-cause, cb-rp-sort-and-theme, cb-rp-findings-to-insights]
 provenanceNote: >-
   Authored analysis activity for the Learning Bridge+ (Cox's Bazar) Research Project edition, added at the

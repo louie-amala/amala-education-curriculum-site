@@ -165,6 +165,21 @@ competencyDevelopment:
     in adaptable thinking: learners tailor one case to many contexts rather than reusing a fixed template.
 objectiveIds:
 - pathways--o3
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      In step 1, show a tailored letter next to a generic one that could be sent anywhere, and let
+      learners say which lines answer the opportunity. They then test their own lines the same way in
+      step 2.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The finished letter is a product you can assess. Read it against the opportunity it answers and
+      against what you know of the learner, so a polished template does not stand in for their own
+      argument.
+  - slug: mentor-open-doors
+    why: >-
+      Each letter targets one real opportunity. In mentoring, help the learner finish it and actually
+      send the application, then talk through what happens next.
 relatedSlugs:
 - video-writing-a-cover-letter
 - pathways-producing-a-cv

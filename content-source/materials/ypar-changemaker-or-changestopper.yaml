@@ -229,6 +229,22 @@ competencyDevelopment:
       Victim-blaming is where stereotype and structural disadvantage meet, and the activity gives
       learners a repeatable way to interrupt it in their own thinking rather than only in others'.
 objectiveIds: [making-societal-change--o1, research-project--o3]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      In Step 4 groups perform both readings of their scenario. Step them out of role before the
+      questions, so the discussion is about the readings and not about the person who played the one
+      that blamed.
+  - slug: cf-trauma-sensitive
+    why: >-
+      The scenarios involve punishment and exclusion, and some learners will recognise themselves. Use
+      invented scenarios, keep the focus on the institution, and let the closing sentence stay private
+      if a learner prefers.
+  - slug: cf-plan-your-questions
+    why: >-
+      Step 4 runs the same short set of questions after each performance. Write them in advance,
+      including what would have had to be different for another choice to be realistic, so every
+      scenario is read the same way.
 relatedSlugs:
   - ypar-changemaker-scenarios
   - ypar-ways-to-make-change

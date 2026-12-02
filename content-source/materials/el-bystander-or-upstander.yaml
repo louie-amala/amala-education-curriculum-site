@@ -171,6 +171,20 @@ objectiveRoles:
     how: >-
       Develops the objective directly. Learners explore a psychological and social factor that
       prevents ethical behaviour, and plan strategies to make ethical action easier for others.
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Step 1 asks for times something needed stepping in, which can bring up violence or harassment.
+      Invite a small everyday example, let learners pass, and know where to refer anyone who is
+      affected.
+  - slug: cf-debrief-a-simulation
+    why: >-
+      After the short acted scenes in Step 4, have groups step out of role and say what happened and
+      how it felt before they judge which way of stepping in worked.
+  - slug: cf-co-create-norms
+    why: >-
+      Step 5 asks how a leader makes stepping in more likely, and agreeing norms is one answer. Point
+      at your own group's agreements as the working example.
 relatedSlugs: [el-moral-courage, el-cultivating-trust, el-leadership-styles, pb-class-agreements, el-case-maggy-barankitse, el-case-wai-wai-nu, el-case-haben-girma, el-case-mosul-eye, el-excuse-detector]
 links:
   - label: "Bystander effect (Wikipedia)"

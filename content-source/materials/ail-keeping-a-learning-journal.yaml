@@ -153,6 +153,16 @@ competencyDevelopment:
     not just goals named.
 objectiveIds:
 - "agency-in-learning--o4"
+educatorMoves:
+  - slug: mentor-build-evidence-habit
+    why: >-
+      The whole point of the routine step is a capture habit that lasts the programme. Agree the
+      trigger and the good-enough entry with each learner, then check it at the next sessions until it
+      sticks.
+  - slug: cf-communicate-quality
+    why: >-
+      Show your own two-line entry before the first write, and later show a strong and a thin entry
+      side by side. Learners then see what good enough looks like instead of guessing at a long diary.
 relatedSlugs:
 - "ail-setting-your-goals"
 - "ail-reflecting-on-your-growth"

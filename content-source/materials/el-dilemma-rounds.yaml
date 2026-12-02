@@ -241,6 +241,20 @@ objectiveRoles:
       Applies learners' first-draft principles to several real scenarios, after they draft them and
       before moral courage tests them under cost. The dated record sheet shows which principles held,
       clashed or said nothing, and feeds the revision of their personal leadership philosophy.
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      After each 3-minute leader conversation in Step 3, have the leader and the other person drop
+      their roles before the observer comments, so feedback is about the decision, not the scene.
+  - slug: cf-charged-discussions
+    why: >-
+      Dilemmas about money, family and favours can touch real situations. In Step 4, keep the
+      whole-group patterns about principles, not about who chose what, and steer without saying which
+      choice was right.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      Collect or photograph the dated record sheets from Step 5. They show how a learner reasons with
+      their principles, which a tidy final philosophy can hide.
 relatedSlugs: [el-personal-leadership-philosophy, el-dilemma-cards, el-local-dilemma-cards, el-ethical-decision-making, el-moral-courage, el-principles-in-other-lives]
 sourceRefs:
   - "Ethical Leadership course guide, 2025 onwards (objective 1 further details: 'Role-play scenarios where learners test their principles in action (e.g., conflict resolution, decision-making)'; supported-to line 'Apply their moral principles to real scenarios')"

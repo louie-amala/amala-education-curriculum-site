@@ -153,6 +153,21 @@ competencyDevelopment:
     themselves as a learner, which is the self-knowledge every meaningful goal later rests on.
 objectiveIds:
 - agency-in-learning--o1
+educatorMoves:
+  - slug: cf-think-pair-share
+    why: >-
+      Each step moves from quiet noticing to saying one condition aloud to a partner. Hold the solo
+      time firmly, so learners describe their own patterns rather than borrowing what a quicker
+      partner said.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Asking who helps a learner, and recalling a time learning went badly, can touch family loss or
+      interrupted schooling. Accept no one as an answer, offer lighter examples, and never press for
+      the story.
+  - slug: cf-no-hands-up
+    why: >-
+      At the close, choose which two or three learners share a condition rather than taking
+      volunteers, so the room hears how differently people learn, not just how the confident few do.
 relatedSlugs:
 - ail-strengths-and-areas-to-grow
 - ail-setting-your-goals

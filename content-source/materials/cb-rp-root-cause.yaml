@@ -239,6 +239,17 @@ competencyDevelopment:
 - code: ATS1
   how: Learners analyse and interpret their gathered data to move from a surface pattern to an underlying cause.
 objectiveIds: [research-project--o3]
+educatorMoves:
+  - slug: cf-wait-time
+    why: >-
+      In step 2 the first answer to "why?" is usually the easy one. After each why, wait several
+      seconds before taking an answer, and wait again after it, so the group has time to go one level
+      deeper.
+  - slug: cf-gallery-walk
+    why: >-
+      When pairs or small groups have drawn their own why-chains, lay them out on the floor and let
+      everyone walk round them. Groups see where other chains reached a different root and can check
+      theirs against the evidence.
 relatedSlugs: [cb-rp-our-root-cause, problem-tree, cb-rp-sort-and-theme, cb-rp-looking-deeper, cb-rp-findings-to-insights]
 provenanceNote: >-
   Authored analysis activity for the Learning Bridge+ (Cox's Bazar) Research Project edition, added after

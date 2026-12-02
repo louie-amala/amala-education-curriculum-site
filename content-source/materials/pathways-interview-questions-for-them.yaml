@@ -173,6 +173,15 @@ competencyDevelopment:
     conversation.
 objectiveIds:
 - pathways--o3
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Before learners sort their own lists in Step 3, give a mixed set of strong questions and ones
+      the website could answer. Sorting together shows the difference quickly.
+  - slug: mentor-open-doors
+    why: >-
+      Ask each learner to draft their questions in Step 2 for a real opportunity they are aiming at.
+      Questions tied to a real role are sharper and ready to use.
 relatedSlugs:
 - video-questions-to-ask-at-interview
 - pathways-interview-star-method

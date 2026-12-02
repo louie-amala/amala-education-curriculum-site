@@ -170,6 +170,17 @@ competencyDevelopment:
     rather than assumption.
 objectiveIds:
 - pathways--o2
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Requirements such as documents and legal status touch painful circumstances for displaced
+      learners. In step 4, let learners choose which gaps they share with the group, and keep
+      sensitive ones for a one-to-one conversation.
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      The side-by-side checklist from step 3 gives clear milestones. Check progress against it at
+      regular mentoring meetings, and act early when a deadline for a document, test or application is
+      approaching.
 relatedSlugs:
 - pathways-strategy-for-identifying-opportunities
 - pathways-applying-for-opportunities

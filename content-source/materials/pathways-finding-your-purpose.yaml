@@ -159,6 +159,15 @@ competencyDevelopment:
 objectiveIds:
 - pathways--o1
 - agency-in-learning--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Purpose touches identity, family and loss. In Step 3, learners share only what they chose to;
+      say so before groups start, and know where to refer anyone the reflection upsets.
+  - slug: mentor-pathways-conversations
+    why: >-
+      The pathway a learner names in Step 4 is provisional. Return to it in regular conversations, so
+      their sense of purpose develops over the course rather than being fixed now.
 relatedSlugs:
 - video-discover-your-purpose-ikigai
 - pathways-outlining-ambitions

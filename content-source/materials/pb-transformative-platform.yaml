@@ -164,6 +164,17 @@ competencyDevelopment:
       The adversarial read asks what would make the plan fail, which surfaces consequences the
       designer did not intend.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: as-question-for-proficiency
+    why: >-
+      In step 3, follow every general answer with what it would actually mean in this conflict. A
+      learner who can turn equal power into a named meeting place and a neutral chair is showing real
+      understanding.
+  - slug: cf-charged-discussions
+    why: >-
+      The conflicts are real ones from learners' own communities. If the hostile questions in step 4
+      turn personal or partisan, bring the pair back to who is missing and what would make the plan
+      fail.
 relatedSlugs: [conflict-resolution-or-transformation, pb-paper-factory-simulation, pb-identities-in-your-community, stakeholder-community-mapping]
 rights:
   status: amala-own

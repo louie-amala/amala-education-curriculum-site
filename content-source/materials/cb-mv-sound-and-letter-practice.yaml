@@ -218,6 +218,15 @@ competencyDevelopment:
     understood - practised here by ear and by hand, before fluent writing is assumed.
 objectiveIds:
 - efi-my-voice--o1
+educatorMoves:
+  - slug: cf-quick-checks
+    why: >-
+      Sound bingo and the minimal-pair races are whole-group checks. Notice which sounds most learners
+      miss, and bring those back in the next session's games instead of moving on.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      In the first dictation each learner places letter cards for sounds and short words. Look at what
+      each learner builds, stage by stage, to see who can link sound to letter without help.
 relatedSlugs:
 - cb-mv-key-sounds-and-games
 - cb-mv-alphabet-and-first-sounds

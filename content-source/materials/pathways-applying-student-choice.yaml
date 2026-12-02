@@ -172,6 +172,15 @@ competencyDevelopment:
     at the first setback.
 objectiveIds:
 - pathways--o1
+educatorMoves:
+  - slug: mentor-pathways-conversations
+    why: >-
+      In Step 1, when a learner picks a safe option they do not seem to want, ask where they want to
+      go and what this opportunity does for that. Keep the choice theirs.
+  - slug: mentor-open-doors
+    why: >-
+      Step 4 pushes for a submitted application or a dated plan. Follow up on every dated plan so the
+      application actually goes in, and help with any blocking document.
 relatedSlugs:
 - pathways-applying-for-opportunities
 - pathways-applying-practice-run

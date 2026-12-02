@@ -154,6 +154,16 @@ competencyDevelopment:
 objectiveIds:
 - agency-in-learning--o1
 - research-project--o1
+educatorMoves:
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      Step 1 asks learners to name a project they completed, including things like caring for a family
+      member. Help them name the mindsets they used at home and in the community, not only at school.
+  - slug: cf-plan-your-questions
+    why: >-
+      Step 3 needs groups to move past summarising the reading. Prepare two or three questions in
+      advance, such as when they last embraced ambiguity, so the scribe captures real moments and not
+      a summary of the text.
 relatedSlugs:
 - dc-design-thinking-self-assessment
 - dc-introduction-to-design-thinking

@@ -5,6 +5,7 @@ import {
   type ExplorerBucket,
 } from "@/components/EducatorMovesExplorer";
 import { educatorMoves } from "@/lib/content";
+import { getActivitiesForMove } from "@/lib/usage";
 import { PURPOSE_TAGS, functionAreas, tagMeta, type EducatorFunctionKey } from "@/lib/ui";
 
 // Shared layout for an educator-function page (mentor / course facilitator / assessor): a hero with a
@@ -35,6 +36,7 @@ export function EducatorFunctionLayout({
         title: m.title,
         summary: m.summary ?? null,
         how: m.tags.find((t) => t.id === id)?.how ?? null,
+        activityCount: getActivitiesForMove(m).length,
         purposes: m.tags
           .filter((t) => tagMeta(t.id).kind === "purpose")
           .map((t) => ({ id: t.id, label: tagMeta(t.id).label })),

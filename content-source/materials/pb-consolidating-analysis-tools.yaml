@@ -171,6 +171,15 @@ competencyDevelopment:
     how: >-
       The closing plan is the design of the learner's own investigation, sequenced and justified.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-quick-checks
+    why: >-
+      The step 1 recall shows which tools the group remembers. If a tool is missing from every list,
+      treat it as a hinge moment and reteach it briefly before assigning it in step 2.
+  - slug: cf-gallery-walk
+    why: >-
+      Step 3 allows a gallery walk if time is short. Posting the four analyses side by side helps step
+      4, since learners can see exactly what one tool's account includes that another's leaves out.
 relatedSlugs: [needs-fears-mapping, conflict-systems-mapping, problem-tree, galtungs-violence-triangle, pb-analysing-violence-in-your-community]
 rights:
   status: amala-own

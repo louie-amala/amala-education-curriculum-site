@@ -132,6 +132,11 @@ competencyDevelopment:
       exactly the observational skill the competency describes, practised here with an answer that can
       be checked.
 objectiveIds: []
+educatorMoves:
+  - slug: cf-no-hands-up
+    why: >-
+      In Step 4, after asking for real examples of hidden leadership, pause and then invite named
+      learners. The guessers and the quiet copiers often have the sharpest observations.
 relatedSlugs:
   - ypar-agreeing-how-we-decide
   - ypar-tallest-tower

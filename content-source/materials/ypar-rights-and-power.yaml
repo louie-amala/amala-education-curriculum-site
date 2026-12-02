@@ -234,6 +234,21 @@ competencyDevelopment:
       The finished map is a directory of who could be asked about the group's research question and who
       has the power to act on its findings, which is a real research asset rather than a by-product.
 objectiveIds: [making-societal-change--o1]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      The removal exercise in Step 4 can re-enact detention, displacement or policing for some
+      learners. Decide before the session whether to run it and in what form, keep the setting
+      invented, and know where to refer anyone who needs support.
+  - slug: cf-debrief-a-simulation
+    why: >-
+      After Step 4, say that the place was invented and the roles are finished, then go through what
+      happened and how it felt before Step 5 asks what the group should have done earlier.
+  - slug: mentor-respond-to-disclosure
+    why: >-
+      Mapping who holds power in Step 1 and the private writing in Step 5 can bring disclosures about
+      family or authorities. Listen, do not investigate, do not promise secrecy, and report through
+      your policy.
 relatedSlugs:
   - pb-rights-tree
   - ypar-island-paradise

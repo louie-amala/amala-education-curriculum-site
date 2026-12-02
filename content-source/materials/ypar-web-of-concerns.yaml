@@ -145,6 +145,19 @@ competencyDevelopment:
       Hearing what twenty other people want changed, without discussion or ranking, gives a learner a
       quick and honest picture of what matters to the people around them.
 objectiveIds: [research-project--o1]
+educatorMoves:
+  - slug: cf-track-who-speaks
+    why: >-
+      The string makes the pattern of who spoke visible as it is built. In Step 3, ask the group what
+      the web shows about who is connected, and use the same image later when talk is uneven.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Keep the Step 1 question on what learners want changed, not what has been done to them. In a
+      displaced cohort the second can open more than the session can hold.
+  - slug: cf-wait-time
+    why: >-
+      In Step 3, let the group look at the web in silence for a moment before anyone speaks. The pause
+      lets learners notice the pattern for themselves rather than hearing your reading of it.
 relatedSlugs:
   - ypar-getting-to-know-each-other
   - ypar-four-corners

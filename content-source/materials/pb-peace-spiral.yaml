@@ -149,6 +149,17 @@ competencyDevelopment:
       Explaining your own picture of peace to people who drew a different one is the first small
       instance of the communication the course builds towards.
 objectiveIds: [peacebuilding--o1, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-gallery-walk
+    why: >-
+      In step 3, lay the spirals out and let small groups walk them, looking for similarities and
+      differences. Everyone sees the full range of what peace means across the room, not only their
+      own group's.
+  - slug: cf-wait-time
+    why: >-
+      The step 4 question about how personal peace matters for wider peace needs thinking time. Wait
+      several seconds after asking, and again after the first answer, rather than taking the first
+      quick reply.
 relatedSlugs: [pb-four-kinds-of-peace, pb-defining-conflict, pillars-of-positive-peace]
 rights:
   status: amala-own

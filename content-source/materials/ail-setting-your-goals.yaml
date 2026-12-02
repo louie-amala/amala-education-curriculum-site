@@ -134,6 +134,21 @@ competencyDevelopment:
     requires learners to reflect on where they are now and what they want, which develops self-reflection.
 objectiveIds:
 - agency-in-learning--o2
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Turn the opening contrast into a sort: read out several goals, some vague wishes and some clear
+      goals, and have learners place each one before drafting. The borderline ones show what they
+      think makes a goal clear.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When pairs read each other's goals and milestones, coach them to give one specific,
+      forward-looking suggestion, such as how you would know you had reached it, rather than general
+      praise.
+  - slug: cf-learning-intentions-success-criteria
+    why: >-
+      Breaking a goal into milestones is the same move as setting success criteria. Show how your own
+      milestones tell you where you are and what is next, so learners see why the milestones matter.
 relatedSlugs:
 - ail-what-makes-a-good-goal
 - ail-making-an-action-plan

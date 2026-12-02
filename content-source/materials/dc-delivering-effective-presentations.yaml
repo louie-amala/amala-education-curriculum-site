@@ -149,6 +149,16 @@ competencyDevelopment:
 objectiveIds:
 - research-project--o4
 - social-entrepreneurship--o3
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Steps 1 and 2 pool learners' own tips into themes. Turn those themes into a short list of
+      success criteria the group built, and if you can, show a short clip so the criteria are seen as
+      well as described.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When learners rehearse a section aloud in step 4, give or ask peers for one specific next step,
+      such as slowing the opening, rather than general praise, so the rehearsal leads to a change.
 relatedSlugs:
 - pitch-deck-and-concept-brief
 - simulated-pitch-and-feedback

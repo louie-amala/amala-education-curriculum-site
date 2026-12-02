@@ -368,6 +368,19 @@ competencyDevelopment:
     progress.
 objectiveIds:
 - agency-in-learning--o3
+educatorMoves:
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      Each learner marks a first step and a day on the week-strip. Note them and ask about that step
+      at the start of the next session, so anyone who has stalled gets help straight away.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In the same-gender pair check, coach partners to ask one clear question about whether the step
+      can really be done by that day, and to suggest one change, not just to agree.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      When a learner cannot decide which step-picture comes first, ask what must happen before what,
+      instead of putting the pictures in order for them.
 relatedSlugs:
 - cb-ail-managing-time-and-priorities
 - cb-ail-finding-help-and-resources

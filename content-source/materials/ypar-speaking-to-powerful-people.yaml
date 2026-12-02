@@ -224,6 +224,20 @@ competencyDevelopment:
       The preparation is an exercise in modelling another person's position, pressures and incentives,
       and the four archetypes give learners a vocabulary for what they are meeting.
 objectiveIds: [research-project--o4, making-societal-change--o3, ethical-leadership--o3]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      In Step 4 you play a difficult figure in front of everyone. Step clearly out of role before Step
+      5, and let presenters say how it felt before the watchers analyse what moved.
+  - slug: cf-co-create-norms
+    why: >-
+      Step 2 builds the conduct list from the group. Write it in observable terms and keep it visible
+      with the six questions, so groups can check their rehearsal against their own advice.
+  - slug: as-observe-authentic-performance
+    why: >-
+      The rehearsals and the real meetings that follow show learners making an ask under pressure.
+      Note what each speaker does, especially on question 4, and use it in the debrief and as
+      evidence.
 relatedSlugs:
   - ypar-first-meeting-with-a-decision-maker
   - ypar-who-decides-here

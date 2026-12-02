@@ -284,6 +284,17 @@ competencyDevelopment:
 - code: APS3
   how: Naming the clusters is pattern identification - seeing what keeps coming up and where sources agree or disagree.
 objectiveIds: [research-project--o3]
+educatorMoves:
+  - slug: cf-track-who-speaks
+    why: >-
+      Floor sorting in step 2 is easily taken over by a few confident learners moving all the cards.
+      Keep a quick tally of who moves or names a card, and invite quieter learners and each gender
+      group in turn.
+  - slug: cf-no-hands-up
+    why: >-
+      In step 3, when you ask what makes the cards in a cluster belong together, give thinking time
+      and then choose who answers. Naming the theme is the analysis, so you want to hear it from more
+      than one or two learners.
 relatedSlugs: [cb-rp-our-themes, cb-rp-checking-our-sources, cb-rp-findings-to-insights]
 provenanceNote: >-
   Authored for the Learning Bridge+ (Cox's Bazar) Research Project edition. The sorting-and-theming

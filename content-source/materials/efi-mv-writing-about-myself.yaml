@@ -121,6 +121,15 @@ downloads:
       Page 8: the sentence frame strips, as a handout or on the wall. The pack is one file for all of
       Unit 1; print only the pages you need.
 objectiveIds: [efi-my-voice--o2]
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Before Step 2, show a short finished example of three or four true sentences with capitals and
+      full stops, so learners can see what a good piece looks like and aim for it.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      As you circulate in Step 2, do not rewrite learners' sentences. Point to one thing that works
+      and give one specific next step, such as adding a full stop or one more sentence.
 relatedSlugs: [efi-mv-key-vocabulary-and-frames, efi-mv-to-be-and-pronouns, efi-mv-project-my-name-my-voice, efi-unit1-grammar-exercises]
 sourceRefs: ["Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1 Writing focus"]
 provenanceNote: >-

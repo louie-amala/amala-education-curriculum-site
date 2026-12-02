@@ -155,6 +155,20 @@ competencyDevelopment:
     practice in self-reflection.
 objectiveIds:
 - agency-in-learning--o2
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Judging the mixed-quality example goals is exactly this move. Include a few borderline goals
+      that pass three tests but fail one, and listen to where pairs disagree to see who has understood
+      each test.
+  - slug: cf-communicate-quality
+    why: >-
+      Thinking aloud as you rewrite a weak goal test by test shows what a strong goal looks like. Keep
+      your before and after on display while learners rewrite their own example.
+  - slug: cf-quick-checks
+    why: >-
+      After learning the four tests, read out one goal and have everyone show which test it fails on
+      fingers. If many are wrong, reteach that test before they judge the example goals.
 relatedSlugs:
 - ail-setting-your-goals
 - ail-making-an-action-plan

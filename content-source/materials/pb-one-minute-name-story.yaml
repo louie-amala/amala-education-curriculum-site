@@ -141,6 +141,12 @@ competencyDevelopment:
       Learning names through meaning rather than repetition is one of the fastest ways a group starts
       to feel like one, which is the condition this competency describes.
 objectiveIds: [peacebuilding--o3]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      A name can carry family loss, migration, or a history a learner would rather not explain. Say
+      before step 2 that they choose the name and the prompts, and let anyone simply say their name
+      and pass.
 relatedSlugs: [pb-class-agreements, pb-the-winding-road, pb-identity-wheels]
 links:
   - label: "Name Story"

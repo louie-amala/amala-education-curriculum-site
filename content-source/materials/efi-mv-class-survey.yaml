@@ -113,6 +113,16 @@ competencyDevelopment:
     Finding out about classmates and noticing shared and different backgrounds develops understanding of
     other people.
 objectiveIds: [efi-my-voice--o2]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      "Where are you from?" can be a painful question for displaced learners. When you agree the
+      questions in step 1, offer alternatives such as which language they speak, and make clear anyone
+      can give a short or general answer.
+  - slug: cf-no-hands-up
+    why: >-
+      In step 3, after pairs share, choose who reports a finding to the class. Learners who would not
+      volunteer still practise saying a full sentence like "Three people like football".
 relatedSlugs: [efi-mv-introduce-yourself, efi-mv-role-play-meeting-people, efi-unit1-grammar-exercises, efi-mv-writing-about-myself]
 sourceRefs: ["Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1; CLT (information-gap tasks); Exercise 7 \"Find someone who\""]
 provenanceNote: >-

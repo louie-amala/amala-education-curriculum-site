@@ -173,6 +173,17 @@ competencyDevelopment:
       Working out what two different groups would disagree about requires reconstructing both
       positions, including the one the learner does not hold.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      Lines between identities in step 4 can read as naming enemies. Require a reason on every line,
+      and if the read-back in step 5 turns to blaming a group, return to what the conflict would
+      actually be about.
+  - slug: cf-contextualise-materials
+    why: >-
+      Step 2 pushes past faith, gender and nationality to local identities. Prepare a few examples
+      from your learners' own setting, such as camp blocks, newcomers and long-settled families, or
+      work status, to prompt that second round.
 relatedSlugs: [pb-identity-charts, pb-identity-wheels, stakeholder-community-mapping, pb-characteristics-of-a-nation]
 rights:
   status: amala-own

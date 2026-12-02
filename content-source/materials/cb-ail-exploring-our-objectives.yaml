@@ -237,6 +237,21 @@ objectiveIds:
 - agency-in-learning--o2
 - agency-in-learning--o3
 - agency-in-learning--o4
+educatorMoves:
+  - slug: cf-wait-time
+    why: >-
+      In the final step you ask learners how they might try to reach each objective. Wait after each
+      question, then wait again after an answer; slow first answers in a second language need the
+      silence.
+  - slug: cf-no-hands-up
+    why: >-
+      This step is for listening to what learners already do. Choose who answers, gently and across
+      the group, so you hear from quieter learners and not only those who speak most English or
+      Rohingya.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      Keep a picture or spoken record of how learners say they would reach each objective. Revisit it
+      at the end of the course, so they can see how their thinking changed.
 relatedSlugs:
 - cb-ail-growth-mindset
 - cb-ail-keeping-a-learning-journal

@@ -199,6 +199,15 @@ objectiveRoles:
     how: >-
       Opens the objective. Learners find the three values they will build their moral principles on,
       and see in the scenario that values decide what people actually do.
+educatorMoves:
+  - slug: cf-think-pair-share
+    why: >-
+      In Step 4, make sure each learner decides alone what they would do in the clean-up scenario
+      before comparing in pairs, so their own three values drive the answer, not their partner's.
+  - slug: as-know-the-learner
+    why: >-
+      The three values each learner keeps tell you what drives them. Note them quietly; they help you
+      understand later choices in projects and the leadership philosophy.
 relatedSlugs: [el-personal-leadership-philosophy, el-ethics-across-traditions, el-ethical-decision-making, el-dilemma-cards, el-case-hawa-abdi]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (1.1 'Values elimination', 'Values scenario')"

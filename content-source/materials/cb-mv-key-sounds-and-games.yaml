@@ -214,6 +214,16 @@ competencyDevelopment:
     and understanding others, the ground floor of communicating in English by ear before reading begins.
 objectiveIds:
 - efi-my-voice--o1
+educatorMoves:
+  - slug: cf-quick-checks
+    why: >-
+      The stand-up sound game works as a whole-group check: say a sound and see who stands. If many
+      miss a plosive pair, slow down and repeat before moving to the listening races.
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      Clapping, standing and moving games, and hands on throats, need deciding in advance. Keep
+      movement in place and touch to the learner's own body, and check the games suit mixed or
+      gender-separated rooms.
 relatedSlugs:
 - cb-mv-alphabet-and-first-sounds
 - cb-mv-my-voice-book

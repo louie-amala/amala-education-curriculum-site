@@ -159,6 +159,17 @@ competencyDevelopment:
       Naming who pays for each decision is direct practice at identifying the harms an intervention
       would cause to people who are not at the table.
 objectiveIds: [peacebuilding--o2]
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      Each scenario trades something real, such as impunity for a warlord against an end to killing.
+      When pairs disagree strongly in step 2, steer them towards explaining their reasoning and keep
+      your own verdict out of it.
+  - slug: cf-trauma-sensitive
+    why: >-
+      For learners who have lived through armed conflict, scenarios about impunity or ceasefires may
+      be personal. Let a pair pass on a scenario, and keep the private line in step 4 unshared unless
+      someone chooses to speak.
 relatedSlugs: [pb-profile-of-a-peacebuilder, pb-respect-and-humiliation, pb-jah-and-kay, conflict-resolution-or-transformation]
 rights:
   status: amala-own

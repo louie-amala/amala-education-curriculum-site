@@ -315,6 +315,19 @@ competencyDevelopment:
     practice in self-reflection.
 objectiveIds:
 - agency-in-learning--o2
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Judging spoken goals with thumbs up or down is this move. Include goals that pass most tests but
+      fail one, and listen to where partners disagree to see which tests are understood.
+  - slug: cf-quick-checks
+    why: >-
+      Before learners test their own goals, say one more weak goal and have everyone show which test
+      it fails with the picture or fingers. If many miss, go over that test again.
+  - slug: cf-communicate-quality
+    why: >-
+      Thinking aloud as you fix a weak goal test by test shows learners what a strong goal sounds
+      like. Repeat the before and after aloud while pairs fix their own example.
 relatedSlugs:
 - cb-ail-setting-your-goals
 - cb-ail-your-goal-steps

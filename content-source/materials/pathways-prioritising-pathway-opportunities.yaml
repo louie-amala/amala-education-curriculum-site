@@ -167,6 +167,16 @@ competencyDevelopment:
 objectiveIds:
 - pathways--o1
 - agency-in-learning--o2
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      After modelling the three categories in step 1, give a short mixed list of opportunities to sort
+      together before learners sort their own. Use the ones the group disagrees about to sharpen what
+      counts as ambitious or wildcard.
+  - slug: mentor-open-doors
+    why: >-
+      The shortlist in step 4 names a first next step. In mentoring, check whether that step happened
+      and help the learner act on an ambitious or wildcard option, not only the safe one.
 relatedSlugs:
 - pathways-strategy-for-identifying-opportunities
 - pathways-outlining-ambitions

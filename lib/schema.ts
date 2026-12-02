@@ -899,6 +899,11 @@ export const FacilitationMaterialSchema = z.object({
     .default([]),
   objectiveIds: z.array(z.string()).default([]),
   relatedSlugs: z.array(z.string()).default([]),
+  // Educator moves that help someone design or deliver this activity, each with why it helps HERE
+  // (the step or moment it changes). Activities only. Rendered as "Educator moves for this activity"
+  // on the activity page, and reversed on each move's page as "Activities where this move helps"
+  // (lib/usage.ts). validateGraph checks every slug is an educator-move.
+  educatorMoves: z.array(z.object({ slug: z.string(), why: z.string().min(1) })).default([]),
   // The student worksheet for this activity - a `resource` material holding the learner-facing sheet.
   // Rendered as a prominent callout on the activity page. Every activity that appears in a unit plan
   // should set this (validateGraph warns otherwise). The printable version is compiled into the

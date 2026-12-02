@@ -136,6 +136,16 @@ competencyDevelopment:
       The closing question, about what changes a balance of power, is the practical precondition for
       any transformative process.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      The challenges include a blindfold, one-leg balancing and a tug-of-war. Decide before the
+      session which suit your group, pair by gender where touch is an issue, and give anyone who
+      should not take part a judging role.
+  - slug: cf-no-hands-up
+    why: >-
+      After each challenge, ask the circle to name the type of power at work, pause, then choose who
+      answers. It keeps the whole circle watching closely, not only the pair in the middle.
 relatedSlugs: [pb-paper-factory-simulation, pb-the-mm-game, pb-transformative-platform, pb-wealth-allocation-game]
 links:
   - label: "Compiled conflict resolution activities"

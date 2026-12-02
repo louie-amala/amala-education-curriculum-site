@@ -183,6 +183,21 @@ downloads:
       and the second-run cards - three peacebuilder slips and the aliens' transformative platform
       card. Every card carries the reminder that the crews are invented and anyone can step out.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Step 3 discusses still in role, and step 5 brings everyone out. Make the end of the roles
+      explicit before comparing the two runs, and take facts and feelings before asking what caused
+      the difference.
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      The alien role cards include norms about touching and closeness that collide in step 2. Check
+      the cards before the session and adapt any touch rules that would not be safe or acceptable for
+      your group's gender mix.
+  - slug: as-observe-authentic-performance
+    why: >-
+      In the second run in step 4, watch the learners acting as peacebuilders. How they encourage
+      win-win solutions under pressure is direct evidence of the skill, worth noting for assessment.
 relatedSlugs: [pb-transformative-platform, pb-paper-factory-simulation, pb-battle-for-orange, cf-debrief-a-simulation]
 rights:
   status: own-expression

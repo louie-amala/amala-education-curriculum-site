@@ -166,6 +166,21 @@ competencyDevelopment:
 objectiveIds:
 - pathways--o1
 - agency-in-learning--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Mapping constraints and obligations in step 2 can surface displacement, family duties or legal
+      status. Repeat that learners choose what they write and share, model a challenge that is honest
+      but not exposing, and know where to refer someone.
+  - slug: mentor-respond-to-disclosure
+    why: >-
+      Circulating in step 2 or listening in step 3, you may hear something serious about a learner's
+      situation. Listen calmly, do not probe or promise secrecy, and follow your reporting procedure.
+  - slug: mentor-coach-through-challenges
+    why: >-
+      When a learner names a constraint in step 3, coach them towards a strategy they own rather than
+      handing one over, and follow up in mentoring if it is a wellbeing challenge that needs more than
+      coaching.
 relatedSlugs:
 - pathways-finding-your-purpose
 - pathways-outlining-ambitions

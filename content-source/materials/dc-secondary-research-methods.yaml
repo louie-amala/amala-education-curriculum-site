@@ -154,6 +154,15 @@ competencyDevelopment:
 objectiveIds:
 - research-project--o2
 - social-entrepreneurship--o1
+educatorMoves:
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The source table in step 3 is assessable work. Check that every entry gives a reason for
+      trusting the source, and follow up with groups whose table is a list of first search results.
+  - slug: cf-no-hands-up
+    why: >-
+      In step 4, choose the spokesperson yourself when it is time to share. Every member then needs to
+      be ready to explain the group's key insight and the source behind it.
 relatedSlugs:
 - dc-importance-of-research
 - dc-being-an-ethical-researcher

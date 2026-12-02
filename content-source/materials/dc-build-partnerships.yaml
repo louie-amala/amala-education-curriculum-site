@@ -140,6 +140,17 @@ competencyDevelopment:
     reach, is practice in facilitating a collaborative decision that the whole team owns.
 objectiveIds:
 - social-entrepreneurship--o3
+educatorMoves:
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      Step 2 needs an honest account of what the project lacks. When a group says it needs nothing,
+      ask questions that hand the thinking back, such as what would stop it working next month, rather
+      than naming the gap for them.
+  - slug: mentor-open-doors
+    why: >-
+      The closing asks learners to name the partner they will approach. Help them take the next real
+      step, such as finding a contact or drafting the first message, so the partner on paper becomes
+      an actual conversation.
 relatedSlugs:
 - dc-fundraising
 - dc-expert-interview-preparation

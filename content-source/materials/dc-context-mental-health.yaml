@@ -155,6 +155,17 @@ competencyDevelopment:
 objectiveIds:
 - research-project--o2
 - social-entrepreneurship--o1
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Step 2 contrasts a news headline, an advocacy site and a research review. Give groups a mixed
+      set of sources to sort by how far to trust them, and listen to how they place the borderline
+      ones.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Reading about mental health in their own context can feel close to home. Make clear learners
+      talk about what sources say, not their own experience, and tell them where they can get support
+      if something comes up.
 relatedSlugs:
 - dc-secondary-research-methods
 - dc-global-concerns-mental-health

@@ -149,6 +149,20 @@ competencyDevelopment:
     their own range.
 objectiveIds:
 - agency-in-learning--o1
+educatorMoves:
+  - slug: as-portfolios-and-rubrics
+    why: >-
+      The rating tool in step 2 works like a rubric used for self-assessment. Walk through what each
+      level looks like first, and ask learners to keep the sheet in their portfolio rather than
+      handing it to you.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      This self-assessment is a starting point. Date it and plan when learners will rate themselves
+      again, so they can compare and say what changed and what caused it.
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      Step 4 ends with one small action step per learner. Note each step and check on it at a set
+      point, so a learner whose step has stalled gets help early rather than at the end.
 relatedSlugs:
 - dc-design-thinking-mindsets
 sourceRefs:

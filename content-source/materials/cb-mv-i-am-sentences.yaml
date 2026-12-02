@@ -195,6 +195,20 @@ competencyDevelopment:
     doubles as naming who they are, where they are from, and what matters to them.
 objectiveIds:
 - efi-my-voice--o2
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      'I am from' can touch displacement and loss. Offer an everyday answer, such as the camp, a block
+      or a favourite place, and never press a learner who goes quiet on that frame.
+  - slug: as-observe-authentic-performance
+    why: >-
+      In the rotating say-it-smoother step, listen to each learner's three sentences with several
+      partners. Note who can say them unaided, which shows progress more clearly than a single
+      performance at the front.
+  - slug: cf-wait-time
+    why: >-
+      When each learner fills 'I am ___' with their own name, go round slowly and wait. A first
+      English sentence takes time, and filling the silence for them takes the moment away.
 relatedSlugs:
 - cb-mv-words-about-me
 - cb-mv-meeting-people-role-play

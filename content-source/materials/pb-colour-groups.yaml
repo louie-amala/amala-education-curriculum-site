@@ -155,6 +155,16 @@ competencyDevelopment:
       The debrief asks directly what belonging felt like and what its absence felt like, which is the
       material this competency works with.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Step 3 asks how the grouping felt before you explain anything, and step 5 moves from feelings to
+      identity and conflict. Hold that order, so learners deal with being sorted before they analyse
+      it.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Being the one left alone can echo real exclusion. Watch the lone learner closely, choose who is
+      alone in the second round with care, and ask them among the others rather than first or last.
 relatedSlugs: [pb-brown-eyes-blue-eyes, pb-identity-charts, pb-the-plant-game]
 rights:
   status: own-expression

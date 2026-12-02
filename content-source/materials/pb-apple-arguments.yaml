@@ -169,6 +169,17 @@ downloads:
       type, plus a facilitator sheet with the pairings that work well and the order to run if short on
       time.
 objectiveIds: [peacebuilding--o1, peacebuilding--o2]
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Step 2 sorts the group's own categories into resource and value conflicts. Look closely at the
+      items that split or get placed differently, such as land that is also sacred: they show who has
+      grasped the distinction.
+  - slug: cf-charged-discussions
+    why: >-
+      When the pairings in step 3 touch faith, land or culture, the room may start taking sides. Keep
+      the focus on naming what kind of conflict each pairing is, not on settling who deserves the
+      apple.
 relatedSlugs: [pb-battle-for-orange, pb-defining-conflict, pb-the-mm-game, needs-fears-mapping]
 links:
   - label: "Compiled conflict resolution activities"

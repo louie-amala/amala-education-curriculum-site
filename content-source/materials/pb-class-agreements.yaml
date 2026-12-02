@@ -149,6 +149,17 @@ competencyDevelopment:
       Learners have to work out what other people in the room need in order to speak, which is often
       not what they themselves need.
 objectiveIds: [peacebuilding--o3]
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      This activity is the co-created norms move in full. Push each suggestion in step 2 into
+      observable behaviour, then keep the poster visible and point at it when the course reaches
+      violence and personal experience.
+  - slug: cf-track-who-speaks
+    why: >-
+      In step 1, notice whose suggestions reach the board. If a few voices dominate, make it visible,
+      for example by going round or tallying contributions, so the agreements belong to the whole
+      group.
 relatedSlugs: [cf-co-create-norms, pb-one-minute-name-story, pb-the-winding-road]
 links:
   - label: "SEE Learning"

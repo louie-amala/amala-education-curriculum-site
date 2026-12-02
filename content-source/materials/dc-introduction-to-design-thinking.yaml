@@ -164,6 +164,16 @@ objectiveIds:
 - research-project--o1
 - social-entrepreneurship--o2
 - peacebuilding--o2
+educatorMoves:
+  - slug: cf-first-and-second-thinking
+    why: >-
+      The steps learners list in step 2 are their first thinking about solving problems. After the
+      cycle is introduced in step 3, ask what is the same and what is new, so they see what design
+      thinking adds.
+  - slug: cf-think-pair-share
+    why: >-
+      Step 1 gives quiet time to recall a problem before the group shares in step 2. Protect that
+      silence and ask learners to write their steps first, so quieter learners have something to say.
 relatedSlugs:
 - dc-how-might-we-questions
 - dc-defining-the-problem

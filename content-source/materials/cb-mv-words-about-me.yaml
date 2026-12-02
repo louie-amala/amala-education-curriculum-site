@@ -191,6 +191,20 @@ competencyDevelopment:
 objectiveIds:
 - efi-my-voice--o1
 - efi-my-voice--o2
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Home, family and where I am from can open grief. Offer the everyday focus first (what I like, a
+      colour, a food), never ask a learner to name someone who is gone, and step back gently if a word
+      lands hard.
+  - slug: mentor-respond-to-disclosure
+    why: >-
+      Family words can lead a learner to say something serious about separation or harm. Know what to
+      say in the moment, do not promise secrecy, and follow the programme's referral routine.
+  - slug: cf-wait-time
+    why: >-
+      In the say-and-match pairs, learners decide which words are true for them. Give them time before
+      asking; choosing a word about yourself in a new language should not be rushed.
 relatedSlugs:
 - cb-mv-my-voice-book
 - cb-mv-i-am-sentences

@@ -230,6 +230,16 @@ objectiveRoles:
       Carries the long stretch while learners carry out their projects: they apply actions that align
       with their principles, monitor how acting on them affects what happens, and build the check-in
       record the final reflection draws on.
+educatorMoves:
+  - slug: mentor-track-progress-intervene-early
+    why: >-
+      Each check-in shows you where every project stands. When a learner shares a stalled moment, or
+      has no moment to share, follow up with them before the next round rather than waiting for the
+      final reflection.
+  - slug: mentor-build-evidence-habit
+    why: >-
+      Step 5 adds one dated row to the check-in record each time. Keep this routine strict, because
+      these rows become the strongest evidence in the final reflection.
 relatedSlugs: [el-weekly-leadership-reflection, el-ladder-of-feedback, el-writing-your-ethical-action-plan, el-ethical-action-plan, el-final-reflection, el-leaders-and-mistakes, el-community-engagement-spectrum]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (objective 2 activity ideas: learners gather feedback from peers or community members on their leadership approach; reflection logs as a final product)"

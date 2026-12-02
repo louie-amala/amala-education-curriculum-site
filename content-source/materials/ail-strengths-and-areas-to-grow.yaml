@@ -152,6 +152,19 @@ competencyDevelopment:
     alone.
 objectiveIds:
 - agency-in-learning--o1
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      Before the peer step, agree quickly how the group will name strengths: specific, true and kind,
+      and only strengths, not areas to grow. Point back to it if anyone slips into criticism or jokes.
+  - slug: cf-track-who-speaks
+    why: >-
+      In the peer step every learner should hear strengths named. Watch each group, and make sure the
+      quiet learner gets as much attention as the confident one, not a single rushed comment.
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      When learners map strengths alone, push beyond school: ask what they manage at home, at work or
+      in their community, so strengths like patience or organising get named too.
 relatedSlugs:
 - ail-how-you-learn-best
 - ail-setting-your-goals

@@ -184,6 +184,15 @@ competencyDevelopment:
     communicate in written English.
 objectiveIds:
 - efi-my-voice--o1
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Learners start from their own names, and for some a name carries loss or fear. Let a learner use
+      a nickname or choose not to share, and keep the pace calm and predictable.
+  - slug: cf-quick-checks
+    why: >-
+      After the sounds by ear, say a first sound and have everyone point to the letter on the strip at
+      once. You see in seconds who has it and who needs more time before tracing names.
 relatedSlugs:
 - cb-mv-listening-hello-and-names
 - cb-mv-key-sounds-and-games

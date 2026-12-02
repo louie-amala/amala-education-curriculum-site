@@ -180,6 +180,15 @@ competencyDevelopment:
     in the moment.
 objectiveIds:
 - pathways--o3
+educatorMoves:
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      In Step 3, learners who say they have no experience often have plenty from family, community or
+      informal work. Ask about what they do outside class to find a Situation for their answer.
+  - slug: cf-communicate-quality
+    why: >-
+      In Step 1, show one STAR answer with a weak Result and one with a strong Result. Learners then
+      know what to listen for when they give feedback in Step 4.
 relatedSlugs:
 - pathways-interview-tell-me-about-yourself
 - pathways-interview-questions-for-them

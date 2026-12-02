@@ -238,6 +238,19 @@ competencyDevelopment:
       The invitation to move after hearing others is deliberate practice at holding a position
       loosely, and the facilitator's own visible change of mind is the model for it.
 objectiveIds: [research-project--o1]
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      Some statements will split the room. Put your questions to every corner in the same tone in Step
+      3, including the corner you think is wrong, so learners do not read which answer you want.
+  - slug: cf-wait-time
+    why: >-
+      Step 2 asks for silence while people move, and Step 4 asks whether anything changed minds. Hold
+      both silences fully; filling them pulls the room towards your view.
+  - slug: cf-first-and-second-thinking
+    why: >-
+      The closing suggests rerunning the same statements at the end of the course. Record each
+      distribution now so you can show both side by side and ask what changed and why.
 relatedSlugs:
   - ypar-getting-to-know-each-other
   - ypar-web-of-concerns

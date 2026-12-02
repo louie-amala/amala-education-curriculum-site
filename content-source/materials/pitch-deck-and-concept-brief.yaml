@@ -165,6 +165,20 @@ competencyDevelopment:
       actually needs next. The precision of that ask is the evidence: a named kind of help from a
       named kind of person, rather than general encouragement.
 objectiveIds: [social-entrepreneurship--o3]
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Step 1 has learners dissect real pitches and name the ingredients in their own words. Keep that
+      list on display and use it as the shared standard for the deck, brief and elevator pitch.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In Step 5 partners hear the elevator pitch twice. Ask them to say whether the ask was specific
+      and what one cut would make it sharper, so the second run is better than the first.
+  - slug: as-see-the-work-they-produce
+    why: >-
+      The deck, one-page brief and elevator pitch are assessable products. Judge them against the
+      agreed ingredients, and check the learner can explain the thinking behind them, not only present
+      them.
 relatedSlugs: [pitch-deck-elevator-pitch, concept-note-and-refinement, simulated-pitch-and-feedback, final-showcase-pitch]
 sourceRefs: [planner-new.txt, social-entrepreneurship.yaml]
 provenanceNote: >-

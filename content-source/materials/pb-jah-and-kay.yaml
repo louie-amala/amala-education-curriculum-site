@@ -238,6 +238,17 @@ competencyDevelopment:
       The closing question establishes why analysis precedes design, which is the premise of the
       entire analysis week that follows.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Step 5 is longer than the simulation on purpose. Run facts, feelings, evaluation and analysis in
+      order, and do not cut the factual pass, so Jah and Kay agree what happened before judging the
+      help.
+  - slug: cf-charged-discussions
+    why: >-
+      Many learners live alongside aid agencies, so the debrief on Kay's helping can turn into anger
+      at real organisations. Hold it as dialogue about how help is offered, without defending or
+      attacking any agency.
 relatedSlugs: [pb-paper-factory-simulation, needs-fears-mapping, pb-what-do-we-need-to-know, cf-debrief-a-simulation]
 links:
   - label: "Want to help someone? Shut up and listen"

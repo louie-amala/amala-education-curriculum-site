@@ -148,6 +148,21 @@ competencyDevelopment:
       evidence-informed evaluation of their own decisions rather than assertion.
 objectiveIds:
   - pip--o5
+educatorMoves:
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      Step 3 asks what learners learned. Prompt them to connect a specific moment to the skill it
+      shows, so the reflection becomes evidence for a competency rather than a general account.
+  - slug: as-competency-reflection
+    why: >-
+      The reflection is individual even for team projects, which makes it the clearest place to hear
+      how each learner explains their own growth. Use it alongside the artefact when judging
+      competencies.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      In Step 2 learners must say how they know their approach worked. When they answer with a
+      feeling, ask what actually happened that tells them so, rather than supplying the evidence for
+      them.
 relatedSlugs:
   - pip-preparing-your-presentation
   - pip-preparing-your-artefact

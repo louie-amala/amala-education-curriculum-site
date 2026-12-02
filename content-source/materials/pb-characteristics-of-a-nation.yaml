@@ -179,6 +179,16 @@ downloads:
       the score-yourself table (out of seven, for every nation including your own), and the discussion
       questions. Read the sensitivity note before listing nationalities aloud.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-charged-discussions
+    why: >-
+      Contested and unrecognised nationhood can heat the room quickly. Say before step 1 that some
+      nations are not recognised by every state, let people describe their own nation in their own
+      terms, and steer without taking sides.
+  - slug: cf-gallery-walk
+    why: >-
+      Choose the gallery walk option in step 3. Posted posters let learners working in an additional
+      language read at their own pace, and the same posters then serve the scoring walk in step 4.
 relatedSlugs: [pb-identity-charts, pb-identities-in-your-community, pb-choose-your-engineer, pn-stereotypes-concept-map]
 rights:
   status: own-expression

@@ -156,6 +156,21 @@ competencyDevelopment:
 objectiveIds:
 - pathways--o3
 - pathways--o5
+educatorMoves:
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      Step 2 depends on pulling out what learners undervalue: caring for family, volunteering,
+      languages, informal work. Ask about a typical week at home and in the community, and help them
+      name the skill each responsibility shows.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In the step 3 feedback round, point to specific lines of the draft and say what to change next,
+      such as an achievement hiding inside a duty, so each learner leaves with a clear revision to
+      make.
+  - slug: cf-communicate-quality
+    why: >-
+      Step 1 shows one strong CV. Put a weaker version beside it and let learners say what makes the
+      difference, so the criteria they draft against in step 2 are their own.
 relatedSlugs:
 - video-building-a-cv
 - pathways-producing-cover-letters

@@ -19,7 +19,7 @@ import {
   getObjectiveById,
   getPrinciple,
   materials, getUnitForMaterial } from "@/lib/content";
-import { getUsedIn } from "@/lib/usage";
+import { getActivitiesForMove, getUsedIn } from "@/lib/usage";
 import { CONTEXT_HINT, CONTEXT_LABEL, downloadRoleMeta, tagMeta, typeMeta, rightsMeta} from "@/lib/ui";
 
 export function generateStaticParams() {
@@ -57,8 +57,24 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
   const usedInAll = m.type === "activity" ? null : getUsedIn(m);
   // Non-activity materials that link here and are already in this page's own related list would show
   // twice; activities always show, because "used in" is the point of the panel.
+  // On an educator move, the activities that name it in educatorMoves get their own panel (with why
+  // the move helps there), so they are not repeated in the generic "used in" list.
+  const moveActivities = getActivitiesForMove(m);
+  const moveActivitiesByCourse = new Map<string, typeof moveActivities>();
+  for (const x of moveActivities) {
+    const course = x.activity.objectiveIds.map((id) => getObjectiveById(id)?.course.title).find(Boolean);
+    const key = course ?? "Other activities";
+    moveActivitiesByCourse.set(key, [...(moveActivitiesByCourse.get(key) ?? []), x]);
+  }
+  const moveActivityGroups = [...moveActivitiesByCourse.entries()].sort(([a], [b]) =>
+    a === "Other activities" ? 1 : b === "Other activities" ? -1 : a.localeCompare(b),
+  );
+  // On an activity, the moves it lists (in its own order).
+  const activityMoves = m.educatorMoves
+    .map((e) => ({ move: getMaterial(e.slug), why: e.why }))
+    .filter((x): x is { move: NonNullable<typeof x.move>; why: string } => x.move != null);
   const usedIn = usedInAll && {
-    activities: usedInAll.activities,
+    activities: usedInAll.activities.filter((a) => !moveActivities.some((x) => x.activity.slug === a.slug)),
     others: usedInAll.others.filter((o) => !m.relatedSlugs.includes(o.slug)),
   };
   // A case study is read before it is taught: its story leads the page, ahead of the educator notes.
@@ -523,6 +539,35 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
         </section>
       )}
 
+      {/* Educator moves for this activity - the small repeatable practices that help run it well, each
+          tied to the moment in this activity where it helps. Set in the activity's educatorMoves. */}
+      {activityMoves.length > 0 && (
+        <section className="mt-8">
+          <h2 className="font-heading text-xl font-semibold text-dark-navy">Educator moves for this activity</h2>
+          <p className="mt-1 text-sm text-ink-soft">
+            Practices that help you design or run this activity well, and where each one helps.
+          </p>
+          <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+            {activityMoves.map(({ move, why }) => (
+              <li
+                key={move.slug}
+                className="rounded-lg border-l-4 border-terracotta border-y border-r border-cool-grey/20 bg-white p-4 shadow-sm"
+              >
+                <Link href={`/materials/${move.slug}`} className="font-semibold text-navy hover:underline">
+                  {move.title}
+                </Link>
+                <p className="mt-1 text-sm text-dark-navy">{why}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-sm" data-print-hide>
+            <Link href="/educators" className="font-semibold text-navy hover:underline">
+              Browse all educator moves →
+            </Link>
+          </p>
+        </section>
+      )}
+
       {/* "Learn it" - the method taught to the learner before they do it. In a fully offline component
           this is the textbook half of the learner book; it compiles into the component workbook as the
           first page of each activity spread (Learn it → Like this → Your turn). */}
@@ -596,6 +641,31 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
           <div className="mt-3 rounded-lg border-l-4 border-aqua bg-aqua/5 p-5">
             <Prose text={m.learnerContent} />
           </div>
+        </section>
+      )}
+
+      {/* Activities where this move helps - the reverse of activities' educatorMoves, grouped by course,
+          each with why the move helps in that activity. Educator moves only. */}
+      {moveActivities.length > 0 && (
+        <section data-print-hide className="mt-8 rounded-xl border-l-4 border-terracotta border-y border-r border-cool-grey/20 bg-terracotta/[0.04] p-5">
+          <p className="text-xs font-semibold uppercase tracking-widest text-terracotta-ink">
+            Activities where this move helps ({moveActivities.length})
+          </p>
+          {moveActivityGroups.map(([course, items]) => (
+            <div key={course} className="mt-4">
+              <h3 className="text-sm font-semibold text-dark-navy">{course}</h3>
+              <ul className="mt-2 space-y-2">
+                {items.map(({ activity, why }) => (
+                  <li key={activity.slug} className="text-sm">
+                    <Link href={`/materials/${activity.slug}`} className="font-medium text-navy hover:underline">
+                      {activity.title}
+                    </Link>
+                    <span className="block text-ink-soft">{why}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </section>
       )}
 
@@ -751,7 +821,10 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
 
       {/* Related materials, grouped by type */}
       <RelatedMaterials
-        materials={m.relatedSlugs.map((rel) => getMaterial(rel)).filter((r) => r !== undefined)}
+        materials={m.relatedSlugs
+          .filter((rel) => !activityMoves.some((x) => x.move.slug === rel))
+          .map((rel) => getMaterial(rel))
+          .filter((r) => r !== undefined)}
       />
 
       {/* Provenance and rights - editorial metadata, demoted to the foot of the page. It answers

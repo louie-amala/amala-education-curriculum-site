@@ -167,6 +167,20 @@ competencyDevelopment:
       the first small piece of evidence for it.
 objectiveIds:
   - pip--o1
+educatorMoves:
+  - slug: cf-think-pair-share
+    why: >-
+      The Step 3 warm-up asks where learners could make an impact. Give a minute of silent thinking
+      before pairs talk, so quieter learners arrive with their own idea rather than adopting their
+      partner's.
+  - slug: mentor-pathways-conversations
+    why: >-
+      The mind-map in Step 4 is often the first time learners connect a project to where they want to
+      go. Note what each learner names, and pick it up in the first mentor check-in.
+  - slug: mentor-build-evidence-habit
+    why: >-
+      The closing asks for a first line in the new journal. Use it to set the habit from day one: a
+      short entry after each piece of PIP work, so the reflection and evidence later build themselves.
 relatedSlugs:
   - pip-strengths-and-growth-reflection
   - pip-challenges-brainstorm

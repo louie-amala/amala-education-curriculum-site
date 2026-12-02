@@ -281,6 +281,21 @@ competencyDevelopment:
 - code: FPS3
   how: Separating what we truly know from what we assume begins to surface the contributing factors behind the challenge.
 objectiveIds: [research-project--o1]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Memories of the hills before, the clearing and the mud can lead to loss and displacement. Keep
+      step 2 on what the hills were like, accept a drawing in place of a story, and let any learner
+      pass.
+  - slug: cf-think-pair-share
+    why: >-
+      Step 1 asks each pair to say or draw one reason the trees matter. Give a quiet moment to think
+      first, then pair talk, so every learner brings something before you gather a few aloud.
+  - slug: cf-plan-your-questions
+    why: >-
+      In step 3 you ask whether we truly know something or only think it. Plan how you will ask this
+      gently, about the statement and not the person, so learners do not feel their memory is being
+      doubted.
 relatedSlugs: [cb-rp-what-we-know-page, cb-rp-meet-our-challenge, cb-rp-community-mapping]
 provenanceNote: >-
   Authored framing activity for the Learning Bridge+ (Cox's Bazar) Research Project edition, from the

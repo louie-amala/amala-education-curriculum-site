@@ -141,6 +141,16 @@ competencyDevelopment:
     which factors actually contribute to a change and which only look as if they do.
 objectiveIds:
 - social-entrepreneurship--o1
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Step 2 depends on separating activity, output and impact. Give groups a mixed list, such as
+      running a workshop, a leaflet and fewer missed school days, to sort before they write their
+      definition.
+  - slug: cf-quick-checks
+    why: >-
+      Use the closing as an exit check: each learner states their project's intended impact in one
+      sentence. Reading these quickly shows who still names an activity or output instead of a change.
 relatedSlugs:
 - dc-theory-of-change
 - dc-defining-the-problem

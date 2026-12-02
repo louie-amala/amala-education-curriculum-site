@@ -309,6 +309,20 @@ competencyDevelopment:
     deliberate progress.
 objectiveIds:
 - agency-in-learning--o3
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      A picture map of a camp week can show heavy loads: fetching water, caring, work, early marriage
+      duties. Keep maps private unless a learner chooses to show one, and treat a full week as normal,
+      not a failing.
+  - slug: mentor-wellbeing-check-ins
+    why: >-
+      Planning what to drop in a hard week is a wellbeing plan. Ask briefly in later sessions how the
+      week went, so you notice a learner whose weeks keep going wrong.
+  - slug: cf-think-pair-share
+    why: >-
+      Learners choose their slot alone, then check it in same-gender pairs. Keep the pair talk on one
+      question, whether the slot is realistic, after each person has thought it through.
 relatedSlugs:
 - cb-ail-making-an-action-plan
 - cb-ail-finding-help-and-resources

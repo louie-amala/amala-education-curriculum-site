@@ -173,6 +173,15 @@ competencyDevelopment:
     respond and try again.
 objectiveIds:
 - pathways--o1
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Before the solo drafting in Step 2, show one strong answer from a real application, so learners
+      know what a careful, specific response looks like before they write their own.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In Step 3, model the two feedback questions on one sample draft first. Make sure each suggestion
+      is one specific change with a reason, so the writer knows what to do next.
 relatedSlugs:
 - pathways-applying-for-opportunities
 - pathways-applying-student-choice

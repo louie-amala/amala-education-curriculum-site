@@ -118,6 +118,15 @@ competencyDevelopment:
       Turning a random ordinary object into a compelling artefact demands adaptable, inventive thinking
       under constraint, which is exactly what this competency names.
 objectiveIds: [powerful-narratives--o2, powerful-narratives--o3]
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Before Step 2, tell a short curator story about a plain object yourself, or show a museum label,
+      so learners hear what a persuasive artefact story sounds like before they write theirs.
+  - slug: cf-plan-your-questions
+    why: >-
+      In Step 4 the key question is what actually persuaded voters. Prepare it and one follow-up so
+      the vote leads to story craft rather than to which object was nicest.
 relatedSlugs: [pn-recipe-for-a-great-story, pn-self-us-now, pn-storytelling-manifesto]
 sourceRefs: ["Amala Course Planner - Powerful Narratives - 2025 (Week 9: What goes in the museum?)", "ONLINE Powerful Narratives Course Planner (Week 9)"]
 provenanceNote: >-

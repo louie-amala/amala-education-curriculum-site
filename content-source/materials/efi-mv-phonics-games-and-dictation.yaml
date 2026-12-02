@@ -113,6 +113,15 @@ downloads:
       Pages 2, 3 and 10: sound cards, letter tiles, and the sound bingo grids with the twelve Unit 1
       words. The pack is one file for all of Unit 1; print only the pages you need.
 objectiveIds: [efi-my-voice--o1]
+educatorMoves:
+  - slug: cf-no-hands-up
+    why: >-
+      In minimal-pair races and build-a-word, the fastest learner usually answers for the team. Name
+      who answers or builds for each round so every learner has to listen and try.
+  - slug: cf-quick-checks
+    why: >-
+      Use a short dictation or minimal-pair round at the end of a session as an exit check. The sounds
+      most learners miss tell you which game to bring back next time.
 relatedSlugs: [efi-mv-alphabet-and-first-sounds, efi-mv-plosive-sounds, efi-phonics-table-student, efi-mv-vocabulary-recycling-games]
 sourceRefs: ["Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1 phonics/writing focus; ELL practice (spaced review, dictation)"]
 provenanceNote: >-

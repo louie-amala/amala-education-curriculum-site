@@ -124,6 +124,15 @@ downloads:
       Pages 4, 5 and 7: picture-word cards, word cards to match to them, and the step 3 phrase cards.
       The pack is one file for all of Unit 1; print only the pages you need.
 objectiveIds: [efi-my-voice--o1]
+educatorMoves:
+  - slug: cf-contextualise-materials
+    why: >-
+      Build the picture and word cards from your learners' own countries, cities and languages, and
+      let them write the Home Language word beside each, so every new word links to their life.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Step 1 invites each learner to give their own country, city and family details. Offer a choice,
+      such as naming a language or a place they like, so nobody has to talk about a home they lost.
 relatedSlugs: [efi-mv-key-vocabulary-and-frames, efi-mv-alphabet-and-first-sounds, efi-mv-to-be-and-pronouns, efi-phonics-table-student]
 sourceRefs: ["Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1 Key Vocabulary + Reading focus"]
 provenanceNote: >-

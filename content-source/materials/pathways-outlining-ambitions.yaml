@@ -159,6 +159,17 @@ competencyDevelopment:
 objectiveIds:
 - pathways--o1
 - agency-in-learning--o2
+educatorMoves:
+  - slug: mentor-pathways-conversations
+    why: >-
+      The ambitions learners draft in step 2 are the start of regular pathways conversations. Bring
+      the journal page to your next mentoring meeting and revisit it each term, keeping the ambitions
+      the learner's own as they change.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      In step 2, when a learner is stuck on what they want, ask open questions about what they enjoy
+      or what a good week looks like, and let them find the words rather than suggesting an ambition
+      for them.
 relatedSlugs:
 - pathways-finding-your-purpose
 - pathways-types-of-pathways

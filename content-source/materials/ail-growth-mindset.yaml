@@ -152,6 +152,21 @@ competencyDevelopment:
     difficulty rather than concluding they cannot do it.
 objectiveIds:
 - "agency-in-learning--o1"
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Extend the opening contrast into a short sort: read out a mix of fixed and growth statements and
+      have learners place each one. Where they hesitate shows whether they have grasped the idea or
+      just the slogan.
+  - slug: cf-think-pair-share
+    why: >-
+      Learners recall a time they grew alone, then name in pairs what made it possible. Keep the solo
+      recall quiet and unhurried, so each pair works from two real stories rather than one confident
+      one.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Recalling something hard can bring up difficult times. Let learners choose an everyday example,
+      like a skill or a game, and make clear they never have to share the story behind it.
 relatedSlugs:
 - "ail-strengths-and-areas-to-grow"
 - "ail-seeking-and-using-feedback"

@@ -433,6 +433,22 @@ competencyDevelopment:
 - code: FTS3
   how: Learners build the oral interview and survey tools that will let them gather and later organise primary data.
 objectiveIds: [research-project--o2]
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      When teaching good questions, give a mixed set of leading and open questions and have learners
+      sort them. Where they place the tricky ones shows whether they can spot a leading question in
+      their own drafts.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When pairs try questions on each other, the partner says which was confusing, too long or
+      pushing. Coach them to add one fix for each, so drafts improve before they go into the
+      community.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Questions about the hills can lead people to talk about landslides and lost shelters. As groups
+      draft, check each question avoids asking anyone to describe their own loss, and rehearse how to
+      stop kindly.
 relatedSlugs: [cb-rp-two-ways-and-ethics, cb-rp-our-questions-sheet, cb-rp-practise-interviewing, cb-rp-go-and-gather, cb-rp-our-research-question]
 provenanceNote: >-
   Authored activity for the Learning Bridge+ (Cox's Bazar) Research Project edition. Learners are taught

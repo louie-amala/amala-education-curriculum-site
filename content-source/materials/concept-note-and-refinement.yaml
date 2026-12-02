@@ -201,6 +201,20 @@ competencyDevelopment:
       health, waste or an environmental effect. Those learners show it by explaining in the note why
       the intervention should work, rather than asserting that it does.
 objectiveIds: [social-entrepreneurship--o2]
+educatorMoves:
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      In the step 4 feedback round, especially in one-to-one time, give each group one specific
+      strength and one clear next step for their draft, so they know exactly what to change before
+      they cut it down.
+  - slug: cf-communicate-quality
+    why: >-
+      Before step 5, show one or two short sample concept statements, one strong and one vague. Let
+      groups say what makes the strong one work, then use those points to check their own statement.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      Groups often stall on the canvas in step 2 or the draft in step 3. Ask what they are trying to
+      say and what they have already tried, rather than writing the sentence for them.
 relatedSlugs: [business-model-canvas-concept-note, prototype-testing-with-users, pitch-deck-and-concept-brief]
 sourceRefs: [planner-new.txt, social-entrepreneurship.yaml]
 provenanceNote: >-

@@ -183,6 +183,15 @@ objectiveRoles:
     how: >-
       Develops the objective directly. Learners explore the psychological factors behind unethical
       behaviour (moral disengagement) and practise replies that encourage others to act ethically.
+educatorMoves:
+  - slug: cf-quick-checks
+    why: >-
+      In Step 3, everyone holds up a card or fingers on "show". Use it as a hinge: if most of the room
+      picks the same wrong card, revisit that excuse before the reply-writing in Step 4.
+  - slug: cf-no-hands-up
+    why: >-
+      Where learners hold up different cards in Step 3, choose the two who explain, rather than taking
+      volunteers, so you hear the reasoning of learners who rarely speak.
 relatedSlugs: [el-why-good-people-go-along, el-the-staircase, el-reasons-and-responses, el-family-favour-cards, el-bystander-or-upstander, el-case-floribert-bwana-chui]
 links:
   - label: "Moral disengagement in the perpetration of inhumanities (Albert Bandura, 1999)"

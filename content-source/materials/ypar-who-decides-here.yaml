@@ -210,6 +210,20 @@ competencyDevelopment:
       The routes step is explicitly about which relationships would have to exist for the group to have
       influence, and who would have to be reached through whom.
 objectiveIds: [making-societal-change--o1, research-project--o1]
+educatorMoves:
+  - slug: cf-gallery-walk
+    why: >-
+      Step 2 has learners walk the posted information about the institution and note what is there and
+      what is missing. Give silent reading time before discussion so the gaps are noticed by everyone.
+  - slug: cf-examples-non-examples
+    why: >-
+      In Step 4 groups sort decisions to whoever makes them. Spend time on the cards groups disagree
+      about, since those hard cases show who really decides and where a decision passes through
+      several people.
+  - slug: mentor-coach-dont-rescue
+    why: >-
+      In Step 5, when groups look for routes to influence a decision, ask who would have to be reached
+      and what would move them, rather than naming the route yourself.
 relatedSlugs:
   - ypar-how-adults-see-young-people
   - ypar-ladder-of-participation

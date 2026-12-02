@@ -141,6 +141,19 @@ downloads:
       approach it. Space at the foot for the objective that matters most and their questions. Print a
       second copy for courses with more than five objectives.
 objectiveIds: []
+educatorMoves:
+  - slug: cf-learning-intentions-success-criteria
+    why: >-
+      This activity is learners' first look at where the course is going. As each objective is
+      unpacked, ask what it would look like when they can do it, so success is clear from the start.
+  - slug: cf-no-hands-up
+    why: >-
+      In Steps 1 and 3, when you ask learners to put an objective or a word into their own words,
+      pause, then choose who answers, so you check understanding across the room.
+  - slug: as-know-the-learner
+    why: >-
+      In Step 4, record what you hear about how each learner would approach the objectives. It is your
+      first picture of what they already know and do.
 relatedSlugs: []
 sourceRefs:
 - agency-in-learning.yaml

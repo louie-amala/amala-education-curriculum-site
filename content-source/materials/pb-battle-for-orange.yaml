@@ -179,6 +179,17 @@ downloads:
       competed, the win-win / win-lose / lose-lose choice, and the closing questions on constructive
       and destructive approaches.
 objectiveIds: [peacebuilding--o2, peacebuilding--o3]
+educatorMoves:
+  - slug: cf-debrief-a-simulation
+    why: >-
+      Steps 3 to 5 follow the four passes: end the roles, observers report facts, then feelings, then
+      the definition of conflict. Keep the facts pass clean so A and B agree what happened before
+      anyone evaluates.
+  - slug: cf-physical-and-contact-activities
+    why: >-
+      Two groups contest one orange, and it can turn into grabbing. Decide before the session how
+      mixed the groups are and how close they sit, and state the no-physical-struggle rule once,
+      clearly, before the confrontation.
 relatedSlugs: [pb-apple-arguments, pb-the-mm-game, pb-defining-conflict, cf-debrief-a-simulation]
 rights:
   status: own-expression

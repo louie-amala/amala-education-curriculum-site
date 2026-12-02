@@ -137,6 +137,16 @@ competencyDevelopment:
 objectiveIds:
 - research-project--o3
 - social-entrepreneurship--o2
+educatorMoves:
+  - slug: cf-check-in-and-check-out
+    why: >-
+      Learners may arrive weighed down by their research. Open with a short check-in on how the
+      investigation has left them, and close with a check-out so you can see whether the room feels
+      more hopeful.
+  - slug: cf-think-pair-share
+    why: >-
+      Step 1 gives quiet time to pick a story before the breakout sharing. Keep that solo time
+      protected, so every learner has a story ready and does not just agree with the first one told.
 relatedSlugs:
 - dc-stories-of-change
 - dc-exploring-existing-solutions

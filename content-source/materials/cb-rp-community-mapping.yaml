@@ -249,6 +249,20 @@ competencyDevelopment:
 - code: FPS3
   how: The map surfaces the contributing factors - what strips the hills and what helps them recover - behind the challenge.
 objectiveIds: [research-project--o1]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      Mapping who lives on the slopes and where it floods or slides can bring back lost shelters and
+      landslides. Keep it general, never ask learners to mark their own home or loss, and stop gently
+      if someone goes quiet.
+  - slug: cf-track-who-speaks
+    why: >-
+      One big shared map can be dominated by the few who reach it first. Watch who adds to it and
+      invite pairs who have not added yet, so the map holds the whole group's knowledge.
+  - slug: cf-plan-your-questions
+    why: >-
+      The last step decides who it is safe to learn from. Plan a few clear questions in advance, such
+      as would it be safe to ask them and who could we ask instead, so the decision is careful.
 relatedSlugs: [cb-rp-our-community-map, cb-rp-what-we-already-know, cb-rp-our-research-question]
 provenanceNote: >-
   Authored framing activity for the Learning Bridge+ (Cox's Bazar) Research Project edition, from the

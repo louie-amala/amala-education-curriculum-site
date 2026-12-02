@@ -171,6 +171,15 @@ competencyDevelopment:
 objectiveIds:
 - pathways--o1
 - agency-in-learning--o1
+educatorMoves:
+  - slug: mentor-pathways-conversations
+    why: >-
+      This activity starts a conversation about futures. Note each learner's focus and revisit it in
+      later conversations, treating it as a direction to explore that can change.
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      In Step 2, when learners map strengths onto roles, prompt for skills from home, work and
+      community, such as caring for siblings or helping in a shop, which they often leave out.
 relatedSlugs:
 - pathways-finding-your-purpose
 - pathways-types-of-pathways

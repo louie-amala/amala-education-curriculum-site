@@ -247,6 +247,19 @@ competencyDevelopment:
 - code: FLC1
   how: Learners act ethically throughout - consent, privacy, and the safety of participants and themselves.
 objectiveIds: [research-project--o2]
+educatorMoves:
+  - slug: cf-check-in-and-check-out
+    why: >-
+      The session opens with a check-in on who learners spoke to and what was hard. Make sure every
+      pair says something, so you hear early if anyone met a difficult conversation in the field.
+  - slug: mentor-respond-to-disclosure
+    why: >-
+      Learners or the people they interview may disclose harm or distress. Make sure every pair knows
+      to stop, stay kind and tell you, and that you know how to respond and refer.
+  - slug: as-observe-authentic-performance
+    why: >-
+      Gathering in the community is real research. Where you can, go with a pair for one interview, or
+      hear their account soon after, to see how they ask consent and follow up in a real setting.
 relatedSlugs: [cb-rp-gathering-record, cb-rp-design-our-questions, cb-rp-two-ways-and-ethics, cb-rp-community-mapping]
 provenanceNote: >-
   Authored practice block for the Learning Bridge+ (Cox's Bazar) Research Project edition: the primary-

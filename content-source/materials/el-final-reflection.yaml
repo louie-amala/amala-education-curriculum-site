@@ -155,6 +155,20 @@ objectiveRoles:
     how: >-
       Closes the objective. Learners reflect on how acting in line with their principles influenced the
       outcomes of their project.
+educatorMoves:
+  - slug: as-competency-reflection
+    why: >-
+      The reflection is graded on evidence of ethical action. In Step 1, name the competencies clearly
+      and ask learners to explain, in parts 2 and 3, how each example shows them.
+  - slug: mentor-reflection-into-evidence
+    why: >-
+      In Step 2, the partner's question "What principle guided you?" is the moment an example becomes
+      evidence. Model a follow-up such as "What does that show you can do?" for learners who stop at
+      the story.
+  - slug: mentor-feedback-that-moves-forward
+    why: >-
+      When you or peers comment on drafts in Step 4, give one specific change the learner can make
+      next, such as naming the situation in part 2, not a general verdict on the draft.
 relatedSlugs: [el-weekly-leadership-reflection, el-personal-leadership-philosophy, el-ethical-action-plan, el-project-check-ins]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 ('Significant Performances and Products': Final Reflection, with competency rubric)"

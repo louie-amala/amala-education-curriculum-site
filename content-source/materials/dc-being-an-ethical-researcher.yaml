@@ -134,6 +134,22 @@ competencyDevelopment:
     responsible.
 objectiveIds:
 - research-project--o2
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      Step 2 has groups agree their own ethics checklist. Push for rules written as actions, such as
+      asking for consent before recording, and keep the checklist visible so you can point to it when
+      fieldwork plans come in.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Step 3 applies the rules to a sensitive topic with possibly vulnerable participants. Use the
+      move to help learners plan for choice, a calm setting and a referral route for the people they
+      will interview.
+  - slug: cf-quick-checks
+    why: >-
+      The closing says nobody starts fieldwork until their plan is ethical. Use a short exit check,
+      such as each learner naming what consent, privacy and safety mean for their project, to see who
+      is ready.
 relatedSlugs:
 - dc-secondary-research-methods
 - dc-designing-survey-questions

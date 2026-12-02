@@ -172,6 +172,15 @@ objectiveRoles:
     how: >-
       The stories show leaders setting an example and changing a group's behaviour, and the barriers
       list explores the social factors that stop people acting ethically.
+educatorMoves:
+  - slug: cf-wait-time
+    why: >-
+      Step 1 asks for a minute of thinking before anyone answers. Hold that silence even when it feels
+      long, and wait again after the first answer before responding.
+  - slug: cf-trauma-sensitive
+    why: >-
+      In these settings speaking out can bring real harm, and some learners will have lived it. Let
+      the personal plan in Step 4 stay imagined, and keep the focus on the safer ways to act.
 relatedSlugs: [el-bystander-or-upstander, el-ethical-decision-making, el-dilemma-cards, el-personal-leadership-philosophy, el-case-wangari-maathai, el-case-hawa-abdi, el-case-maggy-barankitse, el-case-floribert-bwana-chui, el-case-wai-wai-nu, el-reasons-and-responses, el-case-sakena-yacoobi]
 sourceRefs:
   - "Amala GSD Course Planner - Ethical Leadership - 2025 (2.2 'Moral Courage'; Task 2 'Moral Courage Case Study')"

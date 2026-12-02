@@ -118,6 +118,17 @@ competencyDevelopment:
     Asking classmates about themselves and listening to their answers develops attention to other
     people, an early step toward understanding others.
 objectiveIds: [efi-my-voice--o2]
+educatorMoves:
+  - slug: cf-trauma-sensitive
+    why: >-
+      "Where are you from?" and "How old are you?" can be hard questions for displaced learners. Model
+      a short or partial answer as a full success, and let learners choose what they say in the pairs
+      and the mingle.
+  - slug: as-observe-authentic-performance
+    why: >-
+      During Find someone who, circulate and note which learners can ask and answer the questions
+      without the model in view. This is natural speaking evidence for the unit, gathered without a
+      test.
 relatedSlugs: [efi-unit1-grammar-exercises, efi-mv-to-be-and-pronouns, efi-mv-key-vocabulary-and-frames, efi-mv-project-my-name-my-voice]
 sourceRefs: ["Amala_English for Impact A1-A2 Course Guide by The Language Learning Lab (April 25, 2026).pdf, Unit 1 speaking outcomes + §11a Exercises 6–7"]
 provenanceNote: >-

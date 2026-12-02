@@ -143,6 +143,17 @@ competencyDevelopment:
 objectiveIds:
 - research-project--o3
 - social-entrepreneurship--o1
+educatorMoves:
+  - slug: cf-examples-non-examples
+    why: >-
+      Step 1 depends on telling an observation from an insight. Give a mixed list of statements from a
+      similar challenge and have groups sort them before they draft their own, so the difference is
+      clear.
+  - slug: as-question-for-proficiency
+    why: >-
+      When groups read out their strongest insights in the closing, ask follow-ups such as which
+      evidence supports it and what would change their mind. You learn whether they built the insight
+      or copied a pattern.
 relatedSlugs:
 - dc-analysing-research-data
 - dc-defining-the-problem

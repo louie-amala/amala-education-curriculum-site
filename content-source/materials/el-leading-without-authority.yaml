@@ -163,6 +163,15 @@ objectiveRoles:
     how: >-
       Introduces influence without authority, which is how learners will encourage ethical behaviour
       in peers they have no power over.
+educatorMoves:
+  - slug: cf-think-pair-share
+    why: >-
+      Steps 1 and 2 already move from solo writing to pairs to the board. Protect the solo time so
+      every learner has a story before pairs start, especially those told they are too young to lead.
+  - slug: mentor-surface-skills-from-life
+    why: >-
+      The stories in Step 1 often come from home, faith groups or the street. Help learners name the
+      leadership skill in their own story, so they see influence they already have.
 relatedSlugs: [el-cultivating-trust, el-moral-courage, el-leadership-styles, el-ethical-action-plan, el-case-muzoon-almellehan, el-case-bogaletch-gebre, el-case-muna-luqman, el-keeping-people-safe]
 links:
   - label: "How to Lead When You Have No Authority (Medium, The Startup)"

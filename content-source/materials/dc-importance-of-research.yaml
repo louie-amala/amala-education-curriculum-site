@@ -137,6 +137,15 @@ competencyDevelopment:
     by its origin rather than accepting a guess.
 objectiveIds:
 - research-project--o1
+educatorMoves:
+  - slug: cf-think-pair-share
+    why: >-
+      Step 1 asks what the stimulus reminds learners of. Give a minute of quiet thinking, then a quick
+      pair talk, before breakout groups, so everyone has a personal example to bring to step 2.
+  - slug: cf-no-hands-up
+    why: >-
+      In step 3, tell groups you will choose who reports back. Every member then needs to be able to
+      give the group's strongest reason, not just the most confident speaker.
 relatedSlugs:
 - dc-secondary-research-methods
 - dc-designing-survey-questions

@@ -137,6 +137,16 @@ competencyDevelopment:
 objectiveIds:
 - research-project--o3
 - social-entrepreneurship--o1
+educatorMoves:
+  - slug: cf-communicate-quality
+    why: >-
+      Step 1 shows a strong persona and a weak one. Ask learners to say what makes the strong one feel
+      like a real person, and use their points as the checklist for the persona they build next.
+  - slug: cf-gallery-walk
+    why: >-
+      After step 3, put the personas on the walls and have other groups add a sticky note wherever a
+      detail looks assumed rather than evidenced. Groups get a second pressure test without long
+      presentations.
 relatedSlugs:
 - dc-creating-insight-statements
 - dc-how-might-we-questions

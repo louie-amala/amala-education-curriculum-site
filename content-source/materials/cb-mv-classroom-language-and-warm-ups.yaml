@@ -195,6 +195,22 @@ competencyDevelopment:
     the fluency and confidence to use it, moving learners from silence toward speaking English aloud.
 objectiveIds:
 - efi-my-voice--o1
+educatorMoves:
+  - slug: cf-co-create-norms
+    why: >-
+      The help phrases are the room's first agreements: it is always okay to say again please or I
+      don't understand. Put the gestures on the wall as pictures and point to them whenever a learner
+      looks lost.
+  - slug: cf-check-in-and-check-out
+    why: >-
+      The greeting round and the closing hello, thank you and goodbye make a natural check-in and
+      check-out. Use them every session, so each learner speaks once at each end and you notice who is
+      quiet.
+  - slug: cf-trauma-sensitive
+    why: >-
+      Warm-up games build a predictable, low-pressure space for speaking. Repeat the same games each
+      session, let learners pass, and never single out someone who is silent; silence can be a stress
+      response.
 relatedSlugs:
 - cb-mv-listening-hello-and-names
 - cb-mv-meeting-people-role-play

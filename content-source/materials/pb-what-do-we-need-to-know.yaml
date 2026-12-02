@@ -154,6 +154,21 @@ competencyDevelopment:
       Returning to the same table after each tool shows learners which kinds of question each tool
       answers, which is a pattern about the tools rather than about the case.
 objectiveIds: [peacebuilding--o1]
+educatorMoves:
+  - slug: cf-first-and-second-thinking
+    why: >-
+      The question table is first thinking captured before any analysis tool. After each tool, have
+      groups return to it and say which questions it answered and what changed in how they see the
+      violence.
+  - slug: cf-no-hands-up
+    why: >-
+      Step 1 asks the whole group for features of conflict and of violence. Give thinking time, then
+      choose who answers, so the distinction is recalled by more than the few who remember it best.
+  - slug: cf-trauma-sensitive
+    why: >-
+      The case of violence may sit close to learners' own experience. Choose a case at some distance
+      from the room, say plainly that nobody has to draw on their own story, and keep the focus on
+      questions rather than details.
 relatedSlugs: [needs-fears-mapping, conflict-systems-mapping, problem-tree, pb-consolidating-analysis-tools, pb-jah-and-kay]
 rights:
   status: amala-own
