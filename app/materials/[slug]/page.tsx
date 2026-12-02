@@ -4,6 +4,7 @@ import Link from "next/link";
 import { fileSize } from "@/lib/file-size";
 import { alsoFor, designedFor } from "@/lib/material-meta";
 import { PrintButton } from "@/components/PrintButton";
+import { RelatedMaterials } from "@/components/RelatedMaterials";
 import { notFound } from "next/navigation";
 import { ActivityVisuals } from "@/components/ActivityVisual";
 import { GlossedText } from "@/components/GlossedText";
@@ -748,27 +749,10 @@ export default async function MaterialPage({ params }: { params: Promise<{ slug:
         </section>
       )}
 
-      {/* Links */}
-      <section data-print-hide className="mt-10 grid gap-6 sm:grid-cols-2">
-        {m.relatedSlugs.length > 0 && (
-          <div>
-            <h2 className="text-sm font-semibold text-dark-navy">Related</h2>
-            <ul className="mt-2 space-y-1 text-sm">
-              {m.relatedSlugs.map((rel) => {
-                const r = getMaterial(rel);
-                if (!r) return null;
-                return (
-                  <li key={rel}>
-                    <Link href={`/materials/${rel}`} className="text-navy hover:underline">
-                      {r.title}
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        )}
-      </section>
+      {/* Related materials, grouped by type */}
+      <RelatedMaterials
+        materials={m.relatedSlugs.map((rel) => getMaterial(rel)).filter((r) => r !== undefined)}
+      />
 
       {/* Provenance and rights - editorial metadata, demoted to the foot of the page. It answers
           "where did this come from and may we publish it", which is a question for designers and
