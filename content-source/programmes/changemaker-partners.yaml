@@ -1,4 +1,5 @@
-# Changemaker Courses for Changemaker Partners.
+# Changemaker Partners (renamed from "Changemaker Courses for Changemaker Partners", slug changemaker-courses,
+# in Dec 2026; next.config.mjs redirects the old URL).
 # Amala's Changemaker Courses (the courses of the Global Secondary Diploma) are also run as standalone
 # courses by Changemaker Partners - mostly local and refugee-led organisations, several founded by Amala
 # alumni (e.g. Girl Power Action Initiative, Teach for Community, The Discover, URISE, Faulu Productions).
@@ -6,11 +7,11 @@
 # its course guide and an hours-based unit plan. Social Entrepreneurship is the first (November 2026);
 # add further courses as components when their unit plans exist.
 # Component-based programme shape (like Learning Bridge and WELP): streams/ongoingComponents stay empty.
-id: changemaker-courses
-slug: changemaker-courses
+id: changemaker-partners
+slug: changemaker-partners
 access: public
-title: Changemaker Courses for Changemaker Partners
-shortName: Changemaker Courses
+title: Changemaker Partners
+shortName: Changemaker Partners
 tagline: >-
   Ready-made versions of Amala's Changemaker Courses, for partner organisations to run in their own
   communities.
