@@ -11,7 +11,6 @@ const path = require('path');
 const yaml = require('yaml');
 const { Packer } = require('docx');
 const S = require('./lib/docx-style');
-const { courseGuideChildren } = require('./lib/course-guide');
 
 const { P, H1, H2, H3, body, bullet, label, mini, callout, refTable, mdBlocks, contents, pageBreak, makeDoc, GREY, PLUM, NAVY, OLIVE } = S;
 
@@ -23,7 +22,6 @@ const rd = (p) => yaml.parse(fs.readFileSync(p, 'utf8'));
 
 const unit = rd(path.join(CS, 'units', 'changemaker-social-entrepreneurship.yaml'));
 const course = rd(path.join(CS, 'courses', `${unit.courseSlug}.yaml`));
-const competencies = rd(path.join(CS, 'framework', 'competencies.yaml'));
 const material = (slug) => {
   const p = path.join(CS, 'materials', `${slug}.yaml`);
   return fs.existsSync(p) ? rd(p) : null;
@@ -36,6 +34,19 @@ const h = (n) => `${Number(n)}h`;
 // uses "1." numbering, so join continuations and turn numbered items into "- N." bullets first.
 const md = (s) => String(s || '').replace(/\n[ \t]+(?=\S)/g, ' ').replace(/^(\d+)\. /gm, '- $1. ');
 const sum = (blocks, k) => blocks.reduce((a, b) => a + (b[k] || 0), 0);
+
+// What the course is for: purpose and objectives only. Deliberately no competencies - partners do
+// not always assess them, so the partner plan does not mention them.
+function purposeChildren() {
+  const c = [];
+  if (course.purpose) c.push(...body(course.purpose));
+  c.push(H2('What learners will be able to do'));
+  course.objectives.forEach((o, i) => {
+    c.push(P(`${i + 1}.  ${o.statement.trim()}`, { bold: true, size: 22, after: 60 }));
+    (o.supportedTo || []).forEach((t) => c.push(bullet(t)));
+  });
+  return c;
+}
 
 function overview() {
   const c = [];
@@ -120,12 +131,10 @@ function build() {
     pageBreak(),
     ...contents('Read Part A before you plan. Part C is the session-by-session guide.'),
     H1('Part A: What the course is for'),
-    ...courseGuideChildren(course, null, competencies, { heading: H2, sub: H3, sub2: (t) => P(t, { bold: true, size: 22, after: 60 }) }),
+    ...purposeChildren(),
     pageBreak(),
     H1('Part B: How to use this plan'),
     ...mdBlocks(md(unit.deliveryApproach)),
-    H2('How learners are assessed'),
-    ...mdBlocks(md(unit.assessmentNote)),
     ...overview(),
     ...scheduleBuilder(),
     pageBreak(),

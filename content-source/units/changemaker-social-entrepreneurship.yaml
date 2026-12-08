@@ -51,9 +51,11 @@ deliveryApproach: |-
 
   **Who leads shifts across the course.** In Part 1 you lead. In Parts 2 and 3 the work is shared: you teach each method and teams apply it to their own problem. In Parts 4 and 5 learners lead: you run short workshops and spend most of your time coaching teams.
 
+  **The pitch.** The course builds to one pitch per team at the showcase: about 5 minutes plus live questions, with a pitch deck prepared beforehand. In a group pitch, make sure every learner has a part. Where connectivity is poor, a pitch can be pre-recorded, but keep the questions live.
+
   **Mentors.** Learners find a mentor in Part 3. Mentors help most with the pilot, the practice pitch and the showcase. First meetings take place in a public or supervised place, or by phone, and an educator knows who each learner is meeting.
-assessmentNote: |-
-  The course has one significant product and performance: the **social enterprise pitch** at the showcase, with a pitch deck submitted beforehand. In a group pitch, each learner's contribution is shown in a short supporting note. Educators judge four competencies against the proficiency scale, using the pitch and the evidence gathered across the course (research findings, the canvas, the pilot plan and data, the answer log from checking the rules, the business plan, outreach messages and replies): **Influential communication (FLC3)**, **Ideate sustainable solutions (FSI2)**, **Pilot sustainable solutions (FSI3)** and **Attract support and investment (ASI3)**. A pilot on a no-money rung of the ladder is fully valid evidence for FSI3. Pitches are about 5 minutes plus live questions; where connectivity is poor, a pitch can be pre-recorded, but the questions should be live. The research presentation in Part 3 is evidence for Objective 1 competencies such as Investigate real-world issues (FSI1). The course reflection after the showcase is where learners explain their choices and growth, which lifts evidence towards Reflective Practitioner.
+# No assessmentNote: when partners run the course, competencies are not always assessed, so the
+# plan says nothing about competency assessment (user decision, Dec 2026).
 phases:
   - title: "Part 1: Understanding social entrepreneurship"
     objectiveId: social-entrepreneurship--o2
@@ -64,7 +66,12 @@ phases:
     blocks:
       - title: Course introduction and group agreements
         kind: orientation
-        materialSlug: se-course-introduction
+        description: >-
+          Explain what the course is for and the route through it: find a problem in your community,
+          research it, develop and safely test a social enterprise idea, and pitch it at a community
+          showcase at the end. Ask learners what they are curious about and whether they have tried to
+          solve a problem before. Agree together how the group will work, and give each learner a
+          notebook or folder for ideas, notes and research.
         facilitatedHours: 0.5
         independentHours: 0
       - title: "Charity, business or social enterprise?"
@@ -240,8 +247,7 @@ phases:
         independentHours: 2
         flexNote: >-
           Redo the iceberg and the ecosystem map with what the research found, then share a short
-          presentation, poster or video with the group, or with community members who took part. This
-          is assessable evidence for Investigate real-world issues (FSI1).
+          presentation, poster or video with the group, or with community members who took part.
 
   - title: "Part 4: Developing and safely testing a social enterprise idea"
     objectiveId: social-entrepreneurship--o2
@@ -400,7 +406,7 @@ phases:
         facilitatedHours: 1
         independentHours: 1
       - title: Community showcase
-        kind: assessment
+        kind: activity
         materialSlug: final-showcase-pitch
         facilitatedHours: 3
         independentHours: 0
@@ -410,15 +416,18 @@ phases:
           funding. Any offer of money goes through your organisation. In settings where learners cannot
           legally trade, present the audience as supporters and partners rather than investors in the
           learner.
-      - title: Course reflection and evidence
+      - title: Course reflection
         kind: consolidation
-        materialSlug: se-course-reflection-and-evidence
+        description: >-
+          Learners look back over the course: two or three important things they learned and what
+          helped them learn, how they worked with others, what the showcase audience said, and what
+          they would do differently. Each learner leaves with one next step: take the idea forward,
+          join or contribute to an existing social enterprise, or put the idea aside with their reasons.
+          All three are good outcomes.
         facilitatedHours: 1.5
         independentHours: 1
         independentTask: >-
-          Thank the guests who offered support, and write your one next step: take the idea forward,
-          join or contribute to an existing social enterprise, or put the idea aside with your reasons.
-          All three are good outcomes.
+          Thank the guests who offered support, and write down your one next step.
 downloads:
   - label: "Social Entrepreneurship unit plan for Changemaker Partners"
     file: /downloads/changemaker-social-entrepreneurship-unit-plan.docx
