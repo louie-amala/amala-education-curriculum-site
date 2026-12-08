@@ -55,3 +55,12 @@ downloads:
     file: /downloads/changemaker-social-entrepreneurship-unit-plan.docx
     format: Word
     note: The whole Social Entrepreneurship plan in one editable document, with a blank schedule table to build your own weeks.
+  # Partner reflection templates, from scripts/downloads/generate-changemaker-templates.js.
+  - label: "Social Entrepreneurship: course objectives reflection"
+    file: /downloads/changemaker-social-entrepreneurship-objectives-reflection.docx
+    format: Word
+    note: A short template. For each course objective, show that you designed for it, facilitated for it, and that learners made progress. Ends with one thing to consolidate and one thing to work on.
+  - label: "Reflecting on the principles for transformative education"
+    file: /downloads/changemaker-partners-principles-reflection.docx
+    format: Word
+    note: A short template. For each of the nine Learning Foundations principles, show what you tried and how it is going. Ends with one thing to consolidate and one thing to work on.
